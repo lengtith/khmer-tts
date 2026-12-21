@@ -1,0 +1,1207 @@
+{
+ "fps": 30,
+ "viewport": [
+  1920,
+  1080
+ ],
+ "events": [
+  {
+   "t0": 1.005,
+   "t1": 13.346,
+   "line": "01",
+   "do": "backdrop",
+   "args": {
+    "name": "Jungle"
+   },
+   "show": {
+    "zoom": true,
+    "circle": true
+   },
+   "rect": {
+    "x": 16,
+    "y": 138,
+    "w": 160,
+    "h": 160
+   },
+   "point": [
+    96.0,
+    218.0
+   ]
+  },
+  {
+   "t0": 14.248,
+   "t1": 22.521,
+   "line": "02",
+   "do": "sprite_add",
+   "args": {
+    "name": "Rabbit"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 192,
+    "y": 138,
+    "w": 160,
+    "h": 160
+   },
+   "point": [
+    272.0,
+    218.0
+   ]
+  },
+  {
+   "t0": 23.422,
+   "t1": 31.686,
+   "line": "02",
+   "do": "sprite_add",
+   "args": {
+    "name": "Rocks"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 16,
+    "y": 138,
+    "w": 160,
+    "h": 160
+   },
+   "point": [
+    96.0,
+    218.0
+   ]
+  },
+  {
+   "t0": 32.587,
+   "t1": 38.745,
+   "line": "02",
+   "do": "sprite_delete",
+   "args": {
+    "name": "Sprite1"
+   },
+   "show": {
+    "zoom": true,
+    "circle": true
+   },
+   "rect": {
+    "x": 1439,
+    "y": 572,
+    "w": 70.4,
+    "h": 64
+   },
+   "point": [
+    1201.5,
+    648.0
+   ]
+  },
+  {
+   "t0": 39.645,
+   "t1": 41.495,
+   "line": "03",
+   "do": "sprite_select",
+   "args": {
+    "name": "Rabbit"
+   },
+   "show": {
+    "circle": true
+   },
+   "rect": {
+    "x": 1439,
+    "y": 572,
+    "w": 70.4,
+    "h": 64
+   },
+   "point": [
+    1474.2,
+    604.0
+   ]
+  },
+  {
+   "t0": 42.397,
+   "t1": 44.196,
+   "line": "03",
+   "do": "category",
+   "args": {
+    "name": "Events"
+   },
+   "show": {
+    "circle": true
+   },
+   "rect": {
+    "x": 1,
+    "y": 232.5,
+    "w": 60,
+    "h": 46.5
+   },
+   "point": [
+    31.0,
+    255.8
+   ]
+  },
+  {
+   "t0": 45.097,
+   "t1": 49.054,
+   "line": "03",
+   "do": "drag",
+   "args": {
+    "block": "when space key pressed",
+    "to": "workspace@560,160"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 560.0,
+    "y": 160.0,
+    "w": 163.4,
+    "h": 49.6
+   },
+   "point": [
+    574.0,
+    174.0
+   ],
+   "src": {
+    "x": 70.1,
+    "y": 177.7,
+    "w": 163.4,
+    "h": 49.6
+   }
+  },
+  {
+   "t0": 49.954,
+   "t1": 51.705,
+   "line": "04",
+   "do": "category",
+   "args": {
+    "name": "Motion"
+   },
+   "show": {
+    "circle": true
+   },
+   "rect": {
+    "x": 1,
+    "y": 93,
+    "w": 60,
+    "h": 46.5
+   },
+   "point": [
+    31.0,
+    116.2
+   ]
+  },
+  {
+   "t0": 52.606,
+   "t1": 56.409,
+   "line": "04",
+   "do": "drag",
+   "args": {
+    "block": "go to x: * y: *",
+    "to": "when space key pressed.next"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 560.0,
+    "y": 160.0,
+    "w": 163.4,
+    "h": 82.0
+   },
+   "point": [
+    574,
+    215.6
+   ],
+   "src": {
+    "x": 70.1,
+    "y": 320.5,
+    "w": 131.3,
+    "h": 37.8
+   }
+  },
+  {
+   "t0": 57.311,
+   "t1": 60.037,
+   "line": "04",
+   "do": "set_field",
+   "args": {
+    "block": "go to x: * y: *",
+    "field": 0,
+    "value": -170
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 560.0,
+    "y": 204.2,
+    "w": 131.3,
+    "h": 37.8
+   },
+   "point": [
+    621.9,
+    220.4
+   ]
+  },
+  {
+   "t0": 60.939,
+   "t1": 63.598,
+   "line": "04",
+   "do": "set_field",
+   "args": {
+    "block": "go to x: * y: *",
+    "field": 1,
+    "value": -120
+   },
+   "show": {
+    "zoom": true,
+    "circle": true
+   },
+   "rect": {
+    "x": 560.0,
+    "y": 204.2,
+    "w": 141.4,
+    "h": 37.8
+   },
+   "point": [
+    680.4,
+    220.4
+   ]
+  },
+  {
+   "t0": 64.499,
+   "t1": 66.278,
+   "line": "05",
+   "do": "category",
+   "args": {
+    "name": "Sound"
+   },
+   "show": {
+    "circle": true
+   },
+   "rect": {
+    "x": 1,
+    "y": 186,
+    "w": 60,
+    "h": 46.5
+   },
+   "point": [
+    31.0,
+    209.2
+   ]
+  },
+  {
+   "t0": 67.179,
+   "t1": 70.999,
+   "line": "05",
+   "do": "drag",
+   "args": {
+    "block": "start sound *",
+    "to": "when space key pressed.next"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 560.0,
+    "y": 160.0,
+    "w": 163.4,
+    "h": 114.4
+   },
+   "point": [
+    574,
+    248.0
+   ],
+   "src": {
+    "x": 70.1,
+    "y": 166.6,
+    "w": 122.7,
+    "h": 37.8
+   }
+  },
+  {
+   "t0": 71.901,
+   "t1": 73.824,
+   "line": "06",
+   "do": "category",
+   "args": {
+    "name": "Control"
+   },
+   "show": {
+    "circle": true
+   },
+   "rect": {
+    "x": 1,
+    "y": 279,
+    "w": 60,
+    "h": 46.5
+   },
+   "point": [
+    31.0,
+    302.2
+   ]
+  },
+  {
+   "t0": 74.724,
+   "t1": 78.44,
+   "line": "06",
+   "do": "drag",
+   "args": {
+    "block": "repeat 10",
+    "to": "when space key pressed.next"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 560.0,
+    "y": 160.0,
+    "w": 163.4,
+    "h": 184.6
+   },
+   "point": [
+    574,
+    280.4
+   ],
+   "src": {
+    "x": 70.1,
+    "y": 182.8,
+    "w": 108.0,
+    "h": 75.6
+   }
+  },
+  {
+   "t0": 79.34,
+   "t1": 81.062,
+   "line": "06",
+   "do": "category",
+   "args": {
+    "name": "Motion"
+   },
+   "show": {},
+   "rect": {
+    "x": 1,
+    "y": 93,
+    "w": 60,
+    "h": 46.5
+   },
+   "point": [
+    31.0,
+    116.2
+   ]
+  },
+  {
+   "t0": 81.963,
+   "t1": 86.177,
+   "line": "06",
+   "do": "drag",
+   "args": {
+    "block": "change y by 10",
+    "to": "repeat 10.body"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 560.0,
+    "y": 269.0,
+    "w": 114.6,
+    "h": 75.6
+   },
+   "point": [
+    590,
+    315.4
+   ],
+   "src": {
+    "x": 70.1,
+    "y": 674.2,
+    "w": 103.8,
+    "h": 37.8
+   }
+  },
+  {
+   "t0": 87.079,
+   "t1": 89.607,
+   "line": "06",
+   "do": "set_field",
+   "args": {
+    "block": "change y by 10",
+    "field": 0,
+    "value": 15
+   },
+   "show": {
+    "zoom": true,
+    "circle": true
+   },
+   "rect": {
+    "x": 570.8,
+    "y": 301.4,
+    "w": 103.8,
+    "h": 37.8
+   },
+   "point": [
+    655.7,
+    317.6
+   ]
+  },
+  {
+   "t0": 90.508,
+   "t1": 92.377,
+   "line": "07",
+   "do": "category",
+   "args": {
+    "name": "Control"
+   },
+   "show": {},
+   "rect": {
+    "x": 1,
+    "y": 279,
+    "w": 60,
+    "h": 46.5
+   },
+   "point": [
+    31.0,
+    302.2
+   ]
+  },
+  {
+   "t0": 93.278,
+   "t1": 97.484,
+   "line": "07",
+   "do": "drag",
+   "args": {
+    "block": "repeat 10",
+    "to": "when space key pressed.next"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 560.0,
+    "y": 160.0,
+    "w": 163.4,
+    "h": 271.0
+   },
+   "point": [
+    574,
+    366.8
+   ],
+   "src": {
+    "x": 70.1,
+    "y": 182.8,
+    "w": 108.0,
+    "h": 75.6
+   }
+  },
+  {
+   "t0": 98.386,
+   "t1": 100.316,
+   "line": "07",
+   "do": "category",
+   "args": {
+    "name": "Motion"
+   },
+   "show": {},
+   "rect": {
+    "x": 1,
+    "y": 93,
+    "w": 60,
+    "h": 46.5
+   },
+   "point": [
+    31.0,
+    116.2
+   ]
+  },
+  {
+   "t0": 101.218,
+   "t1": 105.441,
+   "line": "07",
+   "do": "drag",
+   "args": {
+    "block": "change y by 10",
+    "to": "repeat 10@2.body"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 560.0,
+    "y": 355.4,
+    "w": 114.6,
+    "h": 75.6
+   },
+   "point": [
+    590,
+    401.8
+   ],
+   "src": {
+    "x": 70.1,
+    "y": 674.2,
+    "w": 103.8,
+    "h": 37.8
+   }
+  },
+  {
+   "t0": 106.342,
+   "t1": 109.015,
+   "line": "07",
+   "do": "set_field",
+   "args": {
+    "block": "change y by 10",
+    "field": 0,
+    "value": -15
+   },
+   "show": {
+    "zoom": true,
+    "circle": true,
+    "sticker": "idea"
+   },
+   "rect": {
+    "x": 570.8,
+    "y": 387.8,
+    "w": 103.8,
+    "h": 37.8
+   },
+   "point": [
+    655.7,
+    404.0
+   ]
+  },
+  {
+   "t0": 109.917,
+   "t1": 111.927,
+   "line": "08",
+   "do": "sprite_select",
+   "args": {
+    "name": "Rocks"
+   },
+   "show": {
+    "circle": true
+   },
+   "rect": {
+    "x": 1517.4,
+    "y": 572,
+    "w": 70.4,
+    "h": 64
+   },
+   "point": [
+    1552.6,
+    604.0
+   ]
+  },
+  {
+   "t0": 112.828,
+   "t1": 114.693,
+   "line": "08",
+   "do": "category",
+   "args": {
+    "name": "Events"
+   },
+   "show": {},
+   "rect": {
+    "x": 1,
+    "y": 232.5,
+    "w": 60,
+    "h": 46.5
+   },
+   "point": [
+    31.0,
+    255.8
+   ]
+  },
+  {
+   "t0": 115.593,
+   "t1": 119.145,
+   "line": "08",
+   "do": "drag",
+   "args": {
+    "block": "when clicked",
+    "to": "workspace@560,160"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 560.0,
+    "y": 160.0,
+    "w": 100.2,
+    "h": 48.9
+   },
+   "point": [
+    574.0,
+    174.0
+   ],
+   "src": {
+    "x": 70.1,
+    "y": 120.7,
+    "w": 100.2,
+    "h": 48.9
+   }
+  },
+  {
+   "t0": 120.046,
+   "t1": 122.02,
+   "line": "08",
+   "do": "category",
+   "args": {
+    "name": "Control"
+   },
+   "show": {
+    "circle": true
+   },
+   "rect": {
+    "x": 1,
+    "y": 279,
+    "w": 60,
+    "h": 46.5
+   },
+   "point": [
+    31.0,
+    302.2
+   ]
+  },
+  {
+   "t0": 122.923,
+   "t1": 126.772,
+   "line": "08",
+   "do": "drag",
+   "args": {
+    "block": "forever",
+    "to": "when clicked.next"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 560.0,
+    "y": 160.0,
+    "w": 108.0,
+    "h": 113.7
+   },
+   "point": [
+    574,
+    214.9
+   ],
+   "src": {
+    "x": 70.1,
+    "y": 266.5,
+    "w": 108.0,
+    "h": 70.2
+   }
+  },
+  {
+   "t0": 127.672,
+   "t1": 129.458,
+   "line": "08",
+   "do": "category",
+   "args": {
+    "name": "Motion"
+   },
+   "show": {},
+   "rect": {
+    "x": 1,
+    "y": 93,
+    "w": 60,
+    "h": 46.5
+   },
+   "point": [
+    31.0,
+    116.2
+   ]
+  },
+  {
+   "t0": 130.358,
+   "t1": 134.608,
+   "line": "08",
+   "do": "drag",
+   "args": {
+    "block": "go to x: * y: *",
+    "to": "forever.body"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 560.0,
+    "y": 203.5,
+    "w": 138.0,
+    "h": 70.2
+   },
+   "point": [
+    590,
+    249.9
+   ],
+   "src": {
+    "x": 70.1,
+    "y": 320.5,
+    "w": 127.2,
+    "h": 37.8
+   }
+  },
+  {
+   "t0": 135.508,
+   "t1": 138.08,
+   "line": "08",
+   "do": "set_field",
+   "args": {
+    "block": "go to x: * y: *",
+    "field": 0,
+    "value": 200
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 570.8,
+    "y": 235.9,
+    "w": 127.2,
+    "h": 37.8
+   },
+   "point": [
+    632.7,
+    252.1
+   ]
+  },
+  {
+   "t0": 138.981,
+   "t1": 141.648,
+   "line": "08",
+   "do": "set_field",
+   "args": {
+    "block": "go to x: * y: *",
+    "field": 1,
+    "value": -150
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 570.8,
+    "y": 235.9,
+    "w": 133.1,
+    "h": 37.8
+   },
+   "point": [
+    685.0,
+    252.1
+   ]
+  },
+  {
+   "t0": 142.547,
+   "t1": 146.828,
+   "line": "09",
+   "do": "drag",
+   "args": {
+    "block": "glide * secs to x: * y: *",
+    "to": "go to x: * y: *.next"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 570.8,
+    "y": 235.9,
+    "w": 199.6,
+    "h": 70.2
+   },
+   "point": [
+    584.8,
+    279.7
+   ],
+   "src": {
+    "x": 70.1,
+    "y": 412.3,
+    "w": 199.6,
+    "h": 37.8
+   }
+  },
+  {
+   "t0": 147.728,
+   "t1": 150.106,
+   "line": "09",
+   "do": "set_field",
+   "args": {
+    "block": "glide * secs to x: * y: *",
+    "field": 0,
+    "value": 2
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 570.8,
+    "y": 268.3,
+    "w": 199.6,
+    "h": 37.8
+   },
+   "point": [
+    619.3,
+    284.5
+   ]
+  },
+  {
+   "t0": 151.008,
+   "t1": 153.691,
+   "line": "09",
+   "do": "set_field",
+   "args": {
+    "block": "glide * secs to x: * y: *",
+    "field": 1,
+    "value": -190
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 570.8,
+    "y": 268.3,
+    "w": 199.6,
+    "h": 37.8
+   },
+   "point": [
+    705.1,
+    284.5
+   ]
+  },
+  {
+   "t0": 154.592,
+   "t1": 157.357,
+   "line": "09",
+   "do": "set_field",
+   "args": {
+    "block": "glide * secs to x: * y: *",
+    "field": 2,
+    "value": -150
+   },
+   "show": {
+    "zoom": true,
+    "circle": true
+   },
+   "rect": {
+    "x": 570.8,
+    "y": 268.3,
+    "w": 209.7,
+    "h": 37.8
+   },
+   "point": [
+    761.6,
+    284.5
+   ]
+  },
+  {
+   "t0": 158.259,
+   "t1": 160.108,
+   "line": "10",
+   "do": "category",
+   "args": {
+    "name": "Events"
+   },
+   "show": {},
+   "rect": {
+    "x": 1,
+    "y": 232.5,
+    "w": 60,
+    "h": 46.5
+   },
+   "point": [
+    31.0,
+    255.8
+   ]
+  },
+  {
+   "t0": 161.008,
+   "t1": 165.153,
+   "line": "10",
+   "do": "drag",
+   "args": {
+    "block": "when clicked",
+    "to": "workspace@560,460"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 560.0,
+    "y": 460.0,
+    "w": 100.2,
+    "h": 48.9
+   },
+   "point": [
+    574.0,
+    474.0
+   ],
+   "src": {
+    "x": 70.1,
+    "y": 120.7,
+    "w": 100.2,
+    "h": 48.9
+   }
+  },
+  {
+   "t0": 166.054,
+   "t1": 168.003,
+   "line": "10",
+   "do": "category",
+   "args": {
+    "name": "Control"
+   },
+   "show": {
+    "circle": true
+   },
+   "rect": {
+    "x": 1,
+    "y": 279,
+    "w": 60,
+    "h": 46.5
+   },
+   "point": [
+    31.0,
+    302.2
+   ]
+  },
+  {
+   "t0": 168.905,
+   "t1": 172.57,
+   "line": "10",
+   "do": "drag",
+   "args": {
+    "block": "wait until",
+    "to": "when clicked@2.next"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 560.0,
+    "y": 460.0,
+    "w": 100.2,
+    "h": 81.3
+   },
+   "point": [
+    574,
+    514.9
+   ],
+   "src": {
+    "x": 70.1,
+    "y": 566.2,
+    "w": 93.4,
+    "h": 37.8
+   }
+  },
+  {
+   "t0": 173.47,
+   "t1": 175.237,
+   "line": "10",
+   "do": "category",
+   "args": {
+    "name": "Sensing"
+   },
+   "show": {
+    "circle": true
+   },
+   "rect": {
+    "x": 1,
+    "y": 325.5,
+    "w": 60,
+    "h": 46.5
+   },
+   "point": [
+    31.0,
+    348.8
+   ]
+  },
+  {
+   "t0": 176.137,
+   "t1": 180.99,
+   "line": "10",
+   "do": "drag",
+   "args": {
+    "block": "touching mouse-pointer ?",
+    "to": "wait until.condition"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 560.0,
+    "y": 503.5,
+    "w": 245.7,
+    "h": 37.8
+   },
+   "point": [
+    634.2,
+    523.2
+   ],
+   "src": {
+    "x": 70.1,
+    "y": 120.3,
+    "w": 190.1,
+    "h": 27.0
+   }
+  },
+  {
+   "t0": 181.892,
+   "t1": 185.21,
+   "line": "10",
+   "do": "set_field",
+   "args": {
+    "block": "touching mouse-pointer ?",
+    "field": 0,
+    "value": "Rabbit"
+   },
+   "show": {
+    "zoom": true,
+    "circle": true,
+    "sticker": "thinking"
+   },
+   "rect": {
+    "x": 615.6,
+    "y": 506.2,
+    "w": 190.1,
+    "h": 27.0
+   },
+   "point": [
+    729.1,
+    651.0
+   ]
+  },
+  {
+   "t0": 186.112,
+   "t1": 188.168,
+   "line": "11",
+   "do": "category",
+   "args": {
+    "name": "Control"
+   },
+   "show": {},
+   "rect": {
+    "x": 1,
+    "y": 279,
+    "w": 60,
+    "h": 46.5
+   },
+   "point": [
+    31.0,
+    302.2
+   ]
+  },
+  {
+   "t0": 189.069,
+   "t1": 193.513,
+   "line": "11",
+   "do": "drag",
+   "args": {
+    "block": "stop all",
+    "to": "wait until.next"
+   },
+   "show": {
+    "zoom": true,
+    "circle": true
+   },
+   "rect": {
+    "x": 560.0,
+    "y": 503.5,
+    "w": 211.1,
+    "h": 65.5
+   },
+   "point": [
+    574,
+    547.3
+   ],
+   "src": {
+    "x": 70.1,
+    "y": 712.0,
+    "w": 73.9,
+    "h": 33.1
+   }
+  },
+  {
+   "t0": 194.415,
+   "t1": 196.299,
+   "line": "12",
+   "do": "run",
+   "args": {},
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 1430,
+    "y": 92,
+    "w": 482,
+    "h": 362
+   },
+   "point": [
+    1446.0,
+    70.0
+   ]
+  },
+  {
+   "t0": 197.201,
+   "t1": 197.917,
+   "line": "12",
+   "do": "wait",
+   "args": {
+    "s": 0.7
+   },
+   "show": {},
+   "rect": {
+    "x": 1430,
+    "y": 92,
+    "w": 482,
+    "h": 362
+   },
+   "point": [
+    1446.0,
+    70.0
+   ]
+  },
+  {
+   "t0": 198.821,
+   "t1": 202.027,
+   "line": "12",
+   "do": "press",
+   "args": {
+    "input": "space"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 1430,
+    "y": 92,
+    "w": 482,
+    "h": 362
+   },
+   "point": [
+    1815.6,
+    399.7
+   ]
+  },
+  {
+   "t0": 202.927,
+   "t1": 206.321,
+   "line": "12",
+   "do": "press",
+   "args": {
+    "input": "space"
+   },
+   "show": {
+    "zoom": true,
+    "sticker": "wow"
+   },
+   "rect": {
+    "x": 1430,
+    "y": 92,
+    "w": 482,
+    "h": 362
+   },
+   "point": [
+    1815.6,
+    399.7
+   ]
+  }
+ ],
+ "js": "{\"Stage\":[],\"backdrop\":\"Jungle\",\"Rabbit\":[\"event_whenkeypressed(space);motion_gotoxy(-170,-120);sound_play(Pop);control_repeat(10){motion_changeyby(15)};control_repeat(10){motion_changeyby(-15)}\"],\"Rocks\":[\"event_whenflagclicked();control_forever(){motion_gotoxy(200,-150);motion_glidesecstoxy(2,-190,-150)}\",\"event_whenflagclicked();control_wait_until(sensing_touchingobject(Rabbit));control_stop(all)\"]}",
+ "recorded": "2026-12-12 13:22:29"
+}

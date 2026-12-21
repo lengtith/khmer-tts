@@ -1,0 +1,243 @@
+{
+ "fps": 30,
+ "viewport": [
+  1920,
+  1080
+ ],
+ "events": [
+  {
+   "t0": 1.007,
+   "t1": 2.642,
+   "line": "00",
+   "do": "category",
+   "args": {
+    "name": "Logic"
+   },
+   "show": {
+    "circle": true
+   },
+   "rect": {
+    "x": 432,
+    "y": 345.1,
+    "w": 200,
+    "h": 40
+   },
+   "point": [
+    502,
+    365.1
+   ]
+  },
+  {
+   "t0": 2.992,
+   "t1": 5.997,
+   "line": "00",
+   "do": "drag",
+   "args": {
+    "block": "if true then else",
+    "to": "forever.body"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 854.5,
+    "y": 102.0,
+    "w": 195.1,
+    "h": 208.8
+   },
+   "point": [
+    884.5,
+    159.2
+   ]
+  },
+  {
+   "t0": 6.349,
+   "t1": 7.947,
+   "line": "01",
+   "do": "category",
+   "args": {
+    "name": "Input"
+   },
+   "show": {},
+   "rect": {
+    "x": 432,
+    "y": 145.1,
+    "w": 200,
+    "h": 40
+   },
+   "point": [
+    502,
+    165.1
+   ]
+  },
+  {
+   "t0": 8.297,
+   "t1": 12.319,
+   "line": "01",
+   "do": "drag",
+   "args": {
+    "block": "logo is pressed",
+    "to": "if.condition"
+   },
+   "show": {
+    "zoom": true
+   },
+   "rect": {
+    "x": 868.9,
+    "y": 145.2,
+    "w": 208.8,
+    "h": 165.6
+   },
+   "point": [
+    926.1,
+    166.4
+   ]
+  },
+  {
+   "t0": 12.671,
+   "t1": 14.3,
+   "line": "02",
+   "do": "category",
+   "args": {
+    "name": "Basic"
+   },
+   "show": {},
+   "rect": {
+    "x": 432,
+    "y": 105.1,
+    "w": 200,
+    "h": 40
+   },
+   "point": [
+    502,
+    125.1
+   ]
+  },
+  {
+   "t0": 14.651,
+   "t1": 17.856,
+   "line": "02",
+   "do": "drag",
+   "args": {
+    "block": "show icon",
+    "to": "if.then"
+   },
+   "show": {},
+   "rect": {
+    "x": 868.9,
+    "y": 145.2,
+    "w": 257.8,
+    "h": 165.6
+   },
+   "point": [
+    898.9,
+    202.4
+   ]
+  },
+  {
+   "t0": 18.207,
+   "t1": 19.823,
+   "line": "02",
+   "do": "category",
+   "args": {
+    "name": "Basic"
+   },
+   "show": {},
+   "rect": {
+    "x": 432,
+    "y": 105.1,
+    "w": 200,
+    "h": 40
+   },
+   "point": [
+    502,
+    125.1
+   ]
+  },
+  {
+   "t0": 20.174,
+   "t1": 23.199,
+   "line": "02",
+   "do": "drag",
+   "args": {
+    "block": "show icon",
+    "to": "if.else"
+   },
+   "show": {},
+   "rect": {
+    "x": 868.9,
+    "y": 145.2,
+    "w": 257.8,
+    "h": 205.2
+   },
+   "point": [
+    898.9,
+    301.8
+   ]
+  },
+  {
+   "t0": 23.552,
+   "t1": 26.744,
+   "line": "02",
+   "do": "set_field",
+   "args": {
+    "block": "show icon@2",
+    "field": "icon",
+    "value": "IconNames.SmallHeart"
+   },
+   "show": {},
+   "rect": {
+    "x": 897,
+    "y": 294.6,
+    "w": 143.3,
+    "h": 134.4
+   },
+   "point": [
+    931.0,
+    395.0
+   ]
+  },
+  {
+   "t0": 27.098,
+   "t1": 27.906,
+   "line": "03",
+   "do": "run",
+   "args": {},
+   "show": {},
+   "rect": {
+    "x": 16,
+    "y": 80,
+    "w": 390,
+    "h": 319.7
+   },
+   "point": [
+    211.0,
+    439.7
+   ]
+  },
+  {
+   "t0": 28.257,
+   "t1": 30.079,
+   "line": "03",
+   "do": "press",
+   "args": {
+    "input": "logo"
+   },
+   "show": {
+    "sticker": "wow"
+   },
+   "rect": {
+    "x": 16,
+    "y": 80,
+    "w": 390,
+    "h": 319.7
+   },
+   "point": [
+    211.8,
+    139.4
+   ]
+  }
+ ],
+ "js": "basic.forever(function () {\n    if (input.logoIsPressed()) {\n        basic.showIcon(IconNames.Heart)\n    } else {\n        basic.showIcon(IconNames.SmallHeart)\n    }\n})\n",
+ "recorded": "2026-12-12 12:21:23"
+}
