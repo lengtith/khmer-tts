@@ -1,0 +1,66 @@
+[
+ {
+  "id": "00",
+  "scene": "intro",
+  "chunk": 0,
+  "vo": "ប្រហែលដប់ឆ្នាំទៀត កូនរបស់អ្នក នឹងចូលដល់ទីផ្សារការងារ។ តើទីផ្សារនោះ នឹងត្រូវការអ្វី?",
+  "screen": "Title: **The Future of Work in Cambodia** · a research story",
+  "keywords": []
+ },
+ {
+  "id": "01",
+  "scene": "policy",
+  "chunk": 1,
+  "vo": "កម្ពុជាបានដាក់ចេញ ក្របខ័ណ្ឌគោលនយោបាយសេដ្ឋកិច្ច និងសង្គមឌីជីថល ពីឆ្នាំ ពីរពាន់ម្ភៃមួយ ដល់ ពីរពាន់សាមសិបប្រាំ ដើម្បីនាំប្រទេស ឆ្ពោះទៅរកសេដ្ឋកិច្ចឌីជីថល។",
+  "screen": "Timeline 2021 → 2035 · *Royal Government of Cambodia*",
+  "keywords": []
+ },
+ {
+  "id": "02",
+  "scene": "skills",
+  "chunk": 2,
+  "vo": "ប៉ុន្តែ មានប្រជាជនប្រហែល សាមសិបភាគរយប៉ុណ្ណោះ ដែលមានជំនាញឌីជីថលខ្លះៗ។",
+  "screen": "Donut **30%** · *Digital Government Policy 2022–2035*",
+  "keywords": []
+ },
+ {
+  "id": "03",
+  "scene": "grads",
+  "chunk": 3,
+  "vo": "នៅឆ្នាំ ពីរពាន់ម្ភៃពីរ គ្រឹះស្ថានឧត្តមសិក្សាទូទាំងប្រទេស មាននិស្សិតផ្នែកឌីជីថល បញ្ចប់ការសិក្សា ប្រមាណបីពាន់ប្រាំបីរយនាក់ប៉ុណ្ណោះ ខណៈក្រុមហ៊ុនជាច្រើន និយាយថា ពួកគេខ្វះបុគ្គលិកដែលមានជំនាញឌីជីថល។",
+  "screen": "Bars 2018 **2,818** → 2022 **3,863** · \"202 companies: not enough digital talent\" · *Digital Skills Roadmap 2024–2035*",
+  "keywords": []
+ },
+ {
+  "id": "04",
+  "scene": "demand",
+  "chunk": 4,
+  "vo": "ការស្រាវជ្រាវមួយនៅកម្ពុជា បង្ហាញថា ក្រុមហ៊ុនរំពឹងថា តម្រូវការជំនាញឌីជីថល នឹងកើនឡើង ប្រហែលសាមសិបភាគរយក្នុងមួយឆ្នាំ។",
+  "screen": "Rising curve **+30% / year** · *CDRI, UNDP-supported study*",
+  "keywords": []
+ },
+ {
+  "id": "05",
+  "scene": "years",
+  "chunk": 5,
+  "vo": "ប៉ុន្តែ ជំនាញទាំងនេះ មិនអាចរៀនចប់ក្នុងពេលខ្លីទេ។ វាត្រូវការការគិតជាឡូជីខល ការដោះស្រាយបញ្ហា និងការអនុវត្តជាច្រើនឆ្នាំ។",
+  "screen": "Logic · Problem solving · Practice (footage: kids coding)",
+  "keywords": []
+ },
+ {
+  "id": "06",
+  "scene": "timeline",
+  "chunk": 6,
+  "vo": "បើកូនចាប់ផ្តើមពីអាយុប្រាំពីរឆ្នាំ កូនមានពេលជាងដប់ឆ្នាំ ដើម្បីរៀនតាមរយៈការលេង ពីប្លុកកូដ ទៅបន្ទះឈីប រហូតដល់ភាសាកម្មវិធីពិតៗ។",
+  "screen": "Timeline: Age 7 Scratch → 9 micro:bit → 13 Python → 15+ AI & careers",
+  "keywords": []
+ },
+ {
+  "id": "07",
+  "scene": "close",
+  "chunk": 7,
+  "vo": "ឱកាសការងារនាពេលអនាគតរបស់កូន ចាប់ផ្តើមពីថ្ងៃនេះ។ សិក្សាថិច ទទួលសិស្ស ចាប់ពីអាយុប្រាំពីរ ដល់ដប់ប្រាំឆ្នាំ។",
+  "screen": "End card: Your child's future career starts today · logo · Ages 7–15 · 012 555 080 · info@seksaatech.com",
+  "keywords": []
+ }
+]

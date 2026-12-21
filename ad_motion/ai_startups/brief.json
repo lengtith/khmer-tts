@@ -1,0 +1,238 @@
+
+{
+  "series_title": "អង្កេត និងវិភាគ",
+  "episode_title_kh": "តើ Update តែមួយរបស់ក្រុមហ៊ុនយក្ស អាចបញ្ចប់អាជីវកម្ម Startup មួយបានទេ?",
+  "episode_title_en": "One Release, Game Over?",
+  "episode_topic": "AI Startups, Platform Consolidation and Competitive Moat",
+  "platforms": [
+    "Facebook Reels",
+    "TikTok",
+    "YouTube Shorts"
+  ],
+  "language": "Khmer",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "estimated_duration_seconds": 120,
+  "tone": "ម៉ឺងម៉ាត់ បែបវិភាគ មានហេតុផល និងងាយយល់",
+  "target_audience": [
+    "Startup Founders",
+    "Entrepreneurs",
+    "Investors",
+    "Startup Competition Judges",
+    "Technology Enthusiasts",
+    "University Students"
+  ],
+  "objective": "បង្កើនការយល់ដឹងអំពីហានិភ័យនៃការកសាងអាជីវកម្ម AI ដែលពឹងផ្អែកលើមុខងារបច្ចេកវិទ្យាតែមួយ និងសារៈសំខាន់នៃការកសាងភាពប្រកួតប្រជែងរយៈពេលវែង។",
+  "core_message": "ការបង្កើតមុខងារបច្ចេកវិទ្យាដ៏អស្ចារ្យ មិនមានន័យថាអ្នកបានកសាងអាជីវកម្មដែលមាននិរន្តរភាពនោះទេ។",
+  "production_style": {
+    "visual_style": "Modern technology documentary, cinematic, professional and minimal",
+    "host_style": "Direct-to-camera analytical presentation",
+    "background_music": "Minimal cinematic technology documentary music",
+    "color_palette": [
+      "#0F172A",
+      "#2563EB",
+      "#F59E0B",
+      "#FFFFFF"
+    ],
+    "asset_generation": {
+      "primary_aspect_ratio": "9:16",
+      "secondary_aspect_ratio": "16:9",
+      "embedded_text": false,
+      "embedded_subtitles": false,
+      "watermark": false,
+      "note": "Generate raw visual assets without text. Add Khmer text overlays during video editing."
+    }
+  },
+  "script_scenes": [
+    {
+      "scene_number": 1,
+      "segment": "Hook",
+      "segment_kh": "ទាក់ទាញចំណាប់អារម្មណ៍",
+      "start_time": "00:00",
+      "end_time": "00:12",
+      "duration_seconds": 12,
+      "camera": "Medium close-up, direct eye contact, slow cinematic zoom-in",
+      "host_expression": "ម៉ឺងម៉ាត់ និងបង្កើតចម្ងល់",
+      "visual": "A small AI startup working intensely on a product while a giant technology platform prepares a new software release.",
+      "asset_prompt": "Cinematic realistic technology documentary scene, small startup founders working late at night in a modest office, giant futuristic AI technology infrastructure looming in the background, dramatic lighting, vertical 9:16 composition, no text, no watermark.",
+      "text_overlay_kh": "Update តែមួយ អាចបញ្ចប់ Startup មួយ?",
+      "text_overlay_en": "One Release, Game Over?",
+      "audio_sfx": "Deep cinematic impact followed by a brief pause",
+      "dialogue_kh": "ស្រមៃមើលថា អ្នកចំណាយពេលមួយឆ្នាំ បង្កើតកម្មវិធី AI មួយ។ ប៉ុន្តែក្រុមហ៊ុនយក្ស គ្រាន់តែបញ្ចេញ Update ថ្មីម្តង ក៏អាចធ្វើឱ្យអតិថិជនលែងត្រូវការកម្មវិធីរបស់អ្នក។ តើអាជីវកម្មរបស់អ្នកនឹងទៅជាយ៉ាងណា?"
+    },
+    {
+      "scene_number": 2,
+      "segment": "Observation",
+      "segment_kh": "ការអង្កេត",
+      "start_time": "00:12",
+      "end_time": "00:27",
+      "duration_seconds": 15,
+      "camera": "Medium shot with B-roll transitions",
+      "host_expression": "បែបពន្យល់ និងវិភាគ",
+      "visual": "Small AI startups developing specialized applications while major AI platforms expand into multiple services.",
+      "asset_prompt": "Professional technology documentary illustration showing several small independent AI applications surrounding a large integrated AI ecosystem, realistic digital interfaces, connected technology modules, cinematic blue lighting, vertical 9:16, no text, no watermark.",
+      "text_overlay_kh": "ការប្រកួតប្រជែងក្នុងសម័យ AI",
+      "text_overlay_en": "AI Startup vs AI Platform",
+      "audio_sfx": "Subtle digital transition",
+      "dialogue_kh": "ថ្ងៃនេះ ក្នុងកម្មវិធី «អង្កេត និងវិភាគ» យើងសូមលើកយកបញ្ហាមួយមកពិភាក្សា។ ខណៈដែល Startup តូចៗកំពុងខិតខំបង្កើតផលិតផល AI ថ្មីៗ ក្រុមហ៊ុនយក្សដូចជា OpenAI, Google និង Anthropic ក៏កំពុងពង្រីកសមត្ថភាពផលិតផលរបស់ខ្លួនជាបន្តបន្ទាប់។"
+    },
+    {
+      "scene_number": 3,
+      "segment": "Platform Strategy",
+      "segment_kh": "យុទ្ធសាស្ត្ររបស់ក្រុមហ៊ុនយក្ស",
+      "start_time": "00:27",
+      "end_time": "00:43",
+      "duration_seconds": 16,
+      "camera": "Voice-over with animated B-roll",
+      "visual": "Separate applications for translation, writing, image generation, coding, research and data analysis gradually merge into one integrated AI platform.",
+      "asset_prompt": "High-end 3D technology visualization, separate digital modules representing translation, image generation, writing, software development, research and data analytics merging into one central artificial intelligence platform, clean cinematic composition, dark blue background, vertical 9:16, no text, no watermark.",
+      "text_overlay_kh": "មុខងារច្រើន ក្នុងប្រព័ន្ធតែមួយ",
+      "text_overlay_en": "Feature Bundling",
+      "audio_sfx": "Digital merging and connection sounds",
+      "dialogue_kh": "ជំនួសឱ្យការប្រើកម្មវិធីផ្សេងៗគ្នាសម្រាប់ការបកប្រែ ការសរសេរ ការបង្កើតរូបភាព ឬការសរសេរកូដ ក្រុមហ៊ុនធំៗកំពុងបញ្ចូលមុខងារទាំងនេះទៅក្នុងប្រព័ន្ធតែមួយ។ យុទ្ធសាស្ត្រនេះគេហៅថា Feature Bundling ដែលអាចជំរុញឱ្យមានការប្រមូលផ្តុំសេវាកម្មនៅលើ Platform ធំៗ។"
+    },
+    {
+      "scene_number": 4,
+      "segment": "Illustrative Scenario",
+      "segment_kh": "ឧទាហរណ៍សម្រាប់ការវិភាគ",
+      "start_time": "00:43",
+      "end_time": "01:02",
+      "duration_seconds": 19,
+      "camera": "Split-screen visual with host voice-over",
+      "visual": "A standalone subscription-based translation application competing against a general AI assistant that introduces a similar translation feature.",
+      "asset_prompt": "Realistic split-screen technology documentary scene, on the left a small startup founder demonstrating a mobile live translation application, on the right a large AI assistant offering similar voice translation functionality, visual contrast between specialized startup and integrated platform, vertical 9:16, no readable text, no watermark.",
+      "text_overlay_kh": "ហេតុអ្វីអតិថិជនត្រូវបង់ប្រាក់បន្ថែម?",
+      "text_overlay_en": "Feature vs Platform",
+      "audio_sfx": "Soft cinematic whoosh",
+      "dialogue_kh": "ឧទាហរណ៍ បើ Startup មួយចំណាយពេល និងថវិកាបង្កើតកម្មវិធីបកប្រែភាសាផ្ទាល់មាត់ ហើយរកចំណូលតាមរយៈការបង់ថ្លៃប្រចាំខែ។ ប៉ុន្តែថ្ងៃមួយ ChatGPT ឬ Gemini ផ្តល់មុខងារស្រដៀងគ្នា ដោយមិនគិតថ្លៃបន្ថែម។ សំណួរគឺ តើអតិថិជននៅមានហេតុផលអ្វី ដើម្បីបន្តបង់ប្រាក់ឱ្យ Startup នោះ?",
+      "fact_check_note": "This is a hypothetical business scenario, not a claim that a specific translation startup has failed."
+    },
+    {
+      "scene_number": 5,
+      "segment": "Startup Evaluation",
+      "segment_kh": "ការវាយតម្លៃ Startup",
+      "start_time": "01:02",
+      "end_time": "01:22",
+      "duration_seconds": 20,
+      "camera": "Direct-to-camera with startup pitching B-roll",
+      "host_expression": "ម៉ឺងម៉ាត់ និងបែបស្ថាបនា",
+      "visual": "Cambodian startup founders presenting an innovative AI product to a panel of judges and investors.",
+      "asset_prompt": "Realistic Cambodian technology startup pitching competition, young Cambodian entrepreneurs presenting an innovative AI product on stage, professional judges and investors evaluating the presentation, modern conference venue in Phnom Penh, cinematic documentary photography, vertical 9:16, no text, no watermark.",
+      "text_overlay_kh": "ភាពច្នៃប្រឌិត និងនិរន្តរភាព",
+      "text_overlay_en": "Innovation vs Sustainability",
+      "audio_sfx": "Background music gradually lowers",
+      "dialogue_kh": "នេះក៏ជាចំណុចមួយដែលកម្មវិធីប្រកួត Startup នៅកម្ពុជា ក៏ដូចជាអ្នកវិនិយោគ គួរយកចិត្តទុកដាក់។ ក្រៅពីវាយតម្លៃលើភាពច្នៃប្រឌិត និងសមត្ថភាពបច្ចេកវិទ្យា យើងគួរសួរសំណួរមួយទៀតថា៖ បើក្រុមហ៊ុនយក្សអាចបង្កើតមុខងារដូចគ្នានៅសប្តាហ៍ក្រោយ តើអ្វីដែលធ្វើឱ្យអតិថិជននៅតែបន្តជ្រើសរើសផលិតផលរបស់អ្នក?"
+    },
+    {
+      "scene_number": 6,
+      "segment": "Competitive Moat",
+      "segment_kh": "ការកសាងភាពប្រកួតប្រជែងរយៈពេលវែង",
+      "start_time": "01:22",
+      "end_time": "01:44",
+      "duration_seconds": 22,
+      "camera": "Host voice-over with conceptual animation",
+      "visual": "A startup business protected by multiple strategic layers representing proprietary data, domain expertise, customer relationships, distribution networks and workflow integration.",
+      "asset_prompt": "Sophisticated 3D business strategy visualization, a thriving small technology company protected by several concentric transparent defensive layers, visual symbols representing proprietary databases, specialized expertise, connected customers, distribution networks and integrated business workflows, premium cinematic lighting, vertical 9:16, no text, no watermark.",
+      "text_overlay_kh": "របាំងការពារភាពប្រកួតប្រជែង",
+      "text_overlay_en": "Competitive Moat",
+      "animated_keywords": [
+        {
+          "en": "Proprietary Data",
+          "kh": "ទិន្នន័យផ្តាច់មុខ"
+        },
+        {
+          "en": "Domain Expertise",
+          "kh": "ចំណេះដឹងស៊ីជម្រៅក្នុងវិស័យជាក់លាក់"
+        },
+        {
+          "en": "Distribution Network",
+          "kh": "បណ្តាញចែកចាយ"
+        },
+        {
+          "en": "Customer Relationships",
+          "kh": "ទំនាក់ទំនងជាមួយអតិថិជន"
+        },
+        {
+          "en": "Workflow Integration",
+          "kh": "ការរួមបញ្ចូលក្នុងដំណើរការការងារ"
+        }
+      ],
+      "audio_sfx": "Gradual uplifting cinematic transition",
+      "dialogue_kh": "ដើម្បីកាត់បន្ថយហានិភ័យនេះ Startup ត្រូវកសាងអ្វីដែលគេហៅថា Competitive Moat ឬរបាំងការពារភាពប្រកួតប្រជែង។ វាអាចជាទិន្នន័យផ្តាច់មុខ ចំណេះដឹងស៊ីជម្រៅក្នុងវិស័យជាក់លាក់ បណ្តាញចែកចាយ ទំនាក់ទំនងជាមួយអតិថិជន ឬការរួមបញ្ចូលផលិតផលទៅក្នុងដំណើរការការងាររបស់អតិថិជន។ ទាំងនេះជាគុណសម្បត្តិដែលគូប្រកួតពិបាកចម្លង ឬជំនួសក្នុងរយៈពេលខ្លី។"
+    },
+    {
+      "scene_number": 7,
+      "segment": "Conclusion and CTA",
+      "segment_kh": "សេចក្តីសន្និដ្ឋាន និងសំណួរពិភាក្សា",
+      "start_time": "01:44",
+      "end_time": "02:00",
+      "duration_seconds": 16,
+      "camera": "Close-up, direct eye contact, slow zoom-in",
+      "host_expression": "ស្ងប់ស្ងាត់ មានទំនុកចិត្ត និងបង្កើតការគិតពិចារណា",
+      "visual": "A founder standing between a single technology feature and a complete sustainable business ecosystem.",
+      "asset_prompt": "Cinematic conceptual business photography, Cambodian technology entrepreneur standing at a crossroads, one side showing a single digital application module, the other side showing a complete thriving business ecosystem with customers, partners and infrastructure, dramatic yet optimistic lighting, vertical 9:16, no text, no watermark.",
+      "text_overlay_kh": "តើអ្នកកំពុងបង្កើតមុខងារ ឬកសាងអាជីវកម្ម?",
+      "text_overlay_en": "Are you building a feature or a business?",
+      "audio_sfx": "Cinematic ending with gradual fade-out",
+      "dialogue_kh": "ក្នុងសម័យ AI ការបង្កើតមុខងារបច្ចេកវិទ្យាថ្មីកាន់តែងាយស្រួល ប៉ុន្តែការកសាងអាជីវកម្មដែលមាននិរន្តរភាព នៅតែជាបញ្ហាប្រឈម។ ដូច្នេះ សំណួរសម្រាប់អ្នកដែលកំពុងបង្កើត Startup គឺ៖ តើអ្នកកំពុងបង្កើតមុខងារបច្ចេកវិទ្យាមួយ ឬកំពុងកសាងអាជីវកម្មមួយ? ចុះអ្នកវិញ យល់យ៉ាងណាដែរ?"
+    }
+  ],
+  "key_concepts": [
+    {
+      "term": "Feature Bundling",
+      "definition_kh": "ការបញ្ចូលមុខងារ ឬសេវាកម្មច្រើនទៅក្នុងផលិតផលតែមួយ។"
+    },
+    {
+      "term": "Platform Consolidation",
+      "definition_kh": "ការប្រមូលផ្តុំសេវាកម្ម និងអ្នកប្រើប្រាស់នៅលើប្រព័ន្ធធំៗមួយចំនួន។"
+    },
+    {
+      "term": "Competitive Moat",
+      "definition_kh": "គុណសម្បត្តិដែលជួយការពារភាពប្រកួតប្រជែងរបស់អាជីវកម្មក្នុងរយៈពេលវែង និងធ្វើឱ្យគូប្រកួតពិបាកចម្លង ឬជំនួស។"
+    },
+    {
+      "term": "Business Sustainability",
+      "definition_kh": "សមត្ថភាពរបស់អាជីវកម្មក្នុងការបន្តប្រតិបត្តិការ រកចំណូល និងរក្សាភាពប្រកួតប្រជែងក្នុងរយៈពេលវែង។"
+    }
+  ],
+  "thumbnail": {
+    "headline_kh": "Update តែមួយ អាចបញ្ចប់ Startup មួយ?",
+    "headline_en": "One Release, Game Over?",
+    "series_label": "អង្កេត និងវិភាគ",
+    "visual_concept": "A small startup founder facing a giant artificial intelligence platform.",
+    "asset_prompt": "Dramatic cinematic technology documentary cover, Cambodian startup founder standing in front of a massive futuristic artificial intelligence infrastructure, strong contrast of scale, expressive face, dark navy and electric blue lighting, orange highlights, clean negative space for headline, vertical 9:16, no text, no watermark."
+  },
+  "social_media": {
+    "caption_kh": "បើក្រុមហ៊ុនយក្សបញ្ចេញ Update ថ្មីម្តង ហើយអាចធ្វើអ្វីដែល Startup របស់អ្នកកំពុងធ្វើ តើអាជីវកម្មរបស់អ្នកនៅសល់អ្វី?\n\nក្នុងសម័យ AI ភាពច្នៃប្រឌិតតែមួយមុខ ប្រហែលជាមិនគ្រប់គ្រាន់សម្រាប់ធានានិរន្តរភាពអាជីវកម្មនោះទេ។\n\nសំណួរសំខាន់មិនមែនត្រឹមតែថា បច្ចេកវិទ្យារបស់អ្នកអស្ចារ្យប៉ុណ្ណានោះទេ ប៉ុន្តែតើអ្វីដែលធ្វើឱ្យគូប្រកួតពិបាកជំនួសអាជីវកម្មរបស់អ្នក?\n\nតើអ្នកកំពុងបង្កើត Feature ឬកំពុងកសាង Business?\n\n🎙️ អង្កេត និងវិភាគ | One Release, Game Over?",
+    "pinned_comment_kh": "ប្រសិនបើអ្នកជាគណៈកម្មការវាយតម្លៃ Startup តើអ្នកនឹងផ្តល់អាទិភាពលើភាពច្នៃប្រឌិត ឬសមត្ថភាពប្រកួតប្រជែងរយៈពេលវែង? ហេតុអ្វី?",
+    "hashtags": [
+      "#អង្កេតនិងវិភាគ",
+      "#AI",
+      "#Startup",
+      "#CambodiaStartup",
+      "#Innovation",
+      "#BusinessStrategy",
+      "#CompetitiveMoat",
+      "#Entrepreneurship",
+      "#Technology",
+      "#Founder"
+    ]
+  },
+  "editorial_guidelines": {
+    "avoid": [
+      "ការអះអាងថា Startup ទាំងអស់នឹងបរាជ័យដោយសារក្រុមហ៊ុនយក្ស",
+      "ការលើកឡើងពីក្រុមហ៊ុនដែលបរាជ័យដោយគ្មានភស្តុតាង",
+      "ការរិះគន់គណៈកម្មការប្រកួត Startup ជាលក្ខណៈបុគ្គល",
+      "ការអះអាងថាទិន្នន័យតែមួយមុខអាចធានាភាពជោគជ័យ",
+      "ការបញ្ចូលអក្សរខ្មែរដោយផ្ទាល់ក្នុង AI-generated visual assets"
+    ],
+    "emphasize": [
+      "Critical Thinking",
+      "Business Sustainability",
+      "Competitive Advantage",
+      "Constructive Analysis",
+      "Evidence-Based Discussion"
+    ],
+    "final_message": "Startup តូចៗអាចប្រកួតប្រជែងជាមួយក្រុមហ៊ុនយក្សបាន ប៉ុន្តែមិនគួរពឹងផ្អែកលើមុខងារបច្ចេកវិទ្យាតែមួយមុខនោះទេ។"
+  }
+}

@@ -1,0 +1,4 @@
+All scene art is code-drawn in magnetic_field_scenes.py (fridge + magnets, compass, bar magnets, iron filings, field
+lines traced from a dipole / solenoid field, wire rings, coil, battery, Earth, speaker, crane). No stock footage.
+DC-Motor_crop.png: kit.seksaatech.com motor icon (copy of dc_motor/assets/DC-Motor_crop.png), used in the "uses" tile.
+Logo on the end card: style.logo_badge (project brand logo). Contact: contact.py (PHONE, PHONE_LABEL_KH, EMAIL_TECH).

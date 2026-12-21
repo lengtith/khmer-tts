@@ -1,0 +1,481 @@
+{
+  "video_title": "ស្វែងយល់ពី DC Motor 6V និងគោលការណ៍ដំណើរការ",
+  "english_title": "Understanding 6V DC Motors and How They Work",
+  "series": "Electronics and Robotics Fundamentals",
+  "brand": "Seksaa Tech Academy",
+  "language": "km-KH",
+  "estimated_duration_seconds": 360,
+  "target_audience": "Beginners, electronics and robotics students",
+  "difficulty_level": "Beginner",
+  "video_format": {
+    "primary_aspect_ratio": "16:9",
+    "secondary_aspect_ratio": "9:16",
+    "presentation_style": "Host, practical experiments and 3D animations",
+    "voice_over_tone": "Educational, conversational, clear and engaging"
+  },
+  "learning_objectives": [
+    "Understand what a DC motor is",
+    "Identify the internal components of a brushed DC motor",
+    "Understand the electromagnetic working principle",
+    "Understand the meaning of a 6V rated voltage",
+    "Understand voltage and motor speed",
+    "Understand polarity and rotation direction",
+    "Understand current, load, torque and stall current",
+    "Calculate electrical input power",
+    "Understand motor control using Arduino and motor drivers"
+  ],
+  "equipment": [
+    "6V permanent magnet brushed DC motor",
+    "Disassembled brushed DC motor",
+    "Four 1.5V AA batteries",
+    "Four-cell AA battery holder",
+    "Adjustable DC power supply with current limiting",
+    "Digital multimeter",
+    "Connecting wires",
+    "Switch",
+    "Small propeller",
+    "Robot car wheels",
+    "Arduino UNO",
+    "TB6612FNG or DRV8833 motor driver",
+    "Flyback diode",
+    "Small pulley and lightweight load"
+  ],
+  "script_scenes": [
+    {
+      "scene_number": 1,
+      "segment": "Hook",
+      "start_time": "00:00",
+      "end_time": "00:20",
+      "duration_seconds": 20,
+      "visual": "Show a small 6V DC motor, spinning fan and moving robot car. Connect the motor to a battery and demonstrate reversing its direction.",
+      "camera_direction": "Start with a medium shot of the host, then transition to a macro close-up of the spinning motor.",
+      "text_overlay": [
+        "DC Motor 6V",
+        "How does it work?"
+      ],
+      "voice_over_khmer": "តើអ្នកធ្លាប់ឆ្ងល់ទេថា ហេតុអ្វីបានជាយើងគ្រាន់តែភ្ជាប់ខ្សែភ្លើងពីរទៅនឹងម៉ូទ័រ វាក៏ចាប់ផ្តើមវិល? ហើយហេតុអ្វីបានជាពេលយើងប្តូរប៉ូលវិជ្ជមាន និងប៉ូលអវិជ្ជមាន ម៉ូទ័រក៏ប្តូរទិសដៅនៃការវិល? នៅក្នុងវីដេអូនេះ យើងនឹងស្វែងយល់ពីគោលការណ៍ដំណើរការរបស់ DC Motor ដោយយកម៉ូទ័រ ៦ វ៉ុលមកធ្វើការពិសោធន៍ជាក់ស្តែង។",
+      "assets": [
+        "6V DC motor macro shot",
+        "Spinning propeller",
+        "Moving robot car",
+        "Battery connection demonstration"
+      ]
+    },
+    {
+      "scene_number": 2,
+      "segment": "What is a DC Motor?",
+      "start_time": "00:20",
+      "end_time": "00:45",
+      "duration_seconds": 25,
+      "visual": "Display a small brushed DC motor. Animate electrical energy entering the motor and mechanical rotation coming out of its shaft.",
+      "camera_direction": "Close-up of the motor body, electrical terminals and output shaft.",
+      "text_overlay": [
+        "DC = Direct Current",
+        "Electrical Energy → Mechanical Energy"
+      ],
+      "voice_over_khmer": "DC Motor ឬ Direct Current Motor គឺជាម៉ូទ័រដែលប្រើប្រាស់ចរន្តអគ្គិសនីជាប់ ដើម្បីបង្កើតចលនាវិល។ មុខងារសំខាន់របស់វា គឺបម្លែងថាមពលអគ្គិសនីទៅជាថាមពលមេកានិច។ យើងអាចប្រើប្រាស់ចលនាវិលនេះ ដើម្បីបង្វិលកង្ហារ កង់រថយន្តរ៉ូបូត ប្រព័ន្ធបូមទឹក និងឧបករណ៍ជាច្រើនទៀត។",
+      "assets": [
+        "Isolated DC motor",
+        "Electrical energy animation",
+        "Rotating shaft animation",
+        "DC motor application montage"
+      ]
+    },
+    {
+      "scene_number": 3,
+      "segment": "Inside a DC Motor",
+      "start_time": "00:45",
+      "end_time": "01:20",
+      "duration_seconds": 35,
+      "visual": "Show an exploded 3D view of a brushed DC motor. Highlight each internal component individually.",
+      "camera_direction": "Macro shots of disassembled motor components followed by a rotating 3D exploded view.",
+      "text_overlay": [
+        "Stator",
+        "Rotor",
+        "Copper Winding",
+        "Brushes",
+        "Commutator",
+        "Shaft"
+      ],
+      "voice_over_khmer": "ដើម្បីយល់ពីរបៀបដែលម៉ូទ័រដំណើរការ យើងត្រូវស្គាល់សមាសធាតុសំខាន់ៗនៅខាងក្នុងរបស់វាជាមុនសិន។ ទីមួយ Stator គឺជាផ្នែកដែលនៅនឹងថ្កល់។ វាមានមេដែកអចិន្ត្រៃយ៍សម្រាប់បង្កើតដែនម៉ាញេទិច។ ទីពីរ Rotor គឺជាផ្នែកដែលវិល ហើយមានរបុំខ្សែទង់ដែង។ ទីបី Brushes មានតួនាទីបញ្ជូនចរន្តអគ្គិសនីទៅកាន់ Commutator។ ទីបួន Commutator មានតួនាទីប្តូរទិសដៅចរន្តក្នុងរបុំខ្សែទង់ដែង ដើម្បីឱ្យម៉ូទ័របន្តវិលក្នុងទិសដៅដដែល។ និងចុងក្រោយ Shaft ឬអ័ក្សវិល គឺជាផ្នែកដែលបញ្ជូនចលនាវិលទៅកាន់ឧបករណ៍ខាងក្រៅ។",
+      "components": [
+        {
+          "name": "Stator",
+          "khmer": "ផ្នែកនៅនឹងថ្កល់",
+          "function": "Creates a stationary magnetic field using permanent magnets"
+        },
+        {
+          "name": "Rotor",
+          "khmer": "ផ្នែកវិល",
+          "function": "Rotates under electromagnetic torque"
+        },
+        {
+          "name": "Copper Winding",
+          "khmer": "របុំខ្សែទង់ដែង",
+          "function": "Produces a magnetic field when current flows"
+        },
+        {
+          "name": "Brushes",
+          "khmer": "ផ្នែកបញ្ជូនចរន្តអគ្គិសនី",
+          "function": "Transfers current to the rotating commutator"
+        },
+        {
+          "name": "Commutator",
+          "khmer": "ផ្នែកប្តូរទិសដៅចរន្ត",
+          "function": "Switches current direction in the rotor windings"
+        },
+        {
+          "name": "Shaft",
+          "khmer": "អ័ក្សវិល",
+          "function": "Transfers mechanical rotation to an external load"
+        }
+      ],
+      "assets": [
+        "3D exploded DC motor",
+        "Permanent magnets",
+        "Copper rotor winding",
+        "Motor brushes",
+        "Split-ring commutator",
+        "Motor shaft"
+      ]
+    },
+    {
+      "scene_number": 4,
+      "segment": "How Does a DC Motor Work?",
+      "start_time": "01:20",
+      "end_time": "02:00",
+      "duration_seconds": 40,
+      "visual": "Animate current flowing through a copper coil positioned between north and south magnetic poles. Show electromagnetic forces producing torque and the commutator switching current direction.",
+      "camera_direction": "Transition from a stationary copper coil to a simplified animated motor cross-section.",
+      "text_overlay": [
+        "Electromagnetism",
+        "Magnetic Field",
+        "Electromagnetic Force",
+        "Rotation"
+      ],
+      "voice_over_khmer": "គោលការណ៍ដំណើរការរបស់ DC Motor គឺផ្អែកលើអន្តរកម្មរវាងចរន្តអគ្គិសនី និងដែនម៉ាញេទិច។ នៅពេលចរន្តអគ្គិសនីឆ្លងកាត់របុំខ្សែទង់ដែង វានឹងបង្កើតដែនម៉ាញេទិច ដែលធ្វើឱ្យរបុំខ្សែទង់ដែងមានលក្ខណៈដូចជាមេដែកអគ្គិសនី។ អន្តរកម្មរវាងដែនម៉ាញេទិចនេះ និងដែនម៉ាញេទិចរបស់មេដែកអចិន្ត្រៃយ៍ បង្កើតកម្លាំងដែលធ្វើឱ្យ Rotor វិល។ ប៉ុន្តែដើម្បីឱ្យ Rotor បន្តវិលបានជាប់រហូត Commutator ត្រូវប្តូរទិសដៅចរន្តក្នុងរបុំខ្សែ នៅទីតាំងសមស្របនៃការវិលនីមួយៗ។ នេះហើយជាគោលការណ៍ដែលម៉ូទ័របម្លែងថាមពលអគ្គិសនីទៅជាចលនាវិល។",
+      "animation_sequence": [
+        "Show permanent magnets with north and south poles",
+        "Show magnetic field lines",
+        "Introduce copper coil between magnetic poles",
+        "Animate conventional current through the coil",
+        "Show electromagnetic forces acting on opposite sides of the coil",
+        "Show torque rotating the coil",
+        "Show commutator switching current direction",
+        "Demonstrate continuous rotation"
+      ],
+      "assets": [
+        "Magnetic field animation",
+        "Copper coil electromagnet",
+        "Electromagnetic force visualization",
+        "Commutator switching animation",
+        "Continuous rotor rotation"
+      ]
+    },
+    {
+      "scene_number": 5,
+      "segment": "What Does 6V Mean?",
+      "start_time": "02:00",
+      "end_time": "02:30",
+      "duration_seconds": 30,
+      "visual": "Show the 6V rating on a motor. Connect four 1.5V batteries in series and measure the total voltage with a multimeter.",
+      "camera_direction": "Macro shot of the motor voltage rating, followed by a top-down view of the battery circuit.",
+      "text_overlay": [
+        "Rated Voltage = 6V",
+        "1.5V + 1.5V + 1.5V + 1.5V = 6V"
+      ],
+      "voice_over_khmer": "ឥឡូវនេះ យើងមកស្វែងយល់ពីម៉ូទ័រ ៦ វ៉ុលរបស់យើង។ តើលេខ ៦ វ៉ុលនេះមានន័យដូចម្តេច? វាមានន័យថា ម៉ូទ័រនេះត្រូវបានរចនាឡើងឱ្យដំណើរការនៅតង់ស្យុងកំណត់ ៦ វ៉ុល។ វាមិនមែនមានន័យថា ម៉ូទ័រនេះផ្ទុកថាមពល ៦ វ៉ុល ឬប្រើប្រាស់ចរន្ត ៦ អំពែនោះទេ។ ដើម្បីទទួលបានតង់ស្យុង ៦ វ៉ុល យើងអាចប្រើថ្ម ១.៥ វ៉ុលចំនួនបួនគ្រាប់ ដោយតភ្ជាប់ជាស៊េរី។",
+      "experiment": {
+        "name": "Building a 6V power source",
+        "steps": [
+          "Prepare four matching 1.5V AA batteries",
+          "Connect the batteries in series using a battery holder",
+          "Measure the total voltage",
+          "Connect the battery holder to the motor",
+          "Observe motor rotation"
+        ],
+        "expected_result": "Approximately 6V nominal supply voltage and motor rotation, provided the batteries can supply sufficient current."
+      },
+      "assets": [
+        "6V motor rating",
+        "Four AA batteries",
+        "Series connection diagram",
+        "Multimeter voltage measurement"
+      ]
+    },
+    {
+      "scene_number": 6,
+      "segment": "Voltage and Motor Speed",
+      "start_time": "02:30",
+      "end_time": "03:10",
+      "duration_seconds": 40,
+      "visual": "Connect the motor to an adjustable DC power supply. Test motor rotation at 1.5V, 3V, 4.5V and 6V under the same mechanical load.",
+      "camera_direction": "Split-screen showing the power supply voltage and motor rotation.",
+      "text_overlay": [
+        "1.5V",
+        "3V",
+        "4.5V",
+        "6V",
+        "Voltage affects motor speed"
+      ],
+      "voice_over_khmer": "តើមានអ្វីកើតឡើង ប្រសិនបើយើងផ្គត់ផ្គង់តង់ស្យុងខុសៗគ្នាទៅកាន់ម៉ូទ័រ ៦ វ៉ុល? ដំបូង យើងសាកល្បងជាមួយតង់ស្យុង ១.៥ វ៉ុល។ ម៉ូទ័រអាចវិលយឺត ឬមិនអាចចាប់ផ្តើមវិលបាន។ បន្ទាប់មក យើងបង្កើនទៅ ៣ វ៉ុល និង ៤.៥ វ៉ុល។ ជាទូទៅ ល្បឿនរបស់ម៉ូទ័រនឹងកើនឡើង។ នៅពេលយើងផ្គត់ផ្គង់តង់ស្យុង ៦ វ៉ុល ម៉ូទ័រនឹងដំណើរការនៅតង់ស្យុងដែលបានកំណត់ដោយក្រុមហ៊ុនផលិត។ ដូច្នេះ តង់ស្យុងគឺជាកត្តាមួយដែលមានឥទ្ធិពលទៅលើល្បឿនរបស់ម៉ូទ័រ។ ប៉ុន្តែល្បឿនក៏អាស្រ័យលើបន្ទុកដែលម៉ូទ័រត្រូវបង្វិលផងដែរ។",
+      "experiment": {
+        "name": "Voltage versus motor speed",
+        "test_conditions": "Use the same motor and mechanical load for every test.",
+        "test_cases": [
+          {
+            "voltage": 1.5,
+            "expected_behavior": "Very slow rotation or failure to start"
+          },
+          {
+            "voltage": 3,
+            "expected_behavior": "Lower rotational speed"
+          },
+          {
+            "voltage": 4.5,
+            "expected_behavior": "Higher rotational speed"
+          },
+          {
+            "voltage": 6,
+            "expected_behavior": "Operation at rated voltage"
+          }
+        ],
+        "measurement_note": "Actual RPM must be measured using a tachometer."
+      },
+      "assets": [
+        "Adjustable DC power supply",
+        "Motor speed comparison",
+        "Voltage versus speed conceptual graph",
+        "Rotating propeller close-up"
+      ]
+    },
+    {
+      "scene_number": 7,
+      "segment": "Changing Motor Direction",
+      "start_time": "03:10",
+      "end_time": "03:35",
+      "duration_seconds": 25,
+      "visual": "Connect the motor to a battery, observe rotation, disconnect power, reverse the polarity and reconnect.",
+      "camera_direction": "Top-down circuit view with close-up of the rotating shaft.",
+      "text_overlay": [
+        "Polarity",
+        "Clockwise",
+        "Counterclockwise",
+        "Reverse Polarity = Reverse Direction"
+      ],
+      "voice_over_khmer": "ចំណុចពិសេសមួយទៀតរបស់ Brushed DC Motor ដែលប្រើមេដែកអចិន្ត្រៃយ៍ គឺយើងអាចប្តូរទិសដៅនៃការវិលរបស់វាបានយ៉ាងងាយស្រួល។ នៅពេលយើងប្តូរការតភ្ជាប់ប៉ូលវិជ្ជមាន និងប៉ូលអវិជ្ជមាន ទិសដៅចរន្តអគ្គិសនីក្នុងរបុំខ្សែក៏ត្រូវបានប្តូរ។ ការប្តូរនេះធ្វើឱ្យទិសដៅកម្លាំងបង្វិលត្រូវបានប្តូរផងដែរ។ គោលការណ៍នេះត្រូវបានប្រើប្រាស់ក្នុងរថយន្តរ៉ូបូត ដើម្បីបញ្ជាឱ្យរថយន្តធ្វើដំណើរទៅមុខ ឬថយក្រោយ។",
+      "experiment": {
+        "name": "Reverse motor polarity",
+        "steps": [
+          "Connect the motor to a 6V supply",
+          "Observe the direction of rotation",
+          "Disconnect the power supply",
+          "Wait until the motor stops",
+          "Reverse the electrical connections",
+          "Reconnect the power supply",
+          "Observe the opposite direction of rotation"
+        ],
+        "expected_result": "The motor rotates in the opposite direction.",
+        "technical_note": "Clockwise and counterclockwise depend on the motor orientation and viewing direction."
+      },
+      "assets": [
+        "Normal polarity circuit",
+        "Reversed polarity circuit",
+        "Rotation direction arrows",
+        "Robot car forward and backward movement"
+      ]
+    },
+    {
+      "scene_number": 8,
+      "segment": "Current, Load and Torque",
+      "start_time": "03:35",
+      "end_time": "04:15",
+      "duration_seconds": 40,
+      "visual": "Demonstrate a motor spinning without a load, then lifting a small weight using a pulley. Display the current measurement in both conditions.",
+      "camera_direction": "Close-up of the motor and pulley, followed by the multimeter current reading.",
+      "text_overlay": [
+        "Current (A)",
+        "Mechanical Load",
+        "Torque (N·m)",
+        "No-load Current",
+        "Stall Current"
+      ],
+      "voice_over_khmer": "ក្រៅពីតង់ស្យុង យើងក៏ត្រូវយល់ពីចរន្តអគ្គិសនី បន្ទុក និងកម្លាំងបង្វិលរបស់ម៉ូទ័រផងដែរ។ នៅពេលម៉ូទ័រវិលដោយគ្មានបន្ទុក វាត្រូវការចរន្តតិចជាងពេលដែលវាត្រូវបង្វិលវត្ថុធ្ងន់។ នៅពេលបន្ទុកកើនឡើង ល្បឿនម៉ូទ័រអាចថយចុះ ហើយចរន្តអគ្គិសនីដែលឆ្លងកាត់ម៉ូទ័រនឹងកើនឡើង។ Torque ឬកម្លាំងបង្វិល គឺជារង្វាស់នៃសមត្ថភាពបង្កើតកម្លាំងបង្វិលជុំវិញអ័ក្ស។ ប្រសិនបើបន្ទុកធ្ងន់ពេក រហូតដល់ម៉ូទ័រមិនអាចវិលបាន ចរន្តអគ្គិសនីអាចកើនឡើងខ្លាំង ដែលបណ្តាលឱ្យម៉ូទ័រឡើងកម្តៅ និងខូចខាត។",
+      "experiment": {
+        "name": "Motor current under different loads",
+        "steps": [
+          "Set the power supply to the motor's rated voltage",
+          "Connect the multimeter in series with the motor",
+          "Measure current without an external mechanical load",
+          "Attach a small pulley and lightweight load",
+          "Measure the operating current again",
+          "Compare the measurements"
+        ],
+        "expected_result": "Current generally increases as mechanical load increases.",
+        "safety_note": "Do not intentionally stall the motor. Explain stall current using animation or manufacturer specifications."
+      },
+      "assets": [
+        "Motor without load",
+        "Motor lifting a small weight",
+        "Multimeter current measurement",
+        "Torque visualization",
+        "Load versus current conceptual graph",
+        "Stall current warning animation"
+      ]
+    },
+    {
+      "scene_number": 9,
+      "segment": "Electrical Power",
+      "start_time": "04:15",
+      "end_time": "04:40",
+      "duration_seconds": 25,
+      "visual": "Display voltage and current measurements, followed by the electrical power formula and an energy conversion diagram.",
+      "camera_direction": "Top-down view of the experiment with animated mathematical overlays.",
+      "text_overlay": [
+        "P = V × I",
+        "P = 6V × 0.5A",
+        "P = 3W",
+        "Electrical Input Power"
+      ],
+      "voice_over_khmer": "តើយើងអាចដឹងថា ម៉ូទ័រប្រើប្រាស់ថាមពលអគ្គិសនីក្នុងមួយវិនាទីប៉ុន្មាន ដោយរបៀបណា? យើងអាចគណនាអានុភាពអគ្គិសនី ដោយយកតង់ស្យុងគុណនឹងចរន្តអគ្គិសនី។ ឧទាហរណ៍ ប្រសិនបើម៉ូទ័រ ៦ វ៉ុល ប្រើប្រាស់ចរន្ត ០.៥ អំពែ នោះអានុភាពអគ្គិសនីដែលវាទទួលគឺ ៣ វ៉ាត់។ ប៉ុន្តែមិនមែនថាមពលអគ្គិសនីទាំងអស់ត្រូវបានបម្លែងទៅជាថាមពលមេកានិចនោះទេ។ ថាមពលមួយផ្នែកត្រូវបានបាត់បង់ជាកម្តៅ និងការកកិត។",
+      "formula": {
+        "expression": "P = V × I",
+        "variables": {
+          "P": "Electrical input power in watts",
+          "V": "Voltage in volts",
+          "I": "Current in amperes"
+        },
+        "example": {
+          "voltage": 6,
+          "current": 0.5,
+          "power_watts": 3,
+          "note": "Illustrative calculation, not the measured specification of every 6V motor."
+        }
+      },
+      "assets": [
+        "Voltage and current measurement",
+        "Power formula animation",
+        "Electrical to mechanical energy diagram",
+        "Motor heat loss visualization"
+      ]
+    },
+    {
+      "scene_number": 10,
+      "segment": "Controlling a DC Motor with Arduino",
+      "start_time": "04:40",
+      "end_time": "05:15",
+      "duration_seconds": 35,
+      "visual": "Show Arduino UNO, motor driver, external 6V supply and DC motor. Animate the control signals and electrical power paths separately.",
+      "camera_direction": "Top-down hardware arrangement followed by an animated circuit diagram.",
+      "text_overlay": [
+        "Arduino UNO",
+        "Motor Driver",
+        "PWM",
+        "H-Bridge",
+        "External Power Supply"
+      ],
+      "voice_over_khmer": "ប្រសិនបើយើងចង់ប្រើប្រាស់ Arduino ដើម្បីបញ្ជាល្បឿន និងទិសដៅរបស់ម៉ូទ័រ តើយើងត្រូវធ្វើដូចម្តេច? យើងមិនគួរភ្ជាប់ម៉ូទ័រដោយផ្ទាល់ទៅនឹង GPIO Pin របស់ Arduino នោះទេ ព្រោះម៉ូទ័រត្រូវការចរន្តច្រើនជាងអ្វីដែល GPIO Pin អាចផ្គត់ផ្គង់បាន។ ដូច្នេះ យើងត្រូវប្រើ Motor Driver ដែលអាចទទួលសញ្ញាបញ្ជាពី Arduino និងគ្រប់គ្រងចរន្តអគ្គិសនីពីប្រភពថាមពលខាងក្រៅទៅកាន់ម៉ូទ័រ។ យើងអាចប្រើបច្ចេកទេស PWM ឬ Pulse Width Modulation ដើម្បីគ្រប់គ្រងល្បឿន និងប្រើសៀគ្វី H-Bridge ដើម្បីគ្រប់គ្រងទិសដៅនៃការវិល។",
+      "system_architecture": {
+        "controller": "Arduino UNO",
+        "driver": "Compatible TB6612FNG or DRV8833 motor driver",
+        "actuator": "6V brushed DC motor",
+        "motor_power_supply": "External 6V supply",
+        "control_signal": "PWM and digital direction signals",
+        "ground_connection": "Common ground between controller and motor driver",
+        "driver_selection": "Select a driver with suitable voltage and current ratings, including the motor's startup and stall current."
+      },
+      "assets": [
+        "Arduino UNO board",
+        "Motor driver module",
+        "External battery pack",
+        "Motor control block diagram",
+        "PWM signal animation",
+        "H-Bridge conceptual animation"
+      ]
+    },
+    {
+      "scene_number": 11,
+      "segment": "Safety and Common Mistakes",
+      "start_time": "05:15",
+      "end_time": "05:40",
+      "duration_seconds": 25,
+      "visual": "Use warning icons and conceptual animations to illustrate overvoltage, excessive mechanical load, incorrect GPIO connection and inductive voltage spikes.",
+      "camera_direction": "Close-up of correct circuit connections with animated warnings.",
+      "text_overlay": [
+        "Avoid Overvoltage",
+        "Avoid Motor Stall",
+        "Do Not Connect Directly to GPIO",
+        "Inductive Voltage Protection"
+      ],
+      "voice_over_khmer": "នៅពេលប្រើប្រាស់ DC Motor យើងត្រូវប្រុងប្រយ័ត្នលើចំណុចសំខាន់ៗមួយចំនួន។ ទីមួយ មិនត្រូវផ្គត់ផ្គង់តង់ស្យុងលើសពីកម្រិតដែលក្រុមហ៊ុនផលិតបានកំណត់។ ទីពីរ មិនត្រូវរារាំងអ័ក្សម៉ូទ័រមិនឱ្យវិល ខណៈពេលដែលកំពុងផ្គត់ផ្គង់ចរន្តអគ្គិសនី។ ទីបី មិនត្រូវភ្ជាប់ម៉ូទ័រដោយផ្ទាល់ទៅនឹង GPIO Pin របស់ Microcontroller។ និងទីបួន ត្រូវប្រើសៀគ្វីការពារតង់ស្យុងដែលកើតឡើងដោយសារអាំងឌុចស្យុងរបស់របុំខ្សែ នៅពេលផ្តាច់ចរន្តអគ្គិសនី។",
+      "safety_rules": [
+        "Follow the manufacturer's rated voltage and operating limits",
+        "Avoid prolonged motor stalls",
+        "Do not power the motor directly from a microcontroller GPIO pin",
+        "Use a flyback diode for suitable unidirectional switching circuits",
+        "Use appropriate recirculation and protection circuits for bidirectional motor drivers",
+        "Use a current-limited power supply during experiments",
+        "Disconnect power before changing wiring",
+        "Keep fingers and loose objects away from rotating components"
+      ],
+      "assets": [
+        "Overvoltage warning illustration",
+        "Motor overheating animation",
+        "Incorrect GPIO connection illustration",
+        "Flyback diode circuit diagram",
+        "Correct motor driver connection"
+      ]
+    },
+    {
+      "scene_number": 12,
+      "segment": "Conclusion",
+      "start_time": "05:40",
+      "end_time": "06:00",
+      "duration_seconds": 20,
+      "visual": "Show a montage of DC motors, robot cars, electronic circuits and students building robotics projects at Seksaa Tech Academy.",
+      "camera_direction": "Return to the host, then transition to robotics project footage and the official academy logo.",
+      "text_overlay": [
+        "Understand Technology",
+        "Build Technology",
+        "Seksaa Tech Academy",
+        "Right Start, Right Future"
+      ],
+      "voice_over_khmer": "សរុបមក DC Motor គឺជាឧបករណ៍ដែលបម្លែងថាមពលអគ្គិសនីទៅជាថាមពលមេកានិច ដោយប្រើគោលការណ៍អេឡិចត្រូម៉ាញេទិច។ ការយល់ដឹងពីតង់ស្យុង ចរន្តអគ្គិសនី ល្បឿន និងកម្លាំងបង្វិល គឺជាមូលដ្ឋានគ្រឹះដ៏សំខាន់សម្រាប់ការសិក្សាផ្នែកអេឡិចត្រូនិក រ៉ូបូត និងវិស្វកម្ម។ ការសិក្សាបច្ចេកវិទ្យា មិនមែនគ្រាន់តែចេះប្រើប្រាស់ឧបករណ៍នោះទេ ប៉ុន្តែគឺការយល់ដឹងពីរបៀបដែលឧបករណ៍ទាំងនោះដំណើរការ និងអាចយកវាទៅបង្កើតអ្វីដែលថ្មី។ Seksaa Tech Academy — Right Start, Right Future។",
+      "assets": [
+        "Robot car demonstration",
+        "Students building robotics projects",
+        "Electronics classroom footage",
+        "Official Seksaa Tech Academy logo"
+      ]
+    }
+  ],
+  "asset_generation_guidelines": {
+    "visual_style": "Professional educational photography and scientifically accurate 3D technical illustrations",
+    "image_formats": [
+      "16:9",
+      "9:16"
+    ],
+    "resolution": {
+      "landscape": "1920x1080",
+      "portrait": "1080x1920"
+    },
+    "background": "Clean laboratory or neutral studio background",
+    "include_text_in_generated_images": false,
+    "include_watermarks": false,
+    "include_fake_logos": false,
+    "technical_accuracy": true,
+    "composition": "Keep important components inside the central safe area for both landscape and portrait video editing",
+    "text_overlay_method": "Add English or Khmer labels separately during video editing"
+  },
+  "production_notes": {
+    "motor_type": "Permanent magnet brushed DC motor",
+    "rated_voltage": 6,
+    "rpm": "Measure experimentally or obtain from the manufacturer's datasheet",
+    "rated_current": "Depends on the selected motor and operating load",
+    "stall_current": "Obtain from the manufacturer's datasheet",
+    "torque": "Depends on the selected motor and operating conditions",
+    "timing": "Scene durations are estimates. Adjust after recording the Khmer voice-over.",
+    "technical_validation": "All numerical examples are illustrative unless confirmed through actual measurements.",
+    "branding": "Use the official Seksaa Tech Academy logo during final video editing."
+  }
+}

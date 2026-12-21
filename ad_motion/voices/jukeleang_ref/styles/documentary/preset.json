@@ -1,0 +1,15 @@
+{
+ "f0": 110.63,
+ "cps": 13.59,
+ "rms": -18.46,
+ "max_pause": 0.81,
+ "st_sd": 4.86,
+ "st_range": 15.86,
+ "master": true,
+ "pitch_match": false,
+ "source": "golden clip = PlanIt promo chunk 5 take (user pick 2026-12-15: 'right voice, tone and stress from 0:53'); old seed-71 clip in documentary_v1_seed71",
+ "f0_praat": true,
+ "golden_sha256": "a40d84c8b7f7966e37daf8d35fdcf54450f395c5ac8a2613b7fa0fa6e1a6d71d",
+ "template": "LOCKED 2026-12-15 (user: 'voice is good now, save it as template'). Do not rebuild/replace prompt.wav without the user.",
+ "max_breaks": 22.0
+}

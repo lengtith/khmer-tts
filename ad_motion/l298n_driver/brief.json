@@ -1,0 +1,345 @@
+{
+  "additional_section": {
+    "title": "ស្វែងយល់ពី L298N Motor Driver",
+    "english_title": "Understanding the L298N Motor Driver",
+    "estimated_duration_seconds": 180,
+    "language": "km-KH",
+    "equipment": [
+      "L298N Motor Driver Module",
+      "Arduino UNO",
+      "6V DC Motor",
+      "Suitable external DC power supply",
+      "Regulated 5V logic supply if required",
+      "Jumper wires",
+      "Digital multimeter"
+    ],
+    "script_scenes": [
+      {
+        "scene_number": "10.1",
+        "segment": "Why Do We Need a Motor Driver?",
+        "duration_seconds": 25,
+        "visual": "Show an Arduino UNO, a 6V DC motor and an L298N motor driver module side by side.",
+        "text_overlay": [
+          "Arduino UNO",
+          "L298N Motor Driver",
+          "6V DC Motor"
+        ],
+        "voice_over_khmer": "យើងបានស្វែងយល់រួចមកហើយថា DC Motor ដំណើរការដោយរបៀបណា។ ប៉ុន្តែប្រសិនបើយើងចង់ប្រើ Arduino ដើម្បីបញ្ជាល្បឿន និងទិសដៅនៃការវិលរបស់ម៉ូទ័រ តើយើងត្រូវធ្វើដូចម្តេច? ដោយសារ GPIO Pin របស់ Arduino មិនអាចផ្គត់ផ្គង់ចរន្តគ្រប់គ្រាន់ទៅកាន់ម៉ូទ័រ យើងត្រូវការឧបករណ៍មួយដែលមានឈ្មោះថា Motor Driver។",
+        "assets": [
+          "Arduino UNO",
+          "6V DC motor",
+          "L298N motor driver module",
+          "Controller and actuator comparison"
+        ]
+      },
+      {
+        "scene_number": "10.2",
+        "segment": "What is L298N?",
+        "duration_seconds": 25,
+        "visual": "Show a rotating 3D model of the L298N module, highlighting its integrated circuit, heatsink and connection terminals.",
+        "text_overlay": [
+          "L298N",
+          "Dual H-Bridge",
+          "Two DC Motors"
+        ],
+        "voice_over_khmer": "L298N គឺជាបន្ទះឈីបដែលត្រូវបានរចនាឡើងសម្រាប់គ្រប់គ្រងឧបករណ៍ដែលត្រូវការចរន្តអគ្គិសនីខ្ពស់ជាងសញ្ញាបញ្ជារបស់ Microcontroller។ នៅក្នុងបន្ទះឈីបនេះ មានសៀគ្វី H-Bridge ចំនួនពីរ។ ដូច្នេះ យើងអាចប្រើប្រាស់វាដើម្បីគ្រប់គ្រងម៉ូទ័រ DC ចំនួនពីរដោយឡែកពីគ្នា ទាំងល្បឿន និងទិសដៅនៃការវិល។",
+        "assets": [
+          "L298N module macro photography",
+          "L298N integrated circuit",
+          "Aluminum heatsink",
+          "Dual motor connection illustration"
+        ]
+      },
+      {
+        "scene_number": "10.3",
+        "segment": "Understanding the Pins",
+        "duration_seconds": 35,
+        "visual": "Display a top-down view of the L298N module and highlight each group of pins.",
+        "text_overlay": [
+          "Motor Power Supply",
+          "5V Logic",
+          "GND",
+          "ENA / ENB",
+          "IN1 / IN2 / IN3 / IN4",
+          "OUT1 / OUT2 / OUT3 / OUT4"
+        ],
+        "voice_over_khmer": "ដើម្បីប្រើប្រាស់ L298N យើងត្រូវស្គាល់មុខងាររបស់ Pin សំខាន់ៗជាមុនសិន។ Motor Power Supply គឺជាច្រកទទួលថាមពលសម្រាប់ម៉ូទ័រ។ GND គឺជាចំណុចយោងរួមរបស់សៀគ្វី។ ៥ វ៉ុល គឺជាតង់ស្យុងសម្រាប់សៀគ្វីបញ្ជា។ IN1 និង IN2 ប្រើសម្រាប់បញ្ជាទិសដៅម៉ូទ័រទីមួយ។ IN3 និង IN4 ប្រើសម្រាប់បញ្ជាទិសដៅម៉ូទ័រទីពីរ។ ENA និង ENB ប្រើសម្រាប់បើក បិទ ឬគ្រប់គ្រងល្បឿនម៉ូទ័រតាមរយៈសញ្ញា PWM។ ចំណែក OUT1 ដល់ OUT4 គឺជាច្រកតភ្ជាប់ទៅកាន់ម៉ូទ័រ។",
+        "pin_configuration": [
+          {
+            "pin": "Motor Supply / VS",
+            "function": "External motor power input"
+          },
+          {
+            "pin": "GND",
+            "function": "Common ground reference"
+          },
+          {
+            "pin": "5V",
+            "function": "Logic supply input or regulator output depending on module configuration"
+          },
+          {
+            "pin": "ENA",
+            "function": "Motor A enable and PWM speed control"
+          },
+          {
+            "pin": "IN1",
+            "function": "Motor A direction input 1"
+          },
+          {
+            "pin": "IN2",
+            "function": "Motor A direction input 2"
+          },
+          {
+            "pin": "IN3",
+            "function": "Motor B direction input 1"
+          },
+          {
+            "pin": "IN4",
+            "function": "Motor B direction input 2"
+          },
+          {
+            "pin": "ENB",
+            "function": "Motor B enable and PWM speed control"
+          },
+          {
+            "pin": "OUT1 / OUT2",
+            "function": "Motor A terminals"
+          },
+          {
+            "pin": "OUT3 / OUT4",
+            "function": "Motor B terminals"
+          }
+        ],
+        "assets": [
+          "Top-down L298N module",
+          "Power terminal close-up",
+          "Control pin close-up",
+          "Motor output terminal close-up"
+        ]
+      },
+      {
+        "scene_number": "10.4",
+        "segment": "How an H-Bridge Works",
+        "duration_seconds": 30,
+        "visual": "Animate four electronic switches arranged in an H-Bridge configuration with a DC motor in the center.",
+        "text_overlay": [
+          "H-Bridge",
+          "Forward",
+          "Reverse",
+          "Current Direction"
+        ],
+        "voice_over_khmer": "តើ L298N អាចប្តូរទិសដៅនៃការវិលរបស់ម៉ូទ័រដោយរបៀបណា? នៅក្នុងសៀគ្វី H-Bridge មានកុងតាក់អេឡិចត្រូនិកចំនួនបួន ដែលត្រូវបានរៀបចំមានទម្រង់ដូចអក្សរ H។ នៅពេលកុងតាក់មួយគូដែលស្ថិតនៅទល់ជ្រុងគ្នាត្រូវបានបើក ចរន្តអគ្គិសនីនឹងឆ្លងកាត់ម៉ូទ័រក្នុងទិសដៅមួយ។ នៅពេលយើងបិទកុងតាក់គូនោះ ហើយបើកកុងតាក់មួយគូទៀត ចរន្តអគ្គិសនីនឹងឆ្លងកាត់ម៉ូទ័រក្នុងទិសដៅផ្ទុយ។ ដូច្នេះ យើងអាចប្តូរទិសដៅនៃការវិលរបស់ម៉ូទ័រដោយមិនចាំបាច់ប្តូរខ្សែភ្លើងដោយដៃ។",
+        "animation_sequence": [
+          "Show four electronic switches",
+          "Place the DC motor in the center",
+          "Activate the upper-left and lower-right switches",
+          "Animate current flowing through the motor",
+          "Show motor rotation in direction A",
+          "Deactivate the first switch pair",
+          "Activate the upper-right and lower-left switches",
+          "Animate reversed current",
+          "Show motor rotation in direction B"
+        ],
+        "safety_note": "Never activate both switches on the same side of the H-Bridge simultaneously.",
+        "assets": [
+          "H-Bridge circuit diagram",
+          "Forward current animation",
+          "Reverse current animation",
+          "Electronic switching animation"
+        ]
+      },
+      {
+        "scene_number": "10.5",
+        "segment": "Motor Direction Control",
+        "duration_seconds": 20,
+        "visual": "Show Arduino sending HIGH and LOW signals to IN1 and IN2 while the motor changes direction.",
+        "text_overlay": [
+          "IN1 = HIGH",
+          "IN2 = LOW",
+          "Forward",
+          "Reverse",
+          "Brake"
+        ],
+        "voice_over_khmer": "ដើម្បីបញ្ជាទិសដៅម៉ូទ័រទីមួយ យើងអាចប្រើ Pin IN1 និង IN2។ នៅពេល IN1 ទទួលសញ្ញា HIGH ហើយ IN2 ទទួលសញ្ញា LOW ម៉ូទ័រនឹងវិលក្នុងទិសដៅមួយ។ នៅពេលយើងប្តូរ IN1 ទៅ LOW និង IN2 ទៅ HIGH ម៉ូទ័រនឹងវិលក្នុងទិសដៅផ្ទុយ។ ប្រសិនបើសញ្ញាទាំងពីរមានតម្លៃដូចគ្នា ខណៈពេល ENA នៅតែបើក ម៉ូទ័រនឹងត្រូវបានហ្វ្រាំងដោយអគ្គិសនី។",
+        "truth_table": [
+          {
+            "ENA": 1,
+            "IN1": 1,
+            "IN2": 0,
+            "motor_state": "Direction A"
+          },
+          {
+            "ENA": 1,
+            "IN1": 0,
+            "IN2": 1,
+            "motor_state": "Direction B"
+          },
+          {
+            "ENA": 1,
+            "IN1": 0,
+            "IN2": 0,
+            "motor_state": "Electrical braking"
+          },
+          {
+            "ENA": 1,
+            "IN1": 1,
+            "IN2": 1,
+            "motor_state": "Electrical braking"
+          },
+          {
+            "ENA": 0,
+            "IN1": "X",
+            "IN2": "X",
+            "motor_state": "Output disabled / motor coasts"
+          }
+        ],
+        "assets": [
+          "Digital HIGH and LOW signals",
+          "Motor forward rotation",
+          "Motor reverse rotation",
+          "Motor braking animation"
+        ]
+      },
+      {
+        "scene_number": "10.6",
+        "segment": "Speed Control with PWM",
+        "duration_seconds": 25,
+        "visual": "Show PWM waveforms with different duty cycles alongside a motor spinning at different speeds.",
+        "text_overlay": [
+          "PWM",
+          "Pulse Width Modulation",
+          "25% Duty Cycle",
+          "50% Duty Cycle",
+          "75% Duty Cycle",
+          "100% Duty Cycle"
+        ],
+        "voice_over_khmer": "ក្រៅពីការបញ្ជាទិសដៅ យើងក៏អាចបញ្ជាល្បឿនម៉ូទ័របានផងដែរ ដោយប្រើបច្ចេកទេស PWM ឬ Pulse Width Modulation។ PWM គឺជាការបើក និងបិទការផ្គត់ផ្គង់ថាមពលទៅកាន់ម៉ូទ័រយ៉ាងលឿន។ ភាគរយនៃរយៈពេលដែលសញ្ញាស្ថិតនៅ HIGH ត្រូវបានហៅថា Duty Cycle។ នៅពេល Duty Cycle កើនឡើង ជាទូទៅម៉ូទ័រទទួលបានតង់ស្យុងមធ្យមខ្ពស់ជាងមុន ហើយល្បឿនរបស់វាក៏អាចកើនឡើងផងដែរ។",
+        "pwm_examples": [
+          {
+            "duty_cycle_percent": 0,
+            "arduino_pwm_value": 0,
+            "expected_behavior": "Motor output disabled"
+          },
+          {
+            "duty_cycle_percent": 25,
+            "arduino_pwm_value": 64,
+            "expected_behavior": "Low speed or failure to start"
+          },
+          {
+            "duty_cycle_percent": 50,
+            "arduino_pwm_value": 128,
+            "expected_behavior": "Intermediate speed"
+          },
+          {
+            "duty_cycle_percent": 75,
+            "arduino_pwm_value": 191,
+            "expected_behavior": "Higher speed"
+          },
+          {
+            "duty_cycle_percent": 100,
+            "arduino_pwm_value": 255,
+            "expected_behavior": "Maximum drive for the given supply and load"
+          }
+        ],
+        "technical_note": "Motor speed is not necessarily proportional to PWM duty cycle.",
+        "assets": [
+          "PWM square wave animation",
+          "Duty cycle comparison",
+          "Motor speed comparison",
+          "Arduino PWM signal visualization"
+        ]
+      },
+      {
+        "scene_number": "10.7",
+        "segment": "L298N Limitations with a 6V Motor",
+        "duration_seconds": 20,
+        "visual": "Show voltage measurements at the L298N power input and motor output, followed by a thermal illustration of the heatsink.",
+        "text_overlay": [
+          "Voltage Drop",
+          "Power Loss",
+          "Heat Dissipation",
+          "Motor Voltage < Supply Voltage"
+        ],
+        "voice_over_khmer": "ប៉ុន្តែមានចំណុចមួយដែលយើងត្រូវប្រុងប្រយ័ត្ន នៅពេលប្រើ L298N ជាមួយម៉ូទ័រ ៦ វ៉ុល។ ដោយសារត្រង់ស៊ីស្ទ័រនៅក្នុង L298N មានការធ្លាក់ចុះតង់ស្យុង ម៉ូទ័រអាចទទួលបានតង់ស្យុងទាបជាងប្រភពផ្គត់ផ្គង់។ ថាមពលមួយផ្នែកក៏ត្រូវបានបម្លែងទៅជាកម្តៅផងដែរ។ ដូច្នេះ ប្រសិនបើយើងផ្គត់ផ្គង់តង់ស្យុង ៦ វ៉ុលទៅកាន់ L298N ម៉ូទ័រមិនប្រាកដថាទទួលបានតង់ស្យុងពេញ ៦ វ៉ុលនោះទេ។",
+        "technical_notes": [
+          "L298N uses bipolar transistor output stages.",
+          "Voltage drop depends on motor current and operating conditions.",
+          "A 6V motor supply may not provide sufficient voltage for the module's onboard 5V regulator.",
+          "Check the 5V regulator jumper configuration.",
+          "Use a separate regulated 5V logic supply when required.",
+          "Do not increase the supply voltage blindly to compensate for voltage drop.",
+          "TB6612FNG and DRV8833 are generally more efficient alternatives for suitable low-voltage motors."
+        ],
+        "assets": [
+          "L298N input voltage measurement",
+          "Motor output voltage measurement",
+          "Heatsink thermal visualization",
+          "L298N versus MOSFET motor driver comparison"
+        ]
+      }
+    ],
+    "arduino_example": {
+      "title": "Controlling one DC motor using L298N",
+      "wiring": {
+        "Arduino_D5": "ENA",
+        "Arduino_D7": "IN1",
+        "Arduino_D8": "IN2",
+        "Arduino_GND": "L298N GND",
+        "Motor_terminal_1": "OUT1",
+        "Motor_terminal_2": "OUT2",
+        "External_supply_positive": "L298N motor supply input",
+        "External_supply_negative": "L298N GND"
+      },
+      "setup_notes": [
+        "Remove the ENA jumper before connecting Arduino PWM to ENA.",
+        "Configure the module's 5V regulator jumper according to its documentation.",
+        "Provide a suitable regulated 5V logic supply if required.",
+        "Ensure the Arduino and L298N share a common ground.",
+        "Verify motor voltage and current limits before applying power."
+      ],
+      "code_lines": [
+        "const int ENA = 5;",
+        "const int IN1 = 7;",
+        "const int IN2 = 8;",
+        "",
+        "void setup() {",
+        "  pinMode(ENA, OUTPUT);",
+        "  pinMode(IN1, OUTPUT);",
+        "  pinMode(IN2, OUTPUT);",
+        "  analogWrite(ENA, 0);",
+        "}",
+        "",
+        "void loop() {",
+        "  digitalWrite(IN1, HIGH);",
+        "  digitalWrite(IN2, LOW);",
+        "  analogWrite(ENA, 180);",
+        "  delay(3000);",
+        "",
+        "  analogWrite(ENA, 0);",
+        "  delay(2000);",
+        "",
+        "  digitalWrite(IN1, LOW);",
+        "  digitalWrite(IN2, HIGH);",
+        "  analogWrite(ENA, 180);",
+        "  delay(3000);",
+        "",
+        "  analogWrite(ENA, 0);",
+        "  delay(2000);",
+        "}"
+      ],
+      "safety_note": "Allow the motor to stop before reversing its direction. The required stopping time depends on its mechanical load and inertia."
+    },
+    "asset_generation_guidelines": {
+      "aspect_ratios": [
+        "16:9",
+        "9:16"
+      ],
+      "visual_style": "Professional electronics photography and accurate 3D technical illustrations",
+      "include_text": false,
+      "include_watermark": false,
+      "include_fake_logo": false,
+      "background": "Clean electronics laboratory or neutral studio",
+      "component_accuracy": "Use the standard red L298N module with black heatsink and blue screw terminals"
+    }
+  }
+}

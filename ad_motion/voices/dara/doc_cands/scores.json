@@ -1,0 +1,79 @@
+[
+ {
+  "tag": "plain_22",
+  "dur": 12.8,
+  "cps": 14.1,
+  "f0": 96,
+  "st_sd": 3.14,
+  "st_range": 10.6,
+  "pauses": 5,
+  "max_pause": 0.52,
+  "score": 4.7
+ },
+ {
+  "tag": "doc_44",
+  "dur": 13.1,
+  "cps": 13.8,
+  "f0": 100,
+  "st_sd": 3.5,
+  "st_range": 11.6,
+  "pauses": 6,
+  "max_pause": 0.6,
+  "score": 4.96
+ },
+ {
+  "tag": "plain_11",
+  "dur": 12.2,
+  "cps": 14.9,
+  "f0": 101,
+  "st_sd": 3.25,
+  "st_range": 11.0,
+  "pauses": 4,
+  "max_pause": 0.7,
+  "score": 6.17
+ },
+ {
+  "tag": "doc_55",
+  "dur": 13.0,
+  "cps": 14.0,
+  "f0": 108,
+  "st_sd": 3.57,
+  "st_range": 11.6,
+  "pauses": 5,
+  "max_pause": 0.74,
+  "score": 6.25
+ },
+ {
+  "tag": "doc_11",
+  "dur": 12.8,
+  "cps": 14.1,
+  "f0": 104,
+  "st_sd": 2.61,
+  "st_range": 8.4,
+  "pauses": 3,
+  "max_pause": 0.48,
+  "score": 6.41
+ },
+ {
+  "tag": "doc_33",
+  "dur": 13.0,
+  "cps": 14.0,
+  "f0": 105,
+  "st_sd": 3.22,
+  "st_range": 10.7,
+  "pauses": 4,
+  "max_pause": 0.96,
+  "score": 6.41
+ },
+ {
+  "tag": "doc_22",
+  "dur": 13.0,
+  "cps": 14.0,
+  "f0": 106,
+  "st_sd": 2.43,
+  "st_range": 7.5,
+  "pauses": 5,
+  "max_pause": 0.5,
+  "score": 6.73
+ }
+]

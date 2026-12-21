@@ -1,0 +1,3 @@
+Designed voice (no clone): 'A mature Cambodian man, deep low resonant bass voice, serious and calm documentary narrator, slow deliberate pace, clear articulation, steady breathing, gravitas, never cheerful', seed 5
+reference.wav = that anchor pitched -2 semitones; golden clip = deep_3 (voices/jukeleang/cands).
+Not a clone of anyone: only delivery (pace/pitch/stress/mix) was modelled on a reference video.

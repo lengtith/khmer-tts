@@ -1,0 +1,83 @@
+[
+ {
+  "id": "00",
+  "scene": "hook",
+  "chunk": 0,
+  "vo": "កូនអាយុប្រាំពីរឆ្នាំ ជាវ័យដែលល្អ សម្រាប់ការរៀនសរសេរកូដ។ តាមពិត នេះជាវ័យល្អបំផុត ដើម្បីចាប់ផ្តើមគិតនិងត្រៀមខ្លួនជាអ្នកបង្កើតថ្មី។",
+  "screen": "**Age 7.** Not too young.",
+  "footage": "Scratch on tablet (IMG_3865, IMG_4030)",
+  "keywords": []
+ },
+ {
+  "id": "01",
+  "scene": "play",
+  "chunk": 1,
+  "vo": "នៅវ័យនេះ កូនៗរៀនតាមរយៈការលេង ចង់ដឹងចង់ឃើញគ្រប់យ៉ាង ហើយពួកគេមិនខ្លាចសាកល្បងទេ។",
+  "screen": "Learn through play",
+  "footage": "class wide shots (12.19.08, 12.19.57)",
+  "keywords": []
+ },
+ {
+  "id": "02",
+  "scene": "blocks",
+  "chunk": 2,
+  "vo": "ការសរសេរកូដដោយប្រើប្លុក ប្រែក្លាយពីការលេង ទៅជាការគិតជាជំហានៗ ធ្វើជាជំហានមួយៗ បើពុំដូច្នេះ ត្រូវធ្វើដូច្នោះ ហើយធ្វើម្តងហើយម្តងទៀត។",
+  "screen": "Step by step · If / Then · Repeat",
+  "footage": "Scratch laptop (IMG_4032, IMG_3871)",
+  "keywords": []
+ },
+ {
+  "id": "03",
+  "scene": "logic",
+  "chunk": 3,
+  "vo": "ទីមួយ កូនរៀនគិតជាឡូជីខល បំបែកបញ្ហាធំ ទៅជាជំហានតូចៗ ដែលងាយដោះស្រាយ។",
+  "screen": "1 · Logical thinking",
+  "footage": "kids explain block code at the big screen (12.18.34)",
+  "keywords": []
+ },
+ {
+  "id": "04",
+  "scene": "patience",
+  "chunk": 4,
+  "vo": "ទីពីរ កូនរៀនអត់ធ្មត់ ពេលកូដមិនដំណើរការ កូនមិនបោះបង់ទេ តែស្វែងរកកំហុស កែវា ហើយសាកម្តងទៀត។",
+  "screen": "2 · Find it. Fix it. Try again.",
+  "footage": "micro:bit + laptop (12.18.03, 12.18.07)",
+  "keywords": []
+ },
+ {
+  "id": "05",
+  "scene": "creator",
+  "chunk": 5,
+  "vo": "ទីបី កូនប្តូរពីអ្នកប្រើបច្ចេកវិទ្យា ទៅជាអ្នកបង្កើតបច្ចេកវិទ្យា ពីអំពូលភ្លើងតូចៗ លើបន្ទះឈីប រហូតដល់ហ្គេម និងរ៉ូបូតផ្ទាល់ខ្លួន។",
+  "screen": "3 · From user → creator",
+  "footage": "micro:bit LED hearts (12.17.56, 12.18.00), robot car (video.mp4, video_.mp4)",
+  "keywords": []
+ },
+ {
+  "id": "06",
+  "scene": "confidence",
+  "chunk": 6,
+  "vo": "ហើយពេលកូនបង្ហាញស្នាដៃ នៅមុខមិត្តភក្តិ ទំនុកចិត្តរបស់គេ ក៏កើនឡើងដែរ។",
+  "screen": "Confidence",
+  "footage": "kids presenting \"Our invention\" (12.18.37, 12.18.42)",
+  "keywords": []
+ },
+ {
+  "id": "07",
+  "scene": "future",
+  "chunk": 7,
+  "vo": "កម្ពុជាកំពុងកសាងសេដ្ឋកិច្ចឌីជីថល រហូតដល់ឆ្នាំ ពីរពាន់សាមសិបប្រាំ ក្មេងអាយុប្រាំពីរឆ្នាំថ្ងៃនេះ នឹងធំឡើងក្នុងពិភពសេដ្ឋកិច្ចឌីជីថលនិងសង្គម។",
+  "screen": "Digital Economy & Society Policy Framework 2021–2035",
+  "footage": "kid presenting micro:bit on screen (12.17.09)",
+  "keywords": []
+ },
+ {
+  "id": "08",
+  "scene": "close",
+  "chunk": 8,
+  "vo": "ចាប់ផ្តើមពីការលេង ធំឡើងជាអ្នកបង្កើត សិក្សាថិច ទទួលកុមារ ចាប់ពីអាយុប្រាំពីរឆ្នាំ។",
+  "screen": "Start with play. Grow into a creator. · Seksaa Tech Academy · Ages 7+ · 012 555 080 · info@seksaahub.com",
+  "footage": "logo end card over \"Discovering micro:bit\" demo (12.18.42)",
+  "keywords": []
+ }
+]

@@ -1,0 +1,80 @@
+{
+ "lesson": "Forge2C Week 3",
+ "title": "The String Object",
+ "subtitle": "Objects, member functions and a light-sensor report",
+ "objectives": [
+  "What an object is: data plus member functions",
+  "Why `Serial.println()` needs the dot",
+  "`string` (char array) versus `String` (object)",
+  "String member functions: `charAt`, `concat`, `toUpperCase`, `length`, `indexOf`, `substring`, `trim`, `toInt`",
+  "Joining text and numbers with `+` and comparing strings with `==`",
+  "Why too many `String` changes can crash an Arduino UNO",
+  "Project: a light-sensor report on A0"
+ ],
+ "sections": [
+  {
+   "h": "Objects",
+   "blocks": [
+    {"p": "This lesson takes a small step from C towards C++. An **object** is like a variable: it keeps data in memory. It also has its own functions, called **member functions**, that let it do things."},
+    {"p": "You have used an object for a long time: `Serial`. The dot after `Serial` means we call one of its members, such as `println`."},
+    {"code": "Serial.begin(9600);\nSerial.println(\"Hello\");"},
+    {"p": "Writing `println(\"Hello\");` alone does not compile, because `println` belongs to the `Serial` object."},
+    {"tip": "The Arduino Language Reference (arduino.cc/reference) lists every object and its member functions. Look for `String` with a capital S."}
+   ]
+  },
+  {
+   "h": "string or String?",
+   "blocks": [
+    {"p": "A **string** with a small s is the `char` array from last week. A **String** with a capital S is an object. It uses more memory, but it can do much more."},
+    {"code": "char name[] = \"Hello\";    // char array\nString name2 = \"Hello\";   // String object"}
+   ]
+  },
+  {
+   "h": "Member functions",
+   "blocks": [
+    {"p": "Create a String like a normal variable. `Serial.println()` knows String objects too."},
+    {"code": "String myString = \"Hello\";\nSerial.println(myString);                 // Hello\nSerial.println(myString.charAt(1));       // e  (indexes start at 0)\nmyString.concat(\" Cambodia\");             // changes myString itself\nSerial.println(myString);                 // Hello Cambodia"},
+    {"p": "`concat()` adds one string to the end of another. It returns nothing; it changes `myString` directly. The `+` sign also joins strings, and it can join numbers too:"},
+    {"code": "int value = 512;\nString msg = \"Light \" + String(value);   // \"Light 512\""},
+    {"p": "`toUpperCase()` makes the letters capital. Order matters: called before `concat()`, only \"Hello\" becomes capital."},
+    {"code": "myString.toUpperCase();\nmyString.concat(\" Cambodia\");   // HELLO Cambodia\n\nmyString.concat(\" Cambodia\");\nmyString.toUpperCase();          // HELLO CAMBODIA"},
+    {"table": [["Function", "Result for \"Hello Cambodia\"", "Meaning"],
+               ["`length()`", "14", "number of characters, the space included"],
+               ["`indexOf(' ')`", "5", "position of a character or word; -1 if not found"],
+               ["`substring(6)`", "Cambodia", "the part from index 6 to the end"]]},
+    {"p": "`trim()` removes spaces and new lines at the start and the end. `toInt()` turns text such as \"512\" into a number you can calculate with. Two Strings can be compared with `==`; it is true only when every character is the same, capital letters included."},
+    {"code": "String num = \"  512\\n\";\nnum.trim();              // \"512\"\nint n = num.toInt();     // 512\nSerial.println(n + 1);   // 513"}
+   ]
+  },
+  {
+   "h": "The whole sketch in the simulator",
+   "blocks": [
+    {"ino": "sim/ops.ino", "lines": [1, 20]},
+    {"output": ["Hello", "e", "Hello Cambodia", "HELLO CAMBODIA", "14", "5", "CAMBODIA", "513", "1"]},
+    {"tip": "An Arduino UNO has only 2 KB of memory. Creating and changing many Strings can break the memory into small pieces (fragmentation) and crash the program. Keep Strings short and few."}
+   ]
+  },
+  {
+   "h": "Project: light-sensor report",
+   "blocks": [
+    {"p": "Circuit: a photoresistor from 5V to A0, and a 7.67 kΩ resistor from A0 to GND (a voltage divider: more light gives a higher number). Every second the sketch reads A0 and builds one report line. Above 500 the label is Bright, otherwise Dark; `+` joins the word Light, the number and the label in brackets."},
+    {"ino": "sim/report.ino", "lines": [1, 17]},
+    {"output": ["Light 42 (Dark)", "Light 42 (Dark)", "Light 512 (Bright)", "Light 512 (Bright)", "Light 42 (Dark)"]},
+    {"p": "In Tinkercad, click the photoresistor while the simulation runs and drag its light slider to change the reading."}
+   ]
+  },
+  {
+   "h": "Challenge",
+   "blocks": [
+    {"p": "Change every e to 3, every a to 4 and every i to 1, so \"Hello Cambodia\" prints as \"H3llo C4mbod14\". Find the member function you need in the Arduino reference."}
+   ]
+  }
+ ],
+ "summary": [
+  "An object holds data and member functions; call a member with a dot.",
+  "`string` is a char array; `String` is an object with many member functions.",
+  "`charAt`, `concat`, `toUpperCase`, `length`, `indexOf`, `substring`, `trim`, `toInt` and `==` cover most text jobs.",
+  "`+` joins text and numbers into one String.",
+  "Strings use memory: on a 2 KB Arduino UNO, keep them few and short."
+ ]
+}

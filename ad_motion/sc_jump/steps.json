@@ -1,0 +1,548 @@
+{
+ "tool": "scratch",
+ "project": "Jumping Game",
+ "expect_code": "{\"Stage\": [], \"backdrop\": \"Jungle\", \"Rabbit\": [\"event_whenkeypressed(space);motion_gotoxy(-170,-120);sound_play(Pop);control_repeat(10){motion_changeyby(15)};control_repeat(10){motion_changeyby(-15)}\"], \"Rocks\": [\"event_whenflagclicked();control_forever(){motion_gotoxy(200,-150);motion_glidesecstoxy(2,-190,-150)}\", \"event_whenflagclicked();control_wait_until(sensing_touchingobject(Rabbit));control_stop(all)\"]}",
+ "intro": [
+  {
+   "do": "run"
+  },
+  {
+   "do": "wait",
+   "args": {
+    "s": 0.7
+   }
+  },
+  {
+   "do": "press",
+   "args": {
+    "input": "space"
+   }
+  },
+  {
+   "do": "press",
+   "args": {
+    "input": "space"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "line": "01",
+   "do": "backdrop",
+   "args": {
+    "name": "Jungle"
+   },
+   "show": {
+    "zoom": true,
+    "circle": true
+   }
+  },
+  {
+   "line": "02",
+   "do": "sprite_add",
+   "args": {
+    "name": "Rabbit"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "02",
+   "do": "sprite_add",
+   "args": {
+    "name": "Rocks"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "02",
+   "do": "sprite_delete",
+   "args": {
+    "name": "Sprite1"
+   },
+   "show": {
+    "zoom": true,
+    "circle": true
+   }
+  },
+  {
+   "line": "03",
+   "do": "sprite_select",
+   "args": {
+    "name": "Rabbit"
+   },
+   "show": {
+    "circle": true
+   }
+  },
+  {
+   "line": "03",
+   "do": "category",
+   "args": {
+    "name": "Events"
+   },
+   "show": {
+    "circle": true
+   }
+  },
+  {
+   "line": "03",
+   "do": "drag",
+   "args": {
+    "block": "when space key pressed",
+    "to": "workspace@560,160"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "04",
+   "do": "category",
+   "args": {
+    "name": "Motion"
+   },
+   "show": {
+    "circle": true
+   }
+  },
+  {
+   "line": "04",
+   "do": "drag",
+   "args": {
+    "block": "go to x: * y: *",
+    "to": "when space key pressed.next"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "04",
+   "do": "set_field",
+   "args": {
+    "block": "go to x: * y: *",
+    "field": 0,
+    "value": -170
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "04",
+   "do": "set_field",
+   "args": {
+    "block": "go to x: * y: *",
+    "field": 1,
+    "value": -120
+   },
+   "show": {
+    "zoom": true,
+    "circle": true
+   }
+  },
+  {
+   "line": "05",
+   "do": "category",
+   "args": {
+    "name": "Sound"
+   },
+   "show": {
+    "circle": true
+   }
+  },
+  {
+   "line": "05",
+   "do": "drag",
+   "args": {
+    "block": "start sound *",
+    "to": "when space key pressed.next"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "06",
+   "do": "category",
+   "args": {
+    "name": "Control"
+   },
+   "show": {
+    "circle": true
+   }
+  },
+  {
+   "line": "06",
+   "do": "drag",
+   "args": {
+    "block": "repeat 10",
+    "to": "when space key pressed.next"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "06",
+   "do": "category",
+   "args": {
+    "name": "Motion"
+   },
+   "show": {}
+  },
+  {
+   "line": "06",
+   "do": "drag",
+   "args": {
+    "block": "change y by 10",
+    "to": "repeat 10.body"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "06",
+   "do": "set_field",
+   "args": {
+    "block": "change y by 10",
+    "field": 0,
+    "value": 15
+   },
+   "show": {
+    "zoom": true,
+    "circle": true
+   }
+  },
+  {
+   "line": "07",
+   "do": "category",
+   "args": {
+    "name": "Control"
+   },
+   "show": {}
+  },
+  {
+   "line": "07",
+   "do": "drag",
+   "args": {
+    "block": "repeat 10",
+    "to": "when space key pressed.next"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "07",
+   "do": "category",
+   "args": {
+    "name": "Motion"
+   },
+   "show": {}
+  },
+  {
+   "line": "07",
+   "do": "drag",
+   "args": {
+    "block": "change y by 10",
+    "to": "repeat 10@2.body"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "07",
+   "do": "set_field",
+   "args": {
+    "block": "change y by 10",
+    "field": 0,
+    "value": -15
+   },
+   "show": {
+    "zoom": true,
+    "circle": true,
+    "sticker": "idea"
+   }
+  },
+  {
+   "line": "08",
+   "do": "sprite_select",
+   "args": {
+    "name": "Rocks"
+   },
+   "show": {
+    "circle": true
+   }
+  },
+  {
+   "line": "08",
+   "do": "category",
+   "args": {
+    "name": "Events"
+   },
+   "show": {}
+  },
+  {
+   "line": "08",
+   "do": "drag",
+   "args": {
+    "block": "when clicked",
+    "to": "workspace@560,160"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "08",
+   "do": "category",
+   "args": {
+    "name": "Control"
+   },
+   "show": {
+    "circle": true
+   }
+  },
+  {
+   "line": "08",
+   "do": "drag",
+   "args": {
+    "block": "forever",
+    "to": "when clicked.next"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "08",
+   "do": "category",
+   "args": {
+    "name": "Motion"
+   },
+   "show": {}
+  },
+  {
+   "line": "08",
+   "do": "drag",
+   "args": {
+    "block": "go to x: * y: *",
+    "to": "forever.body"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "08",
+   "do": "set_field",
+   "args": {
+    "block": "go to x: * y: *",
+    "field": 0,
+    "value": 200
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "08",
+   "do": "set_field",
+   "args": {
+    "block": "go to x: * y: *",
+    "field": 1,
+    "value": -150
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "09",
+   "do": "drag",
+   "args": {
+    "block": "glide * secs to x: * y: *",
+    "to": "go to x: * y: *.next"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "09",
+   "do": "set_field",
+   "args": {
+    "block": "glide * secs to x: * y: *",
+    "field": 0,
+    "value": 2
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "09",
+   "do": "set_field",
+   "args": {
+    "block": "glide * secs to x: * y: *",
+    "field": 1,
+    "value": -190
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "09",
+   "do": "set_field",
+   "args": {
+    "block": "glide * secs to x: * y: *",
+    "field": 2,
+    "value": -150
+   },
+   "show": {
+    "zoom": true,
+    "circle": true
+   }
+  },
+  {
+   "line": "10",
+   "do": "category",
+   "args": {
+    "name": "Events"
+   },
+   "show": {}
+  },
+  {
+   "line": "10",
+   "do": "drag",
+   "args": {
+    "block": "when clicked",
+    "to": "workspace@560,460"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "10",
+   "do": "category",
+   "args": {
+    "name": "Control"
+   },
+   "show": {
+    "circle": true
+   }
+  },
+  {
+   "line": "10",
+   "do": "drag",
+   "args": {
+    "block": "wait until",
+    "to": "when clicked@2.next"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "10",
+   "do": "category",
+   "args": {
+    "name": "Sensing"
+   },
+   "show": {
+    "circle": true
+   }
+  },
+  {
+   "line": "10",
+   "do": "drag",
+   "args": {
+    "block": "touching mouse-pointer ?",
+    "to": "wait until.condition"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "10",
+   "do": "set_field",
+   "args": {
+    "block": "touching mouse-pointer ?",
+    "field": 0,
+    "value": "Rabbit"
+   },
+   "show": {
+    "zoom": true,
+    "circle": true,
+    "sticker": "thinking"
+   }
+  },
+  {
+   "line": "11",
+   "do": "category",
+   "args": {
+    "name": "Control"
+   },
+   "show": {}
+  },
+  {
+   "line": "11",
+   "do": "drag",
+   "args": {
+    "block": "stop all",
+    "to": "wait until.next"
+   },
+   "show": {
+    "zoom": true,
+    "circle": true
+   }
+  },
+  {
+   "line": "12",
+   "do": "run",
+   "args": {},
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "12",
+   "do": "wait",
+   "args": {
+    "s": 0.7
+   },
+   "show": {}
+  },
+  {
+   "line": "12",
+   "do": "press",
+   "args": {
+    "input": "space"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "12",
+   "do": "press",
+   "args": {
+    "input": "space"
+   },
+   "show": {
+    "zoom": true,
+    "sticker": "wow"
+   }
+  }
+ ]
+}

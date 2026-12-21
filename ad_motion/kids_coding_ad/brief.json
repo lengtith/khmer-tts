@@ -1,0 +1,31 @@
+{
+  "title": "Seksaa Tech Academy – Kids Coding Class (FB ad)",
+  "format": "9:16 only, 45-60 s, Facebook",
+  "brand": "Seksaa Tech Academy",
+  "scenes": [
+    {"n": 1, "sec": "0-5", "visual": "Kid playing a game on a tablet; freeze, the game 'opens up' into code blocks.",
+     "on_screen": ["ពីអ្នកលេងហ្គេម → អ្នកបង្កើតហ្គេម"],
+     "vo": "កូនរបស់អ្នក ចូលចិត្តលេងហ្គេមមែនទេ? ចុះបើកូនអាចបង្កើតហ្គេមដោយខ្លួនឯង?"},
+    {"n": 2, "sec": "5-11", "visual": "Seksaa Tech classroom, kids at laptops and kits; logo pops in.",
+     "on_screen": ["Seksaa Tech Academy", "ចាប់ពីអាយុ ៧ ឆ្នាំ"],
+     "vo": "នៅ Seksaa Tech Academy កុមារចាប់ពីអាយុ ៧ ឆ្នាំ រៀនសរសេរកូដ តាមរយៈការលេង និងការបង្កើត។"},
+    {"n": 3, "sec": "11-18", "visual": "Drag-and-drop blocks snap together; a character animates and a small game runs.",
+     "on_screen": ["Drag & Drop Coding", "Animation", "Games"],
+     "vo": "ចាប់ផ្តើមពីការអូសប្លុកកូដ ដើម្បីបង្កើតរូបមានចលនា និងហ្គេមផ្ទាល់ខ្លួន។"},
+    {"n": 4, "sec": "18-25", "visual": "micro:bit LED screen shows a heart; button press, tilt sensor.",
+     "on_screen": ["micro:bit"],
+     "vo": "បន្ទាប់មក បញ្ជាអំពូល LED ប៊ូតុង និងឧបករណ៍ចាប់សញ្ញា នៅលើ micro:bit។"},
+    {"n": 5, "sec": "25-33", "visual": "Breadboard circuit lights up; Arduino drives a motor; a small robot car moves.",
+     "on_screen": ["Basic Electronics", "Arduino", "Robots"],
+     "vo": "រៀនអេឡិចត្រូនិកមូលដ្ឋាន តភ្ជាប់សៀគ្វីពិតៗ ហើយបញ្ជាម៉ូទ័រ និងរ៉ូបូត ជាមួយ Arduino។"},
+    {"n": 6, "sec": "33-40", "visual": "Learning path climbs: Blocks → MicroPython → Python → C/C++ (code typing on screen).",
+     "on_screen": ["Blocks", "MicroPython", "Python", "C/C++"],
+     "vo": "ពីប្លុកកូដ កូនៗឈានទៅសរសេរកូដពិតប្រាកដ ជាមួយ MicroPython, Python និង C/C++។"},
+    {"n": 7, "sec": "40-48", "visual": "Kids smiling, showing their project to parents; icons: logic, problem solving, creativity.",
+     "on_screen": ["គិតជាប្រព័ន្ធ", "ដោះស្រាយបញ្ហា", "ហ៊ានបង្កើត"],
+     "vo": "កូនៗមិនត្រឹមតែចេះកូដទេ ប៉ុន្តែរៀនគិតជាប្រព័ន្ធ ដោះស្រាយបញ្ហា និងហ៊ានបង្កើតរបស់ថ្មី។"},
+    {"n": 8, "sec": "48-58", "visual": "End card: logo, Right Start, Right Future, phone/Telegram + email (contact.py, EMAIL_TECH).",
+     "on_screen": ["ចុះឈ្មោះថ្ងៃនេះ", "012 555 080", "info@seksaatech.com"],
+     "vo": "ឱ្យកូនរបស់អ្នក ក្លាយជាអ្នកបង្កើតបច្ចេកវិទ្យា មិនមែនត្រឹមតែជាអ្នកប្រើ។ ចុះឈ្មោះថ្ងៃនេះ តាមទូរស័ព្ទ ឬតេឡេក្រាម លេខ ០១២ ៥៥៥ ០៨០។"}
+  ]
+}

@@ -1,0 +1,216 @@
+{
+ "lesson": 13,
+ "title": "Writing Functions",
+ "subtitle": "Return values, parameters and arguments",
+ "objectives": [
+  "Why we write our own functions",
+  "Calling a function and storing its return value",
+  "Arguments and parameters",
+  "Defining a function: return type, name, parameters, body",
+  "Always returning a value, and `void` functions"
+ ],
+ "sections": [
+  {
+   "h": "Why write your own functions?",
+   "blocks": [
+    {
+     "p": "Arduino gives us two functions, `setup()` and `loop()`. We can also write our own, to run one part of the code many times, or to split a long program into small parts that are easy to manage."
+    }
+   ]
+  },
+  {
+   "h": "A counter",
+   "blocks": [
+    {
+     "p": "We start with a simple program: a variable `i` starts at 0, and in `loop()` we write `i++`. Now we have a number that counts up forever."
+    },
+    {
+     "code": "int i = 0;\n\nvoid setup()\n{\n  Serial.begin(9600);\n}\n\nvoid loop()\n{\n  i++;\n}"
+    }
+   ]
+  },
+  {
+   "h": "The goal: isEven",
+   "blocks": [
+    {
+     "p": "We want a function called `isEven` that tells us whether `i` is even or odd. For an even number it gives 1; for an odd number it gives 0."
+    },
+    {
+     "table": [
+      [
+       "i",
+       "isEven(i)"
+      ],
+      [
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "0"
+      ],
+      [
+       "6",
+       "1"
+      ],
+      [
+       "7",
+       "0"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Call it first",
+   "blocks": [
+    {
+     "p": "It is easier to think about how we will **call** the function before we write it. Before `i++` we write:"
+    },
+    {
+     "code": "e = isEven(i);"
+    },
+    {
+     "p": "A function can hand a value back when it finishes, its **return value**, like a relay runner passing the baton to the next runner. We store that value in the variable `e`."
+    }
+   ]
+  },
+  {
+   "h": "Arguments and parameters",
+   "blocks": [
+    {
+     "p": "The function needs to know which number to check, so we put `i` in the parentheses. The data we pass in is called an **argument**. The variable that receives it inside the function is called a **parameter**."
+    },
+    {
+     "table": [
+      [
+       "Code",
+       "Part"
+      ],
+      [
+       "`e = isEven(i);`",
+       "`i` is the argument"
+      ],
+      [
+       "`int isEven(int a)`",
+       "`int a` is the parameter"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Printing the result",
+   "blocks": [
+    {
+     "ino": "sim/fn.ino",
+     "lines": [
+      9,
+      21
+     ]
+    },
+    {
+     "p": "We print the number and a colon. If `e == 1` we print even, otherwise odd. The half-second delay makes it easy to read."
+    }
+   ]
+  },
+  {
+   "h": "Defining the function",
+   "blocks": [
+    {
+     "p": "We write the function outside other functions, after `loop()`. The `int` in front is the **return type**. A function in C can return only **one** value."
+    },
+    {
+     "p": "In the parentheses we declare the parameter: an `int` called `a`. Its type must match the argument we pass in. Do not reuse the names of outside variables such as `i` or `e`, to avoid confusion."
+    },
+    {
+     "p": "For several parameters, separate them with commas. If a function asks for three parameters, every call must give three arguments:"
+    },
+    {
+     "code": "int f(int a, char c, float x)   // definition\nf(3, 'y', 2.5);                 // call"
+    }
+   ]
+  },
+  {
+   "h": "The body",
+   "blocks": [
+    {
+     "p": "The code in the curly braces runs every time the function is called. We use the remainder operator: if `a % 2 == 0`, the number divides evenly by 2, so it is even and we `return 1`."
+    },
+    {
+     "p": "If a function says it returns a value, make sure it always does. So we add `else return 0` for odd numbers."
+    },
+    {
+     "ino": "sim/fn.ino",
+     "lines": [
+      23,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Run it",
+   "blocks": [
+    {
+     "p": "Run the program and open the Serial Monitor. Each number is followed by even or odd."
+    },
+    {
+     "img": "sim/fn_screen.mp4",
+     "t": 6.0,
+     "caption": "Serial Monitor in Tinkercad (real Tinkercad Circuits screen)",
+     "width": "100%"
+    }
+   ]
+  },
+  {
+   "h": "void functions",
+   "blocks": [
+    {
+     "p": "A function does not need a return value or parameters. `sayHi` uses `void` and has no `return`. Call it in `setup()` and hi appears before the list of numbers."
+    },
+    {
+     "code": "void setup()\n{\n  Serial.begin(9600);\n  sayHi();\n}\n\nvoid sayHi()\n{\n  Serial.println(\"hi\");\n}"
+    },
+    {
+     "output": [
+      "hi",
+      "0: even",
+      "1: odd",
+      "2: even",
+      "3: odd"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Function template",
+   "blocks": [
+    {
+     "code": "returnType name(type param)\n{\n  // body\n  return value;\n}"
+    },
+    {
+     "list": [
+      "**Return type**: `int`, `float`, `char` ... or `void` for none",
+      "**Name**: same rules as variable names (letters, digits, `_`, no spaces)",
+      "**Parameters**: inside the parentheses, separated by commas",
+      "**Body**: the code between the curly braces",
+      "**return**: send back a value if the return type is not `void`"
+     ]
+    }
+   ]
+  }
+ ],
+ "summary": [
+  "A function groups code under one name; call it as often as you like.",
+  "The return value is handed back to the caller, e.g. `e = isEven(i);`.",
+  "Argument = data passed in; parameter = variable that receives it.",
+  "Every path of a non-void function must `return` a value.",
+  "If you write the same lines again and again, put them in a function."
+ ],
+ "exercises": [
+  "Write `int square(int n)` that returns n * n, and print the squares of 0 to 9.",
+  "Write `int isPositive(int n)` that returns 1 for numbers above 0 and 0 otherwise.",
+  "Write `void blinkTimes(int n)` that blinks the LED on pin 13 n times."
+ ]
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "00",
+  "scene": "hook",
+  "chunk": 0,
+  "vo": "រៀបការ ឬជប់លៀង? ធ្វើសំបុត្រអញ្ជើញ ផ្ញើទៅភ្ញៀវ ហើយដឹងថានរណាមកឬមិនបានមក មានផែនទី ឃ្យូអា ការជូនពរ ក្នុងកម្មវិធីតែមួយ គឺ អាយអ៊ីនវ៉ៃធីត។",
+  "screen": "Design · Send · Track pills → iInvited logo",
+  "keywords": []
+ },
+ {
+  "id": "01",
+  "scene": "animate",
+  "chunk": 1,
+  "vo": "ជ្រើសរើសចេញពីគំរូស្អាតៗ សំបុត្រទាំងមូលមានចលនា មានតន្ត្រី ផ្កាធ្លាក់ និងមេអំបៅហើរ។",
+  "screen": "One-tap Animate · petals/hearts burst",
+  "keywords": []
+ },
+ {
+  "id": "02",
+  "scene": "personal",
+  "chunk": 2,
+  "vo": "ភ្ញៀវម្នាក់ៗ ទទួលបានតំណផ្ទាល់ខ្លួន មានឈ្មោះគាត់នៅលើសំបុត្រ ហើយបើកបានភ្លាមក្នុងតេឡេក្រាម ឬហ្វេសប៊ុក ដោយមិនចាំបាច់ទាញយកកម្មវិធី។",
+  "screen": "Guest name on invitation · \"No app needed\" · Telegram / Messenger chat bubble",
+  "keywords": []
+ },
+ {
+  "id": "03",
+  "scene": "rsvp",
+  "chunk": 3,
+  "vo": "ភ្ញៀវអាចឆ្លើយតបការអញ្ជើញ ហើយម្ចាស់កម្មវិធីឃើញចំនួនអ្នកដែលបានបញ្ចាក់ការបានចូលរួមភ្លាមៗ មិនបាច់តេសួរម្នាក់ៗទៀតទេ។",
+  "screen": "Going ✓ / Not going · counter rises 0 → 120",
+  "keywords": []
+ },
+ {
+  "id": "04",
+  "scene": "gift",
+  "chunk": 4,
+  "vo": "ភ្ញៀវក៏អាចផ្ញើចំណងដៃ ដោយស្កេនកូដធនាគារ ពីលើសំបុត្រផ្ទាល់ ដោយសុវត្ថិភាព។",
+  "screen": "Gift QR · KHQR · ABA · Wing · Bakong",
+  "keywords": []
+ },
+ {
+  "id": "05",
+  "scene": "close",
+  "chunk": 5,
+  "vo": "មានគំរូឥតគិតថ្លៃ។ ទាញយក អាយអ៊ីនវ៉ៃធីត ថ្ងៃនេះ ហើយធ្វើសំបុត្ររបស់អ្នកក្នុងប៉ុន្មាននាទី។",
+  "screen": "Logo · App Store + Google Play badges · contact",
+  "keywords": []
+ }
+]

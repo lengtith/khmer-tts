@@ -1,0 +1,6 @@
+uno.png: Tinkercad 'Arduino Uno R3' component (design 'Arduino Uno', account seksaathinkercatseksaa), keyed (copied from prog_intro)
+sim/blink.mp4: Tinkercad sim of the same design, default code = Blink pin 13 (L LED), 1 s on / 1 s off; recorded 2026-12-11 with lab/tinkercad_rec.py, cropped to the board 1340x1010+960+395 -> 1004x756
+1fbc6d26c4f8b03f2ea54c897d1b6ee2ec0510e3301db8c36d00f5b53e925877 uno.png
+edd7fca6e19026a6af97eaeaafe355becedad75196427e9b2f1dd9ebf6132710 sim/blink.mp4
+sim/blink_screen.mp4: whole Tinkercad page (1920x1080 layout, cropped to the code panel) running sim/blink.ino via lab/tc_serial.py + lab/tc_screen.py ingest; recorded 2026-12-12
+419b3983a4b658312494ff6d5b4975b7e26dc03afab10cb2887173902320c640 sim/blink_screen.mp4

@@ -1,0 +1,11 @@
+microbit.png      copy of microcontroller/assets/microbit.png (from ldr/assets/photos, Slide_LDR_Sensor.pptx, Seksaa Tech).
+                  BACK of a micro:bit V2 with printed labels (BLE ANTENNA, PROCESSOR ...). Used for the antenna / BLE scene.
+                  The FRONT (5x5 LED screen, buttons A/B) is code-drawn in microbit_bluetooth_scenes.py (our own drawing).
+hc05_6pin.png     copy of hc05_bluetooth/assets/hc05_6pin.png (user's HC-05 photo, header rebuilt to 6 pins) - hook only.
+DC-Motor_crop.png copy of magnetic_field/assets/DC-Motor_crop.png (kit.seksaatech.com motor icon, cropped).
+Arduino Uno (hook): arduino_uno/assets via au_scenes.draw_uno (Tinkercad Uno R3).
+MakeCode blocks / editor / Project Settings / phone app screens: our own code drawings of the block shapes and colours
+(no screenshots). "Bluefruit Connect" appears as plain text only, no app logo. No stock footage.
+3c0e00c44b62c237df270c9734ba4c97478bb7972a705879a693ae927c8b6eda  assets/microbit.png
+ae7819014d406bc12a46b43930616a9c5b11fe2729b319166b6ce191e93d6c5b  assets/hc05_6pin.png
+4a97ae19c16c34e7d698a84dcfd09063497a9cc0941afb68b9c89a0baf3ebd6f  assets/DC-Motor_crop.png

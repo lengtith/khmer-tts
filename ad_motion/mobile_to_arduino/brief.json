@@ -1,0 +1,468 @@
+{
+  "video_title": "របៀបតភ្ជាប់ទូរស័ព្ទដៃទៅកាន់ Arduino UNO តាមរយៈ Bluetooth",
+  "english_title": "Connecting a Smartphone to Arduino UNO Using Bluetooth",
+  "series": "Electronics and Robotics Fundamentals",
+  "brand": "Seksaa Tech Academy",
+  "language": "km-KH",
+  "estimated_duration_seconds": 360,
+  "difficulty_level": "Beginner",
+  "prerequisite_lessons": [
+    "Introduction to Arduino UNO",
+    "HC-05 Bluetooth Module",
+    "DC Motor 6V",
+    "L298N Motor Driver"
+  ],
+  "video_format": {
+    "aspect_ratios": [
+      "16:9",
+      "9:16"
+    ],
+    "presentation_style": "Host, smartphone screen recording, practical experiments and technical animations",
+    "voice_over_tone": "Educational, conversational and clear"
+  },
+  "learning_objectives": [
+    "Understand the smartphone as a user interface",
+    "Understand smartphone and Arduino communication",
+    "Understand Bluetooth Classic SPP",
+    "Connect an Android smartphone to HC-05",
+    "Send commands from a smartphone",
+    "Process commands using Arduino",
+    "Receive feedback from Arduino",
+    "Understand two-way communication",
+    "Understand the architecture of a remote-controlled robotic system"
+  ],
+  "equipment": [
+    "Android smartphone",
+    "Arduino UNO R3",
+    "HC-05 Bluetooth breakout module",
+    "USB cable",
+    "Breadboard",
+    "Jumper wires",
+    "1kΩ resistor",
+    "2kΩ resistor",
+    "220Ω resistor",
+    "LED",
+    "Computer with Arduino IDE",
+    "Android Bluetooth serial terminal application"
+  ],
+  "script_scenes": [
+    {
+      "scene_number": 1,
+      "segment": "Hook",
+      "start_time": "00:00",
+      "end_time": "00:25",
+      "duration_seconds": 25,
+      "visual": "A smartphone controls an LED, a small fan and a robot car without a physical connection to the Arduino.",
+      "voice_over_khmer": "តើអ្នកធ្លាប់គិតទេថា ទូរស័ព្ទដៃដែលយើងប្រើប្រាស់រាល់ថ្ងៃ អាចក្លាយទៅជាឧបករណ៍បញ្ជាម៉ាស៊ីន ឬរ៉ូបូតដែលយើងបង្កើតដោយខ្លួនឯងបាន? យើងអាចប្រើទូរស័ព្ទដើម្បីបញ្ជាឱ្យអំពូលភ្លឺ បញ្ជាឱ្យម៉ូទ័រវិល ឬបញ្ជារថយន្តរ៉ូបូតឱ្យធ្វើចលនា។ តើប្រព័ន្ធទាំងនេះធ្វើការទំនាក់ទំនងគ្នាដោយរបៀបណា? ថ្ងៃនេះយើងនឹងអនុវត្តជាក់ស្តែងជាមួយ Arduino UNO និង HC-05 Bluetooth Module។",
+      "text_overlay": [
+        "Smartphone + Arduino",
+        "Wireless Control"
+      ],
+      "assets": [
+        "Smartphone controlling an LED",
+        "Smartphone controlling a fan",
+        "Bluetooth-controlled robot car",
+        "Arduino UNO and HC-05"
+      ]
+    },
+    {
+      "scene_number": 2,
+      "segment": "Smartphone as a User Interface",
+      "start_time": "00:25",
+      "end_time": "00:55",
+      "duration_seconds": 30,
+      "visual": "Compare a traditional physical remote controller with a smartphone touchscreen containing virtual control buttons.",
+      "voice_over_khmer": "ជាទូទៅ នៅពេលយើងចង់បញ្ជាឧបករណ៍អេឡិចត្រូនិក យើងត្រូវការប៊ូតុង កុងតាក់ ឬឧបករណ៍បញ្ជាពីចម្ងាយ។ ប៉ុន្តែទូរស័ព្ទដៃមានអេក្រង់ប៉ះ មានប្រព័ន្ធដំណើរការទិន្នន័យ និងមានបច្ចេកវិទ្យាទំនាក់ទំនងដោយឥតខ្សែស្រាប់។ ដូច្នេះ យើងអាចបង្កើតកម្មវិធីនៅលើទូរស័ព្ទ ដើម្បីជំនួសឧបករណ៍បញ្ជាបែបប្រពៃណី។ ផ្ទាំងដែលអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់ធ្វើអន្តរកម្មជាមួយប្រព័ន្ធនេះ ត្រូវបានហៅថា User Interface។",
+      "text_overlay": [
+        "User Interface",
+        "Physical Controller",
+        "Virtual Controller"
+      ],
+      "assets": [
+        "Traditional remote controller",
+        "Smartphone touchscreen",
+        "Virtual directional buttons",
+        "Physical versus digital controller comparison"
+      ]
+    },
+    {
+      "scene_number": 3,
+      "segment": "Why Arduino Needs HC-05",
+      "start_time": "00:55",
+      "end_time": "01:25",
+      "duration_seconds": 30,
+      "visual": "Show an Arduino UNO R3 and a smartphone separated from each other. Introduce HC-05 as the communication bridge.",
+      "voice_over_khmer": "Arduino UNO R3 ដែលយើងកំពុងប្រើប្រាស់ មិនមានប្រព័ន្ធ Bluetooth ភ្ជាប់មកជាមួយស្រាប់នោះទេ។ ដូច្នេះ វាមិនអាចទទួលទិន្នន័យតាម Bluetooth ពីទូរស័ព្ទដោយផ្ទាល់បានឡើយ។ ដើម្បីដោះស្រាយបញ្ហានេះ យើងត្រូវប្រើ HC-05។ ឧបករណ៍នេះមានតួនាទីជាស្ពានទំនាក់ទំនងរវាងទូរស័ព្ទ និង Arduino។ ទូរស័ព្ទទំនាក់ទំនងជាមួយ HC-05 តាមរយៈ Bluetooth ចំណែក HC-05 ទំនាក់ទំនងជាមួយ Arduino តាមរយៈ UART។",
+      "text_overlay": [
+        "Bluetooth",
+        "HC-05",
+        "UART",
+        "Communication Bridge"
+      ],
+      "assets": [
+        "Arduino UNO R3 isolated",
+        "HC-05 module isolated",
+        "Android smartphone isolated",
+        "Wireless communication bridge illustration"
+      ]
+    },
+    {
+      "scene_number": 4,
+      "segment": "Connecting the Hardware",
+      "start_time": "01:25",
+      "end_time": "02:00",
+      "duration_seconds": 35,
+      "visual": "Build the circuit connecting Arduino UNO to HC-05 using a breadboard and a voltage divider.",
+      "voice_over_khmer": "ឥឡូវនេះ យើងចាប់ផ្តើមតភ្ជាប់ឧបករណ៍ទាំងពីរ។ ដំបូង យើងតភ្ជាប់ GND របស់ HC-05 ទៅ GND របស់ Arduino។ បន្ទាប់មក TXD របស់ HC-05 ត្រូវភ្ជាប់ទៅ Pin លេខ ១០ របស់ Arduino។ ចំណែក Pin លេខ ១១ របស់ Arduino ត្រូវភ្ជាប់ទៅ RXD របស់ HC-05 តាមរយៈសៀគ្វីបែងចែកតង់ស្យុង។ មូលហេតុគឺ Arduino UNO ប្រើសញ្ញា Logic ៥ វ៉ុល ខណៈដែល HC-05 ប្រើសញ្ញា Logic ប្រហែល ៣.៣ វ៉ុល។ ចំពោះ VCC យើងត្រូវពិនិត្យតង់ស្យុងផ្គត់ផ្គង់ដែលបន្ទះ HC-05 របស់យើងអាចទទួលបាន។",
+      "wiring": [
+        {
+          "arduino": "5V",
+          "hc05": "VCC",
+          "condition": "Only for a compatible regulated breakout board"
+        },
+        {
+          "arduino": "GND",
+          "hc05": "GND"
+        },
+        {
+          "arduino": "D10",
+          "hc05": "TXD"
+        },
+        {
+          "arduino": "D11",
+          "hc05": "RXD",
+          "condition": "Through a 1kΩ and 2kΩ voltage divider"
+        }
+      ],
+      "assets": [
+        "Arduino and HC-05 hardware arrangement",
+        "Breadboard",
+        "Resistors",
+        "Jumper wires",
+        "Voltage divider illustration",
+        "Completed circuit"
+      ]
+    },
+    {
+      "scene_number": 5,
+      "segment": "Installing a Smartphone Application",
+      "start_time": "02:00",
+      "end_time": "02:30",
+      "duration_seconds": 30,
+      "visual": "Record the Android smartphone screen while installing and opening a Bluetooth Classic serial terminal application.",
+      "voice_over_khmer": "បន្ទាប់ពីយើងបានតភ្ជាប់សៀគ្វីរួចរាល់ យើងត្រូវការកម្មវិធីមួយនៅលើទូរស័ព្ទ ដើម្បីបញ្ជូន និងទទួលទិន្នន័យតាម Bluetooth។ សម្រាប់ការពិសោធន៍នេះ យើងអាចប្រើកម្មវិធី Bluetooth Serial Terminal នៅលើទូរស័ព្ទ Android។ កម្មវិធីប្រភេទនេះអនុញ្ញាតឱ្យយើងវាយបញ្ចូលតួអក្សរ ឬពាក្យបញ្ជា ហើយបញ្ជូនទៅកាន់ HC-05។ នៅពេល Arduino បញ្ជូនទិន្នន័យត្រឡប់មកវិញ យើងក៏អាចមើលទិន្នន័យនោះនៅលើអេក្រង់ទូរស័ព្ទបានផងដែរ។",
+      "application_example": {
+        "name": "Serial Bluetooth Terminal",
+        "platform": "Android",
+        "required_protocol": "Bluetooth Classic SPP"
+      },
+      "assets": [
+        "Android smartphone",
+        "Application installation screen recording",
+        "Serial terminal interface",
+        "Virtual keyboard"
+      ]
+    },
+    {
+      "scene_number": 6,
+      "segment": "Pairing and Connecting",
+      "start_time": "02:30",
+      "end_time": "03:00",
+      "duration_seconds": 30,
+      "visual": "Demonstrate powering HC-05, discovering it in Android Bluetooth settings, pairing and connecting through the serial terminal application.",
+      "voice_over_khmer": "ជំហានបន្ទាប់ យើងបើក Bluetooth នៅលើទូរស័ព្ទ ហើយស្វែងរកឧបករណ៍ដែលមានឈ្មោះ HC-05 ឬឈ្មោះដែលបានកំណត់នៅលើ Module។ បន្ទាប់មក យើងធ្វើការផ្គូផ្គងឧបករណ៍ទាំងពីរ ដែលហៅថា Pairing។ ប្រសិនបើទូរស័ព្ទទាមទារលេខសម្ងាត់ យើងអាចសាកល្បងលេខ ១២៣៤ ឬ ០០០០ ដែលជាលេខកំណត់ដំបូងទូទៅរបស់ HC-05។ ក្រោយពីផ្គូផ្គងរួច យើងបើកកម្មវិធី Serial Terminal ហើយបង្កើតការតភ្ជាប់សម្រាប់ផ្លាស់ប្តូរទិន្នន័យ។",
+      "steps": [
+        "Power on Arduino and HC-05",
+        "Enable Bluetooth on Android",
+        "Discover HC-05",
+        "Pair with HC-05",
+        "Open the serial terminal application",
+        "Select the paired HC-05 device",
+        "Establish an SPP connection"
+      ],
+      "assets": [
+        "HC-05 status LED",
+        "Android Bluetooth settings",
+        "Device discovery screen",
+        "Pairing dialog",
+        "Connected terminal interface"
+      ]
+    },
+    {
+      "scene_number": 7,
+      "segment": "How Smartphone Commands Become Digital Data",
+      "start_time": "03:00",
+      "end_time": "03:35",
+      "duration_seconds": 35,
+      "visual": "Animate the character F being converted into an ASCII byte, transmitted through Bluetooth, received by HC-05 and delivered to Arduino.",
+      "voice_over_khmer": "នៅពេលយើងចុចប៊ូតុងនៅលើទូរស័ព្ទ តើ Arduino ទទួលបានអ្វី? ជាក់ស្តែង Arduino មិនបានទទួលរូបភាពប៊ូតុងនោះទេ ប៉ុន្តែវាទទួលបានទិន្នន័យឌីជីថល។ ឧទាហរណ៍ នៅពេលយើងចង់បញ្ជាឱ្យរថយន្តទៅមុខ កម្មវិធីអាចបញ្ជូនតួអក្សរ F។ តួអក្សរ F មានតម្លៃ ៧០ នៅក្នុងប្រព័ន្ធ ASCII ដែលត្រូវនឹងលេខគោលពីរ ០១០០០១១០។ ទិន្នន័យនេះត្រូវបានបញ្ជូនតាម Bluetooth ទៅ HC-05 ហើយបន្តទៅ Arduino តាម UART។ កម្មវិធីនៅក្នុង Arduino ជាអ្នកកំណត់ថា តួអក្សរ F នោះមានន័យថាត្រូវធ្វើអ្វី។",
+      "data_example": {
+        "character": "F",
+        "ascii_decimal": 70,
+        "binary": "01000110",
+        "application_meaning": "Forward",
+        "note": "The meaning of F is defined by the application and Arduino program."
+      },
+      "text_overlay": [
+        "Character",
+        "ASCII",
+        "Binary Data",
+        "Command"
+      ],
+      "assets": [
+        "Smartphone button interaction",
+        "Digital data visualization",
+        "Bluetooth radio waves",
+        "HC-05 receiving data",
+        "Arduino processing data"
+      ]
+    },
+    {
+      "scene_number": 8,
+      "segment": "Programming Arduino to Receive Commands",
+      "start_time": "03:35",
+      "end_time": "04:10",
+      "duration_seconds": 35,
+      "visual": "Show Arduino IDE and highlight SoftwareSerial, bluetooth.available(), bluetooth.read() and conditional statements.",
+      "voice_over_khmer": "ការតភ្ជាប់ Bluetooth តែមួយមុខ មិនទាន់អាចធ្វើឱ្យ Arduino ដឹងថាត្រូវបញ្ជាឧបករណ៍ដោយរបៀបណានោះទេ។ យើងត្រូវសរសេរកម្មវិធីសម្រាប់ទទួល និងបកស្រាយទិន្នន័យ។ នៅក្នុងការពិសោធន៍នេះ យើងប្រើ SoftwareSerial ដើម្បីបង្កើតច្រកទំនាក់ទំនងជាស៊េរីនៅលើ Pin លេខ ១០ និងលេខ ១១។ កម្មវិធីនឹងពិនិត្យមើលថា តើមានទិន្នន័យថ្មីមកដល់ឬអត់។ ប្រសិនបើមាន វានឹងអានទិន្នន័យនោះ ហើយប្រើលក្ខខណ្ឌ If ដើម្បីសម្រេចថាតើត្រូវអនុវត្តសកម្មភាពអ្វី។",
+      "programming_concepts": [
+        "SoftwareSerial",
+        "Serial communication",
+        "Input",
+        "Conditional statement",
+        "Output"
+      ],
+      "assets": [
+        "Arduino IDE screen recording",
+        "Microcontroller processing illustration",
+        "Digital input animation",
+        "Programming logic flowchart"
+      ]
+    },
+    {
+      "scene_number": 9,
+      "segment": "Practical Experiment: Smartphone Controls LED",
+      "start_time": "04:10",
+      "end_time": "04:40",
+      "duration_seconds": 30,
+      "visual": "Send character 1 from the smartphone and show the LED turning on. Send character 0 and show the LED turning off.",
+      "voice_over_khmer": "ឥឡូវនេះ យើងសាកល្បងបញ្ជាអំពូល LED ដោយប្រើទូរស័ព្ទ។ នៅពេលយើងបញ្ជូនតួអក្សរលេខ ១ Arduino នឹងទទួលទិន្នន័យ ហើយបញ្ជាឱ្យ LED ភ្លឺ។ នៅពេលយើងបញ្ជូនតួអក្សរលេខ ០ Arduino នឹងបញ្ជាឱ្យ LED រលត់។ តាមរយៈការពិសោធន៍នេះ យើងអាចមើលឃើញថា ទូរស័ព្ទមិនបានផ្គត់ផ្គង់ថាមពលទៅកាន់ LED នោះទេ។ វាគ្រាន់តែបញ្ជូនព័ត៌មាន ខណៈដែល Arduino ជាអ្នកដំណើរការព័ត៌មាន និងបញ្ជាឧបករណ៍។",
+      "commands": [
+        {
+          "command": "1",
+          "action": "LED ON"
+        },
+        {
+          "command": "0",
+          "action": "LED OFF"
+        }
+      ],
+      "assets": [
+        "Smartphone sending command",
+        "LED illuminated",
+        "LED turned off",
+        "Arduino and HC-05 experiment",
+        "Wireless control visualization"
+      ]
+    },
+    {
+      "scene_number": 10,
+      "segment": "Two-Way Communication",
+      "start_time": "04:40",
+      "end_time": "05:10",
+      "duration_seconds": 30,
+      "visual": "Show the smartphone sending a command and Arduino returning an acknowledgment message. Animate data flowing in both directions.",
+      "voice_over_khmer": "ការទំនាក់ទំនងរវាងទូរស័ព្ទ និង Arduino មិនមែនមានតែទិសដៅមួយនោះទេ។ Arduino ក៏អាចបញ្ជូនទិន្នន័យត្រឡប់ទៅកាន់ទូរស័ព្ទវិញបានផងដែរ។ ឧទាហរណ៍ បន្ទាប់ពី Arduino ទទួលពាក្យបញ្ជាឱ្យ LED ភ្លឺ វាអាចបញ្ជូនសារបញ្ជាក់ត្រឡប់មកវិញថា ពាក្យបញ្ជាត្រូវបានអនុវត្ត។ លើសពីនេះ យើងអាចភ្ជាប់ Sensor ដើម្បីវាស់សីតុណ្ហភាព ចម្ងាយ ឬកម្រិតពន្លឺ ហើយបញ្ជូនលទ្ធផលទាំងនោះមកបង្ហាញនៅលើទូរស័ព្ទ។ នេះគឺជាការទំនាក់ទំនងពីរទិសដៅ។",
+      "communication_examples": [
+        {
+          "direction": "Smartphone to Arduino",
+          "data": "1",
+          "purpose": "Control command"
+        },
+        {
+          "direction": "Arduino to Smartphone",
+          "data": "LED ON",
+          "purpose": "Command acknowledgment"
+        },
+        {
+          "direction": "Arduino to Smartphone",
+          "data": "Temperature: 28 C",
+          "purpose": "Illustrative sensor telemetry"
+        }
+      ],
+      "assets": [
+        "Bidirectional wireless communication",
+        "Smartphone receiving feedback",
+        "Temperature sensor",
+        "Ultrasonic sensor",
+        "Sensor data dashboard"
+      ]
+    },
+    {
+      "scene_number": 11,
+      "segment": "From LED Control to Robot Control",
+      "start_time": "05:10",
+      "end_time": "05:40",
+      "duration_seconds": 30,
+      "visual": "Transition from the LED circuit to a complete robot car with Arduino UNO, HC-05, L298N and two DC motors.",
+      "voice_over_khmer": "នៅពេលយើងយល់ពីរបៀបបញ្ជា LED តាមរយៈទូរស័ព្ទ យើងអាចពង្រីកគោលការណ៍នេះទៅកាន់ប្រព័ន្ធដែលមានភាពស្មុគស្មាញជាងមុន។ ជំនួសឱ្យការបញ្ជា LED យើងអាចឱ្យ Arduino បញ្ជូនសញ្ញាទៅកាន់ L298N Motor Driver ដើម្បីគ្រប់គ្រងម៉ូទ័រ DC។ ទូរស័ព្ទបង្កើតពាក្យបញ្ជា HC-05 ទទួលទិន្នន័យ Arduino ដំណើរការទិន្នន័យ L298N គ្រប់គ្រងការផ្គត់ផ្គង់ចរន្ត ហើយម៉ូទ័របង្កើតចលនា។ នេះជារបៀបដែលឧបករណ៍អេឡិចត្រូនិកជាច្រើនធ្វើការរួមគ្នាបង្កើតជាប្រព័ន្ធរ៉ូបូតមួយ។",
+      "robot_commands": [
+        {
+          "command": "F",
+          "action": "Forward"
+        },
+        {
+          "command": "B",
+          "action": "Backward"
+        },
+        {
+          "command": "L",
+          "action": "Left"
+        },
+        {
+          "command": "R",
+          "action": "Right"
+        },
+        {
+          "command": "S",
+          "action": "Stop"
+        }
+      ],
+      "assets": [
+        "Smartphone robot controller",
+        "HC-05 Bluetooth module",
+        "Arduino UNO",
+        "L298N motor driver",
+        "6V DC motors",
+        "Complete robot car"
+      ]
+    },
+    {
+      "scene_number": 12,
+      "segment": "Conclusion",
+      "start_time": "05:40",
+      "end_time": "06:00",
+      "duration_seconds": 20,
+      "visual": "Show a completed Bluetooth-controlled robot and students experimenting with electronics.",
+      "voice_over_khmer": "សរុបមក ការបញ្ជាឧបករណ៍តាមរយៈទូរស័ព្ទ គឺជាការរួមបញ្ចូលគ្នារវាងកម្មវិធី ការទំនាក់ទំនងទិន្នន័យ ការដំណើរការទិន្នន័យ និងការគ្រប់គ្រងឧបករណ៍។ នៅពេលយើងយល់ពីគោលការណ៍ទាំងនេះ យើងមិនត្រឹមតែអាចប្រើប្រាស់បច្ចេកវិទ្យាប៉ុណ្ណោះទេ ប៉ុន្តែយើងក៏អាចបង្កើតបច្ចេកវិទ្យាដោយខ្លួនឯងបានផងដែរ។ Seksaa Tech Academy — Right Start, Right Future។",
+      "assets": [
+        "Bluetooth-controlled robot",
+        "Students programming Arduino",
+        "Electronics laboratory",
+        "Official Seksaa Tech Academy logo"
+      ]
+    }
+  ],
+  "arduino_example": {
+    "title": "Two-way Bluetooth communication and LED control",
+    "library": "SoftwareSerial",
+    "baud_rate": 9600,
+    "rx_pin": 10,
+    "tx_pin": 11,
+    "led_pin": 13,
+    "code_lines": [
+      "#include <SoftwareSerial.h>",
+      "",
+      "SoftwareSerial bluetooth(10, 11);",
+      "const int LED_PIN = 13;",
+      "",
+      "void setup() {",
+      "  pinMode(LED_PIN, OUTPUT);",
+      "  digitalWrite(LED_PIN, LOW);",
+      "  Serial.begin(9600);",
+      "  bluetooth.begin(9600);",
+      "}",
+      "",
+      "void loop() {",
+      "  if (bluetooth.available()) {",
+      "    char command = bluetooth.read();",
+      "    Serial.println(command);",
+      "",
+      "    if (command == '1') {",
+      "      digitalWrite(LED_PIN, HIGH);",
+      "      bluetooth.println(\"LED ON\");",
+      "    }",
+      "    else if (command == '0') {",
+      "      digitalWrite(LED_PIN, LOW);",
+      "      bluetooth.println(\"LED OFF\");",
+      "    }",
+      "    else if (command != '\\r' && command != '\\n') {",
+      "      bluetooth.println(\"Unknown command\");",
+      "    }",
+      "  }",
+      "}"
+    ]
+  },
+  "troubleshooting": [
+    {
+      "problem": "HC-05 is not discovered",
+      "possible_causes": [
+        "Incorrect power connection",
+        "Module is already connected",
+        "Module is in configuration mode"
+      ]
+    },
+    {
+      "problem": "Paired but cannot send data",
+      "possible_causes": [
+        "SPP connection has not been established",
+        "Incompatible smartphone application",
+        "Missing Bluetooth permissions"
+      ]
+    },
+    {
+      "problem": "Arduino receives incorrect characters",
+      "possible_causes": [
+        "Incorrect UART baud rate",
+        "Incorrect TX and RX connections",
+        "Missing common ground",
+        "Electrical interference"
+      ]
+    },
+    {
+      "problem": "LED does not respond",
+      "possible_causes": [
+        "Incorrect Arduino program",
+        "Incorrect command character",
+        "Incorrect LED connection"
+      ]
+    }
+  ],
+  "platform_compatibility": {
+    "android": "Supports HC-05 through compatible Bluetooth Classic SPP applications",
+    "ios": "Generic HC-05 SPP communication is not normally available to standard iOS applications",
+    "cross_platform_alternatives": [
+      "ESP32 with BLE",
+      "Compatible BLE module",
+      "Wi-Fi communication"
+    ]
+  },
+  "asset_generation_guidelines": {
+    "image_formats": [
+      "16:9",
+      "9:16"
+    ],
+    "landscape_resolution": "1920x1080",
+    "portrait_resolution": "1080x1920",
+    "visual_style": "Clean professional educational photography and realistic 3D technical illustrations",
+    "background": "White, neutral studio or clean electronics laboratory",
+    "include_text": false,
+    "include_khmer_text": false,
+    "include_english_text": false,
+    "include_watermarks": false,
+    "include_fake_logos": false,
+    "individual_images": true,
+    "collage": false,
+    "text_overlay_method": "Add all educational labels separately during video editing"
+  },
+  "production_notes": {
+    "smartphone_platform": "Android",
+    "arduino_model": "Arduino UNO R3",
+    "bluetooth_module": "HC-05 Bluetooth Classic",
+    "baud_rate_note": "Verify the actual HC-05 data-mode baud rate before recording.",
+    "hardware_note": "Verify the actual breakout board voltage rating and pin configuration.",
+    "feedback_note": "The LED acknowledgment confirms the software command, not an independent measurement of emitted light.",
+    "robot_safety": "Implement a command timeout and automatic motor stop when communication is lost.",
+    "timing": "Adjust estimated scene durations after recording the Khmer voice-over."
+  }
+}

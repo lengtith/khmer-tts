@@ -1,0 +1,132 @@
+{
+ "lesson": 2,
+ "title": "Syntax, Program Flow and Comments",
+ "subtitle": "The grammar rules of C/C++ and how an Arduino runs your code",
+ "objectives": [
+  "What syntax is and why the compiler is strict",
+  "Functions: `setup()` and `loop()`, and the word `void`",
+  "Whitespace, indentation, parentheses and braces",
+  "Comments with `//` and `/* ... */`",
+  "Semicolons, program flow and flowcharts"
+ ],
+ "sections": [
+  {
+   "h": "What is syntax?",
+   "blocks": [
+    {
+     "p": "The compiler is very strict. If you make a mistake in a single character, the program will not run. These rules are called **syntax**. They are like grammar in a human language."
+    },
+    {
+     "p": "When we make a small grammar mistake while speaking, people still understand us. A computer does not. With a syntax error, the compiler rejects our code immediately."
+    },
+    {
+     "code": "delay(1000) digitalWrite(13, LOW);\n\nerror: expected ';' before 'digitalWrite'"
+    }
+   ]
+  },
+  {
+   "h": "The Blink program",
+   "blocks": [
+    {
+     "code": "void setup() {\n  // runs once\n  pinMode(13, OUTPUT);\n}\n\nvoid loop() {\n  // runs over and over\n  digitalWrite(13, HIGH);\n  delay(1000);\n  digitalWrite(13, LOW);\n  delay(1000);\n}"
+    },
+    {
+     "img": "sim/blink_screen.mp4",
+     "t": 2.6,
+     "caption": "Blink running in Tinkercad: the L LED (pin 13) is on (real Tinkercad Circuits screen)",
+     "width": "100%"
+    },
+    {
+     "p": "It has two **functions**: `setup` and `loop`. A function collects many lines of code under one name. The code goes between the **curly braces** `{ }`. The word `void` in front means the function does not return any value."
+    },
+    {
+     "p": "Arduino calls `setup()` once and then `loop()` again and again by itself. We never call them ourselves."
+    }
+   ]
+  },
+  {
+   "h": "Whitespace and indentation",
+   "blocks": [
+    {
+     "p": "The compiler does not care about whitespace: spaces, tabs and blank lines. Remove them or add many, and the program still works the same."
+    },
+    {
+     "p": "We still **indent** the code inside braces so it is easy to read. In Arduino, one indent is two spaces."
+    },
+    {
+     "tip": "Click **Verify** in the Arduino IDE to let the compiler check the syntax without uploading to the board."
+    }
+   ]
+  },
+  {
+   "h": "Parentheses",
+   "blocks": [
+    {
+     "p": "Parentheses `( )` are used in three ways:"
+    },
+    {
+     "list": [
+      "To pass information into a function, e.g. `pinMode(13, OUTPUT)`",
+      "To change the order of calculation, e.g. `(2 + 3) * 4` adds first, then multiplies",
+      "With conditions and loops, e.g. `if (a < 5)` and `while (i < 3)`"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Comments",
+   "blocks": [
+    {
+     "p": "Two slashes `//` tell the compiler to skip everything after them on that line. This is a **comment**, written for people to read."
+    },
+    {
+     "p": "Put `//` in front of a line of code to switch it off without deleting it. For a comment over many lines, open with `/*` and close with `*/`."
+    },
+    {
+     "code": "// turn the LED on\ndigitalWrite(13, HIGH);\n// delay(500);   <- switched off\n/* This comment\n   spans several lines */"
+    }
+   ]
+  },
+  {
+   "h": "Semicolons",
+   "blocks": [
+    {
+     "p": "A semicolon `;` ends every statement, like a full stop ends a sentence. The compiler does not look at lines, it looks for this symbol."
+    },
+    {
+     "p": "Forget one semicolon and two statements run together, so the compiler reports an error. You do not need one after the closing brace of a function. Best practice: one statement per line."
+    }
+   ]
+  },
+  {
+   "h": "Program flow and flowcharts",
+   "blocks": [
+    {
+     "p": "The Arduino's processor runs statements one at a time, from top to bottom. We can draw this order as a **flowchart**: an oval is the start, and each box is an action."
+    },
+    {
+     "list": [
+      "Start",
+      "setup: set pin 13 as OUTPUT",
+      "loop: pin 13 ON, wait 1 second, pin 13 OFF, wait 1 second",
+      "go back to the top of loop"
+     ]
+    },
+    {
+     "tip": "If you are not yet sure what the program should do, draw a flowchart first, before you write the code."
+    }
+   ]
+  }
+ ],
+ "summary": [
+  "Syntax = the grammar rules of the language; one wrong character stops the program.",
+  "`setup()` runs once, `loop()` runs forever; Arduino calls both for you.",
+  "Whitespace is ignored, but indent (2 spaces) for people.",
+  "`//` and `/* */` are comments; `;` ends each statement."
+ ],
+ "exercises": [
+  "Delete one semicolon from Blink, click Verify and read the error message.",
+  "Comment out the second `delay` line. What happens to the LED?",
+  "Draw the flowchart for a program that blinks the LED twice as fast."
+ ]
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "00",
+  "scene": "hook",
+  "chunk": 0,
+  "vo": "ធ្លាប់សួរខ្លួនឯងទេ? ហេតុអ្វីបានជាយើងមានគោលដៅ តែនៅតែមិនអាចសម្រេចបាន?",
+  "en": "Have you ever wondered why we set goals but still struggle to achieve them?",
+  "screen": "00:00-00:06 · Hook · Close-up of a notebook containing unfinished goals and unchecked tasks. / Medium close-up of the character looking thoughtfully at the notebook."
+ },
+ {
+  "id": "01",
+  "scene": "bridge",
+  "chunk": 1,
+  "vo": "វិន័យ គឺជាស្ពានតភ្ជាប់រវាងគោលដៅ និងសមិទ្ធផល។ ក្តីស្រមៃតែមួយមុខ មិនអាចនាំយើងទៅដល់គោលដៅបានទេ។",
+  "en": "Discipline is the bridge between goals and accomplishment. Dreams alone cannot take us there.",
+  "screen": "00:06-00:14 · The Bridge of Discipline · Wide cinematic shot revealing the character standing before the bridge. / The character takes the first step onto the bridge as sunlight appears through the mist."
+ },
+ {
+  "id": "02",
+  "scene": "habits",
+  "chunk": 2,
+  "vo": "វិន័យចាប់ផ្តើមពីរឿងតូចៗ។ រៀបចំផែនការប្រចាំថ្ងៃ ផ្តោតលើការងារសំខាន់ៗ និងអនុវត្តឱ្យបានជាប់លាប់។",
+  "en": "Discipline begins with small actions. Plan your day, focus on what matters, and stay consistent.",
+  "screen": "00:14-00:24 · Educational Value · The character writes down three important daily tasks. / The character removes distractions and focuses on working at a laptop. / The character completes a task and checks it off with a satisfied expression."
+ },
+ {
+  "id": "03",
+  "scene": "planit",
+  "chunk": 3,
+  "vo": "មួយថ្ងៃម្តង មួយថ្ងៃម្តង ការងារតូចៗដែលអ្នកបានបំពេញ នឹងក្លាយជាវឌ្ឍនភាព។ ហើយវឌ្ឍនភាពនោះ នឹងនាំអ្នកកាន់តែខិតជិតគោលដៅ។",
+  "en": "Day by day, the small tasks you complete become progress. And that progress brings you closer to your goals.",
+  "screen": "00:24-00:36 · Natural Product Integration · Over-the-shoulder shot of the character opening PlanIt and reviewing daily tasks. / Close-up of the character starting a Pomodoro focus session. / The character checks off a completed task. / The character reviews daily or weekly progress with a satisfied expression."
+ },
+ {
+  "id": "04",
+  "scene": "end",
+  "chunk": 4,
+  "vo": "ភាពជោគជ័យ មិនមែនកើតឡើងក្នុងមួយថ្ងៃទេ ប៉ុន្តែវាកើតចេញពីអ្វីដែលអ្នកធ្វើជារៀងរាល់ថ្ងៃ។",
+  "en": "Success does not happen in a single day. It comes from what you do every day.",
+  "screen": "00:36-00:45 · Emotional Ending and Brand Reveal · Wide cinematic shot of the character walking across the bridge toward a bright horizon. / Clean end card displaying the official PlanIt logo, application screenshots, website and download badges."
+ }
+]

@@ -1,0 +1,15 @@
+Assets of the microbit_intro lesson (all copied from ad_motion/microcontroller/assets, no new downloads).
+
+microbit_back.png   = microcontroller/assets/microbit.png  (micro:bit V2 back, from ldr/assets/photos,
+                      Slide_LDR_Sensor.pptx, Seksaa Tech)
+extension_board.png = microcontroller/assets/extension_board.png  (micro:bit edge-connector breakout board,
+                      same pptx, Seksaa Tech)
+LED-icon.png        = microcontroller/assets/LED-icon.png  (https://kit.seksaatech.com/assets/image-icon/LED-icon.png)
+
+Drawn in code (microbit_intro_scenes.py): the micro:bit V2 FRONT (5x5 LED matrix, buttons A/B, touch logo,
+edge connector), nRF52833 chip close-up, spec cards, bank card, battery pack, USB cable, code editor panels,
+night-light circuit, application tiles. No stock footage, no third-party logos.
+
+3c0e00c44b62c237df270c9734ba4c97478bb7972a705879a693ae927c8b6eda  assets/microbit_back.png
+7d4965e86f8cd4f578eca15cb78b7285bb0c17137edaee8609869a8d7e5e5211  assets/extension_board.png
+f093e0a983da06d0b8d489bc2181ecd24586e18f1966d718794a70f5aee3cb6a  assets/LED-icon.png

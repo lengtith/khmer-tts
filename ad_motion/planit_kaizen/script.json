@@ -1,0 +1,50 @@
+[
+ {
+  "id": "00",
+  "scene": "hook",
+  "chunk": 0,
+  "vo": "ធ្លាប់អត់? តាំងចិត្តថានឹងផ្លាស់ប្តូរខ្លួនឯងឲ្យខ្លាំង តែធ្វើបានតែបីថ្ងៃ ក៏បោះបង់វិញ?",
+  "screen": "0-5s · phone alarm snoozed in dim morning light → Kasan overwhelmed by a crowded schedule · text: តាំងចិត្តខ្លាំង តែធ្វើបានតែ ៣ ថ្ងៃ? 😩",
+  "keywords": []
+ },
+ {
+  "id": "01",
+  "scene": "problem",
+  "chunk": 1,
+  "vo": "កាសាន ក៏ធ្លាប់អញ្ចឹងដែរ។ គាត់ដាក់សម្ពាធលើខ្លួនឯង រៀនប្រាំម៉ោងជាប់គ្នា ហាត់ប្រាណរាល់ថ្ងៃ តែចុងក្រោយ គាត់បោះបង់ទាំងអស់ ព្រោះគោលដៅធំពេក សម្រាប់ខួរក្បាលទទួលយក។",
+  "screen": "5-15s · giant task '5-Hour Coding + Workout' crushes Kasan, then gets deleted · text: ដាក់គោលដៅធំពេក = ឆាប់បោះបង់",
+  "keywords": []
+ },
+ {
+  "id": "02",
+  "scene": "kaizen",
+  "chunk": 2,
+  "vo": "រហូតដល់គាត់ស្គាល់វិធីសាស្ត្រជប៉ុនមួយ ឈ្មោះថា កៃហ្សិន គឺកែលម្អខ្លួនឯងត្រឹមតែមួយភាគរយក្នុងមួយថ្ងៃ តាមរយៈទម្លាប់តូចៗ ដែលតូចរហូតមិនអាចបរាជ័យបាន។",
+  "screen": "15-25s · Kasan breathes in, calm · title KAIZEN 改善 · 1% curve rising day by day · text: Kaizen (改善) — កែលម្អ ១% រៀងរាល់ថ្ងៃ",
+  "keywords": []
+ },
+ {
+  "id": "03",
+  "scene": "planit",
+  "chunk": 3,
+  "vo": "កាសាន បើកកម្មវិធី ផ្លែនអ៊ីត ហើយបំបែកគោលដៅធំ ជាកិច្ចការតូចៗប្រចាំថ្ងៃ។ អានត្រឹមប្រាំទំព័រ សរសេរកូដត្រឹមម្ភៃនាទី អាវ៉ង់ដប់ប្រាំដង។ ធ្វើចប់មួយ គាត់គ្រាន់តែចុចធីក។ ងាយស្រួល មិនស្ត្រេស ហើយបើថ្ងៃណារវល់ ក៏អាចប្តូរថ្ងៃ ឬរៀបលំដាប់ឡើងវិញបានដែរ។",
+  "screen": "25-40s · REAL PlanIt screen (Tasks · Due Today): add 3 tasks 'Read 5 pages', 'Code 20 mins', '15 push-ups' → tick 'Read 5 pages' done → drag to reorder / change due date · text: ប្រើ PlanIt រៀបចំទម្លាប់តូចៗ ✅ អាន ៥ ទំព័រ ✅ កូដ ២០ នាទី ✅ អាវ៉ង់ ១៥ ដង",
+  "keywords": []
+ },
+ {
+  "id": "04",
+  "scene": "result",
+  "chunk": 4,
+  "vo": "បីខែក្រោយមក ប្រាំទំព័រក្នុងមួយថ្ងៃ ក្លាយជាសៀវភៅបួនក្បាល។ ម្ភៃនាទីរៀងរាល់យប់ ក្លាយជាកម្មវិធីមួយ ដែលដំណើរការបានពិតប្រាកដ។",
+  "screen": "40-52s · montage: 4 finished books stack up → app prototype running on laptop → REAL PlanIt streak badge + Achievement page · text: លទ្ធផល ៣ ខែក្រោយ — 📚 ចប់សៀវភៅ ៤ ក្បាល 💻 បង្កើតបានកម្មវិធីថ្មីមួយ",
+  "keywords": []
+ },
+ {
+  "id": "05",
+  "scene": "cta",
+  "chunk": 5,
+  "vo": "កុំចាំដល់មានកម្លាំងចិត្តខ្លាំង ទើបចាប់ផ្តើម។ ចាប់ផ្តើមពីរឿងតូចបំផុតថ្ងៃនេះ ជាមួយ ផ្លែនអ៊ីត។",
+  "screen": "52-60s · Kasan closes laptop, stands up confident → end card: PlanIt logo · letplanit.com · text: ចាប់ផ្តើមពីជំហានតូចបំផុតថ្ងៃនេះ! 👉 letplanit.com",
+  "keywords": []
+ }
+]

@@ -1,0 +1,8 @@
+{"shots": [
+  {"id": "city_dawn", "model": "ltx2", "aspect": "9:16", "seconds": 5, "takes": 2,
+   "prompt": "Slow aerial shot over a river city at dawn, warm golden light, soft haze, cinematic",
+   "negative": "text, watermark, logo, blurry, distorted hands"},
+  {"id": "kids_build", "model": "wan22", "aspect": "16:9", "seconds": 5,
+   "prompt": "Close-up of children's hands assembling a small robot car on a classroom table, bright daylight, shallow depth of field, handheld camera",
+   "negative": "text, watermark, logo, extra fingers, deformed hands"}
+]}

@@ -1,0 +1,125 @@
+{
+  "title": "តើ micro:bit ជាអ្វី? (MicroPython)",
+  "english_title": "What is the micro:bit? (with MicroPython)",
+  "language": "km-KH",
+  "type": "educational_voice_over",
+  "format": "16:9 only, Dara voice, lab style 4",
+  "sections": [
+    {
+      "id": 1,
+      "title": "Introduction",
+      "visual": "micro:bit scrolling a name on its LEDs, a step counter, a tiny robot.",
+      "script": "តើយើងអាចសរសេរកូដពីរបីបន្ទាត់ ហើយឱ្យបន្ទះសៀគ្វីតូចមួយ បង្ហាញឈ្មោះរបស់យើង រាប់ជំហាន ឬបញ្ជារ៉ូបូតបានដែរឬទេ? នៅក្នុងមេរៀននេះ យើងនឹងស្វែងយល់អំពី micro:bit និងរបៀបសរសេរកម្មវិធីឱ្យវាជាមួយភាសា MicroPython។"
+    },
+    {
+      "id": 2,
+      "title": "What is micro:bit?",
+      "visual": "micro:bit front and back, size compared to a credit card.",
+      "script": "micro:bit គឺជា Microcontroller Development Board ទំហំតូចប៉ុនកាតធនាគារ ដែលត្រូវបានរចនាឡើងសម្រាប់សិស្សរៀនសរសេរកម្មវិធី និងអេឡិចត្រូនិក។ ខុសពី Arduino UNO micro:bit មានឧបករណ៍ចាប់សញ្ញា អេក្រង់ LED ប៊ូតុង និង Bluetooth នៅលើបន្ទះស្រាប់។ ដូច្នេះ យើងអាចចាប់ផ្តើមសរសេរកម្មវិធីបានភ្លាមៗ ដោយមិនចាំបាច់ភ្ជាប់ខ្សែអ្វីទាំងអស់។"
+    },
+    {
+      "id": 3,
+      "title": "Microcontroller",
+      "visual": "Back of micro:bit V2, the nRF52833 chip highlighted; spec cards.",
+      "script": "នៅលើ micro:bit ជំនាន់ទីពីរ ខួរក្បាលរបស់វាគឺ Microcontroller nRF52833។ វាមានអង្គដំណើរការ Arm Cortex-M4 ទំហំ ៣២ ប៊ីត និងប្រេកង់នាឡិកា ៦៤ មេហ្គាហឺត។ វាមាន Flash Memory ទំហំ ៥១២ គីឡូបៃ សម្រាប់ផ្ទុកកម្មវិធី និង RAM ទំហំ ១២៨ គីឡូបៃ សម្រាប់ផ្ទុកទិន្នន័យបណ្តោះអាសន្ន។ បន្ទះឈីបនេះក៏មានវិទ្យុសម្រាប់ Bluetooth នៅខាងក្នុងផងដែរ។",
+      "facts": {
+        "MCU": "nRF52833 (micro:bit V2)",
+        "CPU": "Arm Cortex-M4, 32-bit, 64 MHz",
+        "Flash": "512 KB",
+        "RAM": "128 KB"
+      }
+    },
+    {
+      "id": 4,
+      "title": "Built-in Inputs",
+      "visual": "Callouts one by one: button A, button B, touch logo, accelerometer/compass, microphone, light (LED matrix), temperature.",
+      "script": "micro:bit មានឧបករណ៍ទទួលព័ត៌មាន ឬ Input ជាច្រើននៅលើបន្ទះ។ ប៊ូតុង A និងប៊ូតុង B សម្រាប់ចុច។ ឡូហ្គោប៉ះ ដែលដឹងពេលយើងប៉ះម្រាមដៃ។ Accelerometer សម្រាប់ដឹងចលនា និងការផ្អៀង។ ត្រីវិស័យ សម្រាប់ដឹងទិស។ មីក្រូហ្វូន សម្រាប់ស្តាប់សំឡេង។ ហើយវាក៏អាចវាស់ពន្លឺ និងសីតុណ្ហភាពបានផងដែរ។"
+    },
+    {
+      "id": 5,
+      "title": "Built-in Outputs",
+      "visual": "5x5 LED matrix lights up a heart; speaker waves; radio waves between two micro:bits.",
+      "script": "សម្រាប់បញ្ចេញលទ្ធផល ឬ Output micro:bit មានអេក្រង់ LED ចំនួន ២៥ គ្រាប់ រៀបជាការ៉េ ៥ គុណ ៥ ដែលអាចបង្ហាញអក្សរ លេខ និងរូបភាព។ វាមានឧបករណ៍បំពងសំឡេងតូចមួយ សម្រាប់លេងសំឡេង និងតន្ត្រី។ ហើយវាមាន Radio និង Bluetooth សម្រាប់ទំនាក់ទំនងដោយឥតខ្សែ ជាមួយ micro:bit ផ្សេងទៀត ឬទូរស័ព្ទដៃ។"
+    },
+    {
+      "id": 6,
+      "title": "Edge Connector Pins",
+      "visual": "Gold edge: big rings P0, P1, P2, 3V, GND; then the small strips; analog-in pins tagged.",
+      "script": "នៅខាងក្រោមបន្ទះ យើងឃើញជើងមាស ដែលគេហៅថា Edge Connector។ វាមាន Pin ធំៗចំនួនប្រាំ គឺ P0 P1 P2 3V និង GND ដែលយើងអាចភ្ជាប់ដោយប្រើខ្សែក្ដាប់ក្រពើបាន។ Pin តូចៗផ្សេងទៀត យើងត្រូវប្រើ Edge Connector Breakout Board។ Pin ទាំងនេះអាចប្រើជា Digital Input និង Output។ មាន Pin មួយចំនួនដូចជា P0 P1 និង P2 អាចវាស់សញ្ញា Analog ដែលមានតម្លៃពី ០ ដល់ ១០២៣ ហើយ Pin ក៏អាចបញ្ចេញសញ្ញា PWM បានផងដែរ។",
+      "facts": {
+        "analog_in": "P0, P1, P2, P3, P4, P10",
+        "range": "0-1023",
+        "logic": "3.3V"
+      }
+    },
+    {
+      "id": 7,
+      "title": "Power Supply",
+      "visual": "USB cable, then a 2xAAA battery pack on the JST socket; red X on 5V into 3V pin.",
+      "script": "micro:bit ដំណើរការជាមួយតង់ស្យុងប្រហែល ៣.៣ វ៉ុល។ យើងអាចផ្គត់ផ្គង់ថាមពលតាមខ្សែ USB ឬប្រអប់ថ្ម AAA ពីរគ្រាប់ ដែលផ្តល់តង់ស្យុង ៣ វ៉ុល។ ត្រូវចងចាំថា មិនត្រូវភ្ជាប់ ៥ វ៉ុលទៅ Pin 3V ឬ Pin ណាមួយរបស់ micro:bit ដាច់ខាត ព្រោះវាអាចធ្វើឱ្យបន្ទះខូច។"
+    },
+    {
+      "id": 8,
+      "title": "Input, Processing, Output",
+      "visual": "Three boxes: Input (button/sensor) → Processing (chip) → Output (LEDs/speaker).",
+      "script": "ដូច Microcontroller ផ្សេងទៀតដែរ micro:bit ធ្វើការតាមបីដំណាក់កាល។ Input គឺការទទួលព័ត៌មានពីប៊ូតុង ឬឧបករណ៍ចាប់សញ្ញា។ Processing គឺការដំណើរការព័ត៌មាន តាមកម្មវិធីដែលយើងសរសេរ។ ហើយ Output គឺការបញ្ចេញលទ្ធផល ដូចជាបំភ្លឺ LED ឬលេងសំឡេង។"
+    },
+    {
+      "id": 9,
+      "title": "What is MicroPython?",
+      "visual": "python.microbit.org editor in a browser; Python logo-free code panel; Send to micro:bit via USB.",
+      "script": "MicroPython គឺជាភាសា Python ដែលត្រូវបានកែសម្រួលឱ្យតូច ដើម្បីដំណើរការលើ Microcontroller។ យើងអាចសរសេរកូដនៅក្នុងកម្មវិធីកែកូដ Python របស់ micro:bit នៅលើ Web Browser បានដោយមិនចាំបាច់ដំឡើងអ្វីទាំងអស់។ បន្ទាប់មក យើងភ្ជាប់ micro:bit តាមខ្សែ USB ហើយចុចប៊ូតុង Send ដើម្បីបញ្ចូលកម្មវិធីទៅក្នុងបន្ទះ។",
+      "editor": "python.microbit.org"
+    },
+    {
+      "id": 10,
+      "title": "First Program",
+      "visual": "Code types in line by line; micro:bit scrolls Hello, then shows a heart when A is pressed.",
+      "script": "កម្មវិធីដំបូងរបស់យើងចាប់ផ្តើមដោយ from microbit import ផ្កាយ ដើម្បីនាំយកមុខងាររបស់ micro:bit ចូលមក។ បន្ទាប់មក display ចុច scroll បង្ហាញពាក្យ Hello រំកិលលើអេក្រង់។ នៅក្នុងរង្វិលជុំ while True យើងពិនិត្យថា ប្រសិនបើប៊ូតុង A ត្រូវបានចុច អេក្រង់នឹងបង្ហាញរូបបេះដូង។",
+      "code": [
+        "from microbit import *",
+        "",
+        "display.scroll(\"Hello\")",
+        "",
+        "while True:",
+        "    if button_a.is_pressed():",
+        "        display.show(Image.HEART)",
+        "    else:",
+        "        display.clear()",
+        "    sleep(100)"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Practical Example: Night Light",
+      "visual": "Room light dims; the micro:bit's light level number drops; an LED on P0 turns on.",
+      "script": "ឧបមាថា យើងចង់បង្កើតភ្លើងពេលយប់ដោយស្វ័យប្រវត្តិ។ micro:bit អាចវាស់ពន្លឺដោយប្រើអេក្រង់ LED របស់វាផ្ទាល់ ដោយផ្តល់តម្លៃពី ០ ដល់ ២៥៥។ ប្រសិនបើពន្លឺទាបជាង ៥០ យើងបញ្ជាឱ្យ P0 បញ្ចេញសញ្ញា ១ ដើម្បីបំភ្លឺ LED ដែលភ្ជាប់ជាមួយរេស៊ីស្ទ័រ។ ពេលភ្លឺវិញ LED ក៏រលត់។",
+      "code": [
+        "from microbit import *",
+        "",
+        "while True:",
+        "    if display.read_light_level() < 50:",
+        "        pin0.write_digital(1)",
+        "    else:",
+        "        pin0.write_digital(0)",
+        "    sleep(200)"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Real-world Applications",
+      "visual": "Montage: step counter, compass, plant-water alarm, two micro:bits sending messages, small robot car.",
+      "script": "តើយើងអាចបង្កើតអ្វីខ្លះជាមួយ micro:bit? យើងអាចបង្កើតឧបករណ៍រាប់ជំហាន ត្រីវិស័យឌីជីថល ប្រព័ន្ធជូនដំណឹងពេលដំណាំខ្វះទឹក ការផ្ញើសារពី micro:bit មួយទៅមួយទៀតតាម Radio និងរថយន្តរ៉ូបូត ដែលបញ្ជាដោយ Motor Driver។"
+    },
+    {
+      "id": 13,
+      "title": "Conclusion",
+      "visual": "micro:bit on the bench, code panel beside it.",
+      "script": "សរុបមក micro:bit គឺជាបន្ទះសៀគ្វីតូច ដែលមានឧបករណ៍ចាប់សញ្ញា អេក្រង់ និងការទំនាក់ទំនងដោយឥតខ្សែនៅលើបន្ទះស្រាប់។ ជាមួយ MicroPython យើងអាចសរសេរកូដពីរបីបន្ទាត់ ហើយឃើញលទ្ធផលភ្លាមៗ។ វាជាចំណុចចាប់ផ្តើមដ៏ល្អ សម្រាប់ការសិក្សាការសរសេរកម្មវិធី និងអេឡិចត្រូនិក។"
+    }
+  ],
+  "production_notes": {
+    "board": "Show micro:bit V2 (touch logo, mic, speaker). V1 lacks logo/mic/speaker.",
+    "existing_lesson": "ad_motion/microcontroller is a language-agnostic micro:bit lesson; this one is the board intro + MicroPython."
+  }
+}

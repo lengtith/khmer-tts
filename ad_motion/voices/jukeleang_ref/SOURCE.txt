@@ -1,0 +1,1 @@
+Clone of the AI/TTS narrator in ad_motion/AQOwpe….mp4 (user 2026-12-15: not a human voice; user takes responsibility). Reference = demucs vocals 88.6-102.6 s, cleaned. Golden clip = seed 71, cleaned.

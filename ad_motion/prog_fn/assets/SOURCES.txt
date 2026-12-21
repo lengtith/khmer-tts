@@ -1,0 +1,10 @@
+uno.png: Tinkercad 'Arduino Uno R3' component (copied from prog_intro)
+sim/fn.mp4: Tinkercad 'Arduino Uno' design running sim/fn.ino via lab/tc_serial.py, Serial Monitor crop 544x216+1268+1272; recorded 2026-12-12
+sim/hi.mp4: same for sim/hi.ino (adds sayHi()); recorded 2026-12-12
+1fbc6d26c4f8b03f2ea54c897d1b6ee2ec0510e3301db8c36d00f5b53e925877 uno.png
+62cb51443671d289ef96d5c2914cae996e8ed5a105686f82cc2401a3bdc02323 sim/fn.mp4
+7d4f1daba62f8e7affc2606505e8f3cda0f6a0d6298abcdb4f54cfd1ec77cb9d sim/hi.mp4
+sim/fn_screen.mp4: whole Tinkercad page (1920x1080 layout, cropped to the code panel) running sim/fn.ino via lab/tc_serial.py + lab/tc_screen.py ingest; recorded 2026-12-12
+725d90781994f98f668dc605d6edf1bcd16a2de27d8ec5d45a9f989e94202f48 sim/fn_screen.mp4
+sim/hi_screen.mp4: whole Tinkercad page (1920x1080 layout, cropped to the code panel) running sim/hi.ino via lab/tc_serial.py + lab/tc_screen.py ingest; recorded 2026-12-12
+120bd43fe369f1f4bbaa01f8f3dc15e54d33dda97ce2efd34f4d6546ab620e5e sim/hi_screen.mp4

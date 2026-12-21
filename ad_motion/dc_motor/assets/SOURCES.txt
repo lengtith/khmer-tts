@@ -1,0 +1,10 @@
+ref/ = the user's reference images from temp/dc_motor (renamed, unchanged):
+  fan_battery_bench.png      <- 976729f8-...  (hook card, end card)
+  motor_energy_cutaway.png   <- f995b8cf-...  (line 03 "what is a DC motor")
+  motor_exploded.png         <- 7a7c8180-...  (lines 05-10, callouts on the real parts)
+  aa_series_multimeter.png   <- 13b91575-...  (line 18, 4 x AA = 6 V)
+  voltage_speed_4panel.png   <- 8b9c72f6-...  (line 20, 1.5 / 3 / 4.5 / 6 V)
+  motor_cross_section.png    <- 7ae4f304-...  NOT USED: its green force arrows point along the current (wrong), see CHANGES.md
+  field_coil_diagram.png     <- download.png  reference only (layout idea for the N/S + coil animation, which is code-drawn)
+uno.png: Tinkercad Arduino Uno R3 (copy of arduino_uno/assets/uno.png; feature coords in au_scenes.UXY / DPIN)
+DC-Motor.png: kit.seksaatech.com icon (copy of microcontroller/assets); DC-Motor_crop.png = same, cropped to the motor

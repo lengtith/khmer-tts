@@ -1,0 +1,3 @@
+Potentiometer.png: https://kit.seksaatech.com/assets/image-icon/Potentiometer.png (Seksaa Tech kit, via microcontroller/assets)
+uno.png, led.png, resistor.png: copied from arduino_uno/assets (Seksaa Tech kit)
+sim/*: our own Tinkercad recordings, design 'Potentiometer Lesson' https://www.tinkercad.com/things/4RBJxzZ8M12

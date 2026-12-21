@@ -1,0 +1,2 @@
+Source: https://kit.seksaatech.com/ (LED page): /assets/image-icon/LED-icon.png, /assets/images/electronic-component/Figure-24.png, Figure-25.png, Figure-26-(A).png, Figure-26-LED-Color.png, Figure-27.png
+Downloaded 2026-12-08, byte-for-byte (see SHA256SUMS).

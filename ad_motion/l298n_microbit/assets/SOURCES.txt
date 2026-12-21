@@ -1,0 +1,11 @@
+microbit.png: micro:bit V2 (BACK view, printed labels), copy of microcontroller/assets/microbit.png
+  (originally ldr/assets/photos, Slide_LDR_Sensor.pptx, Seksaa Tech)
+extension_board.png: micro:bit GPIO edge-connector breakout, copy of microcontroller/assets/extension_board.png
+  (same pptx source). Pin centres measured on a grid overlay: P0 x=478 ... P16 x=102 (pitch ~23.5 px), PIN row y=246,
+  GND row y=196.
+DC-Motor.png: kit.seksaatech.com motor icon, copy of l298n_driver/assets/DC-Motor.png (from arduino_uno / microcontroller)
+Code-drawn (no file): the L298N module (copied from l298n_driver/l298n_scenes.py, unchanged), the micro:bit FRONT
+  (5x5 LEDs, buttons A/B, pads 0 1 2 3V GND) used where the front matters, battery / supply, PWM waves, fan.
+brief.json: unchanged copy of the user's approved temp/l298n_microbit/script.json (MicroPython version).
+Logo on the end card: style.logo_badge (project brand logo). Contact: contact.py (PHONE, PHONE_LABEL_KH, EMAIL_TECH).
+No stock footage.

@@ -1,0 +1,237 @@
+{
+  "video_title": "ការប្រើ L298N Motor Driver ជាមួយ micro:bit",
+  "english_title": "Using the L298N Motor Driver with micro:bit",
+  "series": "Electronics and Robotics Fundamentals",
+  "brand": "Seksaa Tech Academy",
+  "language": "km-KH",
+  "difficulty_level": "Beginner",
+  "video_format": {
+    "primary_aspect_ratio": "16:9",
+    "secondary_aspect_ratio": null,
+    "note": "16:9 only (user 2026-12-19)",
+    "presentation_style": "Lab style 4: real parts, MakeCode blocks, wiring animations",
+    "voice": "Dara (male explainer)"
+  },
+  "estimated_duration_seconds": 200,
+  "learning_objectives": [
+    "Know why micro:bit needs a motor driver",
+    "Know that 3.3V micro:bit signals work as HIGH for L298N",
+    "Use an edge connector breakout to reach P8 and P16",
+    "Wire micro:bit, L298N, motor and external supply with a common ground",
+    "Control direction with write_digital and speed with write_analog (0-1023) in MicroPython"
+  ],
+  "equipment": [
+    "BBC micro:bit (V1 or V2)",
+    "Edge connector breakout board",
+    "L298N Motor Driver Module",
+    "6V DC Motor",
+    "External motor power supply",
+    "USB cable or micro:bit battery pack",
+    "Jumper wires"
+  ],
+  "script_scenes": [
+    {
+      "scene_number": 1,
+      "segment": "Intro",
+      "duration_seconds": 15,
+      "visual": "micro:bit, L298N and a DC motor side by side on the workbench.",
+      "text_overlay": [
+        "micro:bit",
+        "L298N Motor Driver",
+        "DC Motor"
+      ],
+      "voice_over_khmer": "នៅក្នុងវីដេអូនេះ យើងនឹងប្រើ L298N Motor Driver ជាមួយ micro:bit ដើម្បីបញ្ជាល្បឿន និងទិសដៅនៃការវិលរបស់ DC Motor។ យើងនឹងសរសេរកម្មវិធីដោយប្រើភាសា MicroPython។"
+    },
+    {
+      "scene_number": 2,
+      "segment": "Why a Motor Driver?",
+      "duration_seconds": 20,
+      "visual": "Thin current arrow from a micro:bit pin vs a thick current arrow into the motor; L298N sits between them with an external supply.",
+      "text_overlay": [
+        "Control signal",
+        "Motor power",
+        "External supply"
+      ],
+      "voice_over_khmer": "Pin របស់ micro:bit ផ្តល់ចរន្តបានតិចតួចណាស់ ហើយប្រើតង់ស្យុងត្រឹមតែ ៣.៣ វ៉ុល។ ម៉ូទ័រត្រូវការចរន្តច្រើនជាងនេះឆ្ងាយ។ ដូច្នេះ micro:bit មានតួនាទីត្រឹមតែផ្ញើសញ្ញាបញ្ជា ចំណែក L298N ទទួលថាមពលពីប្រភពខាងក្រៅ ហើយផ្គត់ផ្គង់ទៅម៉ូទ័រ។"
+    },
+    {
+      "scene_number": 3,
+      "segment": "Is 3.3V Enough?",
+      "duration_seconds": 20,
+      "visual": "Voltage scale 0-5V: LOW zone, HIGH zone starting at about 2.3V, a 3.3V marker inside the HIGH zone.",
+      "text_overlay": [
+        "HIGH > 2.3V",
+        "micro:bit = 3.3V",
+        "OK"
+      ],
+      "voice_over_khmer": "អ្នកចាប់ផ្តើមតែងសួរថា តើសញ្ញា ៣.៣ វ៉ុលរបស់ micro:bit ខ្លាំងគ្រប់គ្រាន់សម្រាប់ L298N ដែរឬទេ? ចម្លើយគឺ បាន។ L298N យល់ថាសញ្ញាណាដែលខ្ពស់ជាងប្រហែល ២.៣ វ៉ុល គឺជាសញ្ញា HIGH។ ដូច្នេះ យើងអាចភ្ជាប់ Pin របស់ micro:bit ទៅ IN1 IN2 និង ENA បានដោយផ្ទាល់។",
+      "technical_note": "L298 datasheet: input HIGH voltage min 2.3V."
+    },
+    {
+      "scene_number": 4,
+      "segment": "Edge Connector Breakout",
+      "duration_seconds": 20,
+      "visual": "Close-up of the micro:bit edge: five big pins highlighted, then the micro:bit slides into a breakout board and P8 / P16 light up.",
+      "text_overlay": [
+        "P0",
+        "P1",
+        "P2",
+        "3V",
+        "GND",
+        "P8",
+        "P16"
+      ],
+      "voice_over_khmer": "micro:bit មាន Pin ធំៗតែប្រាំប៉ុណ្ណោះ គឺ P0 P1 P2 3V និង GND។ ដើម្បីប្រើ Pin តូចៗដូចជា P8 និង P16 យើងត្រូវដោត micro:bit ទៅលើ Edge Connector Breakout Board ជាមុនសិន។"
+    },
+    {
+      "scene_number": 5,
+      "segment": "Wiring",
+      "duration_seconds": 35,
+      "visual": "Wires draw one by one: P2 to ENA, P8 to IN1, P16 to IN2, ENA jumper removed, motor to OUT1/OUT2, external supply to motor power input, common GND.",
+      "text_overlay": [
+        "P2 → ENA",
+        "P8 → IN1",
+        "P16 → IN2",
+        "Remove ENA jumper",
+        "Common GND"
+      ],
+      "voice_over_khmer": "ឥឡូវយើងតភ្ជាប់សៀគ្វី។ P2 ភ្ជាប់ទៅ ENA សម្រាប់បញ្ជាល្បឿន។ P8 ភ្ជាប់ទៅ IN1 ហើយ P16 ភ្ជាប់ទៅ IN2 សម្រាប់បញ្ជាទិសដៅ។ កុំភ្លេចដក Jumper ចេញពី ENA ជាមុនសិន។ ម៉ូទ័រភ្ជាប់ទៅ OUT1 និង OUT2។ ប្រភពថាមពលខាងក្រៅភ្ជាប់ទៅច្រក Motor Power Supply។ ហើយសំខាន់បំផុត GND របស់ micro:bit ត្រូវភ្ជាប់ទៅ GND របស់ L298N។",
+      "wiring": {
+        "micro:bit P2": "ENA (jumper removed)",
+        "micro:bit P8": "IN1",
+        "micro:bit P16": "IN2",
+        "micro:bit GND": "L298N GND",
+        "Motor": "OUT1 / OUT2",
+        "External supply +": "L298N motor supply input",
+        "External supply -": "L298N GND"
+      }
+    },
+    {
+      "scene_number": 6,
+      "segment": "Warning: never 5V into micro:bit",
+      "duration_seconds": 20,
+      "visual": "Red X over a wire from the L298N 5V terminal to the micro:bit 3V pin. micro:bit powered by USB / battery pack instead.",
+      "text_overlay": [
+        "L298N 5V ✕ micro:bit 3V",
+        "Max 3.6V",
+        "Power by USB or battery pack"
+      ],
+      "voice_over_khmer": "ប្រយ័ត្ន! L298N មានច្រក ៥ វ៉ុល។ យើងមិនត្រូវភ្ជាប់ច្រកនេះទៅ Pin 3V របស់ micro:bit ទេ ព្រោះ micro:bit ទទួលតង់ស្យុងបានយ៉ាងច្រើនត្រឹមតែ ៣.៦ វ៉ុលប៉ុណ្ណោះ។ សូមផ្គត់ផ្គង់ថាមពលឱ្យ micro:bit តាមខ្សែ USB ឬប្រអប់ថ្មរបស់វា។"
+    },
+    {
+      "scene_number": 7,
+      "segment": "Direction in MicroPython",
+      "duration_seconds": 30,
+      "visual": "MicroPython code types in: pin8.write_digital / pin16.write_digital inside the button checks, arrows on the LED screen.",
+      "text_overlay": [
+        "Button A = Forward",
+        "Button B = Reverse",
+        "A+B = Stop"
+      ],
+      "voice_over_khmer": "នៅក្នុង MicroPython យើងប្រើ write_digital។ នៅពេលចុចប៊ូតុង A យើងដាក់ pin8 ស្មើ ១ និង pin16 ស្មើ ០ ម៉ូទ័រវិលទៅមុខ។ នៅពេលចុចប៊ូតុង B យើងប្តូរមកជា pin8 ស្មើ ០ និង pin16 ស្មើ ១ ម៉ូទ័រវិលក្នុងទិសដៅផ្ទុយ។ មុនប្តូរទិសដៅ កម្មវិធីបញ្ឈប់ម៉ូទ័របន្តិចសិន។ ហើយនៅពេលចុចប៊ូតុង A និង B ព្រមគ្នា ម៉ូទ័រឈប់។",
+      "truth_table": [
+        {
+          "P8 (IN1)": 1,
+          "P16 (IN2)": 0,
+          "motor": "Forward"
+        },
+        {
+          "P8 (IN1)": 0,
+          "P16 (IN2)": 1,
+          "motor": "Reverse"
+        },
+        {
+          "P2 (ENA)": 0,
+          "motor": "Stop"
+        }
+      ]
+    },
+    {
+      "scene_number": 8,
+      "segment": "Speed with write_analog",
+      "duration_seconds": 25,
+      "visual": "pin2.write_analog(...) line; PWM waveform at 512 (50%) and 1023 (100%); motor speed changes.",
+      "text_overlay": [
+        "pin2.write_analog()",
+        "0 - 1023",
+        "512 ≈ 50%",
+        "1023 = 100%"
+      ],
+      "voice_over_khmer": "សម្រាប់ល្បឿន យើងប្រើ write_analog នៅលើ pin2 ដែលភ្ជាប់ទៅ ENA។ micro:bit ប្រើតម្លៃពី ០ ដល់ ១០២៣ មិនមែន ០ ដល់ ២៥៥ ដូច Arduino ទេ។ តម្លៃ ១០២៣ គឺ Duty Cycle មួយរយភាគរយ ហើយតម្លៃ ៥១២ គឺប្រហែលហាសិបភាគរយ។"
+    },
+    {
+      "scene_number": 9,
+      "segment": "Test",
+      "duration_seconds": 20,
+      "visual": "Real hardware or animation: press A (arrow up, motor forward), B (arrow down, reverse), A+B (X, stop).",
+      "text_overlay": [
+        "A → Forward",
+        "B → Reverse",
+        "A+B → Stop"
+      ],
+      "voice_over_khmer": "ឥឡូវយើងបញ្ចូលកម្មវិធីទៅក្នុង micro:bit ហើយសាកល្បង។ ចុច A ម៉ូទ័រវិលទៅមុខ ហើយអេក្រង់បង្ហាញព្រួញ។ ចុច B ម៉ូទ័រវិលថយក្រោយ។ ចុច A និង B ព្រមគ្នា ម៉ូទ័រឈប់។ ប្រសិនបើម៉ូទ័រវិលខុសទិស យើងគ្រាន់តែប្តូរខ្សែម៉ូទ័រនៅ OUT1 និង OUT2។"
+    },
+    {
+      "scene_number": 10,
+      "segment": "Conclusion",
+      "duration_seconds": 20,
+      "visual": "Full circuit, then three checklist pills.",
+      "text_overlay": [
+        "Common GND",
+        "Remove ENA jumper for PWM",
+        "Never 5V into micro:bit"
+      ],
+      "voice_over_khmer": "សរុបមក micro:bit ផ្ញើសញ្ញាបញ្ជា ៣.៣ វ៉ុល ហើយ L298N ផ្គត់ផ្គង់ថាមពលទៅម៉ូទ័រ។ ចងចាំបីចំណុច។ ទីមួយ ភ្ជាប់ GND រួមគ្នា។ ទីពីរ ដក Jumper ចេញពី ENA ពេលប្រើ PWM។ ទីបី កុំភ្ជាប់ ៥ វ៉ុលទៅ micro:bit ដាច់ខាត។"
+    }
+  ],
+  "microbit_example": {
+    "title": "One DC motor with L298N and micro:bit",
+    "editor": "python.microbit.org (MicroPython)",
+    "code": [
+      "from microbit import *",
+      "",
+      "SPEED = 700",
+      "",
+      "def stop():",
+      "    pin2.write_analog(0)",
+      "",
+      "def drive(in1, in2):",
+      "    stop()",
+      "    sleep(300)",
+      "    pin8.write_digital(in1)",
+      "    pin16.write_digital(in2)",
+      "    pin2.write_analog(SPEED)",
+      "",
+      "state = \"stop\"",
+      "stop()",
+      "while True:",
+      "    a = button_a.is_pressed()",
+      "    b = button_b.is_pressed()",
+      "    new = state",
+      "    if a and b:",
+      "        new = \"stop\"",
+      "    elif a:",
+      "        new = \"fwd\"",
+      "    elif b:",
+      "        new = \"rev\"",
+      "    if new != state:",
+      "        if new == \"fwd\":",
+      "            drive(1, 0)",
+      "            display.show(Image.ARROW_N)",
+      "        elif new == \"rev\":",
+      "            drive(0, 1)",
+      "            display.show(Image.ARROW_S)",
+      "        else:",
+      "            stop()",
+      "            display.show(Image.NO)",
+      "        state = new",
+      "    sleep(100)"
+    ]
+  },
+  "production_notes": {
+    "simulation": "Tinkercad has micro:bit but no L298N: show the circuit as a lab drawing / real-part images; code shown as MakeCode blocks.",
+    "pins": "P0/P1 kept free so the HC-05 video can use them for serial.",
+    "safety": "Never feed L298N 5V into micro:bit (3V pin max 3.6V). Common ground required.",
+    "language": "MicroPython (user 2026-12-19); MakeCode version kept in script_v1_makecode.json"
+  }
+}

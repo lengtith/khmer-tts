@@ -1,0 +1,201 @@
+{
+ "lesson": "Forge2C Week 6",
+ "title": "Finding and Fixing Bugs",
+ "subtitle": "Syntax errors, logic errors and Serial.print() debugging on a broken counter sketch",
+ "objectives": [
+  "The two kinds of bugs: syntax errors and logic errors",
+  "Read a compiler message: line number, and why the real bug is often a little above",
+  "Fix one error at a time and compile again",
+  "Find logic errors with `Serial.print()`",
+  "Test one part of the circuit at a time"
+ ],
+ "sections": [
+  {
+   "h": "Two kinds of bugs",
+   "blocks": [
+    {
+     "p": "In programming, a bug is not an insect: it is a mistake in the code that makes the program not run, or run differently from what we expect."
+    },
+    {
+     "table": [
+      [
+       "Kind",
+       "What happens"
+      ],
+      [
+       "Syntax error",
+       "The compiler finds it and the sketch does not compile."
+      ],
+      [
+       "Logic error",
+       "The sketch compiles and runs, but does the wrong thing. No message tells you."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The broken sketch",
+   "blocks": [
+    {
+     "p": "Circuit: four LEDs on pins 2, 3, 4 and 5, each with a 220 Ω resistor to GND. The sketch should count from 1 to 10 on the Serial Monitor, light the four LEDs in order, and print the total time, 40000 ms. It has six hidden bugs."
+    },
+    {
+     "ino": "sim/broken.ino",
+     "lines": [
+      1,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Bugs 1 to 3: compiler errors",
+   "blocks": [
+    {
+     "p": "**Bug 1: missing semicolon.** Press Start. The first message is:"
+    },
+    {
+     "output": [
+      "4:3: error: expected ',' or ';' before 'void'"
+     ],
+     "label": "Compiler message (Tinkercad)"
+    },
+    {
+     "p": "The message gives line 4, but the real bug is just above it: line 2, `int count = 0` has no `;`. The compiler only notices the problem when it reaches the next line."
+    },
+    {
+     "tip": "Fix one error at a time and compile again. One error can cause more messages that disappear once the first error is fixed."
+    },
+    {
+     "p": "**Bug 2: wrong type.** We put the word \"Robot\" into an `int` variable:"
+    },
+    {
+     "output": [
+      "9:14: error: invalid conversion from 'const char*' to 'int'"
+     ],
+     "label": "Compiler message (Tinkercad)"
+    },
+    {
+     "p": "Fix: change the type to `String name = \"Robot\";`."
+    },
+    {
+     "p": "**Bug 3: scope.** `total` is declared inside the `for` loop, but we print it outside:"
+    },
+    {
+     "output": [
+      "15:18: error: 'total' was not declared in this scope"
+     ],
+     "label": "Compiler message (Tinkercad)"
+    },
+    {
+     "p": "Fix: declare it above the loop with `int total = 0;` and add to it inside the loop."
+    },
+    {
+     "tip": "If you do not understand a message, copy it into a web search, but leave out your own variable names."
+    }
+   ]
+  },
+  {
+   "h": "Bugs 4 to 6: logic errors",
+   "blocks": [
+    {
+     "p": "Now the sketch compiles, but it still works wrong. The best tool is `Serial.print()`: print variable values at key places and compare them with what you expect."
+    },
+    {
+     "p": "**Bug 4: `=` instead of `==`.** The Serial Monitor shows Halfway every round and the count never reaches ten."
+    },
+    {
+     "code": "if (count = 5) {      // sets count to 5!\nif (count == 5) {     // fixed: compares"
+    },
+    {
+     "output": [
+      "Count: 1",
+      "Halfway",
+      "Count: 6",
+      "Halfway",
+      "Count: 6",
+      "Halfway"
+     ]
+    },
+    {
+     "p": "**Bug 5: off by one.** The LED loop uses `i <= 4`, but the array has only four elements, indexes 0 to 3. Printing each pin shows a strange pin at index 4:"
+    },
+    {
+     "code": "for (int i = 0; i <= 4; i++) {\n  Serial.print(\"pin \");\n  Serial.println(LEDS[i]);"
+    },
+    {
+     "output": [
+      "pin 2",
+      "pin 3",
+      "pin 4",
+      "pin 5",
+      "pin 0"
+     ]
+    },
+    {
+     "p": "Fix: `i < 4`."
+    },
+    {
+     "p": "**Bug 6: overflow.** The total of 40 seconds in milliseconds should be 40000, but it prints a negative number. An `int` holds at most 32767, so it overflows. Fix: `long total = 0;`."
+    },
+    {
+     "output": [
+      "Total ms: -25536"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Test the parts",
+   "blocks": [
+    {
+     "p": "Sometimes the problem is not in the code. If an LED does not light, test each part alone. A short sketch that only turns that LED on tells you if the wiring is right."
+    },
+    {
+     "ino": "sim/ledtest.ino",
+     "lines": [
+      1,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "h": "All six bugs fixed",
+   "blocks": [
+    {
+     "ino": "sim/fixed.ino",
+     "lines": [
+      1,
+      33
+     ]
+    },
+    {
+     "output": [
+      "Robot",
+      "Total ms: 40000",
+      "Count: 1",
+      "Count: 2",
+      "Count: 3",
+      "Count: 4",
+      "Count: 5",
+      "Halfway",
+      "Count: 6",
+      "Count: 7",
+      "Count: 8",
+      "Count: 9",
+      "Count: 10"
+     ]
+    }
+   ]
+  }
+ ],
+ "summary": [
+  "Syntax errors stop the compiler; logic errors run but do the wrong thing.",
+  "Read the line number in the message, and look a little above it too.",
+  "Fix one error at a time, then compile again.",
+  "`Serial.print()` is your best debugging friend.",
+  "Debug like a detective: look for clues and narrow down where the bug can be."
+ ]
+}

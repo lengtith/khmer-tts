@@ -1,0 +1,73 @@
+{
+ "lesson": "Forge2C Week 2",
+ "title": "Arrays & Strings",
+ "subtitle": "Many values under one name, LED bar graphs, melodies and char strings",
+ "objectives": [
+  "Declaring an array and its elements",
+  "Indexes start at 0",
+  "Filling, reading and printing an array with a for loop",
+  "Out-of-bounds reads and writes, and how to avoid them",
+  "Initializer lists, automatic size and `sizeof`",
+  "Using arrays for LED pins and melodies, and passing arrays to functions",
+  "Strings are arrays of `char` that end with a null character `'\\0'`"
+ ],
+ "sections": [
+  {"h": "Why arrays?", "blocks": [
+   {"p": "Imagine 50 LEDs, and you want to remember which ones are on. Declaring 50 separate variables is messy. Use an **array** instead: a row of variables of the same type under one name."},
+   {"code": "int myArray[10];"},
+   {"p": "The number in the square brackets is the size: this array has 10 **elements**."}
+  ]},
+  {"h": "Indexes start at 0", "blocks": [
+   {"p": "Each element has a number, its **index**. In C/C++ indexes start at 0, so the first element is `myArray[0]` and the last one is `myArray[9]`."},
+   {"tip": "Right after declaring, the elements can hold random leftover numbers. Do not read an array before you put values in it."}
+  ]},
+  {"h": "Fill, read and print", "blocks": [
+   {"p": "In `setup()` a `for` loop puts `i * 5` into element `i`: 0, 5, 10, 15 … 45. Reading is easy: `myArray[3]` is 15, plus 3 gives 18. In `loop()` another `for` loop prints every element followed by a space, then a new line."},
+   {"ino": "sim/fill.ino", "lines": [1, 18]},
+   {"output": ["18", "0 5 10 15 20 25 30 35 40 45", "0 5 10 15 20 25 30 35 40 45", "..."]}
+  ]},
+  {"h": "Out of bounds", "blocks": [
+   {"p": "If we read element -1 or element 10, the compiler says nothing. We get random numbers from memory outside the array."},
+   {"ino": "sim/oob.ino", "lines": [1, 13]},
+   {"p": "Writing out of bounds is even more dangerous: it can overwrite another variable or crash the program."},
+   {"p": "Protect yourself with a constant for the length, and use it everywhere. To change the size you change one place:"},
+   {"code": "const int LEN = 10;\nint myArray[LEN];\n\nfor (int i = 0; i < LEN; i++) {\n  myArray[i] = i * 5;\n}"}
+  ]},
+  {"h": "Initializer lists and sizeof", "blocks": [
+   {"p": "You can give values straight away in curly braces. With 5 values in a 10-element array, the other elements are usually 0, but do not rely on it."},
+   {"code": "int myArray[10] = {5, 10, 15, 20, 25};"},
+   {"p": "With empty square brackets the compiler counts the values and makes a 5-element array. But if `LEN` is still 10, we read out of bounds again."},
+   {"p": "A better way: `sizeof(myArray)` gives the number of bytes of the whole array. Divide by the size of one element and you get the number of elements automatically."},
+   {"code": "int myArray[] = {5, 10, 15, 20, 25};\n\nconst int LEN = sizeof(myArray) / sizeof(myArray[0]);   // 10 / 2 = 5"}
+  ]},
+  {"h": "Project: LED bar graph", "blocks": [
+   {"p": "Circuit: six LEDs on pins 7, 6, 5, 4, 3, 2, each through a 220 Ω resistor to GND. The pins go in one array, and a `for` loop turns the LEDs on one by one, like a volume meter."},
+   {"ino": "sim/bar.ino", "lines": [1, 21]}
+  ]},
+  {"h": "Passing an array to a function", "blocks": [
+   {"p": "A function can receive an array, but it does not know the array's length. Pass the length as another parameter."},
+   {"code": "void printArray(int a[], int len) {\n  for (int i = 0; i < len; i++) {\n    Serial.print(a[i]);\n    Serial.print(\" \");\n  }\n  Serial.println();\n}\n\nprintArray(myArray, LEN);"}
+  ]},
+  {"h": "Project: a melody from two arrays", "blocks": [
+   {"p": "A piezo buzzer on pin 8. One array holds the notes (frequencies in Hz), the other the durations (ms). `playMelody` receives both arrays and the length, and plays each note in order with `tone()`."},
+   {"ino": "sim/melody.ino", "lines": [1, 20]},
+   {"p": "To play another tune, change only the numbers in the arrays, not the function."}
+  ]},
+  {"h": "Strings are char arrays", "blocks": [
+   {"p": "A string is an array of characters. Each character is one element."},
+   {"table": [["Index", "0", "1", "2", "3", "4", "5"], ["Element", "'H'", "'e'", "'l'", "'l'", "'o'", "'\\0'"]]},
+   {"p": "\"Hello\" has 5 characters but needs 6 elements: the compiler adds a **null character** `'\\0'` at the end to mark where the string stops. Printing one character at a time, we `break` out of the loop when we reach it. `Serial.println()` knows strings and prints up to the null character by itself."},
+   {"ino": "sim/chars.ino", "lines": [1, 17]},
+   {"output": ["6", "Hello", "Hello"]},
+   {"p": "With empty brackets the compiler sizes the array for you, null character included:"},
+   {"code": "char name[] = \"Robot\";   // 6 elements"}
+  ]}
+ ],
+ "summary": [
+  "An array stores many values of the same type under one name.",
+  "Indexes run from 0 to length − 1; reading or writing outside is a silent bug.",
+  "Keep the length in a `const`, or compute it with `sizeof(a) / sizeof(a[0])`.",
+  "Pass the length together with the array to a function.",
+  "A string is a `char` array that ends with `'\\0'`."
+ ]
+}

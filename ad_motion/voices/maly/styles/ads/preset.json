@@ -1,0 +1,9 @@
+{
+ "f0": 201.45,
+ "cps": 13.48,
+ "rms": -28.92,
+ "max_pause": 0.38,
+ "st_sd": 3.25,
+ "st_range": 10.2,
+ "source": "voices/maly/reference.wav"
+}

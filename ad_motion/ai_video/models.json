@@ -1,0 +1,32 @@
+{
+  "ltx2": {
+    "label": "LTX-2 (Lightricks, open weights)",
+    "license": "LTX-2 Community License - check commercial terms before using in paid ads",
+    "fps": 24,
+    "frame_step": 8,
+    "size_multiple": 32,
+    "max_seconds": 10,
+    "sizes": {"16:9": [1280, 704], "9:16": [704, 1280], "1:1": [960, 960]},
+    "workflows": {"t2v": "ltx2_t2v.json", "i2v": "ltx2_i2v.json"}
+  },
+  "wan22": {
+    "label": "Wan 2.2 14B (Alibaba, open weights)",
+    "license": "Apache-2.0",
+    "fps": 16,
+    "frame_step": 4,
+    "size_multiple": 16,
+    "max_seconds": 5,
+    "sizes": {"16:9": [1280, 720], "9:16": [720, 1280], "1:1": [960, 960]},
+    "workflows": {"t2v": "wan22_t2v.json", "i2v": "wan22_i2v.json"}
+  },
+  "wan22_5b": {
+    "label": "Wan 2.2 TI2V 5B (Alibaba, open weights, faster)",
+    "license": "Apache-2.0",
+    "fps": 24,
+    "frame_step": 4,
+    "size_multiple": 32,
+    "max_seconds": 5,
+    "sizes": {"16:9": [1280, 704], "9:16": [704, 1280], "1:1": [960, 960]},
+    "workflows": {"t2v": "wan22_5b_ti2v.json", "i2v": "wan22_5b_ti2v.json"}
+  }
+}

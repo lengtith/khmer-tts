@@ -1,0 +1,1 @@
+# Programming lesson 3 — literals, variables, data types (Arduino course remake), lab style. Script accepted unchanged 2026-12-11. Sims: assets/sim/once.ino (LED=12 -> one blink), serial.ino (42g); typed into Tinkercad with lab/tc_code.py.

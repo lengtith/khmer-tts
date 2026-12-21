@@ -1,0 +1,14 @@
+microbit.png, extension_board.png: ldr/assets/photos (Seksaa Tech pptx)
+icons + figure_11/12: https://kit.seksaatech.com/assets/ (image-icon/, images/tool/) — figure_9/13/14 NOT used (label/number errors)
+tc/*.png, sim/*.mp4: Tinkercad designs 'Breadboard demo' and 'LED polarity' (account seksaathinkercatseksaa), captured with lab/tinkercad_rec.py
+c171390bd29005ee9ea441f4f1de853abe5d38e932656334362b03bab184ed2f  Breadboard.png
+a63ed43425f31580bdfae9d6b2d6828a415b73e4d55ee9c2ea01fb9df2820c20  DC-Motor.png
+a1c544beac90037ae54f288afa90dc8897f876a1c5c664597a450873ae2d8db8  Electronic-Switch.png
+7d4965e86f8cd4f578eca15cb78b7285bb0c17137edaee8609869a8d7e5e5211  extension_board.png
+c168c467bf2339c52314a8d4e7bcde8a50a8d9bda676e52e6fea1f61b49d9a4d  figure_11.png
+49b26d2e5fbf3714e2c83a9d1e7625f3f3aeaa6b601369e833ea1cf5b525c457  figure_12.png
+f093e0a983da06d0b8d489bc2181ecd24586e18f1966d718794a70f5aee3cb6a  LED-icon.png
+3c0e00c44b62c237df270c9734ba4c97478bb7972a705879a693ae927c8b6eda  microbit.png
+29355acff0b57ccc1c866ed88624a88f5efd9b7caf8f2b4b1aee5c9603138b31  Resistor.png
+9fa569217cf229421bbe8f1d08712150be9a1894ad38c7c9d1171e6493b27d43  Temperature-Sensor.png
+b69792169054d3614c59f4ed9151d2c1d80cbaa84f4a84c7595c2d441a750976  Ultrasonic-Sensor.png

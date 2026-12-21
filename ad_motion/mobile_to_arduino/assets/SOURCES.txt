@@ -1,0 +1,15 @@
+ref/: user images from temp/mobile_to_arduino (renamed)
+  sheet_lesson_assets_a.png   = 8f26449f-bf5a-4471-a1c4-788f94b44f98.png (AI asset sheet: phones, HC-05, L298N, wiring, robot car)
+  sheet_lesson_assets_b.png   = ee23e06c-31c9-43d2-891d-57030d8c3395.png (AI asset sheet: parts, phone UIs, code, sensors)
+  l298n_two_motors_uno_wiring.jpg = RTg7n12h44XPP...jpeg (photo: L298N + 2 yellow DC motors + Uno; Spanish note cropped out on screen)
+  arduino_uno_r3_photo.jpg    = moJdpXSbmG1i...jpeg (photo: Arduino UNO R3)
+  phone_hc05_uno_flow.svg/.png = download.svg (concept diagram phone -> Bluetooth -> HC-05 -> UART -> Uno; redrawn in code)
+*.png in assets/: crops of the two asset sheets (crop boxes in the comment of mta_scenes.CROPS)
+Uno R3 board (uno.png), led.png, resistor.png, DC-Motor.png, Temperature-Sensor.png, ldr.png: reused from ../arduino_uno/assets
+Crop boxes (x0, y0, x1, y1) in sheet a = sheet_lesson_assets_a.png, b = sheet_lesson_assets_b.png:
+  phone_controller a(1160,4,1380,282)   phone_bt_settings a(1400,4,1672,282)   phone_pair_select a(250,530,545,738)
+  phone_terminal a(563,530,712,745)     hc05_leds a(737,530,922,745)          led_on_off a(932,535,1250,722)
+  car_phone_a a(1266,530,1672,738)      phone_send_cmd a(940,754,1268,941)    car_phone_photo a(1300,754,1672,941)
+  hook_phone_uno_hc05 a(2,4,565,282)    android_play b(900,320,1068,425)      bt_terminal_panel b(1306,290,1520,466)
+  ultrasonic b(792,836,872,960)         hc05_front b(545,42,637,272)          l298n b(697,42,888,252)
+  motor b(920,40,1135,175)              car_chassis b(1168,0,1532,272)        phone_sensor_dash b(622,812,745,990)

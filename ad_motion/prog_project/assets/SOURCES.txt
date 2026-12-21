@@ -1,0 +1,2 @@
+sim/pattern_screen.mp4: whole Tinkercad page (1920x1080 layout) of design 'LED Pattern Player' (lab/tc_build.py) running sim/pattern.ino via lab/tc_serial.py + lab/tc_screen.py ingest --board; recorded 2026-12-12
+e4c97cad04f9dd85988f9c4e43491e37cbc2b5a6f0b8a2eb9452dbb24c04990c  sim/pattern_screen.mp4

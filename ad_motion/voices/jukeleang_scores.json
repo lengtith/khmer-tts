@@ -1,0 +1,68 @@
+[
+ {
+  "seed": 17,
+  "dur": 14.1,
+  "cps": 12.9,
+  "f0": 97,
+  "st_sd": 2.31,
+  "st_range": 8.1,
+  "pauses": 4,
+  "max_pause": 0.52,
+  "score": 4.35
+ },
+ {
+  "seed": 5,
+  "dur": 15.7,
+  "cps": 11.5,
+  "f0": 106,
+  "st_sd": 3.07,
+  "st_range": 11.1,
+  "pauses": 7,
+  "max_pause": 0.84,
+  "score": 4.41
+ },
+ {
+  "seed": 61,
+  "dur": 14.4,
+  "cps": 12.6,
+  "f0": 132,
+  "st_sd": 4.68,
+  "st_range": 16.4,
+  "pauses": 7,
+  "max_pause": 0.81,
+  "score": 8.76
+ },
+ {
+  "seed": 123,
+  "dur": 20.0,
+  "cps": 9.1,
+  "f0": 129,
+  "st_sd": 2.23,
+  "st_range": 6.8,
+  "pauses": 7,
+  "max_pause": 1.23,
+  "score": 10.94
+ },
+ {
+  "seed": 88,
+  "dur": 13.9,
+  "cps": 13.0,
+  "f0": 146,
+  "st_sd": 2.9,
+  "st_range": 8.5,
+  "pauses": 7,
+  "max_pause": 0.7,
+  "score": 12.3
+ },
+ {
+  "seed": 29,
+  "dur": 15.2,
+  "cps": 11.9,
+  "f0": 131,
+  "st_sd": 9.15,
+  "st_range": 25.9,
+  "pauses": 6,
+  "max_pause": 1.18,
+  "score": 12.4
+ }
+]

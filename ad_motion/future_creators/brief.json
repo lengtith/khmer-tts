@@ -1,0 +1,317 @@
+{
+  "video_script": {
+    "title": "ការកសាងអ្នកបង្កើតសម្រាប់អនាគតកម្ពុជា ចាប់ផ្តើមពីវ័យកុមារ",
+    "title_english": "Building Cambodia's Future Creators Starts in Childhood",
+    "brand": "Seksaa Tech Academy",
+    "content_type": "Thought Leadership / Educational Marketing",
+    "estimated_duration": "1m 40s - 2m 15s",
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "language": "Khmer",
+    "style": "Inspirational, Educational, Cinematic, Hopeful",
+    "target_platforms": [
+      "Facebook Reels",
+      "TikTok",
+      "YouTube Shorts"
+    ],
+    "target_audience": [
+      "Parents",
+      "Teachers",
+      "School Leaders",
+      "Education Policymakers",
+      "General Public"
+    ],
+    "objectives": [
+      "Raise awareness about early childhood education",
+      "Promote the creator mindset",
+      "Encourage play-based and inquiry-based learning",
+      "Build trust in Seksaa Tech Academy's educational vision",
+      "Encourage public discussion about Cambodia's future human resources"
+    ],
+    "core_message": {
+      "khmer": "យើងមិនគ្រាន់តែបង្រៀនបច្ចេកវិទ្យាដល់កុមារទេ យើងកំពុងបណ្តុះផ្នត់គំនិតអ្នកបង្កើតសម្រាប់អនាគតកម្ពុជា។",
+      "english": "We don't just teach technology. We nurture the next generation of creators."
+    },
+    "production_notes": {
+      "background_music": {
+        "style": "Inspirational cinematic piano with soft orchestral strings",
+        "volume": "10-15%",
+        "progression": "Curious opening, warm middle, emotional climax, hopeful ending"
+      },
+      "voiceover": {
+        "language": "Khmer",
+        "tone": "Confident, thoughtful, inspirational and sincere",
+        "pace": "Natural and moderately slow",
+        "emphasis_keywords": [
+          "អ្នកបង្កើត",
+          "វ័យកុមារ",
+          "ផ្នត់គំនិត",
+          "ស្រមើស្រមៃ",
+          "សាកល្បង",
+          "កែលម្អ",
+          "អនាគតកម្ពុជា"
+        ]
+      },
+      "visual_direction": {
+        "style": "Cinematic documentary realism",
+        "characters": "Authentic Cambodian children, teachers, parents and young engineers",
+        "environment": "Cambodian homes, classrooms and technology laboratories",
+        "lighting": "Natural, warm and hopeful",
+        "color_grading": "Warm cinematic tones with natural skin colors",
+        "transitions": "Smooth cinematic cuts and meaningful match cuts",
+        "subtitles": "Khmer subtitles synchronized with voiceover",
+        "branding": "Use official Seksaa Tech Academy logo and brand colors"
+      }
+    },
+    "scenes": [
+      {
+        "scene_number": 1,
+        "section": "Hook",
+        "timestamp": "0:00 - 0:18",
+        "objective": "Capture attention with a national development question",
+        "visual": "ចាប់ផ្តើមដោយបង្ហាញរូបភាពវិស្វករខ្មែរកំពុងអភិវឌ្ឍបច្ចេកវិទ្យា អ្នកវិទ្យាសាស្ត្រកំពុងធ្វើការពិសោធន៍ និងយុវជនកំពុងសរសេរកម្មវិធី។ បន្ទាប់មកប្តូរទៅរូបភាពកុមារតូចម្នាក់កំពុងផ្គុំដុំឈើដោយភាពចង់ដឹង។",
+        "shots": [
+          {
+            "shot_number": 1,
+            "description": "Cambodian engineer working on an advanced technology prototype",
+            "camera": "Cinematic medium shot"
+          },
+          {
+            "shot_number": 2,
+            "description": "Young Cambodian software developer working on a computer",
+            "camera": "Slow tracking shot"
+          },
+          {
+            "shot_number": 3,
+            "description": "Cambodian preschool child building a structure with wooden blocks",
+            "camera": "Close-up of hands followed by child's curious expression"
+          },
+          {
+            "shot_number": 4,
+            "description": "Host speaking directly to the camera",
+            "camera": "Medium close-up"
+          }
+        ],
+        "on_screen_text": {
+          "khmer": "អ្នកបង្កើត ចាប់ផ្តើមពីណា?",
+          "english": "Where do creators begin?"
+        },
+        "voiceover": "បើយើងចង់ឃើញកម្ពុជាមានអ្នកវិទ្យាសាស្ត្រ វិស្វករ និងអ្នកបង្កើតបច្ចេកវិទ្យាកាន់តែច្រើននៅថ្ងៃអនាគត តើយើងគួរចាប់ផ្តើមពីសាកលវិទ្យាល័យ ឬពីថ្នាក់មត្តេយ្យ? តាមពិត គ្រឹះនៃការក្លាយជាអ្នកបង្កើត អាចចាប់ផ្តើមតាំងពីវ័យកុមារតូចម្ល៉េះ។",
+        "transition": "Match cut from an engineer's hands to a child's hands"
+      },
+      {
+        "scene_number": 2,
+        "section": "Low Resource Requirement",
+        "timestamp": "0:18 - 0:43",
+        "objective": "Demonstrate that creative learning can begin with simple resources",
+        "visual": "បង្ហាញកុមារខ្មែរកំពុងលេងដីឥដ្ឋ ផ្គុំដុំឈើ កាត់ក្រដាស គូររូប និងបង្កើតសំណង់តូចៗដោយប្រើសម្ភារៈសាមញ្ញ។ គ្រូឬឪពុកម្តាយនៅក្បែរដើម្បីលើកទឹកចិត្ត និងសួរសំណួរបំផុសគំនិត។",
+        "shots": [
+          {
+            "shot_number": 1,
+            "description": "Child shaping clay into an imaginative object",
+            "camera": "Macro close-up"
+          },
+          {
+            "shot_number": 2,
+            "description": "Children building a bridge using wooden blocks",
+            "camera": "Medium wide shot"
+          },
+          {
+            "shot_number": 3,
+            "description": "Child creating a small house from recycled cardboard",
+            "camera": "Overhead shot"
+          },
+          {
+            "shot_number": 4,
+            "description": "Teacher encouraging children to explain their creations",
+            "camera": "Natural documentary shot"
+          }
+        ],
+        "on_screen_text": {
+          "khmer": "គំនិតច្នៃប្រឌិត មិនចាំបាច់ចាប់ផ្តើមពីឧបករណ៍ថ្លៃៗ",
+          "english": "Creativity starts with simple resources"
+        },
+        "voiceover": "ការបណ្តុះផ្នត់គំនិតអ្នកបង្កើតនៅវ័យកុមារ មិនចាំបាច់ចាប់ផ្តើមពីកុំព្យូទ័រទំនើប រ៉ូបូត ឬមន្ទីរពិសោធន៍ដែលមានតម្លៃថ្លៃនោះទេ។ ត្រឹមតែដីឥដ្ឋ ក្រដាស បំណែកឈើ និងសំណួរបំផុសគំនិតពីគ្រូ ឬឪពុកម្តាយ ក៏អាចជួយឱ្យកុមារចេះស្រមើស្រមៃ ចេះសាកល្បង និងចេះបង្កើតអ្វីថ្មីបានដែរ។",
+        "transition": "Soft cinematic dissolve"
+      },
+      {
+        "scene_number": 3,
+        "section": "Changing the Learning Culture",
+        "timestamp": "0:43 - 1:13",
+        "objective": "Introduce inquiry-based learning and the creator mindset",
+        "visual": "បង្ហាញគ្រូកំពុងសួរសំណួរបំផុសគំនិតដល់កុមារ។ កុមារមួយក្រុមកំពុងសាងសង់ស្ពានតូចមួយ ប៉ុន្តែស្ពាននោះដួល។ ពួកគេពិភាក្សាគ្នា កែប្រែរចនាសម្ព័ន្ធ ហើយសាកល្បងម្តងទៀតរហូតដល់ទទួលបានជោគជ័យ។",
+        "shots": [
+          {
+            "shot_number": 1,
+            "description": "Teacher asking an open-ended question instead of providing an immediate answer",
+            "camera": "Medium classroom shot"
+          },
+          {
+            "shot_number": 2,
+            "description": "Children thinking and discussing possible solutions",
+            "camera": "Close-up of thoughtful facial expressions"
+          },
+          {
+            "shot_number": 3,
+            "description": "A small wooden bridge collapses during an experiment",
+            "camera": "Close-up slow motion"
+          },
+          {
+            "shot_number": 4,
+            "description": "Children redesigning and rebuilding their bridge",
+            "camera": "Overhead time-lapse"
+          },
+          {
+            "shot_number": 5,
+            "description": "Children celebrating after their improved bridge succeeds",
+            "camera": "Warm cinematic medium shot"
+          }
+        ],
+        "on_screen_text": {
+          "khmer": "សួរ • គិត • សាកល្បង • កែលម្អ",
+          "english": "Ask • Think • Experiment • Improve"
+        },
+        "animated_keywords": [
+          {
+            "khmer": "ហេតុអ្វី?",
+            "english": "Why?"
+          },
+          {
+            "khmer": "តើមានវិធីផ្សេងទៀតដែរឬទេ?",
+            "english": "What else is possible?"
+          },
+          {
+            "khmer": "ចុះបើសាកល្បងបែបនេះវិញ?",
+            "english": "What if?"
+          }
+        ],
+        "voiceover": "អ្វីដែលសំខាន់ គឺការផ្លាស់ប្តូររបៀបដែលយើងបង្រៀនកុមារ។ ជំនួសឱ្យការប្រាប់កុមារថា ត្រូវធ្វើបែបនេះ ឬបែបនោះ យើងអាចសួរពួកគេថា៖ ហេតុអ្វីបានជាវាកើតឡើង? តើមានវិធីផ្សេងទៀតដែរឬទេ? ចុះបើកូនសាកល្បងធ្វើបែបនេះវិញ? នៅពេលកុមារហ៊ានសួរ ហ៊ានសាកល្បង ហ៊ានធ្វើខុស និងចេះកែប្រែ នោះហើយជាគ្រឹះនៃផ្នត់គំនិតអ្នកបង្កើត។",
+        "transition": "Match cut from wooden bridge to engineering prototype"
+      },
+      {
+        "scene_number": 4,
+        "section": "The Journey of a Creator",
+        "timestamp": "1:13 - 1:38",
+        "objective": "Illustrate the long-term development of future innovators",
+        "visual": "បង្ហាញដំណើរវិវត្តរបស់កុមារម្នាក់ ចាប់ពីវ័យមត្តេយ្យដែលកំពុងផ្គុំដុំឈើ ទៅជាសិស្សបឋមសិក្សាដែលកំពុងបង្កើតគម្រោង STEM សិស្សមធ្យមសិក្សាដែលកំពុងសរសេរកូដ និងបង្កើតរ៉ូបូត រហូតដល់វ័យពេញវ័យដែលក្លាយជាវិស្វករកំពុងបង្កើតបច្ចេកវិទ្យាថ្មី។",
+        "shots": [
+          {
+            "shot_number": 1,
+            "description": "Cambodian preschool child exploring wooden building blocks",
+            "development_stage": "Curiosity",
+            "on_screen_text": "ភាពចង់ដឹង"
+          },
+          {
+            "shot_number": 2,
+            "description": "Primary school student creating a simple STEM project",
+            "development_stage": "Creativity",
+            "on_screen_text": "ភាពច្នៃប្រឌិត"
+          },
+          {
+            "shot_number": 3,
+            "description": "Teenage student programming and building a robot",
+            "development_stage": "Problem Solving",
+            "on_screen_text": "ការដោះស្រាយបញ្ហា"
+          },
+          {
+            "shot_number": 4,
+            "description": "Adult Cambodian engineer developing an innovative technology product",
+            "development_stage": "Innovation",
+            "on_screen_text": "នវានុវត្តន៍"
+          }
+        ],
+        "on_screen_text": {
+          "khmer": "កុមារថ្ងៃនេះ អ្នកបង្កើតថ្ងៃស្អែក",
+          "english": "Today's Children. Tomorrow's Creators."
+        },
+        "voiceover": "ការកសាងធនធានមនុស្ស មិនមែនជាការងារដែលអាចសម្រេចបានក្នុងមួយថ្ងៃ ឬមួយឆ្នាំនោះទេ។ កុមារដែលកំពុងលេង និងសាកល្បងបង្កើតអ្វីមួយនៅថ្ងៃនេះ អាចក្លាយជាវិស្វករ អ្នកវិទ្យាសាស្ត្រ ឬអ្នកបង្កើតបច្ចេកវិទ្យាសម្រាប់កម្ពុជាក្នុងរយៈពេល ១៥ ទៅ ២០ ឆ្នាំខាងមុខ។ ដូច្នេះ បើយើងចង់បានធនធានមនុស្សបែបនេះនៅថ្ងៃអនាគត យើងត្រូវចាប់ផ្តើមបណ្តុះពួកគេពីថ្ងៃនេះ។",
+        "transition": "Cinematic age progression with emotional music crescendo"
+      },
+      {
+        "scene_number": 5,
+        "section": "National Vision and Call to Action",
+        "timestamp": "1:38 - 2:08",
+        "objective": "Connect childhood education with Cambodia's future and encourage public discussion",
+        "visual": "បង្ហាញរូបភាពកុមារខ្មែរធ្វើការជាក្រុម សិស្សកំពុងបង្កើតរ៉ូបូត វិស្វករខ្មែរកំពុងធ្វើការលើគម្រោងបច្ចេកវិទ្យា និងទិដ្ឋភាពទីក្រុងភ្នំពេញ។ បន្ទាប់មកត្រឡប់មកអ្នកនិយាយដែលបង្ហាញទឹកមុខម៉ឺងម៉ាត់ និងមានក្តីសង្ឃឹម។",
+        "shots": [
+          {
+            "shot_number": 1,
+            "description": "Cambodian children collaborating on a technology project",
+            "camera": "Wide classroom shot"
+          },
+          {
+            "shot_number": 2,
+            "description": "Young Cambodian engineers collaborating in a modern laboratory",
+            "camera": "Slow cinematic tracking shot"
+          },
+          {
+            "shot_number": 3,
+            "description": "Phnom Penh skyline at sunrise representing Cambodia's future",
+            "camera": "Cinematic aerial establishing shot"
+          },
+          {
+            "shot_number": 4,
+            "description": "Host delivering the final message directly to the audience",
+            "camera": "Medium close-up with slow push-in"
+          }
+        ],
+        "on_screen_text": {
+          "khmer": "អនាគតកម្ពុជា ចាប់ផ្តើមពីការអប់រំថ្ងៃនេះ",
+          "english": "Cambodia's future begins with education today"
+        },
+        "voiceover": "អនាគតកម្ពុជា មិនមែនពឹងផ្អែកតែលើចំនួនមនុស្សដែលចេះប្រើប្រាស់បច្ចេកវិទ្យានោះទេ ប៉ុន្តែក៏ពឹងផ្អែកលើសមត្ថភាពរបស់មនុស្សក្នុងការបង្កើតបច្ចេកវិទ្យា និងដោះស្រាយបញ្ហាដោយខ្លួនឯងផងដែរ។ ការកសាងអ្នកបង្កើត មិនចាំបាច់រង់ចាំដល់សាកលវិទ្យាល័យទេ។ យើងអាចចាប់ផ្តើមពីគ្រួសារ និងថ្នាក់រៀនរបស់កុមារនៅថ្ងៃនេះ។ ចុះអ្នកវិញ តើអ្នកគិតថា យើងគួរផ្លាស់ប្តូររបៀបអប់រំកុមាររបស់យើងយ៉ាងដូចម្តេច?",
+        "transition": "Slow fade into brand end screen"
+      },
+      {
+        "scene_number": 6,
+        "section": "Brand End Screen",
+        "timestamp": "2:08 - 2:13",
+        "objective": "Reinforce brand identity and educational vision",
+        "visual": "បង្ហាញឡូហ្គោផ្លូវការរបស់ Seksaa Tech Academy នៅលើផ្ទៃខាងក្រោយស្អាត ដោយប្រើពណ៌ខៀវ និងពណ៌ទឹកក្រូចតាមអត្តសញ្ញាណម៉ាក។",
+        "on_screen_text": {
+          "headline_khmer": "កុមារថ្ងៃនេះ អ្នកបង្កើតថ្ងៃស្អែក",
+          "headline_english": "Today's Children. Tomorrow's Creators.",
+          "brand_name": "Seksaa Tech Academy",
+          "tagline": "Right Start, Right Future.",
+          "call_to_action": "Follow us for more educational insights"
+        },
+        "voiceover": null,
+        "audio": "Hopeful musical resolution",
+        "transition": "Fade to black"
+      }
+    ],
+    "asset_requirements": {
+      "host_recording": true,
+      "static_images": [
+        "Cambodian preschool child playing with wooden blocks",
+        "Cambodian child creating objects with clay",
+        "Children creating cardboard structures",
+        "Teacher encouraging creative thinking",
+        "Children building a wooden bridge",
+        "Collapsed wooden bridge experiment",
+        "Children successfully rebuilding the bridge",
+        "Primary school students working on STEM projects",
+        "Teenage students learning coding",
+        "Teenage students building robots",
+        "Cambodian software developer",
+        "Cambodian engineer developing a technology prototype",
+        "Cambodian engineering team collaborating",
+        "Phnom Penh skyline at sunrise",
+        "Official Seksaa Tech Academy brand end screen"
+      ],
+      "motion_graphics": [
+        "Animated Khmer subtitles",
+        "Ask Think Experiment Improve sequence",
+        "Creator mindset development timeline",
+        "Childhood to adulthood visual progression",
+        "Official logo reveal"
+      ],
+      "thumbnail": {
+        "headline_khmer": "អ្នកបង្កើត ចាប់ផ្តើមពីវ័យកុមារ",
+        "visual_concept": "Split composition showing a Cambodian child building a simple wooden structure on one side and a Cambodian engineer developing advanced technology on the other side",
+        "style": "Cinematic, emotional, minimal and high contrast",
+        "aspect_ratio": "9:16"
+      }
+    }
+  }
+}

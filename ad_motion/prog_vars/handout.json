@@ -1,0 +1,200 @@
+{
+ "lesson": 3,
+ "title": "Literals, Variables and Data Types",
+ "subtitle": "How a program remembers values",
+ "objectives": [
+  "What a literal is and its kinds",
+  "The Arduino data types `int`, `float`, `char`, `bool` and `void`",
+  "What a variable is and how to name it",
+  "Declaring, initialising and changing a variable",
+  "Printing values with `Serial.print` and `Serial.println`"
+ ],
+ "sections": [
+  {
+   "h": "Programs need to remember",
+   "blocks": [
+    {
+     "p": "A program has to remember information, such as a pin number, a count, or a value from a sensor. Today we learn about literals, variables and data types."
+    }
+   ]
+  },
+  {
+   "h": "Literals",
+   "blocks": [
+    {
+     "p": "A **literal** is a value written directly in the code that does not change while the program runs, for example the number `13` in the Blink program."
+    },
+    {
+     "table": [
+      [
+       "Kind",
+       "Example"
+      ],
+      [
+       "Integer",
+       "`13`, `-8`"
+      ],
+      [
+       "Decimal (floating point)",
+       "`3.14`"
+      ],
+      [
+       "One character",
+       "`'g'`"
+      ],
+      [
+       "String",
+       "`\"Hello\"`"
+      ],
+      [
+       "Boolean",
+       "`true`, `false`"
+      ]
+     ]
+    },
+    {
+     "p": "Decimals can be written in scientific form: the number after `e` is a power of ten, so `3.4e38` means 3.4 x 10<sup>38</sup>."
+    }
+   ]
+  },
+  {
+   "h": "Data types on Arduino",
+   "blocks": [
+    {
+     "p": "Literals and variables all have a **data type**. `void` means no value, as we saw in front of functions."
+    },
+    {
+     "table": [
+      [
+       "Type",
+       "Size",
+       "Holds"
+      ],
+      [
+       "`int`",
+       "2 bytes",
+       "Whole numbers from -32,768 to 32,767"
+      ],
+      [
+       "`float`",
+       "4 bytes",
+       "Decimals up to about 3.4 x 10^38"
+      ],
+      [
+       "`char`",
+       "1 byte",
+       "One character, stored as a number from the ASCII table (256 characters: English letters, digits, symbols)"
+      ],
+      [
+       "`bool`",
+       "1 byte",
+       "Only `true` or `false` (Arduino adds it; it is not an original C type)"
+      ],
+      [
+       "`void`",
+       "-",
+       "No value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Variables",
+   "blocks": [
+    {
+     "p": "A **variable** is a named place in memory. Think of it as a cup with a name label. Cup `a` is an `int` and can hold the number 3. Cup `b` is a `char` and can hold the letter `y`. Each cup holds only one value at a time: put 42 in, and the 3 comes out."
+    },
+    {
+     "code": "int a = 3;\nchar b = 'y';\na = 42;   // 3 is replaced by 42"
+    }
+   ]
+  },
+  {
+   "h": "Naming rules",
+   "blocks": [
+    {
+     "p": "A variable name may use only letters, digits and the underscore `_`. No spaces, and you cannot use a keyword such as `char`."
+    },
+    {
+     "table": [
+      [
+       "Name",
+       "OK?"
+      ],
+      [
+       "`my_LED`",
+       "Yes"
+      ],
+      [
+       "`LED2`",
+       "Yes"
+      ],
+      [
+       "`my LED`",
+       "No (space)"
+      ],
+      [
+       "`char`",
+       "No (keyword)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Using a variable in Blink",
+   "blocks": [
+    {
+     "p": "In Blink we wrote the number 13 three times. Instead we declare one `int` variable called `LED`, outside `setup` and `loop`, and give it a first value with `= 13`. Everywhere 13 appeared we use `LED`. To change the pin, change only one line."
+    },
+    {
+     "p": "We can also change a variable while the program runs. With `LED = 12;` at the end of `loop`, the LED blinks only once: the second time round the program drives pin 12, which has nothing connected."
+    },
+    {
+     "ino": "sim/once.ino"
+    },
+    {
+     "img": "sim/once_screen.mp4",
+     "t": 2.9,
+     "caption": "Tinkercad: the single blink on pin 13 before `LED` becomes 12 (real Tinkercad Circuits screen)",
+     "width": "100%"
+    }
+   ]
+  },
+  {
+   "h": "Printing to the Serial Monitor",
+   "blocks": [
+    {
+     "p": "To see the value of a variable we print it to the Serial Monitor. `Serial.print` prints on the same line; `Serial.println` prints and then moves to a new line."
+    },
+    {
+     "ino": "sim/serial.ino"
+    },
+    {
+     "output": [
+      "42g",
+      "42g",
+      "42g",
+      "42g"
+     ]
+    },
+    {
+     "p": "So every second we see 42 and the letter g on a new line."
+    }
+   ]
+  }
+ ],
+ "summary": [
+  "A literal is a fixed value written in the code.",
+  "Every value has a type: `int`, `float`, `char`, `bool`, or `void` for none.",
+  "A variable is a named memory cup holding one value at a time.",
+  "Change one variable instead of many numbers.",
+  "`Serial.print` / `Serial.println` show values in the Serial Monitor."
+ ],
+ "exercises": [
+  "Change `LED` to 12 and wire an LED to pin 12 in Tinkercad. Does it blink?",
+  "Print a `float` variable with the value 3.5 and a `bool` with the value true.",
+  "Which names are valid: `count1`, `1count`, `my_count`, `int`?"
+ ]
+}

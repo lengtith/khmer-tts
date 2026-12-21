@@ -1,0 +1,6 @@
+uno.png: Tinkercad 'Arduino Uno R3' component (copied from prog_intro)
+sim/math.mp4: Tinkercad 'Arduino Uno' design running sim/math.ino, Serial Monitor crop 544x262 (monitor cleared first); lines 7,10,-8,15,3,3.33,1,3 at 3.67..10.7 s; recorded 2026-12-11
+1fbc6d26c4f8b03f2ea54c897d1b6ee2ec0510e3301db8c36d00f5b53e925877 uno.png
+e516df239a8f2434559355838513153374f6725c2595a9dae4f2aed16daa58f3 sim/math.mp4
+sim/math_screen.mp4: whole Tinkercad page (1920x1080 layout, cropped to the code panel) running sim/math.ino via lab/tc_serial.py + lab/tc_screen.py ingest; recorded 2026-12-12
+930d05b0b40469db6a9f80112ae5975208d52c7ac3015d067fbc5daec1020991 sim/math_screen.mp4

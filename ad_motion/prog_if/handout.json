@@ -1,0 +1,166 @@
+{
+ "lesson": 7,
+ "title": "Conditional Statements",
+ "subtitle": "Teaching your program to make decisions",
+ "objectives": [
+  "`if`, `else` and `else if`",
+  "Why comparisons use `==` and the classic `=` bug",
+  "Decisions in a flowchart (the diamond)",
+  "The six comparison operators",
+  "Combining conditions with `&&` (AND) and `||` (OR)"
+ ],
+ "sections": [
+  {
+   "h": "Programs make decisions",
+   "blocks": [
+    {
+     "p": "A good program can decide. If it is too hot, turn on the fan. If it is dark, turn on the light. In code we use **conditional statements**."
+    }
+   ]
+  },
+  {
+   "h": "if",
+   "blocks": [
+    {
+     "p": "An `if` statement checks the condition in parentheses. If `a < 5` is true, the code inside the curly braces runs."
+    },
+    {
+     "code": "a = 3;\nif (a < 5) {\n  Serial.println(\"less than 5\");\n}"
+    },
+    {
+     "p": "`a` is 3, so it prints less than 5. Change `a` to 5 and the condition is false, so nothing is printed."
+    }
+   ]
+  },
+  {
+   "h": "else and else if",
+   "blocks": [
+    {
+     "p": "To do something different when the condition is false, use `else`. To check several cases, use `else if`:"
+    },
+    {
+     "code": "if (a < 5) {\n  Serial.println(\"less than 5\");\n} else if (a == 5) {\n  Serial.println(\"equal to 5\");\n} else {\n  Serial.println(\"greater than 5\");\n}"
+    },
+    {
+     "table": [
+      [
+       "a",
+       "Printed"
+      ],
+      [
+       "3",
+       "less than 5"
+      ],
+      [
+       "5",
+       "equal to 5"
+      ],
+      [
+       "11",
+       "greater than 5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Why two equal signs?",
+   "blocks": [
+    {
+     "p": "One `=` is assignment. Two `==` is a comparison."
+    },
+    {
+     "p": "If you write a single `=` by mistake, the code still runs, but wrongly. It puts 5 into `a`, and in C any number that is not zero counts as true. So it prints equal to 5 even when `a` was 11."
+    },
+    {
+     "code": "a = 11;\nif (a = 5) {          // BUG: should be a == 5\n  Serial.println(\"equal to 5\");\n}\nSerial.print(\"now a = \");\nSerial.println(a);    // prints 5"
+    },
+    {
+     "tip": "If an `if` statement behaves strangely, check the equal sign. Most of the time it should be `==`."
+    }
+   ]
+  },
+  {
+   "h": "Decisions in a flowchart",
+   "blocks": [
+    {
+     "p": "In a flowchart a decision is a **diamond** with a Yes and a No exit. For a = 11: Is a < 5? No. Is a == 5? No. So the `else` branch prints greater than 5."
+    }
+   ]
+  },
+  {
+   "h": "Comparison operators",
+   "blocks": [
+    {
+     "table": [
+      [
+       "Operator",
+       "Meaning"
+      ],
+      [
+       "`==`",
+       "equal to"
+      ],
+      [
+       "`!=`",
+       "not equal to"
+      ],
+      [
+       "`<`",
+       "less than"
+      ],
+      [
+       "`>`",
+       "greater than"
+      ],
+      [
+       "`<=`",
+       "less than or equal to"
+      ],
+      [
+       "`>=`",
+       "greater than or equal to"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Combining conditions",
+   "blocks": [
+    {
+     "p": "`&&` (AND) is true only when **both** sides are true. `||` (OR) is true when **at least one** side is true. With `a = 11` and `b = 2`:"
+    },
+    {
+     "code": "if ((a != 5) && (b > 3))   // true AND false -> false\nif ((a != 5) || (b > 3))   // true OR false  -> true"
+    }
+   ]
+  },
+  {
+   "h": "The full test in Tinkercad",
+   "blocks": [
+    {
+     "ino": "sim/if.ino"
+    },
+    {
+     "img": "sim/if_screen.mp4",
+     "t": 9.6,
+     "caption": "Serial Monitor output from Tinkercad (real Tinkercad Circuits screen)",
+     "width": "100%"
+    }
+   ]
+  }
+ ],
+ "summary": [
+  "`if` runs code only when its condition is true; `else` handles the false case; `else if` checks more cases.",
+  "`=` assigns, `==` compares. `if (a = 5)` is always true.",
+  "A diamond is a decision in a flowchart.",
+  "Six comparisons: `== != < > <= >=`.",
+  "`&&` needs both true; `||` needs one true."
+ ],
+ "exercises": [
+  "Write an `if / else` that prints hot when `t > 30` and ok otherwise.",
+  "What does `if ((a > 0) && (a < 10))` check? Try it with a = 0, 5 and 10.",
+  "Draw the flowchart for the a < 5 / a == 5 / else example."
+ ]
+}

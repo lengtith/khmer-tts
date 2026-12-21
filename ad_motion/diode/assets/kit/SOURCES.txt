@@ -1,0 +1,2 @@
+Source: https://kit.seksaatech.com/ (Diode page): /assets/images/electronic-component/Figure-11,13-18,17-type-diode,test1,test2.png; cover https://editor.tinkercad.com/components/thumbnails/diode.png
+Downloaded 2026-12-09, byte-for-byte (see SHA256SUMS).

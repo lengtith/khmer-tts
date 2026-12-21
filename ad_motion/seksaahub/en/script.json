@@ -1,0 +1,13 @@
+[
+  {"id": "00", "scene": "chaos", "vo": "Today, most schools and training centers teach on Zoom or Google Meet, send homework on Telegram, keep grades in Excel, and store files in Google Drive.", "caption": "Zoom • Google Meet • Telegram\nExcel • Google Drive"},
+  {"id": "01", "scene": "broken", "vo": "That's a lot of tools. Hard to track, and hard to set up, right? And student data ends up scattered everywhere.", "caption": "Hard to track • Hard to set up. Right?\nStudent data scattered everywhere"},
+  {"id": "02", "scene": "does", "vo": "So why not one solution, with every education tool you need? Seksaa Hub does. One platform. Four capabilities.", "caption": "Why not one solution?\nSEKSAAHUB • 1 platform, 4 capabilities"},
+  {"id": "03", "scene": "teach", "vo": "First, Teach. Run live HD video classes right inside Seksaa Hub, with no extra apps. Every class is recorded, so students can rewatch anytime.", "caption": "Teach • Live HD classes\nNo extra apps • Recorded to rewatch"},
+  {"id": "04", "scene": "assess", "vo": "Second, Assess. AI creates quizzes in seconds, and grades them automatically.", "caption": "Assess\nAI quizzes in seconds • Auto-grading"},
+  {"id": "05", "scene": "track", "vo": "Third, Track. See exactly where every student stands, with grade books and progress dashboards.", "caption": "Track\nGrade books • Progress dashboards"},
+  {"id": "06", "scene": "collaborate", "vo": "Fourth, Collaborate. An AI tutor supports students twenty-four seven, and instant notifications keep everyone in the loop.", "caption": "Collaborate\n24/7 AI tutor • Instant notifications"},
+  {"id": "07", "scene": "ai", "vo": "Plus, AI that teaches with you, not instead of you. AI handles grading and quiz drafts, so teachers can focus on teaching. And the AI tutor guides students step by step, without giving away the answer.", "caption": "AI that teaches with you, not for you\nStep-by-step hints, never the answer"},
+  {"id": "08", "scene": "who", "vo": "Built for NGOs, universities, schools, and training centers, in both Khmer and English.", "caption": "NGOs • Universities • Schools\nTraining centers • Khmer + English"},
+  {"id": "09", "scene": "proof", "vo": "More than five hundred students and fifty educators already use it every day.", "caption": "500+ students • 50+ educators\nUsing it every day"},
+  {"id": "10", "scene": "endcard", "vo": "Book a demo with Seksaa Hub today.", "caption": "Book a demo today"}
+]

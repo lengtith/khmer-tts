@@ -1,0 +1,47 @@
+{"lesson": 1, "title": "Introduction to Programming Languages",
+ "subtitle": "From machine code to C, C++ and the languages you will meet",
+ "objectives": ["What a programming language is and why computers need one",
+  "Machine code, assembly and high-level languages",
+  "The difference between a compiler and an interpreter",
+  "Where C, C++, Python, JavaScript and C# are used",
+  "What you need for this course"],
+ "sections": [
+  {"h": "Why we need a programming language", "blocks": [
+   {"p": "Computers and microcontrollers do nothing until we tell them what to do. To tell them, we must speak their language. The languages we use to give instructions to a computer are called **programming languages**."}]},
+  {"h": "Machine code", "blocks": [
+   {"p": "The computer's own language is **machine code**: only zeros and ones, thousands of them combined and stored in memory. The computer understands it perfectly, but it is very hard for people to read."},
+   {"code": "01001000 01100101 01101100 01101100 01101111"}]},
+  {"h": "Assembly language", "blocks": [
+   {"p": "In the 1940s and 1950s, **assembly language** was created. It uses short words (mnemonics) instead of numbers, and a program called an **assembler** translates it into machine code."},
+   {"code": "MOV R0, #1      ; put 1 in register R0\nADD R0, R0, #2  ; add 2\nSTR R0, [R1]    ; store the result in memory"},
+   {"p": "Assembly is still hard to understand, and every kind of processor (6502, ARM, x86 ...) has its own, different assembly language."}]},
+  {"h": "High-level languages", "blocks": [
+   {"p": "From the 1950s, **high-level languages** such as FORTRAN, LISP and COBOL were created. They look much closer to human language."},
+   {"p": "A computer cannot run a high-level language directly. There are two ways to translate it:"},
+   {"table": [["Translator", "How it works"],
+     ["Compiler", "Translates the **whole** program into machine code **before** it runs (C, C++, Arduino)"],
+     ["Interpreter", "Reads and runs the code **one line at a time** (Python, JavaScript)"]]}]},
+  {"h": "Languages you will meet", "blocks": [
+   {"table": [["Language", "Year", "Used for"],
+     ["C", "early 1970s (Bell Labs)", "Fast; operating systems and microcontrollers"],
+     ["C++", "1983", "C plus classes and objects; Arduino programs are written in C/C++"],
+     ["Python", "1991", "Easy to read; AI, data analysis, MicroPython on micro:bit"],
+     ["JavaScript", "1995", "The language of the web; Node.js runs it on servers; also micro:bit"],
+     ["C#", "Microsoft", "Windows applications and games made with Unity"]]}]},
+  {"h": "Hello in every language", "blocks": [
+   {"p": "Each language is written differently, but the ideas are the same. Here is how each one shows the word Hello:"},
+   {"table": [["Language", "Code"],
+     ["C", "`printf(\"Hello\\n\");`"], ["C++", "`std::cout << \"Hello\";`"], ["Python", "`print(\"Hello\")`"],
+     ["JavaScript", "`console.log(\"Hello\");`"], ["C#", "`Console.WriteLine(\"Hello\");`"],
+     ["Arduino", "`Serial.println(\"Hello\");`"]]}]},
+  {"h": "What this course covers", "blocks": [
+   {"list": ["Variables and data types", "Arithmetic", "Conditions (if / else)", "Loops", "Functions"]},
+   {"p": "All you need is a computer and an Arduino or micro:bit board. You can also use the free online simulator **Tinkercad Circuits**, which we use in every lesson."},
+   {"img": "uno.png", "caption": "Arduino Uno, the board used in this course", "width": "55%"}]}],
+ "summary": ["Computers only understand machine code (0 and 1).",
+  "Assembly uses short words; an assembler turns it into machine code.",
+  "High-level languages are close to human language and are translated by a compiler or an interpreter.",
+  "Arduino programs are written in C/C++ and are compiled before they run."],
+ "exercises": ["Write Hello in two languages from the table and point out what is the same.",
+  "Is Arduino code compiled or interpreted? Explain in one sentence.",
+  "Open Tinkercad Circuits and add an Arduino Uno to a new circuit."]}

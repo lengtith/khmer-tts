@@ -1,0 +1,4 @@
+uno.png: Tinkercad 'Arduino Uno R3' component (design 'Arduino Uno', account seksaathinkercatseksaa), keyed; tc/uno_view.png original capture
+microbit.png: ldr/assets/photos (Seksaa Tech pptx)
+3c0e00c44b62c237df270c9734ba4c97478bb7972a705879a693ae927c8b6eda  microbit.png
+1fbc6d26c4f8b03f2ea54c897d1b6ee2ec0510e3301db8c36d00f5b53e925877  uno.png

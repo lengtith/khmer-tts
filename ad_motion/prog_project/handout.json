@@ -1,0 +1,121 @@
+{
+ "lesson": "8 (Mini-Project)",
+ "title": "LED Pattern Player",
+ "subtitle": "Variables, arithmetic, if/else, loops and functions in one project",
+ "objectives": [
+  "Plan a program with a flowchart before writing code",
+  "Write two LED patterns as functions: `chase()` and `blinkAll(times)`",
+  "Use a `mode` variable and `if`/`else` to choose the pattern",
+  "Repeat patterns with `for` loops",
+  "Count blinks with a counter and print a report in the Serial Monitor"
+ ],
+ "sections": [
+  {
+   "h": "Project requirements",
+   "blocks": [
+    {"p": "In this mini-project we combine everything from Weeks 1-7 (variables, arithmetic, `if`/`else`, loops and functions) into one program: an **LED Pattern Player**."},
+    {"list": [
+     "Arduino Uno with **3 LEDs** on pins **11, 12 and 13**, each with a **220 Ω** resistor",
+     "At least **two light patterns**, each written as a **function**",
+     "A variable `mode` chooses the pattern with `if`/`else`; loops repeat the patterns",
+     "The **Serial Monitor** prints a report, using a counter and arithmetic",
+     "No inputs (no buttons or sensors)"
+    ]}
+   ]
+  },
+  {
+   "h": "Wiring",
+   "blocks": [
+    {"img": "sim/pattern_screen.mp4", "t": 2.0, "crop": "990:790:150:130", "width": "66%",
+     "caption": "The circuit in Tinkercad Circuits: red LED on pin 13, yellow on 12, green on 11"},
+    {"table": [
+     ["Arduino pin", "Connects to", "Then"],
+     ["11", "220 Ω resistor", "long leg (anode) of the green LED"],
+     ["12", "220 Ω resistor", "long leg (anode) of the yellow LED"],
+     ["13", "220 Ω resistor", "long leg (anode) of the red LED"],
+     ["GND", "short leg (cathode) of all three LEDs", ""]
+    ]},
+    {"tip": "The resistor limits the current so the LED and the pin are not damaged. Always use one resistor per LED."}
+   ]
+  },
+  {
+   "h": "Flowchart",
+   "blocks": [
+    {"p": "Plan the program before writing code. Every pass of `loop()` does this:"},
+    {"list": [
+     "Set the counter `blinks` to 0",
+     "Is `mode == 1`? **Yes**: run `chase()` 3 times. **No**: run `blinkAll(2)`",
+     "Print the report with the number of blinks",
+     "Add 1 to `mode`; if it is bigger than 2, set it back to 1",
+     "Wait 1 second, then start again"
+    ]}
+   ]
+  },
+  {
+   "h": "Step 1: variables and setup()",
+   "blocks": [
+    {"p": "`mode` and the counter `blinks` are declared **outside** the functions (global variables), so `loop()`, `chase()` and `blinkAll()` can all use them. In `setup()` the three pins become outputs and the Serial Monitor starts."},
+    {"ino": "sim/pattern.ino", "lines": [1, 10]}
+   ]
+  },
+  {
+   "h": "Step 2: the chase() pattern",
+   "blocks": [
+    {"p": "`chase()` turns the LEDs on one at a time, from pin 11 to pin 13, like running lights. Each LED blinks once, so it adds 3 to the counter."},
+    {"ino": "sim/pattern.ino", "lines": [32, 44]}
+   ]
+  },
+  {
+   "h": "Step 3: the blinkAll(times) pattern",
+   "blocks": [
+    {"p": "`blinkAll` has a **parameter** `times` that says how many times to blink. A `for` loop turns all three LEDs on and off that many times; each round adds 3 blinks."},
+    {"ino": "sim/pattern.ino", "lines": [46, 59]}
+   ]
+  },
+  {
+   "h": "Step 4: choose the pattern in loop()",
+   "blocks": [
+    {"p": "At the start of `loop()` the counter goes back to 0. If `mode == 1` we call `chase()` 3 times with a `for` loop; otherwise (`else`) we call `blinkAll(2)`."},
+    {"ino": "sim/pattern.ino", "lines": [12, 23]}
+   ]
+  },
+  {
+   "h": "Step 5: report and next mode",
+   "blocks": [
+    {"p": "`Serial.println(blinks)` finishes the report line. The arithmetic: chase 3 times × 3 LEDs = **9**; blinkAll 2 times × 3 LEDs = **6**. Then `mode = mode + 1`, and when it is bigger than 2 it goes back to 1, so the two patterns take turns forever."},
+    {"ino": "sim/pattern.ino", "lines": [24, 30]}
+   ]
+  },
+  {
+   "h": "Full sketch",
+   "blocks": [
+    {"ino": "sim/pattern.ino"}
+   ]
+  },
+  {
+   "h": "Run it: sample Serial Monitor output",
+   "blocks": [
+    {"img": "sim/pattern_screen.mp4", "t": 12.3, "width": "100%",
+     "caption": "The project running in Tinkercad Circuits (real screen)"},
+    {"output": [
+     "Mode 1: chase x3, total blinks: 9",
+     "Mode 2: blinkAll x2, total blinks: 6",
+     "Mode 1: chase x3, total blinks: 9",
+     "Mode 2: blinkAll x2, total blinks: 6"
+    ]}
+   ]
+  }
+ ],
+ "summary": [
+  "A flowchart helps you plan `if`/`else` and loops before you code",
+  "Functions keep each pattern in its own small, reusable block",
+  "A parameter (`times`) lets one function do the job a different number of times",
+  "A global counter plus arithmetic (`blinks = blinks + 3`) builds the report",
+  "`mode = mode + 1` with a wrap-around makes the patterns take turns"
+ ],
+ "exercises": [
+  "Add a third pattern as a new function (for example, lights running from 13 back to 11) and a `mode == 3` branch. Remember to change the wrap-around to `mode > 3`.",
+  "Make a variable `speed` and use it instead of the number 200 in `chase()`. Try 100 and 400.",
+  "Print the total number of blinks since power-on, not only for one pass of `loop()`."
+ ]
+}

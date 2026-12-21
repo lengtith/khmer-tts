@@ -1,0 +1,2 @@
+Source: https://kit.seksaatech.com/ (Capacitor page): /assets/images/electronic-component/Figure-5-capacitor,6,7.png; icon /assets/image-icon/Capacitor.png
+Downloaded 2026-12-09, byte-for-byte (see SHA256SUMS).

@@ -1,0 +1,10 @@
+{
+ "f0": 89.22,
+ "cps": 10.77,
+ "rms": -23.43,
+ "max_pause": 1.2,
+ "st_sd": 3.02,
+ "st_range": 8.73,
+ "master": true,
+ "source": "voices/jukeleang_5 (designed, seed 5, -2 st), clip deep_3"
+}

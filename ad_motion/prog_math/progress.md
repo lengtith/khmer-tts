@@ -1,0 +1,1 @@
+# Programming lesson 4 — arithmetic operators (Arduino course remake), lab style. Script accepted unchanged 2026-12-11. Sim: assets/sim/math.ino prints every result (7,10,-8,15,3,3.33,1,3), Serial Monitor clip; results checked against C semantics in tests.

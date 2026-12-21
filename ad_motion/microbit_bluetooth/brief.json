@@ -1,0 +1,223 @@
+{
+  "video_title": "បញ្ជា micro:bit ពីទូរស័ព្ទដៃ ដោយប្រើ Bluetooth ដែលមានស្រាប់",
+  "english_title": "Control micro:bit from your phone with its built-in Bluetooth",
+  "series": "Electronics and Robotics Fundamentals",
+  "brand": "Seksaa Tech Academy",
+  "language": "km-KH",
+  "difficulty_level": "Beginner",
+  "video_format": {
+    "primary_aspect_ratio": "16:9",
+    "secondary_aspect_ratio": null,
+    "note": "16:9 only",
+    "presentation_style": "Lab style 4 + MakeCode screen",
+    "voice": "Dara (male explainer)"
+  },
+  "estimated_duration_seconds": 240,
+  "equipment": [
+    "BBC micro:bit (V2 recommended)",
+    "USB cable",
+    "Android phone or iPhone",
+    "Bluefruit Connect app (Adafruit, free, Android + iOS)",
+    "Optional: L298N + DC motor from the L298N video"
+  ],
+  "script_scenes": [
+    {
+      "scene_number": 1,
+      "segment": "Hook",
+      "duration_seconds": 20,
+      "visual": "A phone sends a command; the micro:bit shows a heart; no extra module on the board.",
+      "text_overlay": [
+        "No extra module",
+        "Android + iPhone"
+      ],
+      "voice_over_khmer": "នៅក្នុងវីដេអូមុនៗ យើងប្រើ HC-05 ដើម្បីភ្ជាប់ Arduino ជាមួយទូរស័ព្ទ។ ប៉ុន្តែ micro:bit មាន Bluetooth នៅលើបន្ទះស្រាប់។ ក្នុងវីដេអូនេះ យើងនឹងបញ្ជា micro:bit ពីទូរស័ព្ទដៃដោយផ្ទាល់ ដោយមិនចាំបាច់មានម៉ូឌុលបន្ថែមអ្វីទាំងអស់។"
+    },
+    {
+      "scene_number": 2,
+      "segment": "Bluetooth Low Energy",
+      "duration_seconds": 20,
+      "visual": "Antenna area of the micro:bit glows; phone icons Android and iPhone both with ticks.",
+      "text_overlay": [
+        "Bluetooth Low Energy",
+        "Android ✓",
+        "iPhone ✓"
+      ],
+      "voice_over_khmer": "Bluetooth របស់ micro:bit គឺជា Bluetooth Low Energy ដែលប្រើថាមពលតិច។ អត្ថប្រយោជន៍ធំមួយ គឺវាអាចភ្ជាប់បានទាំងទូរស័ព្ទ Android និង iPhone ខុសពី HC-05 ដែលភាគច្រើនប្រើបានតែជាមួយ Android ប៉ុណ្ណោះ។"
+    },
+    {
+      "scene_number": 3,
+      "segment": "Why MakeCode for this lesson",
+      "duration_seconds": 20,
+      "visual": "MicroPython logo-free panel with a 'no Bluetooth' tag; MakeCode panel with Bluetooth extension.",
+      "text_overlay": [
+        "MicroPython: no Bluetooth",
+        "MakeCode: Bluetooth ✓"
+      ],
+      "voice_over_khmer": "សម្គាល់ថា MicroPython នៅលើ micro:bit មិនគាំទ្រ Bluetooth ទេ ព្រោះអង្គចងចាំមិនគ្រប់គ្រាន់។ ដូច្នេះ សម្រាប់មេរៀននេះ យើងប្រើ MakeCode វិញ ដែលមាន Extension សម្រាប់ Bluetooth។"
+    },
+    {
+      "scene_number": 4,
+      "segment": "Add the Bluetooth Extension",
+      "duration_seconds": 25,
+      "visual": "MakeCode: Extensions → bluetooth; dialog says it will remove radio; accept.",
+      "text_overlay": [
+        "Extensions → bluetooth",
+        "Radio is removed"
+      ],
+      "voice_over_khmer": "នៅក្នុង MakeCode យើងចុចលើ Extensions ហើយជ្រើសរើស bluetooth។ MakeCode នឹងប្រាប់ថា វានឹងដក Radio ចេញ ព្រោះ Bluetooth និង Radio មិនអាចប្រើព្រមគ្នាក្នុងកម្មវិធីតែមួយបានទេ។ យើងចុចយល់ព្រម។"
+    },
+    {
+      "scene_number": 5,
+      "segment": "No Pairing Required",
+      "duration_seconds": 20,
+      "visual": "MakeCode Project Settings: 'No Pairing Required: Anyone can connect via Bluetooth' selected.",
+      "text_overlay": [
+        "Project Settings",
+        "No Pairing Required"
+      ],
+      "voice_over_khmer": "បន្ទាប់មក យើងចូលទៅ Project Settings ហើយជ្រើសរើស No Pairing Required។ ការកំណត់នេះ អនុញ្ញាតឱ្យទូរស័ព្ទភ្ជាប់ទៅ micro:bit បានភ្លាមៗ ដោយមិនចាំបាច់ផ្គូផ្គងជាមុន។ វាងាយស្រួលសម្រាប់ការរៀន។"
+    },
+    {
+      "scene_number": 6,
+      "segment": "Start the UART Service",
+      "duration_seconds": 25,
+      "visual": "Blocks: on start → bluetooth uart service; on bluetooth connected → show icon Yes; disconnected → show icon No.",
+      "text_overlay": [
+        "bluetooth uart service",
+        "connected = ✓",
+        "disconnected = ✕"
+      ],
+      "voice_over_khmer": "នៅក្នុង on start យើងដាក់ប្លុក bluetooth uart service។ UART Service អនុញ្ញាតឱ្យទូរស័ព្ទ និង micro:bit ផ្ញើអក្សរទៅវិញទៅមកបាន។ យើងក៏បន្ថែមប្លុក on bluetooth connected ឱ្យបង្ហាញសញ្ញាធីក និង on bluetooth disconnected ឱ្យបង្ហាញសញ្ញាខ្វែង ដើម្បីដឹងថាភ្ជាប់បានឬនៅ។"
+    },
+    {
+      "scene_number": 7,
+      "segment": "Receive Commands",
+      "duration_seconds": 30,
+      "visual": "Block: on bluetooth uart data received '#' → read until '#' → if 1 heart, if 0 clear.",
+      "text_overlay": [
+        "on uart data received #",
+        "1# = ♥",
+        "0# = clear"
+      ],
+      "voice_over_khmer": "បន្ទាប់មក យើងប្រើប្លុក on bluetooth uart data received ហើយជ្រើសរើសសញ្ញា # ជាចំណុចបញ្ចប់នៃពាក្យបញ្ជា។ micro:bit អានអក្សររហូតដល់សញ្ញា # ហើយពិនិត្យ។ បើទទួលបានលេខ ១ អេក្រង់បង្ហាញរូបបេះដូង។ បើទទួលបានលេខ ០ អេក្រង់រលត់។"
+    },
+    {
+      "scene_number": 8,
+      "segment": "Send to the Phone",
+      "duration_seconds": 20,
+      "visual": "Block: on button A pressed → bluetooth uart write string 'A'; text appears on the phone.",
+      "text_overlay": [
+        "button A → phone",
+        "uart write string"
+      ],
+      "voice_over_khmer": "ការទំនាក់ទំនងនេះ ធ្វើការបានទាំងពីរទិស។ នៅពេលយើងចុចប៊ូតុង A យើងប្រើប្លុក bluetooth uart write string ដើម្បីផ្ញើអក្សរទៅទូរស័ព្ទវិញ។"
+    },
+    {
+      "scene_number": 9,
+      "segment": "Connect with the App",
+      "duration_seconds": 30,
+      "visual": "Phone (our own drawing): Bluefruit Connect lists 'BBC micro:bit', connect, open UART, type 1#, send; heart appears.",
+      "text_overlay": [
+        "Bluefruit Connect",
+        "UART",
+        "Send 1#"
+      ],
+      "voice_over_khmer": "នៅលើទូរស័ព្ទ យើងដំឡើងកម្មវិធី Bluefruit Connect ដែលមានទាំងនៅលើ Android និង iPhone។ បើក Bluetooth នៅលើទូរស័ព្ទ ហើយបើកកម្មវិធី។ យើងនឹងឃើញឈ្មោះ BBC micro:bit យើងចុចភ្ជាប់ ហើយជ្រើសរើស UART។ វាយ ១# រួចចុចផ្ញើ អេក្រង់ micro:bit បង្ហាញរូបបេះដូងភ្លាម។"
+    },
+    {
+      "scene_number": 10,
+      "segment": "Control a Motor",
+      "duration_seconds": 25,
+      "visual": "Add the L298N circuit from the L298N video: F#, B#, S# drive the motor; arrows on the LEDs.",
+      "text_overlay": [
+        "F# = Forward",
+        "B# = Backward",
+        "S# = Stop"
+      ],
+      "voice_over_khmer": "យើងអាចយកគោលការណ៍ដូចគ្នានេះ ទៅបញ្ជាម៉ូទ័រតាមរយៈ L298N។ ផ្ញើ F# ម៉ូទ័រវិលទៅមុខ។ ផ្ញើ B# ម៉ូទ័រវិលថយក្រោយ។ ផ្ញើ S# ម៉ូទ័រឈប់។ យើងប្រើ Pin ដូចក្នុងវីដេអូ L298N គឺ P2 ទៅ ENA, P8 ទៅ IN1 និង P16 ទៅ IN2។",
+      "command_mapping": {
+        "1#": "Heart",
+        "0#": "Clear",
+        "F#": "Forward",
+        "B#": "Backward",
+        "S#": "Stop"
+      }
+    },
+    {
+      "scene_number": 11,
+      "segment": "Limits",
+      "duration_seconds": 20,
+      "visual": "One phone icon connected, a second greyed out; radio icon crossed out; distance fading.",
+      "text_overlay": [
+        "One phone at a time",
+        "No Radio with Bluetooth",
+        "Stay close"
+      ],
+      "voice_over_khmer": "មានចំណុចមួយចំនួនដែលត្រូវចងចាំ។ micro:bit ភ្ជាប់បានតែទូរស័ព្ទមួយក្នុងពេលតែមួយ។ យើងមិនអាចប្រើ Radio និង Bluetooth ព្រមគ្នាបានទេ។ ហើយចម្ងាយទំនាក់ទំនងអាស្រ័យលើបរិស្ថាន ដូច្នេះគួរនៅជិតៗ micro:bit។"
+    },
+    {
+      "scene_number": 12,
+      "segment": "Conclusion",
+      "duration_seconds": 20,
+      "visual": "Phone → micro:bit → motor chain.",
+      "text_overlay": [
+        "Phone",
+        "micro:bit",
+        "L298N",
+        "Motor"
+      ],
+      "voice_over_khmer": "សរុបមក ជាមួយ Bluetooth ដែលមានស្រាប់ micro:bit អាចទទួល និងផ្ញើពាក្យបញ្ជាពីទូរស័ព្ទដៃបានដោយផ្ទាល់ ទាំង Android និង iPhone ដោយមិនចាំបាច់មានម៉ូឌុលបន្ថែម។ វាជាជំហានដំបូងសម្រាប់បង្កើតរ៉ូបូត ឬឧបករណ៍ឆ្លាតវៃដែលបញ្ជាពីចម្ងាយ។"
+    }
+  ],
+  "microbit_example": {
+    "title": "Bluetooth UART commands",
+    "editor": "MakeCode + bluetooth extension, Project Settings: No Pairing Required",
+    "javascript": [
+      "function stopMotor () {",
+      "    pins.analogWritePin(AnalogPin.P2, 0)",
+      "}",
+      "function drive (in1: number, in2: number) {",
+      "    stopMotor()",
+      "    basic.pause(300)",
+      "    pins.digitalWritePin(DigitalPin.P8, in1)",
+      "    pins.digitalWritePin(DigitalPin.P16, in2)",
+      "    pins.analogWritePin(AnalogPin.P2, 700)",
+      "}",
+      "bluetooth.onBluetoothConnected(function () {",
+      "    basic.showIcon(IconNames.Yes)",
+      "})",
+      "bluetooth.onBluetoothDisconnected(function () {",
+      "    stopMotor()",
+      "    basic.showIcon(IconNames.No)",
+      "})",
+      "bluetooth.onUartDataReceived(serial.delimiters(Delimiters.Hash), function () {",
+      "    let cmd = bluetooth.uartReadUntil(serial.delimiters(Delimiters.Hash))",
+      "    if (cmd == \"1\") {",
+      "        basic.showIcon(IconNames.Heart)",
+      "    } else if (cmd == \"0\") {",
+      "        basic.clearScreen()",
+      "    } else if (cmd == \"F\") {",
+      "        drive(1, 0)",
+      "        basic.showArrow(ArrowNames.North)",
+      "    } else if (cmd == \"B\") {",
+      "        drive(0, 1)",
+      "        basic.showArrow(ArrowNames.South)",
+      "    } else if (cmd == \"S\") {",
+      "        stopMotor()",
+      "        basic.showIcon(IconNames.No)",
+      "    }",
+      "})",
+      "input.onButtonPressed(Button.A, function () {",
+      "    bluetooth.uartWriteString(\"A\")",
+      "})",
+      "bluetooth.startUartService()",
+      "stopMotor()"
+    ]
+  },
+  "production_notes": {
+    "micropython": "MicroPython for micro:bit has no Bluetooth support, so this lesson uses MakeCode.",
+    "app": "Bluefruit Connect (Adafruit): draw the phone screens ourselves, no app logo/screenshots unless the user records them.",
+    "safety": "Disconnect handler stops the motor (lost link = stop).",
+    "verify": "Test on a real micro:bit + phone before recording the screen parts."
+  }
+}

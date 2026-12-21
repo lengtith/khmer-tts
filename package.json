@@ -1,0 +1,22 @@
+{
+  "name": "khmer-tts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Seksaa Khmer videos: VoxCPM voice-over, motion renderers, AI B-roll (ComfyUI)",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "postinstall": "node scripts/setup.mjs",
+    "setup": "node scripts/setup.mjs",
+    "setup:force": "node scripts/setup.mjs --force",
+    "py": "node scripts/py.mjs",
+    "test": "node scripts/py.mjs ai_video/test_ai_video.py && node scripts/py.mjs lab/test_review.py",
+    "test:ai": "node scripts/py.mjs ai_video/test_ai_video.py",
+    "review": "node scripts/py.mjs lab/review.py",
+    "vo": "node scripts/py.mjs -m vo_style.record",
+    "ai:gen": "node scripts/py.mjs -m ai_video.gen",
+    "ai:ping": "node scripts/py.mjs -m ai_video.gen --ping",
+    "ai:check": "node scripts/py.mjs -m ai_video.gen --check"
+  }
+}

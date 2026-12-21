@@ -1,0 +1,11 @@
+uno.png: Tinkercad Arduino Uno R3 (copy of arduino_uno/assets/uno.png, from prog_intro/assets)
+DC-Motor.png: kit.seksaatech.com icon (copy of arduino_uno/assets/DC-Motor.png, from microcontroller/assets)
+ref/: user images from temp/l293n_motor_driver (renamed):
+  l298n_closeup_jumper.png      <- 16e47516-4ed0-4af8-b77d-d2ac004dfeaa.png
+  kit_flatlay_psu_wires.png     <- 32bdfbd6-c553-4b73-ac05-cb41e89ecf2e.png
+  l298n_front.png               <- 44626915-03e8-45ae-8951-058df82cb49c.png
+  dual_hbridge_two_motors.png   <- 44c779b3-7035-41c0-8c6a-ac41740b65ae.png
+  uno_l298n_motor.png           <- 58bb4651-bc41-490b-be6c-1fb14a951aea.png
+  l298n_heat.png                <- 5ecd0cca-5201-45b2-95dc-681f3a2783bf.png
+The L298N module itself is code-drawn (l298n_scenes.draw_module), top view, standard red module layout.
+brief.json: unchanged copy of the user's temp/l293n_motor_driver/script.json

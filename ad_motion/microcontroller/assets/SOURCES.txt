@@ -1,0 +1,11 @@
+microbit.png, extension_board.png: from ldr/assets/photos (Slide_LDR_Sensor.pptx, Seksaa Tech)
+others: https://kit.seksaatech.com/assets/image-icon/<name>
+a63ed43425f31580bdfae9d6b2d6828a415b73e4d55ee9c2ea01fb9df2820c20  assets/DC-Motor.png
+a1c544beac90037ae54f288afa90dc8897f876a1c5c664597a450873ae2d8db8  assets/Electronic-Switch.png
+7d4965e86f8cd4f578eca15cb78b7285bb0c17137edaee8609869a8d7e5e5211  assets/extension_board.png
+5c161cdb94753627ae67e99c24f2c9f1fd9171d2c435ff38157c63cf7285e95f  assets/Jumper-wire.png
+f093e0a983da06d0b8d489bc2181ecd24586e18f1966d718794a70f5aee3cb6a  assets/LED-icon.png
+3c0e00c44b62c237df270c9734ba4c97478bb7972a705879a693ae927c8b6eda  assets/microbit.png
+f1856e2b5c0389d595ef6e757cd0620b8701939627338195c26f58fdaffa3b70  assets/Oscilloscope.png
+beeda428de46982431b9ab9fa571add53978da2b684699dbb49253bd1b66bd0c  assets/Potentiometer.png
+9fa569217cf229421bbe8f1d08712150be9a1894ad38c7c9d1171e6493b27d43  assets/Temperature-Sensor.png

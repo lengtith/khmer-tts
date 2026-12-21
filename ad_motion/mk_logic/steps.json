@@ -1,0 +1,167 @@
+{
+ "tool": "makecode",
+ "project": "Logic with micro:bit",
+ "expect_js": "basic.forever(function () { if (input.logoIsPressed()) { basic.showIcon(IconNames.Heart) } else { basic.showIcon(IconNames.SmallHeart) } })",
+ "intro": [
+  {
+   "do": "wait",
+   "args": {
+    "s": 2.5
+   }
+  },
+  {
+   "do": "press",
+   "args": {
+    "input": "logo"
+   }
+  },
+  {
+   "do": "wait",
+   "args": {
+    "s": 1.5
+   }
+  },
+  {
+   "do": "press",
+   "args": {
+    "input": "logo"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "line": "01",
+   "do": "point",
+   "args": {
+    "block": "forever"
+   },
+   "show": {
+    "zoom": true,
+    "circle": true
+   }
+  },
+  {
+   "line": "02",
+   "do": "category",
+   "args": {
+    "name": "Logic"
+   },
+   "show": {
+    "circle": true
+   }
+  },
+  {
+   "line": "02",
+   "do": "drag",
+   "args": {
+    "block": "if true then else",
+    "to": "forever.body"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "03",
+   "do": "point",
+   "args": {
+    "block": "if true then else"
+   },
+   "show": {
+    "zoom": true,
+    "sticker": "thinking"
+   }
+  },
+  {
+   "line": "04",
+   "do": "category",
+   "args": {
+    "name": "Input"
+   },
+   "show": {
+    "circle": true
+   }
+  },
+  {
+   "line": "04",
+   "do": "drag",
+   "args": {
+    "block": "logo is pressed",
+    "to": "if.condition"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "05",
+   "do": "category",
+   "args": {
+    "name": "Basic"
+   },
+   "show": {
+    "circle": true
+   }
+  },
+  {
+   "line": "05",
+   "do": "drag",
+   "args": {
+    "block": "show icon",
+    "to": "if.then"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "06",
+   "do": "category",
+   "args": {
+    "name": "Basic"
+   }
+  },
+  {
+   "line": "06",
+   "do": "drag",
+   "args": {
+    "block": "show icon",
+    "to": "if.else"
+   },
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "06",
+   "do": "set_field",
+   "args": {
+    "block": "show icon@2",
+    "field": "icon",
+    "value": "IconNames.SmallHeart"
+   },
+   "show": {
+    "zoom": true,
+    "circle": true
+   }
+  },
+  {
+   "line": "07",
+   "do": "run",
+   "show": {
+    "zoom": true
+   }
+  },
+  {
+   "line": "08",
+   "do": "press",
+   "args": {
+    "input": "logo"
+   },
+   "show": {
+    "zoom": true,
+    "sticker": "wow"
+   }
+  }
+ ]
+}

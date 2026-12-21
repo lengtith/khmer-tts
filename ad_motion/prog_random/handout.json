@@ -1,0 +1,75 @@
+{
+ "lesson": "Forge2C Week 5",
+ "title": "Random Numbers",
+ "subtitle": "random(), seeds, logic operators, an electronic dice and a reaction game",
+ "objectives": [
+  "`random(min, max)` and `random(max)`: which numbers can come out",
+  "Why the numbers repeat after a reset (pseudo-random)",
+  "Seeding with `randomSeed()`, a floating analog pin or human timing",
+  "Logic operators `&&`, `||` and `!`",
+  "Projects: an electronic dice and a reaction-time game"
+ ],
+ "sections": [
+  {
+   "h": "random()",
+   "blocks": [
+    {"p": "Sometimes we do not want the same thing every time, like rolling a die: we need random numbers. In `setup()` a `for` loop prints `random(1, 101)` five times, each followed by a space."},
+    {"ino": "sim/rand5.ino", "lines": [1, 11]},
+    {"output": ["8 50 74 59 31"]},
+    {"p": "`random()` takes two numbers. The first one can come out, the second one never does, so `random(1, 101)` gives 1 to 100. With one number, `random(10)` gives 0 to 9."}
+   ]
+  },
+  {
+   "h": "Pseudo-random and seeds",
+   "blocks": [
+    {"p": "The five numbers look random, but after a reset the same five come out again. The reference calls them **pseudo-random**: they are calculated by a math formula, so the order is the same at every start."},
+    {"p": "`randomSeed(10)` sets a seed and the numbers change, but after a reset they repeat again: a fixed seed gives a fixed sequence."},
+    {"ino": "sim/seed.ino", "lines": [1, 12]},
+    {"output": ["71 44 2 93 66", "(the same after a reset)"]},
+    {"p": "We need a seed that is different every time the Arduino starts. One way: read an analog pin with nothing connected. The pin floats, so `analogRead(A0)` gives a number from 0 to 1023 that we cannot guess."},
+    {"code": "// leave A0 unconnected\nrandomSeed(analogRead(A0));"},
+    {"tip": "This works on a real Arduino board, and only when nothing is connected to A0. In the Tinkercad simulator the floating pin reads the same value every time."},
+    {"p": "Another way: measure how long a person takes to press a button or send text. Nobody presses at exactly the same moment, so it is a good seed."},
+    {"code": "Serial.println(\"Press the button\");\nwhile (digitalRead(BUTTON) == HIGH) {\n}\nrandomSeed(micros());"}
+   ]
+  },
+  {
+   "h": "Project 1: electronic dice",
+   "blocks": [
+    {"p": "Circuit: a pushbutton from pin 2 to GND (`INPUT_PULLUP`). Each press, `random(1, 7)` gives 1 to 6 and we print it."},
+    {"ino": "sim/dice.ino", "lines": [1, 17]},
+    {"output": ["Press to roll", "You rolled 3", "You rolled 1", "You rolled 2"]}
+   ]
+  },
+  {
+   "h": "Logic operators",
+   "blocks": [
+    {"table": [["Operator", "Name", "True when"],
+               ["`a && b`", "AND", "both are true"],
+               ["`a || b`", "OR", "at least one is true"],
+               ["`!a`", "NOT", "flips true and false"]]}
+   ]
+  },
+  {
+   "h": "Project 2: reaction game",
+   "blocks": [
+    {"p": "Add an LED on pin 13 (220 Ω to GND). The Arduino waits a random 1 to 5 seconds, then turns the LED on; press the button as fast as you can. If the button is pressed AND the LED is not on yet (`!ledOn`), the press was too early: print Too early! and start again. Otherwise we measure the time in milliseconds."},
+    {"ino": "sim/reaction.ino", "lines": [1, 33]},
+    {"output": ["Get ready...", "Too early!", "Get ready...", "Reaction: 492 ms"]}
+   ]
+  },
+  {
+   "h": "Challenge",
+   "blocks": [
+    {"p": "Ask how many sides the die has, then roll a number from 1 to that number. What if someone types 0 or a negative number?"}
+   ]
+  }
+ ],
+ "summary": [
+  "`random(min, max)` never returns max; `random(max)` starts at 0.",
+  "The numbers are pseudo-random: without a new seed they repeat after a reset.",
+  "Seed with `randomSeed(analogRead(A0))` (A0 floating) or with human timing.",
+  "`&&` AND, `||` OR, `!` NOT.",
+  "Random numbers make games and projects come alive."
+ ]
+}

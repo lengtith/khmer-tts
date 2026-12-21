@@ -1,0 +1,50 @@
+[
+ {
+  "id": "00",
+  "scene": "hook",
+  "chunk": 0,
+  "vo": "ម្ចាស់ហាងការ និងហាងបោះពុម្ព។ អាចបង្កើតគំរូសំបុត្រផ្ទាល់ខ្លួន ឲ្យអតិថិជនម្នាក់ៗ ចាប់ពីត្រឹមតែ កៅសិបប្រាំបួនសេន។",
+  "screen": "iInvited Partner · 'Your own designs' · big $0.99 · tiers 5 pages $0.99 / 9 pages $9.99 / No limit $19.99",
+  "keywords": []
+ },
+ {
+  "id": "01",
+  "scene": "portal",
+  "chunk": 1,
+  "vo": "ក្នុងផតថលដៃគូរបស់អ្នក ចាប់ផ្តើមរចនាម៉ូដថ្មីៗ ដើម្បីទុកជាគំរូ ក្នុងស្ទូឌីយោដូចក្រុមការងារ អាយអ៊ីនវ៉ៃធីត។",
+  "screen": "REC (web console in a glossy laptop): Template → 'Start a new design' → pick tier → Studio editor building pages",
+  "keywords": []
+ },
+ {
+  "id": "02",
+  "scene": "private",
+  "chunk": 2,
+  "vo": "ម៉ូដរបស់អ្នករក្សាទុកជាលក្ខណៈឯកជន សម្រាប់តែអតិថិជនរបស់អ្នក និងមានឈ្មោះហាងអ្នក។",
+  "screen": "REC: My Designs · 'Private' badge · 'Made with iInvited · Designed by {shop}' end page",
+  "keywords": []
+ },
+ {
+  "id": "03",
+  "scene": "remote",
+  "chunk": 3,
+  "vo": "ផ្ញើតំណភ្ជាប់ឲ្យអតិថិជន ហើយផ្ជាប់ម៉ូដធៀបឲ្យគាត់តាមរយៈទូរស័ព្ទ ដោយមិនបាច់មកហាងទេ។",
+  "screen": "REC: Client → add client → join link · phone 'Connect' · project 'Assign to a client' → Assign · 'No shop visit needed'",
+  "keywords": []
+ },
+ {
+  "id": "04",
+  "scene": "copy",
+  "chunk": 4,
+  "vo": "ម៉ូដដដែល អាចចម្លងឲ្យអតិថិជនម្នាក់ទៀត? បានភ្លាមៗ។",
+  "screen": "REC: project card 'Copy' → choose another client",
+  "keywords": []
+ },
+ {
+  "id": "05",
+  "scene": "close",
+  "chunk": 5,
+  "vo": "ចូលរួមឥតគិតថ្លៃ រចនាម៉ូដក៏ឥតគិតថ្លៃ បង់តែពេលប្រើឲ្យអតិថិជន។ កំណត់តម្លៃលក់ដោយខ្លួនឯង។ ចុះឈ្មោះជាដៃគូ អាយអ៊ីនវ៉ៃធីត ថ្ងៃនេះ។ ទូរស័ព្ទ ឬតេឡេក្រាម សូន្យ មួយ ពីរ ប្រាំ ប្រាំ ប្រាំ សូន្យ ប្រាំបី សូន្យ។",
+  "screen": "End card: 'Free to join · Designs from $0.99 · You set your price' · iinvited.io/partners · 012 555 080 (Phone/Telegram) · info@seksaatech.com",
+  "keywords": []
+ }
+]

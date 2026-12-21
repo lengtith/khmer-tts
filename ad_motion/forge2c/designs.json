@@ -1,0 +1,30 @@
+{
+ "prog_scope": {
+  "name": "Forge2C W1 Scope - Button Counter",
+  "url": "https://www.tinkercad.com/things/bD1CsE8XXkE/editel"
+ },
+ "prog_arrays": {
+  "name": "Forge2C W2 Arrays - LED Bar and Melody",
+  "url": "https://www.tinkercad.com/things/bwHWcDHbZua/editel"
+ },
+ "prog_string": {
+  "name": "Forge2C W3 String - Light Sensor Report",
+  "url": "https://www.tinkercad.com/things/iRvERRJJZaV/editel"
+ },
+ "prog_serial_in": {
+  "name": "Forge2C W4 Serial Input - Command Console",
+  "url": "https://www.tinkercad.com/things/9jN9thUwnBZ/editel"
+ },
+ "prog_random": {
+  "name": "Forge2C W5 Random - Dice and Reaction Game",
+  "url": "https://www.tinkercad.com/things/a53qSJiy3uc/editel"
+ },
+ "prog_debug": {
+  "name": "Forge2C W6 Debugging - Broken Counter",
+  "url": "https://www.tinkercad.com/things/9UNyS3dpRuR/editel"
+ },
+ "prog_simon": {
+  "name": "Forge2C W6 Color Memory Game",
+  "url": "https://www.tinkercad.com/things/jGYie32oPRT/editel"
+ }
+}

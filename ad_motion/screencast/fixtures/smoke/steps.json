@@ -1,0 +1,14 @@
+{"tool": "makecode", "project": "smoke rec",
+ "expect_js": "basic.forever(function () { if (input.logoIsPressed()) { basic.showIcon(IconNames.Heart) } else { basic.showIcon(IconNames.SmallHeart) } })",
+ "steps": [
+  {"line": "00", "do": "category", "args": {"name": "Logic"}, "show": {"circle": true}},
+  {"line": "00", "do": "drag", "args": {"block": "if true then else", "to": "forever.body"}, "show": {"zoom": true}},
+  {"line": "01", "do": "category", "args": {"name": "Input"}},
+  {"line": "01", "do": "drag", "args": {"block": "logo is pressed", "to": "if.condition"}, "show": {"zoom": true}},
+  {"line": "02", "do": "category", "args": {"name": "Basic"}},
+  {"line": "02", "do": "drag", "args": {"block": "show icon", "to": "if.then"}},
+  {"line": "02", "do": "category", "args": {"name": "Basic"}},
+  {"line": "02", "do": "drag", "args": {"block": "show icon", "to": "if.else"}},
+  {"line": "02", "do": "set_field", "args": {"block": "show icon@2", "field": "icon", "value": "IconNames.SmallHeart"}},
+  {"line": "03", "do": "run"},
+  {"line": "03", "do": "press", "args": {"input": "logo"}, "show": {"sticker": "wow"}}]}

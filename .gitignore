@@ -1,0 +1,83 @@
+# ---- Secrets / env (never commit) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+**/*secret*
+**/*credential*
+# Browser login sessions (Tinkercad / Playwright profiles hold cookies)
+**/.tinkercad_profile/
+**/tinkercad_profile/
+**/clips/profile/
+**/storage_state*.json
+
+# ---- Python / tooling ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+*.log
+.claude/settings.local.json
+
+# ---- Generated output ----
+out/
+temp/
+**/vo/
+**/vo_v*/
+**/cache/
+**/sheet/
+**/assets/rec/
+**/assets/sim/*.mp4
+**/assets/stock/
+**/assets/ai/
+
+# ---- Media (renders, VO takes, footage, images, models) ----
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.gif
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.psd
+*.pdf
+*.pptx
+*.zip
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.gguf
+*.onnx
+*.bin
+*.db
+*.db-wal
+*.db-shm
+*.pma
+
+# ---- Scratch / downloaded / extracted ----
+**/_tmp/
+vo_log*.txt
+**/assets/dl/
+**/assets/pptx/
+
+# ---- Node / yarn ----
+node_modules/
+.yarn/
+yarn-error.log

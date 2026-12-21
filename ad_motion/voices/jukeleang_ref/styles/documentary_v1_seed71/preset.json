@@ -1,0 +1,11 @@
+{
+ "f0": 116.04,
+ "cps": 13.8,
+ "rms": -16.63,
+ "max_pause": 0.58,
+ "st_sd": 5.35,
+ "st_range": 16.91,
+ "master": true,
+ "source": "reference video clone, seed 71",
+ "pitch_match": true
+}

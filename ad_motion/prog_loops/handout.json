@@ -1,0 +1,38 @@
+{"lesson": 10, "title": "Loops",
+ "subtitle": "Repeating code with while, for and do-while",
+ "objectives": ["How a loop differs from Arduino's `loop()` function", "The `while` loop and how to avoid an infinite loop",
+  "The three parts of a `for` loop", "`do-while`: runs at least once", "Leaving early with `break`, skipping with `continue`"],
+ "sections": [
+  {"h": "Why loops?", "blocks": [
+   {"p": "To do a job three times we could write the same code three times. But a thousand times would be exhausting. So we use a **loop**."},
+   {"p": "These loops are different from Arduino's `loop()` function. They repeat one part of the code again and again, controlled by a condition."}]},
+  {"h": "while", "blocks": [
+   {"p": "The simplest loop is `while`. We declare a counter `i = 0`, then write `while (i < 3)`. The code in the curly braces runs again and again **as long as the condition is true**."},
+   {"ino": "sim/loops.ino", "lines": [9, 15]},
+   {"p": "If we never change `i`, it stays 0 and Hello world is printed forever. That is why we add `i = i + 1` at the end of the loop. Now it prints three times, then done."},
+   {"output": ["-- while --", "Hello world", "Hello world", "Hello world", "done"]}]},
+  {"h": "Tracing the loop", "blocks": [
+   {"table": [["i", "i < 3 ?", "Action"], ["0", "true", "print"], ["1", "true", "print"], ["2", "true", "print"], ["3", "false", "leave the loop"]]},
+   {"p": "In a flowchart, a `while` loop checks the condition first. True: do the work, then go back and check again. False: exit."}]},
+  {"h": "for", "blocks": [
+   {"p": "A `for` loop is good for doing a job a set number of times. It has three parts separated by semicolons:"},
+   {"code": "for (i = 0; i < 3; i++) {\n  Serial.println(\"Hello world\");\n}"},
+   {"list": ["**Start**: `i = 0`, done only once", "**Condition**: `i < 3`, checked before every round", "**Step**: `i++`, after every round"]},
+   {"p": "The result is the same as the `while` loop: three prints, then done."}]},
+  {"h": "do-while", "blocks": [
+   {"p": "A `do-while` loop checks its condition at the **end**, so the code runs at least once, even when the condition is false."},
+   {"ino": "sim/loops.ino", "lines": [25, 29]},
+   {"output": ["-- do while --", "Hello world", "done"]}]},
+  {"h": "break", "blocks": [
+   {"p": "`break` leaves the loop immediately. When `a == 2` we break, so it prints only twice."},
+   {"ino": "sim/loops.ino", "lines": [33, 43]},
+   {"output": ["-- break --", "Hello world", "Hello world", "done"]}]},
+  {"h": "continue", "blocks": [
+   {"p": "`continue` jumps back to the top of the loop, skipping the rest of the code. When `a == 2` we skip `i++`, so it prints four times."},
+   {"ino": "sim/loops.ino", "lines": [47, 57]},
+   {"output": ["-- continue --", "Hello world", "Hello world", "Hello world", "Hello world", "done"]}]}],
+ "summary": ["`while (condition)` repeats while the condition is true; change the counter or it never stops.",
+  "`for (start; condition; step)` keeps the counter in one line.", "`do { } while ( );` always runs at least once.",
+  "`break` exits the loop; `continue` skips to the next round."],
+ "exercises": ["Print the numbers 1 to 10 with a `for` loop.", "Make the LED on pin 13 blink 5 times in `setup()` with a `while` loop, then stay off.",
+  "Draw a flowchart for the `break` and the `continue` examples."]}

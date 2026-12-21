@@ -1,0 +1,6 @@
+uno.png: Tinkercad 'Arduino Uno R3' component (copied from prog_intro)
+sim/if.mp4: Tinkercad 'Arduino Uno' design running sim/if.ino via lab/tc_serial.py, Serial Monitor crop; recorded 2026-12-11
+1fbc6d26c4f8b03f2ea54c897d1b6ee2ec0510e3301db8c36d00f5b53e925877 uno.png
+8e9e4a6a551f0f6f670a4ac8de923833f3cabe713050c9804985465f34859563 sim/if.mp4
+sim/if_screen.mp4: whole Tinkercad page (1920x1080 layout, cropped to the code panel) running sim/if.ino via lab/tc_serial.py + lab/tc_screen.py ingest; recorded 2026-12-12
+1189e4dfbea2ab6908a867ea6593c553b4abf16ece6f78422d45810c066faaaf sim/if_screen.mp4

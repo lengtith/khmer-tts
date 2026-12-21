@@ -1,0 +1,9 @@
+{
+ "f0": 197.99,
+ "cps": 13.93,
+ "rms": -26.07,
+ "max_pause": 0.56,
+ "st_sd": 3.83,
+ "st_range": 12.3,
+ "source": "diode/out/ref_chunk5.wav"
+}

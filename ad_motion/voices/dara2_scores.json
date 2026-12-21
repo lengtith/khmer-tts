@@ -1,0 +1,140 @@
+[
+ {
+  "seed": 404,
+  "f0": 101,
+  "anchor": {
+   "dur": 9.0,
+   "pauses": 3,
+   "mean_pause": 0.33,
+   "max_pause": 0.49,
+   "cps": 14.2,
+   "loud_sd": 7.0,
+   "score": 3.42
+  },
+  "sample": {
+   "dur": 11.5,
+   "pauses": 5,
+   "mean_pause": 0.37,
+   "max_pause": 0.55,
+   "cps": 13.5,
+   "loud_sd": 7.0,
+   "score": 3.63
+  },
+  "total": 10.1
+ },
+ {
+  "seed": 303,
+  "f0": 164,
+  "anchor": {
+   "dur": 10.1,
+   "pauses": 5,
+   "mean_pause": 0.31,
+   "max_pause": 0.45,
+   "cps": 12.6,
+   "loud_sd": 6.8,
+   "score": 2.69
+  },
+  "sample": {
+   "dur": 10.7,
+   "pauses": 3,
+   "mean_pause": 0.52,
+   "max_pause": 0.88,
+   "cps": 14.6,
+   "loud_sd": 6.7,
+   "score": 6.57
+  },
+  "total": 10.37
+ },
+ {
+  "seed": 202,
+  "f0": 127,
+  "anchor": {
+   "dur": 8.0,
+   "pauses": 2,
+   "mean_pause": 0.32,
+   "max_pause": 0.39,
+   "cps": 15.9,
+   "loud_sd": 7.7,
+   "score": 4.66
+  },
+  "sample": {
+   "dur": 11.2,
+   "pauses": 3,
+   "mean_pause": 0.5,
+   "max_pause": 0.71,
+   "cps": 13.9,
+   "loud_sd": 7.8,
+   "score": 5.51
+  },
+  "total": 11.51
+ },
+ {
+  "seed": 101,
+  "f0": 141,
+  "anchor": {
+   "dur": 11.0,
+   "pauses": 5,
+   "mean_pause": 0.58,
+   "max_pause": 0.78,
+   "cps": 11.5,
+   "loud_sd": 7.5,
+   "score": 6.9
+  },
+  "sample": {
+   "dur": 11.4,
+   "pauses": 5,
+   "mean_pause": 0.4,
+   "max_pause": 0.73,
+   "cps": 13.7,
+   "loud_sd": 7.8,
+   "score": 5.4
+  },
+  "total": 12.71
+ },
+ {
+  "seed": 42,
+  "f0": 129,
+  "anchor": {
+   "dur": 9.8,
+   "pauses": 4,
+   "mean_pause": 0.62,
+   "max_pause": 0.73,
+   "cps": 13.0,
+   "loud_sd": 7.4,
+   "score": 5.47
+  },
+  "sample": {
+   "dur": 12.0,
+   "pauses": 5,
+   "mean_pause": 0.68,
+   "max_pause": 0.98,
+   "cps": 13.0,
+   "loud_sd": 7.0,
+   "score": 6.97
+  },
+  "total": 13.66
+ },
+ {
+  "seed": 7,
+  "f0": 141,
+  "anchor": {
+   "dur": 8.0,
+   "pauses": 4,
+   "mean_pause": 0.28,
+   "max_pause": 0.61,
+   "cps": 15.9,
+   "loud_sd": 7.2,
+   "score": 5.75
+  },
+  "sample": {
+   "dur": 11.2,
+   "pauses": 6,
+   "mean_pause": 0.47,
+   "max_pause": 0.99,
+   "cps": 13.9,
+   "loud_sd": 8.0,
+   "score": 7.7
+  },
+  "total": 13.86
+ }
+]

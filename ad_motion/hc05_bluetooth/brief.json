@@ -1,0 +1,599 @@
+{
+  "video_title": "ស្វែងយល់ពី HC-05 Bluetooth Module និងគោលការណ៍ដំណើរការ",
+  "english_title": "Understanding HC-05 Bluetooth Module and Wireless Communication",
+  "series": "Electronics and Robotics Fundamentals",
+  "brand": "Seksaa Tech Academy",
+  "language": "km-KH",
+  "estimated_duration_seconds": 420,
+  "difficulty_level": "Beginner",
+  "video_format": {
+    "primary_aspect_ratio": "16:9",
+    "secondary_aspect_ratio": "9:16",
+    "presentation_style": "Host, practical experiments and 3D animations",
+    "voice_over_tone": "Educational, conversational and easy to understand"
+  },
+  "learning_objectives": [
+    "Understand wireless communication",
+    "Understand Bluetooth technology",
+    "Understand the HC-05 Bluetooth module",
+    "Identify HC-05 pins and their functions",
+    "Understand UART serial communication",
+    "Understand Bluetooth pairing",
+    "Understand AT Mode and Data Mode",
+    "Connect HC-05 to Arduino UNO",
+    "Control a DC motor wirelessly using a smartphone"
+  ],
+  "equipment": [
+    "HC-05 Bluetooth breakout module",
+    "Arduino UNO",
+    "Android smartphone",
+    "L298N Motor Driver",
+    "6V DC Motor",
+    "Robot car chassis",
+    "Suitable external power supply",
+    "1kΩ resistor",
+    "2kΩ resistor",
+    "Breadboard",
+    "Jumper wires",
+    "LED",
+    "220Ω resistor"
+  ],
+  "script_scenes": [
+    {
+      "scene_number": 1,
+      "segment": "Hook",
+      "start_time": "00:00",
+      "end_time": "00:25",
+      "duration_seconds": 25,
+      "visual": "Show a smartphone controlling a robot car wirelessly. Demonstrate forward, backward, left, right and stop commands.",
+      "camera_direction": "Start with the host holding a smartphone, then transition to a moving robot car.",
+      "text_overlay": [
+        "Wireless Robot Control",
+        "HC-05 Bluetooth Module"
+      ],
+      "voice_over_khmer": "តើអ្នកធ្លាប់ឆ្ងល់ទេថា ហេតុអ្វីបានជាយើងអាចប្រើទូរស័ព្ទដៃ ដើម្បីបញ្ជារថយន្តរ៉ូបូតឱ្យធ្វើដំណើរទៅមុខ ថយក្រោយ ឬបត់ឆ្វេងស្តាំ ដោយមិនចាំបាច់មានខ្សែភ្ជាប់រវាងទូរស័ព្ទ និងរថយន្ត? តើទូរស័ព្ទអាចបញ្ជូនព័ត៌មានទៅកាន់ Arduino ដោយរបៀបណា? នៅក្នុងវីដេអូនេះ យើងនឹងស្វែងយល់ពីឧបករណ៍មួយដែលមានឈ្មោះថា HC-05 Bluetooth Module។",
+      "assets": [
+        "Smartphone controlling a robot car",
+        "Moving robot car",
+        "Bluetooth wireless signal animation",
+        "HC-05 module close-up"
+      ]
+    },
+    {
+      "scene_number": 2,
+      "segment": "What is Wireless Communication?",
+      "start_time": "00:25",
+      "end_time": "00:55",
+      "duration_seconds": 30,
+      "visual": "Compare two devices connected by a physical cable with two devices communicating through radio waves.",
+      "text_overlay": [
+        "Wired Communication",
+        "Wireless Communication",
+        "Radio Waves"
+      ],
+      "voice_over_khmer": "មុននឹងស្វែងយល់ពី Bluetooth យើងត្រូវយល់ពីការទំនាក់ទំនងរវាងឧបករណ៍អេឡិចត្រូនិកជាមុនសិន។ ជាទូទៅ ឧបករណ៍អេឡិចត្រូនិកអាចផ្លាស់ប្តូរព័ត៌មានតាមរយៈខ្សែ ឬដោយឥតខ្សែ។ ការទំនាក់ទំនងដោយឥតខ្សែ អាចប្រើរលកអេឡិចត្រូម៉ាញេទិច ដើម្បីបញ្ជូនព័ត៌មានពីឧបករណ៍មួយទៅឧបករណ៍មួយទៀត។ Bluetooth គឺជាបច្ចេកវិទ្យាមួយដែលប្រើរលកវិទ្យុសម្រាប់ការទំនាក់ទំនងក្នុងចម្ងាយខ្លី។",
+      "assets": [
+        "Wired communication illustration",
+        "Wireless communication illustration",
+        "Electromagnetic radio wave visualization",
+        "Transmitter and receiver animation"
+      ]
+    },
+    {
+      "scene_number": 3,
+      "segment": "What is Bluetooth?",
+      "start_time": "00:55",
+      "end_time": "01:25",
+      "duration_seconds": 30,
+      "visual": "Show wireless headphones, a Bluetooth speaker, a wireless keyboard and a smartphone.",
+      "text_overlay": [
+        "Bluetooth",
+        "2.4 GHz",
+        "Short-range Communication"
+      ],
+      "voice_over_khmer": "Bluetooth គឺជាបច្ចេកវិទ្យាទំនាក់ទំនងដោយឥតខ្សែ ដែលប្រើប្រាស់រលកវិទ្យុក្នុងប្រេកង់ប្រហែល ២.៤ ជីហ្គាហឺត។ បច្ចេកវិទ្យានេះត្រូវបានប្រើប្រាស់យ៉ាងទូលំទូលាយនៅក្នុងកាសស្តាប់ត្រចៀក ឧបករណ៍បំពងសំឡេង ក្តារចុច កណ្តុរកុំព្យូទ័រ និងឧបករណ៍ឆ្លាតវៃជាច្រើនទៀត។ គោលបំណងសំខាន់របស់ Bluetooth គឺអនុញ្ញាតឱ្យឧបករណ៍នៅជិតគ្នាអាចផ្លាស់ប្តូរទិន្នន័យដោយមិនចាំបាច់ប្រើខ្សែភ្ជាប់។",
+      "assets": [
+        "Bluetooth headphones",
+        "Bluetooth speaker",
+        "Wireless keyboard and mouse",
+        "2.4 GHz radio wave animation",
+        "Connected smart devices"
+      ]
+    },
+    {
+      "scene_number": 4,
+      "segment": "What is HC-05?",
+      "start_time": "01:25",
+      "end_time": "01:55",
+      "duration_seconds": 30,
+      "visual": "Show a rotating macro view of an HC-05 module. Highlight its Bluetooth chip, PCB antenna, status LED and connection pins.",
+      "text_overlay": [
+        "HC-05",
+        "Bluetooth Classic",
+        "Serial Port Profile",
+        "UART"
+      ],
+      "voice_over_khmer": "HC-05 គឺជា Bluetooth Module ដែលអនុញ្ញាតឱ្យ Microcontroller ដូចជា Arduino អាចផ្លាស់ប្តូរទិន្នន័យជាមួយឧបករណ៍ផ្សេងទៀតដោយឥតខ្សែ។ វាប្រើប្រាស់បច្ចេកវិទ្យា Bluetooth Classic និង Serial Port Profile។ HC-05 មានតួនាទីដូចជាស្ពានតភ្ជាប់រវាងការទំនាក់ទំនងដោយឥតខ្សែរបស់ទូរស័ព្ទ និងការទំនាក់ទំនងតាមរយៈខ្សែរបស់ Arduino។ ដូច្នេះ Arduino មិនចាំបាច់គ្រប់គ្រងដំណើរការ Bluetooth ដោយផ្ទាល់នោះទេ។",
+      "technical_specifications": {
+        "bluetooth_type": "Bluetooth Classic, commonly Bluetooth 2.0 + EDR",
+        "frequency_band": "2.4 GHz ISM band",
+        "communication_interface": "UART",
+        "profile": "SPP",
+        "typical_range": "Approximately 10 meters under suitable conditions",
+        "logic_voltage": "3.3V",
+        "breakout_supply_voltage": "Commonly 3.6V to 6V, depending on the board",
+        "operating_roles": [
+          "Master",
+          "Slave"
+        ],
+        "compatibility_note": "Generally compatible with Android Bluetooth Classic SPP applications. Generic HC-05 SPP communication is not normally supported by iOS applications."
+      },
+      "assets": [
+        "HC-05 module macro photography",
+        "HC-05 rotating 3D model",
+        "PCB antenna close-up",
+        "Bluetooth chip close-up",
+        "Smartphone to HC-05 to Arduino diagram"
+      ]
+    },
+    {
+      "scene_number": 5,
+      "segment": "Understanding HC-05 Components and Pins",
+      "start_time": "01:55",
+      "end_time": "02:35",
+      "duration_seconds": 40,
+      "visual": "Show a top-down view of a common six-pin HC-05 breakout board and highlight each component and pin individually.",
+      "text_overlay": [
+        "VCC",
+        "GND",
+        "TXD",
+        "RXD",
+        "KEY / EN",
+        "STATE"
+      ],
+      "voice_over_khmer": "នៅលើ HC-05 Bluetooth Module យើងអាចឃើញសមាសធាតុសំខាន់ៗដូចជា បន្ទះឈីប Bluetooth អង់តែនសម្រាប់បញ្ជូន និងទទួលរលកវិទ្យុ អំពូល LED សម្រាប់បង្ហាញស្ថានភាព និង Pin សម្រាប់តភ្ជាប់ទៅកាន់ Microcontroller។ VCC គឺជាច្រកទទួលថាមពលអគ្គិសនី។ GND គឺជាចំណុចយោងរបស់សៀគ្វី។ TXD ប្រើសម្រាប់បញ្ជូនទិន្នន័យ ចំណែក RXD ប្រើសម្រាប់ទទួលទិន្នន័យ។ KEY ឬ EN អាចប្រើសម្រាប់ចូលទៅកាន់របៀបកំណត់រចនាសម្ព័ន្ធ អាស្រ័យលើប្រភេទបន្ទះ។ ចំណែក STATE អាចប្រើសម្រាប់តាមដានស្ថានភាពនៃការតភ្ជាប់ Bluetooth។",
+      "pin_configuration": [
+        {
+          "pin": "VCC",
+          "function": "Power supply input"
+        },
+        {
+          "pin": "GND",
+          "function": "Ground reference"
+        },
+        {
+          "pin": "TXD",
+          "function": "UART transmit data"
+        },
+        {
+          "pin": "RXD",
+          "function": "UART receive data"
+        },
+        {
+          "pin": "KEY / EN",
+          "function": "Configuration or enable function depending on breakout board"
+        },
+        {
+          "pin": "STATE",
+          "function": "Bluetooth connection status on supported boards"
+        }
+      ],
+      "assets": [
+        "HC-05 top-down view",
+        "HC-05 front and back views",
+        "PCB antenna macro shot",
+        "Status LED close-up",
+        "Six-pin header close-up"
+      ]
+    },
+    {
+      "scene_number": 6,
+      "segment": "How Bluetooth Data Transmission Works",
+      "start_time": "02:35",
+      "end_time": "03:15",
+      "duration_seconds": 40,
+      "visual": "Animate a smartphone sending the character F through radio waves to HC-05. Show HC-05 recovering the data and transmitting it to Arduino through UART.",
+      "text_overlay": [
+        "Digital Data",
+        "Radio Waves",
+        "Bluetooth Receiver",
+        "UART",
+        "Arduino"
+      ],
+      "voice_over_khmer": "តើព័ត៌មានពីទូរស័ព្ទអាចធ្វើដំណើរទៅដល់ Arduino ដោយរបៀបណា? ឧបមាថា យើងចុចប៊ូតុងទៅមុខនៅលើទូរស័ព្ទ។ កម្មវិធីអាចបញ្ជូនតួអក្សរ F ដែលតំណាងឱ្យពាក្យ Forward។ ប្រព័ន្ធ Bluetooth របស់ទូរស័ព្ទនឹងប្រើទិន្នន័យនេះ ដើម្បីកែប្រែលក្ខណៈរលកវិទ្យុសម្រាប់ការបញ្ជូន។ អង់តែនរបស់ HC-05 ទទួលរលកវិទ្យុនោះ ហើយបន្ទះឈីប Bluetooth ទាញយកទិន្នន័យដើមមកវិញ។ បន្ទាប់មក HC-05 បញ្ជូនតួអក្សរ F ទៅកាន់ Arduino តាមរយៈការទំនាក់ទំនង UART។ Arduino អានទិន្នន័យនោះ ហើយអនុវត្តតាមកម្មវិធីដែលយើងបានសរសេរ។",
+      "animation_sequence": [
+        "User presses forward button",
+        "Application generates character F",
+        "Bluetooth system encodes data",
+        "Radio frequency modulation",
+        "Radio wave transmission",
+        "HC-05 antenna receives radio signal",
+        "Bluetooth chip recovers digital data",
+        "UART transmits character F",
+        "Arduino processes the command",
+        "Motor driver activates the motor"
+      ],
+      "assets": [
+        "Smartphone command interface",
+        "Binary data visualization",
+        "Radio wave modulation animation",
+        "HC-05 antenna receiving signal",
+        "UART data transmission",
+        "Arduino processing animation"
+      ]
+    },
+    {
+      "scene_number": 7,
+      "segment": "Understanding UART Communication",
+      "start_time": "03:15",
+      "end_time": "03:55",
+      "duration_seconds": 40,
+      "visual": "Show two electronic devices connected through crossed TX and RX lines with a shared ground. Animate a UART waveform.",
+      "text_overlay": [
+        "UART",
+        "Universal Asynchronous Receiver Transmitter",
+        "TX → RX",
+        "RX ← TX",
+        "9600 Baud",
+        "8N1"
+      ],
+      "voice_over_khmer": "UART គឺជាវិធីសាស្ត្រទំនាក់ទំនងទិន្នន័យជាស៊េរីរវាងឧបករណ៍អេឡិចត្រូនិក។ វាអនុញ្ញាតឱ្យឧបករណ៍បញ្ជូនទិន្នន័យជាប៊ីតម្តងមួយៗ តាមរយៈខ្សែសញ្ញា។ TX មានន័យថា Transmit ឬបញ្ជូនទិន្នន័យ។ RX មានន័យថា Receive ឬទទួលទិន្នន័យ។ ដូច្នេះ TX របស់ឧបករណ៍មួយ ត្រូវភ្ជាប់ទៅ RX របស់ឧបករណ៍មួយទៀត។ ឧបករណ៍ទាំងពីរក៏ត្រូវមានចំណុច GND រួមគ្នាផងដែរ។ លើសពីនេះ ឧបករណ៍ទាំងពីរត្រូវកំណត់ល្បឿនទំនាក់ទំនងឱ្យត្រូវគ្នា ដែលយើងហៅថា Baud Rate។ ឧទាហរណ៍ ៩៦០០ Baud សម្រាប់ UART ធម្មតា មានន័យថាបញ្ជូនសញ្ញាប៊ីតចំនួន ៩៦០០ ក្នុងមួយវិនាទី។",
+      "uart_configuration": {
+        "baud_rate": 9600,
+        "data_bits": 8,
+        "parity": "None",
+        "stop_bits": 1,
+        "frame_format": "8N1",
+        "example_character": "F",
+        "ascii_decimal": 70,
+        "ascii_binary": "01000110",
+        "transmission_order": "Least significant bit first",
+        "note": "9600 baud is a common HC-05 data-mode default, but firmware configurations can differ."
+      },
+      "assets": [
+        "TX and RX crossed connection diagram",
+        "UART waveform",
+        "Start bit animation",
+        "Eight data bits animation",
+        "Stop bit animation",
+        "Baud rate visualization"
+      ]
+    },
+    {
+      "scene_number": 8,
+      "segment": "Bluetooth Pairing and Operating Modes",
+      "start_time": "03:55",
+      "end_time": "04:30",
+      "duration_seconds": 35,
+      "visual": "Show an Android smartphone discovering HC-05, pairing with it and opening a Bluetooth serial terminal application.",
+      "text_overlay": [
+        "Discover",
+        "Pair",
+        "Connect",
+        "Data Mode",
+        "AT Mode"
+      ],
+      "voice_over_khmer": "មុនពេលទូរស័ព្ទអាចផ្លាស់ប្តូរទិន្នន័យជាមួយ HC-05 យើងត្រូវស្វែងរកឧបករណ៍ និងធ្វើការផ្គូផ្គង ដែលគេហៅថា Bluetooth Pairing។ បន្ទាប់ពីផ្គូផ្គងរួច កម្មវិធីនៅលើទូរស័ព្ទអាចបង្កើតការតភ្ជាប់សម្រាប់ផ្លាស់ប្តូរទិន្នន័យ។ HC-05 មានរបៀបប្រើប្រាស់សំខាន់ៗពីរ។ ទីមួយ Data Mode សម្រាប់បញ្ជូន និងទទួលទិន្នន័យ។ ទីពីរ AT Mode សម្រាប់កំណត់រចនាសម្ព័ន្ធរបស់ Module ដូចជា ឈ្មោះឧបករណ៍ លេខសម្ងាត់ ល្បឿន UART និងតួនាទី Master ឬ Slave។",
+      "pairing_configuration": {
+        "common_default_name": "HC-05",
+        "common_default_pins": [
+          "1234",
+          "0000"
+        ],
+        "platform": "Android",
+        "note": "Default names, pairing PINs and LED behavior depend on firmware and board configuration."
+      },
+      "operating_modes": [
+        {
+          "name": "Data Mode",
+          "function": "Normal wireless serial data communication",
+          "common_baud_rate": 9600
+        },
+        {
+          "name": "AT Mode",
+          "function": "Module configuration using AT commands",
+          "common_full_at_mode_baud_rate": 38400
+        }
+      ],
+      "at_command_examples": [
+        {
+          "command": "AT",
+          "function": "Test communication"
+        },
+        {
+          "command": "AT+NAME?",
+          "function": "Query device name"
+        },
+        {
+          "command": "AT+NAME=SEKSAA_ROBOT",
+          "function": "Set device name"
+        },
+        {
+          "command": "AT+UART?",
+          "function": "Query UART configuration"
+        },
+        {
+          "command": "AT+ROLE=0",
+          "function": "Configure slave role on compatible firmware"
+        }
+      ],
+      "assets": [
+        "Android Bluetooth settings",
+        "Bluetooth pairing visualization",
+        "HC-05 status LED",
+        "Bluetooth serial terminal",
+        "AT command terminal"
+      ]
+    },
+    {
+      "scene_number": 9,
+      "segment": "Connecting HC-05 to Arduino UNO",
+      "start_time": "04:30",
+      "end_time": "05:10",
+      "duration_seconds": 40,
+      "visual": "Show Arduino UNO, HC-05, breadboard and two resistors. Build a voltage divider between Arduino TX and HC-05 RX.",
+      "text_overlay": [
+        "Arduino Logic: 5V",
+        "HC-05 Logic: 3.3V",
+        "Voltage Divider",
+        "Common GND"
+      ],
+      "voice_over_khmer": "នៅពេលតភ្ជាប់ HC-05 ទៅកាន់ Arduino UNO យើងត្រូវប្រុងប្រយ័ត្នចំពោះកម្រិតតង់ស្យុងរបស់សញ្ញា។ Arduino UNO ប្រើសញ្ញា Logic ៥ វ៉ុល ខណៈដែល HC-05 ប្រើសញ្ញា Logic ប្រហែល ៣.៣ វ៉ុល។ ដូច្នេះ យើងមិនគួរបញ្ជូនសញ្ញា ៥ វ៉ុលពី Arduino ទៅ RXD របស់ HC-05 ដោយផ្ទាល់ទេ។ យើងអាចប្រើរេស៊ីស្តង់ពីរ ដើម្បីបង្កើតសៀគ្វីបែងចែកតង់ស្យុង ដែលហៅថា Voltage Divider។ សៀគ្វីនេះអាចបន្ថយសញ្ញាពី ៥ វ៉ុល មកប្រហែល ៣.៣ វ៉ុល។ ចំណែកសញ្ញា TXD ដែលចេញពី HC-05 ជាទូទៅអាចតភ្ជាប់ទៅ RX របស់ Arduino UNO ដោយផ្ទាល់បាន។",
+      "wiring": {
+        "HC05_VCC": "Arduino 5V only for a compatible regulated breakout board",
+        "HC05_GND": "Arduino GND",
+        "HC05_TXD": "Arduino D10",
+        "HC05_RXD": "Arduino D11 through voltage divider",
+        "HC05_KEY": "Not connected for normal data mode",
+        "HC05_STATE": "Optional"
+      },
+      "voltage_divider": {
+        "input_voltage": 5,
+        "R1_ohms": 1000,
+        "R2_ohms": 2000,
+        "formula": "Vout = Vin × R2 / (R1 + R2)",
+        "output_voltage": 3.333,
+        "connections": [
+          "Arduino D11 connects to R1",
+          "R1 connects to the voltage divider junction",
+          "Junction connects to HC-05 RXD",
+          "Junction connects to R2",
+          "R2 connects to GND"
+        ]
+      },
+      "assets": [
+        "Arduino UNO",
+        "HC-05 Bluetooth module",
+        "1kΩ and 2kΩ resistors",
+        "Breadboard circuit",
+        "Voltage divider circuit diagram",
+        "5V to 3.3V signal conversion animation"
+      ]
+    },
+    {
+      "scene_number": 10,
+      "segment": "Practical Experiment: Control an LED",
+      "start_time": "05:10",
+      "end_time": "05:40",
+      "duration_seconds": 30,
+      "visual": "Use an Android Bluetooth serial terminal to send character 1 and character 0. Demonstrate an LED turning on and off.",
+      "text_overlay": [
+        "Send 1 = LED ON",
+        "Send 0 = LED OFF",
+        "Wireless Control"
+      ],
+      "voice_over_khmer": "មុននឹងយើងបញ្ជាម៉ូទ័រ យើងអាចចាប់ផ្តើមជាមួយការពិសោធន៍សាមញ្ញមួយ គឺការបញ្ជាអំពូល LED។ នៅពេលយើងបញ្ជូនតួអក្សរលេខ ១ ពីទូរស័ព្ទ HC-05 នឹងទទួលទិន្នន័យនេះ ហើយបញ្ជូនទៅ Arduino។ កម្មវិធីនៅក្នុង Arduino នឹងពិនិត្យមើលទិន្នន័យដែលបានទទួល ហើយបញ្ជាឱ្យ LED ភ្លឺ។ នៅពេលយើងបញ្ជូនតួអក្សរលេខ ០ Arduino នឹងបញ្ជាឱ្យ LED រលត់។ នេះគឺជាគោលការណ៍មូលដ្ឋាននៃការបញ្ជាឧបករណ៍ដោយឥតខ្សែ។",
+      "experiment": {
+        "name": "Bluetooth LED control",
+        "led_pin": 13,
+        "commands": [
+          {
+            "data": "1",
+            "action": "LED ON"
+          },
+          {
+            "data": "0",
+            "action": "LED OFF"
+          }
+        ]
+      },
+      "assets": [
+        "Smartphone serial terminal",
+        "Arduino built-in LED",
+        "LED turning on",
+        "LED turning off",
+        "Wireless command flow animation"
+      ]
+    },
+    {
+      "scene_number": 11,
+      "segment": "Controlling DC Motors with Bluetooth",
+      "start_time": "05:40",
+      "end_time": "06:20",
+      "duration_seconds": 40,
+      "visual": "Show a complete robot car architecture containing HC-05, Arduino UNO, L298N, two DC motors and an external battery supply.",
+      "text_overlay": [
+        "Smartphone",
+        "HC-05",
+        "Arduino UNO",
+        "L298N",
+        "DC Motors"
+      ],
+      "voice_over_khmer": "ឥឡូវនេះ យើងអាចយកគោលការណ៍ដូចគ្នានេះ មកអនុវត្តក្នុងការបញ្ជារថយន្តរ៉ូបូត។ ទូរស័ព្ទមានតួនាទីបង្កើត និងបញ្ជូនពាក្យបញ្ជា។ HC-05 មានតួនាទីទទួលទិន្នន័យដោយឥតខ្សែ ហើយបញ្ជូនទៅ Arduino។ Arduino មានតួនាទីដំណើរការទិន្នន័យ និងសម្រេចថាតើម៉ូទ័រត្រូវវិលក្នុងទិសដៅណា និងល្បឿនប៉ុន្មាន។ បន្ទាប់មក L298N Motor Driver ទទួលសញ្ញាបញ្ជាពី Arduino ហើយគ្រប់គ្រងការផ្គត់ផ្គង់ចរន្តអគ្គិសនីទៅកាន់ម៉ូទ័រ។ ឧបករណ៍នីមួយៗមានមុខងារខុសៗគ្នា ប៉ុន្តែធ្វើការរួមគ្នាជាប្រព័ន្ធតែមួយ។",
+      "system_architecture": [
+        {
+          "component": "Smartphone",
+          "role": "User interface and command generator"
+        },
+        {
+          "component": "HC-05",
+          "role": "Wireless communication interface"
+        },
+        {
+          "component": "Arduino UNO",
+          "role": "Command processing and control logic"
+        },
+        {
+          "component": "L298N",
+          "role": "Motor power and direction control"
+        },
+        {
+          "component": "DC Motor",
+          "role": "Electrical to mechanical energy conversion"
+        },
+        {
+          "component": "Battery",
+          "role": "Electrical energy source"
+        }
+      ],
+      "command_mapping": [
+        {
+          "command": "F",
+          "action": "Forward"
+        },
+        {
+          "command": "B",
+          "action": "Backward"
+        },
+        {
+          "command": "L",
+          "action": "Left"
+        },
+        {
+          "command": "R",
+          "action": "Right"
+        },
+        {
+          "command": "S",
+          "action": "Stop"
+        }
+      ],
+      "assets": [
+        "Complete robot car",
+        "Smartphone robot controller interface",
+        "System architecture diagram",
+        "HC-05 receiving commands",
+        "Arduino processing commands",
+        "L298N controlling two motors",
+        "Robot forward and backward movement"
+      ]
+    },
+    {
+      "scene_number": 12,
+      "segment": "Limitations and Safety",
+      "start_time": "06:20",
+      "end_time": "06:40",
+      "duration_seconds": 20,
+      "visual": "Show wireless signal weakening with distance, an Android smartphone, a voltage divider and a robot stopping after losing communication.",
+      "text_overlay": [
+        "Communication Range",
+        "3.3V Logic",
+        "Bluetooth Classic",
+        "Connection Timeout"
+      ],
+      "voice_over_khmer": "HC-05 ក៏មានដែនកំណត់មួយចំនួនផងដែរ។ ចម្ងាយទំនាក់ទំនងអាស្រ័យលើបរិស្ថាន និងឧបសគ្គ។ វាមិនមែនជា Bluetooth Low Energy នោះទេ ហើយការទំនាក់ទំនងតាម Serial Port Profile ជាទូទៅមិនអាចប្រើដោយផ្ទាល់ជាមួយកម្មវិធីនៅលើ iPhone បានទេ។ សម្រាប់រថយន្តរ៉ូបូត យើងក៏គួរសរសេរកម្មវិធីឱ្យម៉ូទ័រឈប់ដោយស្វ័យប្រវត្តិ នៅពេលលែងទទួលបានសញ្ញាបញ្ជាក្នុងរយៈពេលកំណត់។",
+      "safety_rules": [
+        "Protect the HC-05 RX input from 5V logic",
+        "Verify the breakout board power supply rating",
+        "Use a common ground",
+        "Stop motors when communication is lost",
+        "Implement a command timeout",
+        "Use an external motor power supply",
+        "Do not expose the module to excessive voltage"
+      ],
+      "assets": [
+        "Wireless signal range illustration",
+        "Signal obstruction visualization",
+        "Voltage divider protection",
+        "Robot automatic stop demonstration"
+      ]
+    },
+    {
+      "scene_number": 13,
+      "segment": "Conclusion",
+      "start_time": "06:40",
+      "end_time": "07:00",
+      "duration_seconds": 20,
+      "visual": "Show the complete robot car moving under smartphone control, followed by students building robotics projects.",
+      "text_overlay": [
+        "Communication",
+        "Processing",
+        "Control",
+        "Movement",
+        "Right Start, Right Future"
+      ],
+      "voice_over_khmer": "សរុបមក HC-05 គឺជាឧបករណ៍ទំនាក់ទំនងដោយឥតខ្សែ ដែលអនុញ្ញាតឱ្យ Arduino ផ្លាស់ប្តូរទិន្នន័យជាមួយឧបករណ៍ផ្សេងទៀតតាមរយៈ Bluetooth។ នៅពេលយើងបញ្ចូលគ្នានូវការទំនាក់ទំនង ការដំណើរការទិន្នន័យ និងការគ្រប់គ្រងម៉ូទ័រ យើងអាចបង្កើតប្រព័ន្ធរ៉ូបូតដែលអាចបញ្ជាពីចម្ងាយបាន។ ការយល់ដឹងពីរបៀបដែលឧបករណ៍នីមួយៗធ្វើការរួមគ្នា គឺជាមូលដ្ឋានគ្រឹះនៃវិស្វកម្មរ៉ូបូត។ Seksaa Tech Academy — Right Start, Right Future។",
+      "assets": [
+        "Bluetooth-controlled robot car",
+        "Students building robots",
+        "Electronics laboratory",
+        "Official Seksaa Tech Academy logo"
+      ]
+    }
+  ],
+  "arduino_example": {
+    "title": "HC-05 Bluetooth LED Control",
+    "library": "SoftwareSerial",
+    "wiring": {
+      "HC05_TXD": "Arduino D10",
+      "HC05_RXD": "Arduino D11 through voltage divider",
+      "HC05_GND": "Arduino GND",
+      "HC05_VCC": "Compatible breakout board power supply"
+    },
+    "code_lines": [
+      "#include <SoftwareSerial.h>",
+      "",
+      "SoftwareSerial bluetooth(10, 11);",
+      "const int LED_PIN = 13;",
+      "",
+      "void setup() {",
+      "  pinMode(LED_PIN, OUTPUT);",
+      "  digitalWrite(LED_PIN, LOW);",
+      "  Serial.begin(9600);",
+      "  bluetooth.begin(9600);",
+      "}",
+      "",
+      "void loop() {",
+      "  if (bluetooth.available()) {",
+      "    char command = bluetooth.read();",
+      "    Serial.println(command);",
+      "",
+      "    if (command == '1') {",
+      "      digitalWrite(LED_PIN, HIGH);",
+      "    }",
+      "",
+      "    if (command == '0') {",
+      "      digitalWrite(LED_PIN, LOW);",
+      "    }",
+      "  }",
+      "}"
+    ]
+  },
+  "asset_generation_guidelines": {
+    "image_formats": [
+      "16:9",
+      "9:16"
+    ],
+    "resolution": {
+      "landscape": "1920x1080",
+      "portrait": "1080x1920"
+    },
+    "visual_style": "Professional educational photography and scientifically accurate 3D technical illustrations",
+    "background": "Clean electronics laboratory or dark blue technical background",
+    "include_text": false,
+    "include_khmer_text": false,
+    "include_watermarks": false,
+    "include_fake_logos": false,
+    "composition": "Keep important components inside the central safe area",
+    "technical_accuracy": true,
+    "text_overlay_method": "Add Khmer and English labels separately during video editing"
+  },
+  "production_notes": {
+    "module_type": "Common six-pin HC-05 Bluetooth Classic breakout board",
+    "smartphone_platform": "Android",
+    "technical_validation": "Verify pin labels, voltage ratings, firmware defaults and AT commands against the actual HC-05 board.",
+    "motor_driver_note": "L298N introduces voltage loss and may require a separate regulated logic supply when operating from a 6V motor supply.",
+    "timing": "Adjust scene durations after recording the Khmer voice-over.",
+    "branding": "Use the official Seksaa Tech Academy logo during final editing."
+  }
+}

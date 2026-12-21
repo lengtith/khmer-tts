@@ -1,0 +1,78 @@
+{
+ "lesson": "Forge2C Week 4",
+ "title": "Reading Serial Input",
+ "subtitle": "Send text to the Arduino, loops for input, switch/case and a command console",
+ "objectives": [
+  "How bytes wait in the serial buffer",
+  "`Serial.available()`, `Serial.read()` and an echo sketch",
+  "Reading a whole line with `readStringUntil('\\n')` and numbers with `parseInt()`",
+  "`while`, `do … while`, `break` and `continue`",
+  "`switch`, `case`, `break` and `default`",
+  "Project: a command console (LED, help, beep, unknown command)"
+ ],
+ "sections": [
+  {
+   "h": "The serial buffer",
+   "blocks": [
+    {"p": "Until now the Arduino printed to the computer. Today we do the opposite: we send text from the Serial Monitor to the Arduino. The characters we send wait in a temporary store called the **buffer**. The Arduino takes them out one byte at a time."},
+    {"p": "`Serial.available()` tells how many bytes are waiting. More than 0 means data has arrived. `Serial.read()` takes one byte out of the buffer as a character."}
+   ]
+  },
+  {
+   "h": "Echo",
+   "blocks": [
+    {"p": "This sketch prints back every character it receives. Type Hello in the Serial Monitor and press Send: the Arduino says it back."},
+    {"ino": "sim/echo.ino", "lines": [1, 10]},
+    {"output": ["Hello"]}
+   ]
+  },
+  {
+   "h": "Whole lines and numbers",
+   "blocks": [
+    {"p": "To read a whole line, use `readStringUntil('\\n')`: it stops at the newline character and gives you a String. Then `trim()` removes leftover spaces."},
+    {"code": "String line = Serial.readStringUntil('\\n');\nline.trim();"},
+    {"p": "`Serial.parseInt()` skips characters that are not digits and reads the first number it finds. Send 21 and you get the number 21; times 2 gives 42."},
+    {"ino": "sim/parseint.ino", "lines": [1, 16]},
+    {"output": ["Send a number", "21 x 2 = 42"]}
+   ]
+  },
+  {
+   "h": "Loops for input",
+   "blocks": [
+    {"p": "`while` checks first, then runs. `do … while` runs once first, then checks. A menu that must ask at least once is a good use of `do … while`:"},
+    {"code": "int n;\ndo {\n  Serial.println(\"Enter a number 1-9\");\n  while (Serial.available() == 0) { }\n  n = Serial.parseInt();\n} while (n < 1 || n > 9);"},
+    {"p": "`break` leaves the loop at once, for example at the newline. `continue` skips the rest of this round, for example to skip spaces."},
+    {"code": "while (Serial.available() > 0) {\n  char c = Serial.read();\n  if (c == '\\n') {\n    break;\n  }\n  if (c == ' ') {\n    continue;\n  }\n  Serial.print(c);\n}"}
+   ]
+  },
+  {
+   "h": "switch and case",
+   "blocks": [
+    {"p": "With many choices, `if … else if …` gets long. `switch` checks one variable and jumps to the `case` that matches its value. Each case ends with `break`; if you forget it, the code falls into the next case. `default` runs when no case matches."},
+    {"code": "switch (cmd) {\n  case '1':\n    // LED on\n    break;\n  case '0':\n    // LED off\n    break;\n  default:\n    // unknown command\n}"}
+   ]
+  },
+  {
+   "h": "Project: command console",
+   "blocks": [
+    {"p": "Circuit: an LED on pin 13 through a 220 Ω resistor to GND, and a piezo buzzer on pin 8. Send 1: the LED turns on. Send 0: it turns off. Send ?: the help text. Send b3: `substring(1).toInt()` takes the number after b and the buzzer beeps 3 times. Anything else reaches `default` and prints an error."},
+    {"ino": "sim/console.ino", "lines": [1, 39]},
+    {"output": ["Ready. Send ? for help", "1 = on, 0 = off, b3 = beep 3 times", "LED on", "LED off", "Beep x3", "Unknown: hi"]},
+    {"tip": "A Bluetooth module is a serial port too. In week 11 the same code will let you control a robot from your phone."}
+   ]
+  },
+  {
+   "h": "Challenge",
+   "blocks": [
+    {"p": "Ask for the first name, then the last name, and print the full name with a space in between (for example: Sophea Chan)."}
+   ]
+  }
+ ],
+ "summary": [
+  "Sent bytes wait in the buffer; `available()` counts them, `read()` takes one.",
+  "`readStringUntil('\\n')` reads a line; `parseInt()` reads a number.",
+  "`do … while` runs at least once; `break` leaves a loop, `continue` skips a round.",
+  "`switch` jumps to the matching `case`; end each case with `break`; `default` catches the rest.",
+  "A serial command console is better than a few buttons."
+ ]
+}

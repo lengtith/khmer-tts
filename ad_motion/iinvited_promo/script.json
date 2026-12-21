@@ -1,0 +1,66 @@
+[
+ {
+  "id": "00",
+  "scene": "hook",
+  "chunk": 0,
+  "vo": "កម្មវិធីលំដាប់ពិភពលោក បង្កើតដោយដៃកូនខ្មែរ។ នេះគឺ អាយអ៊ីនវ៉ៃធីត។",
+  "screen": "Dark cinematic open · glossy phone rises · 'World-class · Made by Khmer' · iInvited logo",
+  "keywords": []
+ },
+ {
+  "id": "01",
+  "scene": "browse",
+  "chunk": 1,
+  "vo": "ជ្រើសរើសគំរូស្អាតៗ តាមប្រភេទពិធី រៀបការ ថ្ងៃកំណើត ឡើងផ្ទះថ្មី និងច្រើនទៀត។",
+  "screen": "REC: Templates tab, swipe event tabs (Wedding, Engagement, Birthday…), scroll cards",
+  "keywords": []
+ },
+ {
+  "id": "02",
+  "scene": "use",
+  "chunk": 2,
+  "vo": "ពេញចិត្តមួយណា ជ្រើសយក រួចសាកល្បងប្រើគំរូនោះ។",
+  "screen": "REC: Curtain Green full-screen preview (curtain reveal) → tap 'Use Template' → editor opens",
+  "keywords": []
+ },
+ {
+  "id": "03",
+  "scene": "tools",
+  "chunk": 3,
+  "vo": "ដាក់ឈ្មោះ ប្តូររូបថត ពុម្ពអក្សរ និងពណ៌ ហើយចុចតែម្តង ឲ្យសំបុត្រមានចលនា និងផ្កាធ្លាក់។",
+  "screen": "REC montage with tool pills: edit names · Image · Font/Colors · Animate · Effects (Falling petals / Flying butterflies)",
+  "keywords": []
+ },
+ {
+  "id": "04",
+  "scene": "easy",
+  "chunk": 4,
+  "vo": "ងាយស្រួលដូច ប្រើខេនវ៉ា មិនបាច់រៀនថ្មីដើម្បីអាចប្រើបាន។",
+  "screen": "'No learning needed' title over the edited invitation",
+  "keywords": []
+ },
+ {
+  "id": "05",
+  "scene": "pay",
+  "chunk": 5,
+  "vo": "មើល និងកែ ឥតគិតថ្លៃ។ អ្នកបង់ប្រាក់ តែពេលដែលអ្នកពេញចិត្ត ហើយត្រៀមប្រើសម្រាប់ពិធីរបស់អ្នក។",
+  "screen": "'Free to browse & edit' → 'Pay only when you publish' · REC: purchase sheet 'Continue' (price shown only if confirmed)",
+  "keywords": []
+ },
+ {
+  "id": "06",
+  "scene": "manage",
+  "chunk": 6,
+  "vo": "ប្រើកម្មវិធី អាយអ៊ីនវ៉ៃធីតតែមួយ ដើម្បីគ្រប់គ្រងពិធីទាំងមូល ផ្ញើតំណដល់ភ្ញៀវម្នាក់ៗ មើលអ្នកឆ្លើយតប ការជូនពរ ចំណងដៃ និងថវិកា។",
+  "screen": "REC: Guests tab (Send invitation, RSVP donut, wishes, gift amounts) → Budget → Collab; scrolling feature chips",
+  "keywords": []
+ },
+ {
+  "id": "07",
+  "scene": "close",
+  "chunk": 7,
+  "vo": "ទាញយក អាយអ៊ីនវ៉ៃធីត ថ្ងៃនេះ។ ព័ត៌មានបន្ថែម ទូរស័ព្ទ ឬតេឡេក្រាម សូន្យ មួយ ពីរ ប្រាំ ប្រាំ ប្រាំ សូន្យ ប្រាំបី សូន្យ ឬអ៊ីមែល អ៊ីនហ្វូ អ៊ែត សិក្សាថិច ដត ខម។",
+  "screen": "End card: couple photo bg · logo · App Store + Google Play · 012 555 080 (Phone/Telegram) · info@seksaatech.com",
+  "keywords": []
+ }
+]

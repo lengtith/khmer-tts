@@ -1,0 +1,61 @@
+{
+ "lesson": "Forge2C Week 6 - Mini project",
+ "title": "Color Memory Game",
+ "subtitle": "Arrays, random numbers, functions and the Serial Monitor in one game",
+ "objectives": [
+  "Keep matching pins and notes in parallel arrays",
+  "Store a growing sequence in an array with a `level` counter",
+  "Add a random colour each round with `random(4)`",
+  "Write functions to show the sequence and wait for a button",
+  "Leave a loop early with `break` and report the score"
+ ],
+ "sections": [
+  {
+   "h": "The game",
+   "blocks": [
+    {"p": "The Arduino shows a sequence of lights. The player presses the buttons in the same order. Right: the sequence gets a little longer. Wrong: game over. This project uses everything we have learned since week 1."},
+    {"p": "Circuit: four LEDs (red, green, blue, yellow) on pins 5, 4, 3 and 2, each with a 220 Ω resistor to GND; four pushbuttons on pins 11, 10, 9 and 8 to GND (`INPUT_PULLUP`); a piezo buzzer on pin 12."}
+   ]
+  },
+  {
+   "h": "Arrays",
+   "blocks": [
+    {"p": "The LED pins, button pins and notes are in three arrays. The same index is the same colour: colour 0 has its own LED, button and sound."},
+    {"ino": "sim/game.ino", "lines": [1, 7]},
+    {"p": "The game sequence is an array too: 100 elements, and `level` tells how many we use so far."}
+   ]
+  },
+  {
+   "h": "The complete sketch",
+   "blocks": [
+    {"ino": "sim/game.ino", "lines": [9, 84]},
+    {"table": [["Part", "What it does"],
+               ["`loop()`", "Adds a random colour with `random(4)`, `level++`, shows the sequence, then checks each press."],
+               ["`showSequence()`", "A `for` loop from index 0 while less than `level`: light and sound of each colour."],
+               ["`waitButton()`", "Checks the four buttons again and again and returns the colour number pressed."],
+               ["`gameOver()`", "A low sound, prints the score (`level - 1`) and starts again."]]},
+    {"tip": "The seed comes from `micros()` at the moment the player presses the first button, so every game is different."}
+   ]
+  },
+  {
+   "h": "Play",
+   "blocks": [
+    {"p": "The Serial Monitor shows each round, which makes debugging easy, like in the last lesson. A real game in the Tinkercad simulator, lost in round 4:"},
+    {"output": ["Press any button to start", "Round 1: 0", "Your turn", "Round 2: 0 2", "Your turn", "Round 3: 0 2 0", "Your turn", "Round 4: 0 2 0 0", "Your turn", "Game over! Score: 3", "Press any button to start"]}
+   ]
+  },
+  {
+   "h": "Your ideas",
+   "blocks": [
+    {"p": "Add your own features, for example: play faster every round, or keep the highest score."}
+   ]
+  }
+ ],
+ "summary": [
+  "Parallel arrays: the same index means the same colour.",
+  "An array plus a `level` counter stores a sequence that grows.",
+  "Functions keep `loop()` short and easy to read.",
+  "`break` leaves a loop at once.",
+  "Next lesson: `millis()`, to do many things at the same time without `delay()`."
+ ]
+}

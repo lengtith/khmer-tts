@@ -1,0 +1,10 @@
+uno.png: Tinkercad 'Arduino Uno R3' component (copied from prog_intro)
+sim/once.mp4: Tinkercad 'Arduino Uno' design running sim/once.ino (LED = 12 at end of loop): L LED on 2.43-3.53 s then dark; cropped to the board (lab/tc_crop.py) 2026-12-11
+sim/serial.mp4: same design running sim/serial.ino, Serial Monitor panel crop 1214x276, monitor cleared before start; a 42g line about every second
+1fbc6d26c4f8b03f2ea54c897d1b6ee2ec0510e3301db8c36d00f5b53e925877 uno.png
+e8477fb0a799cc80f7f7011289d25d6375d9e302d93fd6ead2d8fed8b1da043d sim/once.mp4
+f596ea50fd9c19f92944bb4640ad27deb6cf9bc116ca8cde2786b0d2216cb7ce sim/serial.mp4
+sim/once_screen.mp4: whole Tinkercad page (1920x1080 layout, cropped to the code panel) running sim/once.ino via lab/tc_serial.py + lab/tc_screen.py ingest; recorded 2026-12-12
+bac1b8543e91d9cb92ec198975fcb948411615f861396a0533916993355bd461 sim/once_screen.mp4
+sim/serial_screen.mp4: whole Tinkercad page (1920x1080 layout, cropped to the code panel) running sim/serial.ino via lab/tc_serial.py + lab/tc_screen.py ingest; recorded 2026-12-12
+f999edaeaaf63221208ce921644567bb561c0d0296833b7fbeec6f79fc9c910c sim/serial_screen.mp4

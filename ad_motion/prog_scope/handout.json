@@ -1,0 +1,93 @@
+{
+ "lesson": "Forge2C Week 1",
+ "title": "Scope, Data Types & Constants",
+ "subtitle": "Where variables live, how big they are, and naming your pins",
+ "objectives": [
+  "What scope means: which parts of the code can see a variable",
+  "Global and local variables, and why too many globals cause trouble",
+  "Variables with the same name in different scopes, and the nearest-variable rule",
+  "Function parameters are local variables",
+  "`static` local variables that remember their value",
+  "Data types: memory size and range (byte, int, long, unsigned long, float, bool)",
+  "Overflow, and how to fix it with a bigger type",
+  "Constants with `const`, and the older `#define`"
+ ],
+ "sections": [
+  {"h": "What is scope?", "blocks": [
+   {"p": "**Scope** has nothing to do with a telescope. It means which parts of the code can see and use a variable. Variables come in two kinds: **global** and **local**."}
+  ]},
+  {"h": "Global variables", "blocks": [
+   {"p": "A global variable is declared at the top of the program, outside every function. Both `setup()` and `loop()` can read and change it."},
+   {"ino": "sim/global.ino", "lines": [1, 12]},
+   {"p": "`setup()` prints 3. Each pass of `loop()` adds one and prints it, once a second:"},
+   {"output": ["3", "4", "5", "6", "..."]},
+   {"tip": "In a big program with many globals it is hard to remember what each one holds, and any part of the program can change a value without you noticing. Use globals only when you really need them."}
+  ]},
+  {"h": "Local variables", "blocks": [
+   {"p": "A local variable is declared inside a function or a loop. It lives only inside its curly braces `{ }`."},
+   {"ino": "sim/local.ino", "lines": [1, 12]},
+   {"p": "This prints only 1, again and again:"},
+   {"output": ["1", "1", "1", "..."]},
+   {"p": "Every time `loop()` starts, a new `a` is created and set to 0. When `loop()` ends, `a` is destroyed. On the next pass it starts from 0 again."}
+  ]},
+  {"h": "Scope inside a for loop", "blocks": [
+   {"p": "`b`, declared in `loop()`, can be used inside the inner `for` loop, because the `for` loop is inside the braces of `loop()`:"},
+   {"code": "void loop() {\n  int b = 2;\n  for (int a = 0; a < 3; a++) {\n    Serial.println(b);\n  }\n  delay(1000);\n}"},
+   {"p": "But if we declare `b` inside the `for` loop and print it outside, the program does not compile:"},
+   {"code": "void loop() {\n  for (int a = 0; a < 3; a++) {\n    int b = 2;\n    Serial.println(b);\n  }\n  Serial.println(b);   // error\n}"},
+   {"output": ["error: 'b' was not declared in this scope"]}
+  ]},
+  {"h": "Same name, different scope", "blocks": [
+   {"p": "Two variables can have the same name in different scopes. Here `b` in `loop()` is 5 and `b` in the `for` loop is 2:"},
+   {"ino": "sim/same.ino", "lines": [1, 13]},
+   {"output": ["2", "2", "2", "5", "..."]},
+   {"p": "The compiler always uses the **nearest** variable: it looks in the current braces first, then the braces around them, out to the global scope. If it finds nothing, that is an error."},
+   {"tip": "Same names confuse people who read your code. It is better to use different names, for example `for_b`."}
+  ]},
+  {"h": "Parameters are local variables", "blocks": [
+   {"p": "The parameters of a function are local variables too. `add()` receives `x` and `y`, prints `3 + 5`, and returns 8."},
+   {"ino": "sim/add.ino", "lines": [1, 19]},
+   {"output": ["3 + 5", "8", "..."]},
+   {"p": "`add()` cannot see `a` inside `loop()`. It sees only its own parameters and global variables such as `i`."}
+  ]},
+  {"h": "static: a local variable that remembers", "blocks": [
+   {"p": "To make a local variable keep its value from one call to the next, put the word `static` in front. A static variable is created only once and is never destroyed."},
+   {"p": "Circuit: a pushbutton between pin 2 and GND. `INPUT_PULLUP` makes the pin read `LOW` while the button is pressed."},
+   {"ino": "sim/counter.ino", "lines": [1, 20]},
+   {"p": "Press the button three times:"},
+   {"output": ["Press the button", "1", "2", "3"]},
+   {"p": "`count` still belongs to `countPress()`: no other part of the program can change it."}
+  ]},
+  {"h": "Data types", "blocks": [
+   {"p": "Each type uses a different amount of memory and holds numbers in a different range (Arduino UNO)."},
+   {"table": [["Type", "Memory", "Range"],
+              ["`byte`", "1 byte", "0 to 255"],
+              ["`int`", "2 bytes", "-32,768 to 32,767"],
+              ["`long`", "4 bytes", "about -2 billion to +2 billion"],
+              ["`unsigned long`", "4 bytes", "0 to about 4 billion (no negatives)"],
+              ["`float`", "4 bytes", "decimal numbers, e.g. 3.14"],
+              ["`bool`", "1 byte", "`true` or `false`"]]}
+  ]},
+  {"h": "Overflow", "blocks": [
+   {"p": "What happens when a number gets bigger than its type can hold? We count with an `int` from 32,760:"},
+   {"ino": "sim/overflow_int.ino", "lines": [1, 11]},
+   {"output": ["32766", "32767", "-32768", "-32767", "..."]},
+   {"p": "After 32,767 it jumps to -32,768. This is called **overflow**, and the compiler gives no warning. Fix it by using `long`, and the count goes on to 32,768 as normal:"},
+   {"output": ["32766", "32767", "32768", "32769", "..."]}
+  ]},
+  {"h": "Constants", "blocks": [
+   {"p": "`const` makes a value that can never change. A name is clearer than a number, and if we try to change it the compiler reports an error at once."},
+   {"code": "const int LED_PIN = 13;\n\nvoid setup() {\n  pinMode(LED_PIN, OUTPUT);\n}\n\nvoid loop() {\n  LED_PIN = 12;   // error\n}"},
+   {"output": ["error: assignment of read-only variable 'LED_PIN'"]},
+   {"p": "An older way is `#define`. It replaces the name with the number before compiling. It has no type and no semicolon. In most cases `const` is better."},
+   {"code": "#define LED_PIN 13"}
+  ]}
+ ],
+ "summary": [
+  "Use local variables first; use globals only when you need them.",
+  "A variable lives only inside its `{ }`; the compiler uses the nearest one.",
+  "`static` keeps a local variable's value between calls.",
+  "Choose a type that is big enough, or the number overflows.",
+  "Name your pins with `const`."
+ ]
+}

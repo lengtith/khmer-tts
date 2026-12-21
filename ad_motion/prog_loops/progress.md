@@ -1,0 +1,1 @@
+# Programming lesson 10 — loops, lab style. Script written by Claude without pre-approval (user 2026-12-11). Sim: assets/sim/loops.ino Serial Monitor (while/for/do/break/continue/forever segments in SEG).

@@ -1,0 +1,2 @@
+ref/*.png = user images from temp/ai_startups (2026-12-17), renamed by scene.
+s4_translation_blur.png = ref/s4_translation.png with the ChatGPT logo blurred (user asked).

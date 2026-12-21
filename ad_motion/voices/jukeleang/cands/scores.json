@@ -1,0 +1,68 @@
+[
+ {
+  "tag": "deep_27",
+  "dur": 15.8,
+  "cps": 11.4,
+  "f0": 94,
+  "st_sd": 2.47,
+  "st_range": 7.7,
+  "pauses": 11,
+  "max_pause": 0.4,
+  "score": 3.1
+ },
+ {
+  "tag": "orig_3",
+  "dur": 15.7,
+  "cps": 11.5,
+  "f0": 99,
+  "st_sd": 2.6,
+  "st_range": 8.5,
+  "pauses": 9,
+  "max_pause": 0.68,
+  "score": 3.39
+ },
+ {
+  "tag": "deep_58",
+  "dur": 13.6,
+  "cps": 13.3,
+  "f0": 95,
+  "st_sd": 2.98,
+  "st_range": 9.4,
+  "pauses": 7,
+  "max_pause": 0.48,
+  "score": 3.86
+ },
+ {
+  "tag": "deep_3",
+  "dur": 16.8,
+  "cps": 10.8,
+  "f0": 90,
+  "st_sd": 3.02,
+  "st_range": 8.7,
+  "pauses": 7,
+  "max_pause": 1.22,
+  "score": 3.98
+ },
+ {
+  "tag": "deep_14",
+  "dur": 18.4,
+  "cps": 9.8,
+  "f0": 86,
+  "st_sd": 2.25,
+  "st_range": 6.8,
+  "pauses": 12,
+  "max_pause": 0.65,
+  "score": 4.36
+ },
+ {
+  "tag": "orig_14",
+  "dur": 15.8,
+  "cps": 11.4,
+  "f0": 108,
+  "st_sd": 2.95,
+  "st_range": 10.1,
+  "pauses": 8,
+  "max_pause": 0.73,
+  "score": 4.53
+ }
+]

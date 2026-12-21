@@ -1,0 +1,236 @@
+[
+ {
+  "id": "00",
+  "scene": "hook",
+  "chunk": 0,
+  "vo": "វ៉ុល អំពែរ អូម និងវ៉ាត់ យើងឮញឹកញាប់ណាស់ ប៉ុន្តែតើវាខុសគ្នាយ៉ាងដូចម្តេច? ថ្ងៃនេះ យើងនឹងយល់ទាំងបួន ដោយប្រើតែធុងទឹកពីរប៉ុណ្ណោះ!",
+  "screen": "Title 'V · A · Ω · W' · chips ① Volt ② Amp ③ Ohm ④ Watt pop in · stick-figure guide points · battery + bulb hero",
+  "keywords": [
+   [
+    "វ៉ុល",
+    "Volt (V)"
+   ],
+   [
+    "អំពែរ",
+    "Ampere (A)"
+   ],
+   [
+    "អូម",
+    "Ohm (Ω)"
+   ],
+   [
+    "វ៉ាត់",
+    "Watt (W)"
+   ]
+  ]
+ },
+ {
+  "id": "01",
+  "scene": "volt_def",
+  "chunk": 0,
+  "vo": "វ៉ុល ប្រាប់ថា បន្ទុកអគ្គិសនីមួយឯកតា អាចផ្ទេរថាមពលបានប៉ុន្មាន ពេលវាផ្លាស់ទីរវាងពីរចំណុច។ ស្តាប់ទៅពិបាក មែនទេ? ចូរស្រមៃពីធុងទឹកពីរ ដែលតភ្ជាប់គ្នាដោយបំពង់មួយ។",
+  "screen": "Definition card 'Volt = energy per unit charge' · charge dot moves A→B · then two tanks + pipe slide in",
+  "keywords": [
+   [
+    "វ៉ុល",
+    "Volt"
+   ],
+   [
+    "ធុងទឹកពីរ",
+    "Two tanks"
+   ]
+  ]
+ },
+ {
+  "id": "02",
+  "scene": "tanks_closed",
+  "chunk": 1,
+  "vo": "ធុងមួយ មានកម្ពស់ទឹកខ្ពស់ជាងធុងមួយទៀត។ ពេលរ៉ូបីនេបិទ ទឹកមិនហូរទេ ប៉ុន្តែកម្ពស់ទឹក នៅតែខុសគ្នា។",
+  "screen": "Tank left high, right low · valve CLOSED (red) · height-difference bracket Δh appears",
+  "keywords": [
+   [
+    "រ៉ូបីនេបិទ",
+    "Valve closed"
+   ],
+   [
+    "កម្ពស់ទឹក",
+    "Water height"
+   ]
+  ]
+ },
+ {
+  "id": "03",
+  "scene": "tanks_open",
+  "chunk": 1,
+  "vo": "ពេលបើករ៉ូបីនេ ទឹកហូរពីធុងខ្ពស់ ទៅធុងទាប។ បើដាក់រហាត់ទឹកមួយ នៅតាមផ្លូវទឹក ទឹកដែលហូរ អាចធ្វើឲ្យរហាត់ទឹកវិល។",
+  "screen": "Valve opens (green) · water flows through pipe · water wheel in the pipe starts spinning",
+  "keywords": [
+   [
+    "ទឹកហូរ",
+    "Water flows"
+   ],
+   [
+    "រហាត់ទឹក",
+    "Water wheel"
+   ]
+  ]
+ },
+ {
+  "id": "04",
+  "scene": "map_volt",
+  "chunk": 2,
+  "vo": "ភាពខុសគ្នានៃកម្ពស់ទឹក គឺដូចជាវ៉ុល។ ក្នុងសៀគ្វី វាជាថាមពល ដែលបន្ទុកមួយឯកតាអាចផ្ទេរបាន។",
+  "screen": "Table row 1 builds: V | water-height difference | energy per unit charge · Δh bracket glows",
+  "keywords": [
+   [
+    "វ៉ុល",
+    "Volt (V)"
+   ]
+  ]
+ },
+ {
+  "id": "05",
+  "scene": "map_amp",
+  "chunk": 2,
+  "vo": "បរិមាណទឹក ដែលហូរកាត់បំពង់ក្នុងមួយវិនាទី គឺដូចជាអំពែរ។ ក្នុងសៀគ្វី វាជាបរិមាណបន្ទុក ដែលឆ្លងកាត់ក្នុងមួយវិនាទី ហើយយើងហៅវាថា ចរន្ត។",
+  "screen": "Table row 2: A | water per second through the pipe | charge per second (current) · drops counted per second",
+  "keywords": [
+   [
+    "អំពែរ",
+    "Ampere (A)"
+   ],
+   [
+    "ចរន្ត",
+    "Current"
+   ]
+  ]
+ },
+ {
+  "id": "06",
+  "scene": "map_ohm",
+  "chunk": 3,
+  "vo": "បើកម្ពស់ទឹកខុសគ្នាដដែល តែយើងបើករ៉ូបីនេតិចជាងមុន ទឹកក៏ហូរតិចជាងមុន។ នេះហើយ គឺអូម ដែលប្រាប់ពីរេស៊ីស្តង់ ឬការទប់នឹងការហូរនៃចរន្ត។",
+  "screen": "Same Δh, valve half-closed → thinner stream · Table row 3: Ω | narrower valve | resistance",
+  "keywords": [
+   [
+    "អូម",
+    "Ohm (Ω)"
+   ],
+   [
+    "រេស៊ីស្តង់",
+    "Resistance"
+   ]
+  ]
+ },
+ {
+  "id": "07",
+  "scene": "map_watt",
+  "chunk": 3,
+  "vo": "ថាមពល ដែលទឹកផ្ទេរទៅរហាត់ទឹក ក្នុងមួយវិនាទី គឺដូចជាវ៉ាត់។ ក្នុងសៀគ្វី វាជាថាមពល ដែលឧបករណ៍ទទួល ឬបំប្លែង ក្នុងមួយវិនាទី។",
+  "screen": "Wheel spins fast, energy sparks · Table row 4: W | energy to the wheel per second | energy a device uses per second · full table",
+  "keywords": [
+   [
+    "វ៉ាត់",
+    "Watt (W)"
+   ]
+  ]
+ },
+ {
+  "id": "08",
+  "scene": "battery",
+  "chunk": 4,
+  "vo": "ឥឡូវ យកថ្ម និងអំពូលមកមើល។ ថ្មមួយ មានមួយក្បៀសប្រាំវ៉ុល រវាងប៉ូលបូក និងប៉ូលដក ទោះបីទុកវាលើតុ ដោយមិនតខ្សែក៏ដោយ។ វាដូចធុងទឹក ពេលរ៉ូបីនេនៅបិទ។ វ៉ុលមានរួចហើយ ហើយចរន្តចាប់ផ្តើមហូរ ពេលយើងតសៀគ្វីឲ្យបិទជុំ។",
+  "screen": "AA battery on a table, label 1.5 V between + and − · small tank-with-closed-valve inset · wires connect → closed loop, current dots start",
+  "keywords": [
+   [
+    "មួយក្បៀសប្រាំវ៉ុល",
+    "1.5 V"
+   ],
+   [
+    "សៀគ្វីបិទជុំ",
+    "Closed circuit"
+   ]
+  ]
+ },
+ {
+  "id": "09",
+  "scene": "bulb_math",
+  "chunk": 5,
+  "vo": "តអំពូលមួយក្បៀសប្រាំវ៉ុល ទៅថ្ម។ ហើយមានចរន្ត សូន្យក្បៀសពីរអំពែរ។ មួយក្បៀសប្រាំវ៉ុល មានន័យថា បន្ទុកមួយគូឡុំ ផ្ទេរថាមពល មួយក្បៀសប្រាំជូល ទៅអំពូល។",
+  "screen": "Bulb lights · card '1.5 V = 1 C carries 1.5 J'",
+  "keywords": [
+   [
+    "គូឡុំ",
+    "Coulomb (C)"
+   ],
+   [
+    "ជូល",
+    "Joule (J)"
+   ]
+  ]
+ },
+ {
+  "id": "10",
+  "scene": "bulb_math2",
+  "chunk": 6,
+  "vo": "សូន្យក្បៀសពីរអំពែរ មានន័យថា បន្ទុក សូន្យក្បៀសពីរគូឡុំ ឆ្លងកាត់អំពូល ក្នុងមួយវិនាទី។",
+  "screen": "Second card '0.2 A = 0.2 C every second'",
+  "keywords": [
+   [
+    "គូឡុំ",
+    "Coulomb (C)"
+   ]
+  ]
+ },
+ {
+  "id": "11",
+  "scene": "power",
+  "chunk": 7,
+  "vo": "ដូច្នេះ អំពូលទទួលថាមពល មួយក្បៀសប្រាំ គុណនឹងសូន្យក្បៀសពីរ ស្មើនឹងសូន្យក្បៀសបីជូល ក្នុងមួយវិនាទី ឬសូន្យក្បៀសបីវ៉ាត់។",
+  "screen": "Equation builds: 1.5 V × 0.2 A = 0.3 J/s = 0.3 W · bulb glow pulses",
+  "keywords": [
+   [
+    "សូន្យក្បៀសបីវ៉ាត់",
+    "0.3 W"
+   ]
+  ]
+ },
+ {
+  "id": "12",
+  "scene": "why_four",
+  "chunk": 7,
+  "vo": "យើងវាស់ដាច់ពីគ្នា ព្រោះខ្នាតនីមួយៗ ឆ្លើយសំណួរខុសគ្នា។ វ៉ុល ជួយផ្គូផ្គងថ្ម និងអំពូល។ អំពែរ ប្រាប់ថាអំពូលទាញចរន្តប៉ុន្មាន។ អូម ប្រាប់ថាសមាសធាតុទប់ចរន្តកម្រិតណា។ ហើយវ៉ាត់ ប្រាប់ថាអំពូលប្រើថាមពលប៉ុន្មាន ក្នុងមួយវិនាទី។",
+  "screen": "Checklist, one ✓ per unit: V match battery ↔ bulb · A current drawn · Ω how much it resists · W energy per second",
+  "keywords": [
+   [
+    "វ៉ុល",
+    "V"
+   ],
+   [
+    "អំពែរ",
+    "A"
+   ],
+   [
+    "អូម",
+    "Ω"
+   ],
+   [
+    "វ៉ាត់",
+    "W"
+   ]
+  ]
+ },
+ {
+  "id": "13",
+  "scene": "outro",
+  "chunk": 8,
+  "vo": "ចុះបើចង់ដឹងថា ថ្មមួយអាចផ្គត់ផ្គង់ថាមពលសរុបបានប៉ុន្មាន? ចម្លើយគឺ វ៉ាត់ម៉ោង។ ចាំមើលនៅវីដេអូបន្ទាប់ណា!",
+  "screen": "Teaser chip 'Watt-hour (Wh)?' next to the battery · guide waves · Seksaa end card",
+  "keywords": [
+   [
+    "វ៉ាត់ម៉ោង",
+    "Watt-hour (Wh)"
+   ]
+  ]
+ }
+]

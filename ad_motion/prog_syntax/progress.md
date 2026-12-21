@@ -1,0 +1,1 @@
+# Programming lesson 2 — Syntax, program flow, comments (Arduino course remake), lab style, no subtitles. Script user-edited 2026-12-11 (01 'syntax' -> ស៊ីនតាក់, 10 keyword synced to កំណត់ចំណាំ). Sim: Tinkercad 'Arduino Uno' design default Blink (L LED pin 13), assets/sim/blink.mp4; LED/flowchart sync tested. First lesson through lab/review.py.

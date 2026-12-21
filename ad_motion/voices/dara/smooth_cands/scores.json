@@ -1,0 +1,82 @@
+[
+ {
+  "tag": "plain_22",
+  "dur": 13.0,
+  "pauses": 5,
+  "mean_pause": 0.42,
+  "max_pause": 0.51,
+  "cps": 16.6,
+  "loud_sd": 7.1,
+  "score": 5.99
+ },
+ {
+  "tag": "smooth_44",
+  "dur": 15.8,
+  "pauses": 8,
+  "mean_pause": 0.46,
+  "max_pause": 0.89,
+  "cps": 13.6,
+  "loud_sd": 7.2,
+  "score": 6.28
+ },
+ {
+  "tag": "plain_11",
+  "dur": 14.1,
+  "pauses": 5,
+  "mean_pause": 0.41,
+  "max_pause": 0.72,
+  "cps": 15.3,
+  "loud_sd": 7.5,
+  "score": 6.29
+ },
+ {
+  "tag": "smooth_22",
+  "dur": 14.4,
+  "pauses": 5,
+  "mean_pause": 0.51,
+  "max_pause": 0.69,
+  "cps": 14.9,
+  "loud_sd": 7.7,
+  "score": 6.32
+ },
+ {
+  "tag": "smooth_11",
+  "dur": 15.8,
+  "pauses": 8,
+  "mean_pause": 0.52,
+  "max_pause": 0.9,
+  "cps": 13.6,
+  "loud_sd": 7.3,
+  "score": 6.66
+ },
+ {
+  "tag": "plain_44",
+  "dur": 13.4,
+  "pauses": 6,
+  "mean_pause": 0.42,
+  "max_pause": 0.7,
+  "cps": 16.0,
+  "loud_sd": 7.5,
+  "score": 6.97
+ },
+ {
+  "tag": "smooth_33",
+  "dur": 17.0,
+  "pauses": 9,
+  "mean_pause": 0.49,
+  "max_pause": 1.16,
+  "cps": 12.7,
+  "loud_sd": 7.0,
+  "score": 7.79
+ },
+ {
+  "tag": "plain_33",
+  "dur": 12.3,
+  "pauses": 4,
+  "mean_pause": 0.5,
+  "max_pause": 0.72,
+  "cps": 17.5,
+  "loud_sd": 7.5,
+  "score": 8.33
+ }
+]

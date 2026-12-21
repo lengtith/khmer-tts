@@ -1,0 +1,5 @@
+uno.png: Tinkercad Arduino Uno R3 (from prog_intro/assets)
+ldr/led/resistor.png: ldr/assets/photos (Seksaa pptx)
+DC-Motor, Temperature-Sensor, Electronic-Switch: kit.seksaatech.com icons (microcontroller/assets)
+tile_*.png: crops of the user ref image 462455a4
+ref/: user images from temp/arduino_uno
