@@ -131,13 +131,16 @@ Work from `ad_motion/`; Python is `../.venv/bin/python`. Outputs go to `~/Docume
   "Sign in with Google" in the automated window, never type or store a password).
 
 ## AI B-roll (user 2026-12-21): `ad_motion/ai_video/` (read its README)
-- Local models on the GPU PC (RTX 4090 24 GB) via ComfyUI: `ltx2` (LTX-2) and `wan22` / `wan22_5b` (Wan 2.2).
-  Wan 2.7 has no open weights (API only); Wan 2.7 / Kling / Veo come later as API backends.
-- `<pkg>/ai_shots.json` -> `../.venv/bin/python -m ai_video.gen <pkg>` (COMFY_URL in `.env`) -> silent clips in
-  `<pkg>/assets/ai/`, logged in SOURCES.txt. Workflows = ComfyUI templates with nodes titled @prompt/@size/@save...,
-  exported as API JSON into `ai_video/workflows/`.
-- B-roll only, same rules as stock: English prompts, no Khmer/logos/prices in clips, never in place of real circuits
-  or real event footage, no real recognizable people. Look at every take.
+- Two backends picked per shot by `"model"`: GPU PC (RTX 4090, ComfyUI, free/private): `ltx2`, `wan22`, `wan22_5b`,
+  `wan22_s2v` (lip-sync). fal.ai (paid, Mac, FAL_KEY in .env): `kling3`, `wan27`, `ltx25`, `h3_lipsync` (lip-sync
+  default), `kling_avatar`. Veo is not on the Gemini API any more (Omni replaced it): not built.
+- `<pkg>/ai_shots.json` -> `yarn ai:gen <pkg> --dry` (show the plan + cost to the user) -> `yarn ai:gen <pkg>`.
+  `"line": "<vo id>"` ties a shot to a VO line (lip-sync speaks it; B-roll takes its length). Never pass `--yes`
+  or raise AI_BUDGET_USD without the user's OK (it spends their money). Clips are silent; lip-sync also writes
+  `_preview.mp4` with the VO: the user checks the mouth sync.
+- Same rules as stock: English prompts, no Khmer/logos/prices in clips, never in place of real circuits or real
+  event footage. Presenters: an invented face or a consenting person only. fal = generic content only (no student
+  photos, client screens); private material only on the 4090.
 
 ## Git
 - `.gitignore` keeps only code + config. Never commit media, `out/`, VO takes, `.env`, or browser login profiles

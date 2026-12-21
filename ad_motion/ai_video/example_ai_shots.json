@@ -1,8 +1,10 @@
-{"shots": [
-  {"id": "city_dawn", "model": "ltx2", "aspect": "9:16", "seconds": 5, "takes": 2,
-   "prompt": "Slow aerial shot over a river city at dawn, warm golden light, soft haze, cinematic",
-   "negative": "text, watermark, logo, blurry, distorted hands"},
-  {"id": "kids_build", "model": "wan22", "aspect": "16:9", "seconds": 5,
-   "prompt": "Close-up of children's hands assembling a small robot car on a classroom table, bright daylight, shallow depth of field, handheld camera",
-   "negative": "text, watermark, logo, extra fingers, deformed hands"}
+{"vo": "voices/dara/potentiometer/vo", "shots": [
+  {"id": "host_intro", "model": "h3_lipsync", "image": "assets/host.png", "line": "00", "resolution": "1080P"},
+  {"id": "radio_knob", "model": "kling3", "line": "01", "aspect": "16:9", "takes": 2,
+   "prompt": "Close-up of a hand turning the volume knob of an old radio, warm light, shallow depth of field",
+   "negative": "text, watermark, logo, extra fingers"},
+  {"id": "desk_robot", "model": "ltx2", "aspect": "16:9", "seconds": 5,
+   "prompt": "A small robot car drives slowly across a wooden desk, morning light, handheld camera"},
+  {"id": "class_build", "model": "wan27", "image": "assets/ref/class_table.jpg", "aspect": "9:16", "seconds": 5,
+   "prompt": "Hands assemble a small robot car on the table, camera slowly pushes in"}
 ]}

@@ -3,7 +3,8 @@
 Tag nodes in ComfyUI by renaming their title (right click > Title), then Export (API):
   @prompt    text encoder for the positive prompt (input `text` or `prompt`)
   @negative  text encoder for the negative prompt (optional)
-  @image     LoadImage for image-to-video (input `image`)              - required for i2v
+  @image     LoadImage for image-to-video (input `image`)              - required for i2v and s2v
+  @audio     LoadAudio with the voice line (input `audio`)              - required for s2v (lip-sync)
   @seed      sampler / noise node (input `seed` or `noise_seed`)         (optional, may repeat)
   @size      latent / i2v node (inputs width, height, length|num_frames)
   @fps       node with frame_rate|fps (optional, may repeat)
@@ -17,7 +18,8 @@ HERE = pathlib.Path(__file__).parent
 WORKFLOWS = HERE / "workflows"
 MODELS = json.loads((HERE / "models.json").read_text())
 
-REQUIRED = {"t2v": ["@prompt", "@size", "@save"], "i2v": ["@prompt", "@size", "@save", "@image"]}
+REQUIRED = {"t2v": ["@prompt", "@size", "@save"], "i2v": ["@prompt", "@size", "@save", "@image"],
+            "s2v": ["@prompt", "@size", "@save", "@image", "@audio"]}
 FRAME_KEYS = ("length", "num_frames", "frame_count", "frames")
 FPS_KEYS = ("frame_rate", "fps")
 SEED_KEYS = ("seed", "noise_seed")
@@ -32,6 +34,8 @@ def frames_for(seconds, fps, step):
 
 def size_for(model, aspect):
     m = MODELS[model]
+    if "sizes" not in m:
+        raise ValueError(f"{model} is not a ComfyUI model")
     if aspect not in m["sizes"]:
         raise ValueError(f"{model}: aspect {aspect!r} not in {sorted(m['sizes'])}")
     w, h = m["sizes"][aspect]
@@ -77,7 +81,7 @@ def _set_text(node, value):
             return
 
 
-def patch(wf, *, prompt, negative="", seed=0, width, height, frames, fps, image=None, prefix="ai"):
+def patch(wf, *, prompt, negative="", seed=0, width, height, frames, fps, image=None, audio=None, prefix="ai"):
     """Return a patched copy of the workflow."""
     wf = copy.deepcopy(wf)
     for nid in tagged(wf, "@prompt"):
@@ -104,6 +108,9 @@ def patch(wf, *, prompt, negative="", seed=0, width, height, frames, fps, image=
     if image is not None:
         for nid in tagged(wf, "@image"):
             wf[nid]["inputs"]["image"] = image
+    if audio is not None:
+        for nid in tagged(wf, "@audio"):
+            wf[nid]["inputs"]["audio"] = audio
     for nid in tagged(wf, "@save"):
         inp = wf[nid]["inputs"]
         if "filename_prefix" in inp:

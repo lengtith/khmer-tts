@@ -17,6 +17,7 @@
     "vo": "node scripts/py.mjs -m vo_style.record",
     "ai:gen": "node scripts/py.mjs -m ai_video.gen",
     "ai:ping": "node scripts/py.mjs -m ai_video.gen --ping",
-    "ai:check": "node scripts/py.mjs -m ai_video.gen --check"
+    "ai:check": "node scripts/py.mjs -m ai_video.gen --check",
+    "ai:probe": "node scripts/py.mjs -m ai_video.gen --probe"
   }
 }

@@ -1,32 +1,93 @@
 {
   "ltx2": {
-    "label": "LTX-2 (Lightricks, open weights)",
+    "backend": "comfy",
+    "label": "LTX-2 (Lightricks, open weights, local 4090)",
     "license": "LTX-2 Community License - check commercial terms before using in paid ads",
-    "fps": 24,
-    "frame_step": 8,
-    "size_multiple": 32,
-    "max_seconds": 10,
+    "fps": 24, "frame_step": 8, "size_multiple": 32, "max_seconds": 10,
     "sizes": {"16:9": [1280, 704], "9:16": [704, 1280], "1:1": [960, 960]},
     "workflows": {"t2v": "ltx2_t2v.json", "i2v": "ltx2_i2v.json"}
   },
   "wan22": {
-    "label": "Wan 2.2 14B (Alibaba, open weights)",
+    "backend": "comfy",
+    "label": "Wan 2.2 14B (Alibaba, open weights, local 4090)",
     "license": "Apache-2.0",
-    "fps": 16,
-    "frame_step": 4,
-    "size_multiple": 16,
-    "max_seconds": 5,
+    "fps": 16, "frame_step": 4, "size_multiple": 16, "max_seconds": 5,
     "sizes": {"16:9": [1280, 720], "9:16": [720, 1280], "1:1": [960, 960]},
     "workflows": {"t2v": "wan22_t2v.json", "i2v": "wan22_i2v.json"}
   },
   "wan22_5b": {
-    "label": "Wan 2.2 TI2V 5B (Alibaba, open weights, faster)",
+    "backend": "comfy",
+    "label": "Wan 2.2 TI2V 5B (Alibaba, open weights, local 4090, faster)",
     "license": "Apache-2.0",
-    "fps": 24,
-    "frame_step": 4,
-    "size_multiple": 32,
-    "max_seconds": 5,
+    "fps": 24, "frame_step": 4, "size_multiple": 32, "max_seconds": 5,
     "sizes": {"16:9": [1280, 704], "9:16": [704, 1280], "1:1": [960, 960]},
     "workflows": {"t2v": "wan22_5b_ti2v.json", "i2v": "wan22_5b_ti2v.json"}
+  },
+  "wan22_s2v": {
+    "backend": "comfy",
+    "lipsync": true,
+    "label": "Wan 2.2 S2V 14B speech-to-video (Alibaba, open weights, local 4090)",
+    "license": "Apache-2.0",
+    "fps": 16, "frame_step": 4, "size_multiple": 16, "max_seconds": 5,
+    "sizes": {"16:9": [1280, 720], "9:16": [720, 1280], "1:1": [960, 960]},
+    "workflows": {"s2v": "wan22_s2v.json"}
+  },
+
+  "kling3": {
+    "backend": "fal",
+    "label": "Kling 3.0 Pro (Kuaishou) via fal.ai",
+    "license": "fal.ai / Kling terms - check commercial use",
+    "endpoints": {"t2v": "fal-ai/kling-video/v3/pro/text-to-video", "i2v": "fal-ai/kling-video/v3/pro/image-to-video"},
+    "verified": {"t2v": true, "i2v": true},
+    "max_seconds": 15,
+    "price_per_second": {"default": 0.112},
+    "fixed": {"generate_audio": false}
+  },
+  "wan27": {
+    "backend": "fal",
+    "label": "Wan 2.7 (Alibaba) via fal.ai",
+    "license": "fal.ai / Alibaba terms - check commercial use",
+    "endpoints": {"t2v": "fal-ai/wan/v2.7/text-to-video", "i2v": "fal-ai/wan/v2.7/image-to-video"},
+    "verified": {"t2v": true, "i2v": true},
+    "max_seconds": 15,
+    "resolution": "1080p",
+    "price_per_second": {"720p": 0.10, "1080p": 0.15},
+    "fixed": {"enable_prompt_expansion": false}
+  },
+  "ltx25": {
+    "backend": "fal",
+    "label": "LTX-2.5 Pro (Lightricks) via fal.ai",
+    "license": "fal.ai / Lightricks terms - check commercial use",
+    "endpoints": {"t2v": "lightricks/ltx-2.5/text-to-video/pro", "i2v": "lightricks/ltx-2.5/image-to-video/pro"},
+    "verified": {"t2v": true, "i2v": true},
+    "max_seconds": 10,
+    "durations": [6, 8, 10],
+    "resolution": "1080p",
+    "price_per_second": {"720p": 0.12, "1080p": 0.17},
+    "fixed": {"generate_audio": false, "fps": 25}
+  },
+  "h3_lipsync": {
+    "backend": "fal",
+    "lipsync": true,
+    "label": "MiniMax H3 Max lip-sync (image + audio) via fal.ai",
+    "license": "fal.ai / MiniMax terms - check commercial use",
+    "endpoints": {"s2v": "minimax/h3-max/lip-sync/image-to-video"},
+    "verified": {"s2v": true},
+    "min_audio_seconds": 5,
+    "max_seconds": 900,
+    "resolution": "1080P",
+    "price_per_second": {"480P": 0.05, "768P": 0.08, "1080P": 0.16, "2K": 0.32},
+    "price_multiplier_over_15s": 1.2,
+    "fixed": {"enable_transcription": false}
+  },
+  "kling_avatar": {
+    "backend": "fal",
+    "lipsync": true,
+    "label": "Kling AI Avatar v2 Pro (image + audio) via fal.ai",
+    "license": "fal.ai / Kling terms - check commercial use",
+    "endpoints": {"s2v": "fal-ai/kling-video/ai-avatar/v2/pro"},
+    "verified": {"s2v": true},
+    "max_seconds": 60,
+    "price_per_second": {}
   }
 }

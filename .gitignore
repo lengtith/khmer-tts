@@ -81,3 +81,4 @@ vo_log*.txt
 node_modules/
 .yarn/
 yarn-error.log
+**/_schema_cache/
