@@ -2,6 +2,7 @@
   "name": "khmer-tts",
   "version": "1.0.0",
   "private": true,
+  "packageManager": "yarn@4.18.1",
   "description": "Seksaa Khmer videos: VoxCPM voice-over, motion renderers, AI B-roll (ComfyUI)",
   "engines": {
     "node": ">=18"

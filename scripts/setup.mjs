@@ -70,7 +70,12 @@ if (!existsSync(VPY)) {
   if (!py)
     die(
       "Python 3.11 not found. Install it first:\n" +
-        (WIN ? "  winget install Python.Python.3.11\n" : "  brew install python@3.11\n") +
+        (WIN
+          ? "  winget install Python.Python.3.11\n"
+          : process.platform === "linux"
+            ? "  sudo add-apt-repository ppa:deadsnakes/ppa && sudo apt update\n" +
+              "  sudo apt install python3.11 python3.11-venv python3.11-dev\n"
+            : "  brew install python@3.11\n") +
         "or set PYTHON=<path to python3.11> in .env, then run yarn install again."
     );
   say(`creating .venv with ${[py[0], ...py[1]].join(" ")}`);

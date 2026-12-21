@@ -145,8 +145,9 @@ Work from `ad_motion/`; Python is `../.venv/bin/python`. Outputs go to `~/Docume
 ## Git
 - `.gitignore` keeps only code + config. Never commit media, `out/`, VO takes, `.env`, or browser login profiles
   (`lab/.tinkercad_profile`, `*/clips/profile`). `requirements.txt` = pinned `.venv`.
-- Setup is yarn (classic 1.x, user 2026-12-21): `yarn install` runs `scripts/setup.mjs` (.venv 3.11 + requirements +
-  Playwright + .env; `SETUP=light` for the ComfyUI PC). Scripts: `yarn test`, `yarn review <pkg>`, `yarn vo ...`,
+- Setup is Yarn 4 (user 2026-12-21; `.yarnrc.yml` with `nodeLinker: node-modules`, Node from `.nvmrc`): `yarn install`
+  runs `scripts/setup.mjs` (.venv 3.11 + requirements + Playwright + .env; `SETUP=light` for the ComfyUI PC).
+  Yarn 4 hides postinstall output and does not log pip errors: re-run setup with `yarn setup` to see them. Scripts: `yarn test`, `yarn review <pkg>`, `yarn vo ...`,
   `yarn ai:gen <pkg>`, `yarn ai:ping`, `yarn py <args>` (runs .venv python in ad_motion/). After adding a Python
   package, refresh `requirements.txt` (`.venv/bin/pip freeze > requirements.txt`).
 
