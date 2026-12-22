@@ -1,0 +1,23 @@
+[
+ {
+  "id": "00",
+  "scene": "gallery",
+  "chunk": 0,
+  "vo": "គំរូស្អាតៗជាច្រើន សម្រាប់គ្រប់កម្មវិធី មង្គលការ ភ្ជាប់ពាក្យ ខួបកំណើត ឡើងគេហដ្ឋាន និងច្រើនទៀត។",
+  "screen": "Bright ivory space; the 76 REAL production template thumbnails (minus BNI + Kenor Cafe) float in 3D layers (soft blur in the back), drifting; occasion words appear big as Maly says them: មង្គលការ · ភ្ជាប់ពាក្យ · ខួបកំណើត · ឡើងគេហដ្ឋាន. Burned designs (SN, green Khmer) only as small back tiles."
+ },
+ {
+  "id": "01",
+  "scene": "into_app",
+  "chunk": 1,
+  "vo": "ទាំងអស់ នៅក្នុងកម្មវិធីតែមួយ អាយអ៊ីនវ៉ៃធីត ជាមួយឧបករណ៍រចនាទំនើប ពុម្ពអក្សរផ្ទាល់ខ្លួន រូបភាព និងវីដេអូរបស់អ្នក។",
+  "screen": "The phone glides in; the thumbnails fly into it one after another. Inside: the REAL iInvited home screen scrolling across the occasion tabs. Three quiet word chips near the phone as she says them: ឧបករណ៍រចនា · ពុម្ពអក្សរ · រូបភាព និងវីដេអូ."
+ },
+ {
+  "id": "02",
+  "scene": "end",
+  "chunk": 2,
+  "vo": "បង្កើតដោយអ្នកជំនាញខ្មែរ ជាមួយគុណភាពអន្តរជាតិ។ បើកគេហទំព័រ អាយអ៊ីនវ៉ៃធីត ដត អាយអូ ឬទាញយកកម្មវិធីពី អែបស្ទអ័រ និង ផ្លេ ស្ទអ័រ។",
+  "screen": "Ivory end card: logo, «ផលិតដោយជំនាញខ្មែរ · គុណភាពអន្តរជាតិ», iinvited.io, App Store / Google Play badges (pop as she says them)."
+ }
+]

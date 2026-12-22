@@ -23,6 +23,9 @@ Work from `ad_motion/`; Python is `../.venv/bin/python`. Outputs go to `~/Docume
 - pin = ភីន (never ព្រិន, user 2026-12-18); R3 (Arduino UNO R3) = អរស្រី
 - micro:bit = មីក្រូប៊ីត; MicroPython = មីក្រូផៃថុន; Arduino = អាឌុយណូ; L298N = អិល ពីរ ប្រាំបួន ប្រាំបី អិន;
   Seksaa Tech Academy = សិក្សាថិច អាខាដឹមី; decimals use ក្បៀស (3.3 V = បីក្បៀសបី វ៉ុល)
+- digital invitation = សំបុត្រឌីជីថល (never ធៀបឌីជីថល, user 2026-12-21)
+- App Store = អែបស្ទអ័រ; Play Store = ផ្លេ ស្ទអ័រ (with a space; user 2026-12-21 after a spelling test; never អេបស្តរ / ផ្លេស្តរ / អែប ស្ទរ័ / ផ្លេស្ទអ័រ)
+- effect(s) = អេវហ្វេក (spoken; screen may say បែបផែន); KHQR = ខេអេចឃ្យូអរ (user 2026-12-21)
 - C/C++ terms (user 2026-12-19): static = ស្តាទិច; overflow = អូវ៉ើហ្លូ; #define = ហាស ដេហ្វាញ; sizeof = សាយស៍អហ្វ;
   buffer = បាបហ្វើ; switch/case/default = ស្វីច/ខេស/ឌីហ្វលត៍; syntax error = កំហុសវាក្យសម្ព័ន្ធ; logic error = កំហុសតក្កវិជ្ជា
 
@@ -121,6 +124,10 @@ Work from `ad_motion/`; Python is `../.venv/bin/python`. Outputs go to `~/Docume
   with SCENES/CUES, `c.at("<Khmer phrase>")` = when Dara says it; test asserts every cue phrase exists). First package:
   `ad_motion/elec_units/` (V/A/Ω/W). Same workflow: script accepted -> `lab/review.py` PASS -> VO -> render both formats.
 
+## Style 7 `sync` (two-screen: "web + phone", "sync style"; user 2026-12-21)
+- Blush-pink bg + dot grid, laptop + phone drawn in code holding REAL recordings, pulse along an arc = live sync, glides (no bounce).
+  Theme `ad_motion/sync/sync_theme.py`; first package `ad_motion/iinvited_web/` (pulses timed to the real edit times of the recording).
+
 ## Screencast style 5 (Tinkercad / MakeCode / Scratch screen recordings)
 - One style for all three tools: `ad_motion/screencast/` (driver per tool, shared recorder/camera/effects/timeline).
   Keywords: makecode, scratch, block coding, screencast, "like Logic With Microbit" -> style 5; use the
@@ -130,6 +137,27 @@ Work from `ad_motion/`; Python is `../.venv/bin/python`. Outputs go to `~/Docume
   record without signing in; if a tool needs a sign-in, the user signs in by hand once with that email (never
   "Sign in with Google" in the automated window, never type or store a password).
 
+## Every ad looks NEW (hard rule, user 2026-12-21)
+- Never reuse the previous ads' look: backgrounds, motion style images, AND the invitation template shown in the
+  recordings. Facebook (and viewers) must not recognise "the same video" again. Brand constants only stay the same
+  (logo, brand pink, end card store badges + iinvited.io).
+- iInvited: check `ad_motion/iinvited_lib/TEMPLATES_USED.md` before asking e-invitation for recordings; ask for a
+  template no earlier ad used (name it in the request) and add the new ad's templates to that log.
+  Burned: the maroon/gold "SN" Nosantra template (Dara & Sokha), used in the web ad and the security ad.
+## One purpose per ad (user 2026-12-22)
+- Every ad has ONE purpose, written as a purpose card in `<pkg>/purpose.json` (purpose, audience, one message,
+  format, ending) and approved with the script. The purpose picks the rest:
+  - app install: one feature, 15-30 s, raw full-screen phone / before-after / fast "3 reasons"; ends on store badges.
+  - partner sign-up: shop owners, 30-45 s, owner story / "day in the shop"; ends on Telegram / partner portal, no badges.
+  - branding: name + feeling, short, few words, no feature list, no prices; ends on logo + iinvited.io (web) AND the
+    App Store / Play Store badges (user 2026-12-22).
+- Change the FORMAT, not only the skin: log purpose + format per ad in `ad_motion/iinvited_lib/TEMPLATES_USED.md`;
+  no two ads in a row share a format.
+## FREE FIRST (hard rule, user 2026-12-21)
+- Always use the free way first, and keep using free until it really does not work: code (motion engine, Pillow,
+  ffmpeg), the user's own assets, free stock, the 4090 PC. Paid services (fal.ai, any API that charges) only after a
+  free attempt was made and shown to fail; then ask the user, with the reason, the plan and the exact cost, before
+  spending. Even when the user names a paid tool, say first if a free way can do it. Never pass `--yes` on your own.
 ## AI B-roll (user 2026-12-21): `ad_motion/ai_video/` (read its README)
 - Two backends picked per shot by `"model"`: GPU PC (RTX 4090, ComfyUI, free/private): `ltx2`, `wan22`, `wan22_5b`,
   `wan22_s2v` (lip-sync). fal.ai (paid, Mac, FAL_KEY in .env): `kling3`, `wan27`, `ltx25`, `h3_lipsync` (lip-sync

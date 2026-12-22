@@ -1,0 +1,212 @@
+"""Motion style 7 `sync` (first used by iinvited_web/, 2026-12-21): the "two-screen" world.
+
+Flat light tint of the iInvited logo pink (#F90561), no glow or texture, a laptop and a phone drawn in code (flat-modern, thin rim, soft
+shadow) holding REAL screen recordings, and the signature *sync link*: a thin arc between the devices along which a
+light pulse carries every edit from one screen to the other. Smooth ease-in-out glides, no bounce, no grain.
+Pure helpers only (no scene logic); the logo goes in the package's fixed overlay, never inside a scene.
+"""
+import functools, math, pathlib, sys
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "cinematic"))
+from cinematic_theme import font, put, seg, ease_io, ease_out, clamp  # noqa: E402,F401
+
+LOGO_PINK = (249, 5, 97)       # #F90561, sampled from the iInvited logo (user 2026-12-21: background light pink like the logo)
+PAPER = (254, 232, 241)        # ~10% logo pink on white (top)
+BLUSH = (252, 222, 234)        # a touch deeper (bottom)
+PINK = LOGO_PINK               # titles, pills, link, rings
+PINK_SOFT = (255, 170, 205)
+INK = (44, 30, 52)
+MUTED = (120, 100, 125)
+WHITE = (255, 255, 255)
+BODY = (38, 36, 46)            # device body
+DECK = (222, 220, 230)         # laptop base
+
+
+# ---------------------------------------------------------------- background
+@functools.lru_cache(maxsize=2)
+def _bg(W, H):
+    y = np.linspace(0, 1, H)[:, None, None]
+    a = np.array(PAPER, np.float32); b = np.array(BLUSH, np.float32)
+    g = a * (1 - y) + b * y                                  # near-white top (titles) -> blush bottom
+    img = np.repeat(g, W, axis=1)
+    im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
+    return im
+
+
+@functools.lru_cache(maxsize=2)
+def _glow(W, H):
+    """Soft pink light behind the devices. Blur a MASK, then fill with the colour (blurring RGBA with transparent
+    black around it turned the old glow into a grey-purple haze, user 2026-12-21 "background is weird")."""
+    m = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(m).ellipse((W * 0.0, H * 0.28, W * 1.0, H * 0.78), fill=70)
+    g = Image.new("RGBA", (W, H), (255, 196, 220, 0)); g.putalpha(m.filter(ImageFilter.GaussianBlur(180)))
+    return g
+
+
+def background(size, t):
+    W, H = size
+    return _bg(W, H).copy()                                 # flat light logo-pink, no glow / texture (clean)
+
+
+# ---------------------------------------------------------------- devices
+def _shadow(w, h, r, blur, alpha=70):
+    m = int(blur * 3)
+    mk = Image.new("L", (w + 2 * m, h + 2 * m), 0)
+    ImageDraw.Draw(mk).rounded_rectangle((m, m, m + w, m + h), r, fill=alpha)
+    s = Image.new("RGBA", mk.size, (150, 70, 105, 0)); s.putalpha(mk.filter(ImageFilter.GaussianBlur(blur)))
+    return s, m                                              # blur the mask, not RGBA (no grey fringe)
+
+
+def _round(im, r):
+    m = Image.new("L", (im.width * 3, im.height * 3), 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, im.width * 3 - 1, im.height * 3 - 1), r * 3, fill=255)
+    im = im.convert("RGBA"); im.putalpha(m.resize(im.size, Image.LANCZOS)); return im
+
+
+def fit(im, size):
+    """Cover-fit: scale and centre-crop to `size` (never stretch a recording)."""
+    W, H = size; im = im.convert("RGB"); s = max(W / im.width, H / im.height)
+    im = im.resize((max(W, round(im.width * s)), max(H, round(im.height * s))), Image.LANCZOS)
+    x, y = (im.width - W) // 2, (im.height - H) // 2
+    return im.crop((x, y, x + W, y + H))
+
+
+def laptop(screen, w):
+    """Laptop sprite of width `w` showing `screen` (any size, cover-fitted 16:9). Returns (sprite, screen rect in sprite px)."""
+    bez = max(6, int(w * 0.022)); sw = w - 2 * bez; sh = int(sw * 9 / 16)
+    lid_h = sh + 2 * bez + int(bez * 0.6)
+    deck_h = max(8, int(w * 0.035)); deck_w = int(w * 1.12)
+    blur = w * 0.03
+    sh_spr, m = _shadow(deck_w, lid_h + deck_h, int(w * 0.03), blur)
+    W_, H_ = sh_spr.size
+    spr = Image.new("RGBA", (W_, H_ + int(blur)), (0, 0, 0, 0))
+    spr.alpha_composite(sh_spr, (0, int(blur * 0.6)))
+    lx = m + (deck_w - w) // 2; ly = m
+    lid = Image.new("RGBA", (w, lid_h), BODY + (255,))
+    lid = _round(lid, int(w * 0.025))
+    ImageDraw.Draw(lid).rounded_rectangle((1, 1, w - 2, lid_h - 2), int(w * 0.025), outline=(90, 88, 104, 255), width=2)
+    scr = fit(screen, (sw, sh))
+    lid.paste(scr, (bez, bez))
+    ImageDraw.Draw(lid).ellipse((w // 2 - 3, bez // 2 - 3, w // 2 + 3, bez // 2 + 3), fill=(70, 70, 84, 255))
+    spr.alpha_composite(lid, (lx, ly))
+    deck = Image.new("RGBA", (deck_w, deck_h), (0, 0, 0, 0)); d = ImageDraw.Draw(deck)
+    d.rounded_rectangle((0, 0, deck_w - 1, deck_h - 1), deck_h // 2, fill=DECK + (255,))
+    d.rectangle((0, 0, deck_w - 1, deck_h // 3), fill=(236, 234, 242, 255))
+    d.rounded_rectangle((deck_w // 2 - w // 10, 0, deck_w // 2 + w // 10, deck_h // 3), 4, fill=(200, 198, 210, 255))
+    spr.alpha_composite(deck, (m, ly + lid_h))
+    return spr, (lx + bez, ly + bez, lx + bez + sw, ly + bez + sh)
+
+
+def phone(screen, w):
+    """Phone sprite of width `w` showing `screen` (fitted 9:19.5). Returns (sprite, screen rect in sprite px)."""
+    bez = max(5, int(w * 0.035)); sw = w - 2 * bez; sh = int(sw * 19.5 / 9); h = sh + 2 * bez
+    blur = w * 0.06
+    sh_spr, m = _shadow(w, h, int(w * 0.14), blur)
+    spr = Image.new("RGBA", (sh_spr.width, sh_spr.height + int(blur)), (0, 0, 0, 0))
+    spr.alpha_composite(sh_spr, (0, int(blur * 0.6)))
+    body = _round(Image.new("RGBA", (w, h), BODY + (255,)), int(w * 0.14))
+    ImageDraw.Draw(body).rounded_rectangle((1, 1, w - 2, h - 2), int(w * 0.14), outline=(96, 94, 110, 255), width=2)
+    scr = _round(fit(screen, (sw, sh)), int(w * 0.11))
+    body.alpha_composite(scr, (bez, bez))
+    ImageDraw.Draw(body).rounded_rectangle((w // 2 - w // 8, bez + 8, w // 2 + w // 8, bez + 8 + w // 16), w // 32, fill=(12, 12, 16, 255))
+    spr.alpha_composite(body, (m, m))
+    return spr, (m + bez, m + bez, m + bez + sw, m + bez + sh)
+
+
+def place(img, spr_rect, cx, cy, scale=1.0, alpha=1.0):
+    """Put a device sprite centred at (cx, cy); returns the screen rect on the canvas (for rings / link ends)."""
+    spr, (x0, y0, x1, y1) = spr_rect
+    put(img, spr, cx, cy, scale, alpha)
+    ox = cx - spr.width * scale / 2; oy = cy - spr.height * scale / 2
+    return (ox + x0 * scale, oy + y0 * scale, ox + x1 * scale, oy + y1 * scale)
+
+
+# ---------------------------------------------------------------- the sync link
+def _bez(p0, c, p1, t):
+    return ((1 - t) ** 2 * p0[0] + 2 * (1 - t) * t * c[0] + t * t * p1[0],
+            (1 - t) ** 2 * p0[1] + 2 * (1 - t) * t * c[1] + t * t * p1[1])
+
+
+def link(img, p0, p1, pulse=None, alpha=1.0, bend=0.25, reverse=False):
+    """Thin dashed arc p0 -> p1; `pulse` in 0..1 draws a glowing dot travelling along it (from p1 if reverse)."""
+    if alpha <= 0.01: return
+    mx, my = (p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2
+    dx, dy = p1[0] - p0[0], p1[1] - p0[1]
+    c = (mx - dy * bend, my + dx * bend)
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    n = 60
+    pts = [_bez(p0, c, p1, i / n) for i in range(n + 1)]
+    for i in range(0, n, 2):
+        d.line([pts[i], pts[i + 1]], fill=PINK + (int(170 * alpha),), width=4)
+    for p in (p0, p1):
+        d.ellipse((p[0] - 9, p[1] - 9, p[0] + 9, p[1] + 9), fill=WHITE + (int(255 * alpha),), outline=PINK + (int(255 * alpha),), width=4)
+    if pulse is not None and 0 <= pulse <= 1:
+        k = 1 - pulse if reverse else pulse
+        glow = Image.new("RGBA", img.size, (0, 0, 0, 0)); g = ImageDraw.Draw(glow)
+        for j in range(8):                                   # comet trail
+            kt = k - (j * 0.025 if not reverse else -j * 0.025)
+            if not 0 <= kt <= 1: continue
+            x, y = _bez(p0, c, p1, kt); r = 16 - j * 1.6
+            g.ellipse((x - r, y - r, x + r, y + r), fill=PINK + (int(220 * alpha * (1 - j / 8)),))
+        lay.alpha_composite(glow.filter(ImageFilter.GaussianBlur(6)))
+        x, y = _bez(p0, c, p1, k)
+        d.ellipse((x - 8, y - 8, x + 8, y + 8), fill=WHITE + (int(255 * alpha),))
+    img.alpha_composite(lay)
+
+
+def ring(img, x, y, k, r=60):
+    """Change highlight: a pink ring that grows and fades (k 0..1)."""
+    if not 0 < k < 1: return
+    rr = r * (0.6 + 0.6 * ease_out(k)); a = int(230 * (1 - k))
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(lay).ellipse((x - rr, y - rr, x + rr, y + rr), outline=PINK + (a,), width=6)
+    img.alpha_composite(lay)
+
+
+# ---------------------------------------------------------------- type
+@functools.lru_cache(maxsize=256)
+def text(txt, size, fill=INK, weight="SemiBold"):
+    f = font(size, weight); asc, desc = f.getmetrics(); pad = int(size * 0.35)
+    im = Image.new("RGBA", (int(f.getlength(txt)) + 2 * pad, asc + desc + 2 * pad), (0, 0, 0, 0))
+    ImageDraw.Draw(im).text((pad, pad), txt, font=f, fill=fill + (255,))
+    return im
+
+
+@functools.lru_cache(maxsize=128)
+def pill(txt, size, fill=PINK, fg=WHITE, outline=None):
+    t = text(txt, size, fg); pad = int(size * 0.5)
+    w, h = t.width + pad, int(size * 1.9)
+    im = Image.new("RGBA", (w + 16, h + 16), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((8, 12, 8 + w, 12 + h), h // 2, fill=(150, 40, 90, 50))
+    im = im.filter(ImageFilter.GaussianBlur(4)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((8, 8, 8 + w, 8 + h), h // 2, fill=fill + (255,), outline=(outline + (255,)) if outline else None, width=3)
+    im.alpha_composite(t, (8 + (w - t.width) // 2, 8 + (h - t.height) // 2 - int(size * 0.08)))
+    return im
+
+
+def tag(txt):
+    return pill(txt, 30, WHITE, PINK, outline=PINK)
+
+
+def placeholder(size, label):
+    """Clearly-not-real stand-in until the recording arrives (never fake UI)."""
+    W, H = size
+    im = Image.new("RGB", size, (236, 232, 240)); d = ImageDraw.Draw(im)
+    for x in range(-H, W, 48): d.line([(x, 0), (x + H, H)], fill=(226, 220, 232), width=14)
+    t = text(label, max(18, int(min(W, H) * 0.07)), MUTED)
+    im.paste(t, ((W - t.width) // 2, (H - t.height) // 2), t)
+    return im
+
+
+def wrap(txt, size, maxw, weight="SemiBold"):
+    """Split a Khmer title on spaces into lines no wider than maxw."""
+    f = font(size, weight); words = txt.split(" "); lines, cur = [], ""
+    for w_ in words:
+        cand = (cur + " " + w_).strip()
+        if f.getlength(cand) <= maxw or not cur: cur = cand
+        else: lines.append(cur); cur = w_
+    return lines + ([cur] if cur else [])

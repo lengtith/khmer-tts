@@ -1,0 +1,258 @@
+"""iInvited Web + live-sync ad: scenes.  9:16 only, motion style 7 `sync`, jukeleang_ref voice, no subtitles, no music.
+Spec: docs/superpowers/specs/2026-12-21-iinvited-web-sync-ad-design.md.  render_web.py wires these into the engine.
+
+Devices glide between per-scene layouts (layout()); screens come from real recordings (CLIPS) and fall back to a
+labelled placeholder until the e-invitation session delivers them (never fake UI).
+"""
+import functools, json, os, pathlib, subprocess, sys
+
+os.environ.pop("HORIZONTAL", None)                       # 9:16 only (user 2026-12-21)
+from PIL import Image, ImageFilter
+
+D = pathlib.Path(__file__).resolve().parent
+ROOT = D.parent
+sys.path[:0] = [str(ROOT / "sync"), str(ROOT)]
+import sync_theme as T  # noqa: E402
+from sync_theme import put, seg, ease_io, ease_out, PINK, INK, WHITE, MUTED  # noqa: E402
+
+W, H, FPS = 1080, 1920, 30
+LINES = json.loads((D / "script.json").read_text())
+TITLE_Y = 330                                            # FB safe area: text between y 230 and 1580
+
+REC_WEB = pathlib.Path(os.environ.get("WEB_REC", pathlib.Path.home() / "Documents/Videos/iInvited/app-promo/rec/websync"))
+REC_PROMO = pathlib.Path.home() / "Documents/Videos/iInvited/app-promo/rec/promo"
+CACHE = D / "out" / "clips"
+# key -> (folder, file, t0, t1, speed, blur boxes (screen fractions)).  websync = localhost:3000 recordings (address
+# bar hidden; any localhost text / amounts / QA names get a box once the files are in).
+CLIPS = {
+    "phone_edit": (REC_PROMO, "p03c_style.mov", 10.0, 19.5, 1.6, []),   # released phone app: text grows, colour -> gold
+    "web_edit": (REC_WEB, "w1_web_editor.mp4", 0.0, 40.0, 2.0, []),
+    "web_khqr": (REC_WEB, "w2_khqr.mp4", 0.0, 20.0, 1.5, []),
+    "sync_web": (REC_WEB, "s1_web.mp4", 0.0, 40.0, 1.0, []),
+    "sync_phone": (REC_WEB, "s1_phone.mp4", 0.0, 40.0, 1.0, []),
+}
+PLACEHOLDER = {"web_edit": "WEB EDITOR  (w1)", "web_khqr": "ABA KHQR  (w2)", "sync_web": "SYNC: WEB  (s1)",
+               "sync_phone": "SYNC: PHONE (s1)", "phone_edit": "PHONE"}
+
+# every Khmer phrase a scene times something on (the test asserts each one is in its line's VO)
+CUES = {
+    "00": ["ពីមុន", "តែលើទូរស័ព្ទ", "ឥឡូវនេះ", "លើកុំព្យូទ័រ"],
+    "01": ["អេក្រង់ធំ", "ស្អាត", "សាមញ្ញ", "ងាយប្រើ", "ដោយខ្លួនឯង"],
+    "02": ["បង់ប្រាក់លើវេប", "អេប៊ីអេ"],
+    "03": ["កែលើកុំព្យូទ័រ", "កែលើទូរស័ព្ទ", "បច្ចេកវិទ្យាទំនើប", "ផលិតដោយកូនខ្មែរ"],
+    "04": ["ទាំងលើវេប", "សាកល្បង"],
+}
+# on-screen titles (Khmer; English only for product names)
+TITLES = {
+    "before_a": "ពីមុន  តែលើទូរស័ព្ទ",
+    "before_b": "ឥឡូវ មានលើកុំព្យូទ័រ",
+    "web": "រចនាលើអេក្រង់ធំ",
+    "pills": ["ស្អាត", "សាមញ្ញ", "ងាយប្រើ"],
+    "start": "ចាប់ផ្តើមបានភ្លាមៗ",
+    "khqr": "បង់ប្រាក់ងាយៗលើវេប",
+    "sync_a": "កែម្ខាង  ប្តូរទាំងពីរ",
+    "sync_b": "បច្ចេកវិទ្យាទំនើប",
+    "sync_c": "ផលិតដោយកូនខ្មែរ",
+    "cta_a": "ទាំងលើវេប និងទូរស័ព្ទ",
+    "url": "iinvited.io",
+}
+LINE = {l["scene"]: l for l in LINES}
+
+
+def phrase_t(lid, phrase, vo):
+    """Seconds after VO start where `phrase` is spoken (by character position)."""
+    txt = next(l for l in LINES if l["id"] == lid)["vo"].replace(" ", "")
+    i = txt.find(phrase.replace(" ", ""))
+    return max(0.0, i / max(1, len(txt)) * vo) if i >= 0 else 0.0
+
+
+def pt(c, lid, phrase):
+    assert phrase in CUES[lid], (lid, phrase)
+    return c["vs"] + phrase_t(lid, phrase, c["vo"])
+
+
+# ---------------------------------------------------------------- footage
+def _blur(im, boxes):
+    W_, H_ = im.size
+    for b in boxes:
+        x0, y0, x1, y1 = int(b[0] * W_), int(b[1] * H_), int(b[2] * W_), int(b[3] * H_)
+        im.paste(im.crop((x0, y0, x1, y1)).filter(ImageFilter.GaussianBlur(16)), (x0, y0))
+    return im
+
+
+def have(key):
+    folder, f, *_ = CLIPS[key]
+    return (folder / f).exists()
+
+
+def ensure_clips():
+    for k, (folder, f, t0, t1, sp, boxes) in CLIPS.items():
+        d = CACHE / k
+        if (d.exists() and any(d.iterdir())) or not (folder / f).exists(): continue
+        d.mkdir(parents=True, exist_ok=True)
+        width = 1280 if k.startswith(("web", "sync_web")) else 560
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t0}", "-t", f"{t1 - t0}", "-i", str(folder / f), "-vf",
+                        f"setpts=PTS/{sp},fps={FPS},scale={width}:-2:flags=lanczos", "-q:v", "3", str(d / "%04d.jpg")], check=True)
+        if boxes:
+            for p in sorted(d.glob("*.jpg")): _blur(Image.open(p).convert("RGB"), boxes).save(p, quality=92)
+
+
+@functools.lru_cache(maxsize=None)
+def _frames(key): return sorted((CACHE / key).glob("*.jpg"))
+
+
+@functools.lru_cache(maxsize=64)
+def _load(p): return Image.open(p).convert("RGB")
+
+
+def screen(key, t, size):
+    """Frame of clip `key` at clip time t (clamped), or the placeholder."""
+    fr = _frames(key)
+    if not fr: return T.placeholder(size, PLACEHOLDER[key])
+    return _load(fr[max(0, min(len(fr) - 1, int(t * FPS)))])
+
+
+# ---------------------------------------------------------------- layouts: name -> (cx, cy, width, alpha)
+L_PHONE_SOLO = {"phone": (540, 1050, 470, 1.0), "laptop": (540, 2500, 900, 0.0)}
+L_ARRIVE = {"phone": (850, 1300, 270, 1.0), "laptop": (500, 860, 900, 1.0)}
+L_WEB = {"phone": (1250, 1300, 270, 0.0), "laptop": (540, 930, 1020, 1.0)}
+L_SYNC = {"phone": (850, 1400, 300, 1.0), "laptop": (500, 860, 860, 1.0)}
+L_CTA = {"phone": (790, 900, 230, 1.0), "laptop": (500, 700, 740, 1.0)}
+GLIDE = 0.9
+
+
+def _mix(a, b, k):
+    return {n: tuple(a[n][j] + (b[n][j] - a[n][j]) * k for j in range(4)) for n in a}
+
+
+def layout(scene, lt, c):
+    """Device layout of `scene` at local time lt; each scene starts where the previous one ended (glides, no pops)."""
+    if scene == "before":
+        k = ease_io(seg(lt, pt(c, "00", "ឥឡូវនេះ") - 0.2, pt(c, "00", "ឥឡូវនេះ") + 1.0))
+        return _mix(L_PHONE_SOLO, L_ARRIVE, k)
+    start, end = {"web": (L_ARRIVE, L_WEB), "khqr": (L_WEB, L_WEB), "sync": (L_WEB, L_SYNC), "cta": (L_SYNC, L_CTA)}[scene]
+    return _mix(start, end, ease_io(seg(lt, 0.0, GLIDE)))
+
+
+# ---------------------------------------------------------------- building blocks
+def _title(img, txt, lt, t0, y=TITLE_Y, size=74, col=INK, t_out=None):
+    k = ease_out(seg(lt, t0, t0 + 0.5))
+    if t_out is not None: k *= 1 - ease_io(seg(lt, t_out, t_out + 0.35))
+    if k <= 0.01: return
+    lines = T.wrap(txt, size, 960)
+    for j, ln in enumerate(lines):
+        put(img, T.text(ln, size, col), W / 2, y + j * size * 1.35 + 24 * (1 - k), alpha=k)
+
+
+def _devices(img, lay, scr_laptop, scr_phone):
+    """Draw laptop then phone; returns their on-canvas screen rects (None when hidden)."""
+    rects = {}
+    cx, cy, w, a = lay["laptop"]
+    if a > 0.01 and cy < H + 600:
+        rects["laptop"] = T.place(img, T.laptop(scr_laptop, int(w)), cx, cy, 1.0, a)
+    cx, cy, w, a = lay["phone"]
+    if a > 0.01 and cx < W + 300:
+        rects["phone"] = T.place(img, T.phone(scr_phone, int(w)), cx, cy, 1.0, a)
+    return rects
+
+
+def _tag(img, rect, txt, k):
+    if rect and k > 0.01: put(img, T.tag(txt), (rect[0] + rect[2]) / 2, rect[1] - 8, alpha=k)
+
+
+LAP_SCR, PH_SCR = (1280, 800), (560, 1213)
+
+
+# ---------------------------------------------------------------- scenes
+def s_before(img, lt, c):
+    lay = layout("before", lt, c)
+    t_now = pt(c, "00", "ឥឡូវនេះ")
+    rects = _devices(img, lay, screen("web_edit", 0.0, LAP_SCR), screen("phone_edit", lt * 0.9, PH_SCR))
+    _title(img, TITLES["before_a"], lt, -1.0, t_out=t_now - 0.3)               # on screen from frame 0 (no pop-in)
+    _title(img, TITLES["before_b"], lt, t_now + 0.2, col=PINK)
+    _tag(img, rects.get("phone"), "Mobile", 1 - seg(lt, t_now - 0.3, t_now))
+    _tag(img, rects.get("laptop"), "Web", seg(lt, t_now + 0.8, t_now + 1.2))
+    return img
+
+
+def s_web(img, lt, c):
+    lay = layout("web", lt, c)
+    rects = _devices(img, lay, screen("web_edit", lt, LAP_SCR), screen("phone_edit", 9.0, PH_SCR))
+    _title(img, TITLES["web"], lt, 0.2)
+    xs = (250, 540, 830)
+    for j, (word, x) in enumerate(zip(TITLES["pills"], xs)):
+        t0 = pt(c, "01", word); k = ease_out(seg(lt, t0, t0 + 0.35))
+        if k > 0.01: put(img, T.pill(word, 46), x, 1390 + 30 * (1 - k), alpha=k, scale=0.85 + 0.15 * k)
+    t1 = pt(c, "01", "ដោយខ្លួនឯង"); k = ease_out(seg(lt, t1 - 0.2, t1 + 0.3))
+    if k > 0.01: put(img, T.pill(TITLES["start"], 44, WHITE, PINK, outline=PINK), W / 2, 1520, alpha=k)
+    return img
+
+
+def s_khqr(img, lt, c):
+    lay = layout("khqr", lt, c)
+    rects = _devices(img, lay, screen("web_khqr", lt, LAP_SCR), screen("phone_edit", 9.0, PH_SCR))
+    _title(img, TITLES["khqr"], lt, 0.2)
+    t0 = pt(c, "02", "អេប៊ីអេ"); k = ease_out(seg(lt, t0, t0 + 0.4))
+    if k > 0.01: put(img, T.pill("ABA KHQR", 50), W / 2, 1440, alpha=k, scale=0.9 + 0.1 * k)
+    return img
+
+
+def pulses(c):
+    """(start, duration, direction) of every sync pulse in the sync scene; 'w2p' = web -> phone."""
+    a = pt(c, "03", "កែលើកុំព្យូទ័រ"); b = pt(c, "03", "កែលើទូរស័ព្ទ")
+    return [(a + 0.3, 0.9, "w2p"), (a + 1.6, 0.9, "w2p"), (b + 0.3, 0.9, "p2w")]
+
+
+def s_sync(img, lt, c):
+    lay = layout("sync", lt, c)
+    rects = _devices(img, lay, screen("sync_web", lt, LAP_SCR), screen("sync_phone", lt, PH_SCR))
+    tb = pt(c, "03", "បច្ចេកវិទ្យាទំនើប")
+    _title(img, TITLES["sync_a"], lt, 0.3, col=INK, t_out=tb - 0.3)
+    _title(img, TITLES["sync_b"], lt, tb, col=INK)
+    _title(img, TITLES["sync_c"], lt, pt(c, "03", "ផលិតដោយកូនខ្មែរ"), y=TITLE_Y + 100, col=PINK)
+    la, ph = rects.get("laptop"), rects.get("phone")
+    if la and ph:
+        p0 = (la[0] + (la[2] - la[0]) * 0.42, la[3] + 40)           # under the laptop screen, on the deck edge
+        p1 = (ph[0] - 6, ph[1] + (ph[3] - ph[1]) * 0.35)             # phone's left edge
+        ka = ease_io(seg(lt, 0.4, 1.0))
+        active = [(lt - s) / d for s, d, _ in pulses(c) if 0 <= lt - s <= d]
+        dirn = next((dd for s, d, dd in pulses(c) if 0 <= lt - s <= d), "w2p")
+        T.link(img, p0, p1, pulse=ease_io(active[0]) if active else None, alpha=ka, reverse=(dirn == "p2w"))
+        for s, d, dd in pulses(c):                                   # ring where the change lands
+            tgt = ph if dd == "w2p" else la
+            T.ring(img, (tgt[0] + tgt[2]) / 2, (tgt[1] + tgt[3]) / 2, seg(lt, s + d - 0.1, s + d + 0.7), r=90)
+    _tag(img, la, "Web", 1.0); _tag(img, ph, "Mobile", 1.0)
+    return img
+
+
+def s_cta(img, lt, c):
+    lay = layout("cta", lt, c)
+    rects = _devices(img, lay, screen("sync_web", 99.0, LAP_SCR), screen("sync_phone", 99.0, PH_SCR))
+    la, ph = rects.get("laptop"), rects.get("phone")
+    if la and ph:
+        p0 = (la[0] + (la[2] - la[0]) * 0.42, la[3] + 36); p1 = (ph[0] - 6, ph[1] + (ph[3] - ph[1]) * 0.35)
+        T.link(img, p0, p1, pulse=(lt * 0.6) % 1.0, alpha=1.0)
+    _title(img, TITLES["cta_a"], lt, 0.2, y=TITLE_Y, size=68)
+    k = ease_out(seg(lt, pt(c, "04", "ទាំងលើវេប"), pt(c, "04", "ទាំងលើវេប") + 0.5))
+    if k > 0.01: put(img, T.text(TITLES["url"], 88, PINK, "Bold"), W / 2, 1390 + 20 * (1 - k), alpha=k)
+    kb = ease_out(seg(lt, pt(c, "04", "សាកល្បង") - 0.2, pt(c, "04", "សាកល្បង") + 0.3))
+    if kb > 0.01:
+        for j, b in enumerate(store_badges()):
+            put(img, b, W / 2 + (j - 0.5) * 330, 1515, alpha=kb, scale=0.9)
+    return img
+
+
+@functools.lru_cache(maxsize=1)
+def store_badges():
+    """App Store + Google Play badges (cut from the real iInvited store screenshot, as in iinvited_lib)."""
+    sys.path.insert(0, str(ROOT / "iinvited_lib"))
+    import render_lib as RL
+    return [b.resize((300, int(b.height * 300 / b.width)), Image.LANCZOS) for b in RL.badges()]
+
+
+@functools.lru_cache(maxsize=4)
+def logo(size):
+    return Image.open(ROOT / "iinvited_lib" / "assets" / "logo.png").convert("RGBA").resize((size, size), Image.LANCZOS)
+
+
+SCENES = {"before": s_before, "web": s_web, "khqr": s_khqr, "sync": s_sync, "cta": s_cta}

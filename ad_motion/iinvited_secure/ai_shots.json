@@ -1,0 +1,11 @@
+{"shots": [
+  {"id": "bg_threat", "model": "kling3", "seconds": 10, "aspect": "9:16", "takes": 2,
+   "prompt": "Abstract dark background for a vertical mobile ad: deep plum-black space with faint red digital light streaks and slowly drifting glitch particles, subtle haze, slow camera drift forward, moody and uneasy, large empty area in the centre, cinematic lighting.",
+   "negative": "text, letters, numbers, logos, watermark, people, faces, hands, phones, screens, user interface, bright flashes"},
+  {"id": "bg_secure", "model": "kling3", "seconds": 10, "aspect": "9:16", "takes": 2,
+   "prompt": "Abstract premium technology background for a vertical mobile ad: deep magenta to midnight navy gradient, a soft glowing pink hexagon grid slowly drifting in perspective, gentle light rays and soft bokeh, calm, safe and clean, large empty area in the centre.",
+   "negative": "text, letters, numbers, logos, watermark, people, faces, hands, phones, screens, user interface, red, flicker"},
+  {"id": "bg_end", "model": "kling3", "image": "assets/bg_angkor_photo_9x16.jpg", "seconds": 10, "aspect": "9:16", "takes": 2,
+   "prompt": "Slow cinematic push-in on Angkor Wat at sunrise, pink and orange clouds drift slowly across the sky, gentle ripples move across the water reflection, peaceful, photorealistic, static temple.",
+   "negative": "people, birds flying into frame, text, logos, watermark, temple changing shape, extra towers, camera shake"}
+]}
