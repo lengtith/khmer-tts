@@ -61,7 +61,10 @@ def font(size, weight="Bold"):
     return f
 
 
-FALLBACK = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"     # symbols Kantumruy lacks (Ω, Δ, ✓)
+# symbols Kantumruy lacks (Ω, Δ, ✓, ₂): Arial Bold on the Mac, DejaVu Sans Bold on Linux
+FALLBACK = next((p for p in ("/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+                             "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf") if pathlib.Path(p).exists()),
+                "/System/Library/Fonts/Supplemental/Arial Bold.ttf")
 
 
 @functools.lru_cache(maxsize=1)

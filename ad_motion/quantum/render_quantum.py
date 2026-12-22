@@ -7,6 +7,9 @@ fade-zoom transitions, slow push-in camera, end card, audio mix (VO + ducked mus
   ENGINE.run(pkg_dir, scenes_module, vo_dir, out_dir, out_name)
   HORIZONTAL=1 -> 16:9 (default 9:16).  STILLS=1 [ONLY=03,04] [PCTS=0.3,0.8] -> <pkg>/out/stills_<fmt>/
 c (scene context): start, dur, vs (VO start, local), vo (VO length), i, line, at(phrase) -> local time it's spoken.
+Optional module hooks (other styles reuse the engine, e.g. atom/ = dark 3D look): background(size, t), BADGE (bool),
+end_card(img, k, lt), finish(img_rgb, frame) -> RGB, transition(A, B, k), PUSH (push-in amount),
+PACE = dict(lead, gap, end_card, tighten, cps).
 """
 import json, math, os, pathlib, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor
@@ -93,25 +96,27 @@ def tighten(w, sr, max_gap=0.25, keep=0.2, thr=30):
     return np.concatenate(out + [w[n * hop:]])
 
 
-def load_vo(lines, vo_dir):
+def load_vo(lines, vo_dir, tight=True):
     out = []
     for l in lines:
         p = pathlib.Path(vo_dir) / f"{l['id']}.wav"
         if p.exists():
             w, sr = sf.read(p, dtype="float32"); w = w.mean(1) if w.ndim > 1 else w
-            out.append((tighten(trim(w, sr), sr), sr))
+            w = trim(w, sr)
+            out.append((tighten(w, sr) if tight else w, sr))
         else:
             out.append((None, 48000))
     return out
 
 
-def timeline(lines, clips):
-    """Fast pace: VO back to back with short gaps; the last line holds for the end card."""
+def timeline(lines, clips, pace=None):
+    """Fast pace: VO back to back with short gaps; the last line holds for the end card. `pace` overrides."""
+    p = {**dict(lead=LEAD, gap=GAP, end_card=END_CARD, cps=13.4), **(pace or {})}
     tl, t = [], 0.0
     for i, (w, sr) in enumerate(clips):
-        vo = len(w) / sr if w is not None else max(2.5, len(lines[i]["vo"].replace(" ", "")) / 13.4)
-        vs = LEAD if i == 0 else 0.15
-        d = vs + vo + (END_CARD + 0.6 if i == len(clips) - 1 else GAP)
+        vo = len(w) / sr if w is not None else max(2.5, len(lines[i]["vo"].replace(" ", "")) / p["cps"])
+        vs = p["lead"] if i == 0 else 0.15
+        d = vs + vo + (p["end_card"] + 0.6 if i == len(clips) - 1 else p["gap"])
         tl.append(Ctx(start=t, dur=d, vs=vs, vo=vo, i=i, line=lines[i])); t += d
     return tl, t
 
@@ -132,18 +137,19 @@ def end_card(img, k, lt):
 
 
 def scene_frame(i, gt, tl):
-    c = tl[i]; lt = gt - c["start"]
-    img = Q.background((W, H), gt).copy()
-    STATE["mod"].SCENES[c["line"]["scene"]](img, lt, c)
-    Q.put(img, Q.handle_badge(22 if HORIZ else 24), *LAY["badge"])
+    c = tl[i]; lt = gt - c["start"]; mod = STATE["mod"]
+    img = getattr(mod, "background", Q.background)((W, H), gt).copy()
+    mod.SCENES[c["line"]["scene"]](img, lt, c)
+    if getattr(mod, "BADGE", True):
+        Q.put(img, Q.handle_badge(22 if HORIZ else 24), *LAY["badge"])
     if SUBTITLES:
         Q.draw_caption(img, lt - c["vs"], c["line"]["vo"], c["vo"], LAY["cap"][0], LAY["cap"][1], LAY["capw"], LAY["cap_size"])
     if i == len(tl) - 1:
         t_end = c["vs"] + c["vo"] + 0.5
         if lt > t_end:
-            end_card(img, Q.seg(lt, t_end, t_end + 0.6), lt)
+            getattr(mod, "end_card", end_card)(img, Q.seg(lt, t_end, t_end + 0.6), lt)
     # slow push-in per line
-    z = 1.0 + 0.025 * Q.ease_io(Q.seg(lt, 0, c["dur"]))
+    z = 1.0 + getattr(mod, "PUSH", 0.025) * Q.ease_io(Q.seg(lt, 0, c["dur"]))
     return Q.camera(img, z, W / 2, H * 0.47).convert("RGB")
 
 
@@ -158,8 +164,9 @@ def frame_at(gt, tl):
             k = (gt - (bt - XF / 2)) / XF
             A_ = scene_frame(b - 1, gt, tl) if i == b else img
             B_ = img if i == b else scene_frame(b, gt, tl)
-            img = Q.fade_zoom(A_, B_, k)
-    return img
+            img = getattr(STATE["mod"], "transition", Q.fade_zoom)(A_, B_, k)
+    fin = getattr(STATE["mod"], "finish", None)
+    return fin(img, int(round(gt * FPS))) if fin else img
 
 
 # ---------------------------------------------------------------- audio
@@ -223,8 +230,9 @@ def _setup(pkg, mod_name, vo_dir):
     sys.path[:0] = [str(pkg)]
     mod = __import__(mod_name)
     lines = json.loads((pkg / "script.json").read_text())
-    clips = load_vo(lines, vo_dir)
-    tl, total = timeline(lines, clips)
+    pace = getattr(mod, "PACE", {}) or {}
+    clips = load_vo(lines, vo_dir, pace.get("tighten", True))
+    tl, total = timeline(lines, clips, {k: v for k, v in pace.items() if k != "tighten"})
     STATE.update(key=(str(pkg), mod_name), mod=mod, lines=lines, clips=clips, tl=tl, total=total, lay=LAY, horiz=HORIZ)
     if hasattr(mod, "setup"):
         mod.setup(STATE)

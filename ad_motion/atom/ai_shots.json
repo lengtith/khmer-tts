@@ -1,0 +1,22 @@
+{
+ "shots": [
+  {
+   "id": "hook_wire_test",
+   "model": "wan22_5b",
+   "aspect": "16:9",
+   "seconds": 2,
+   "seed": 7,
+   "prompt": "Extreme macro shot of a shiny copper wire on a black background, slow camera push-in toward the glowing copper surface. The metal surface dissolves into a regular 3D lattice of small glowing orange spheres (atoms), each surrounded by a soft blue glowing cloud. Cinematic 3D render, dark background, soft rim light, shallow depth of field, science documentary style.",
+   "negative": "text, letters, words, numbers, logo, watermark, people, hands, blurry, low quality, distorted, flicker"
+  },
+  {
+   "id": "hook_wire",
+   "model": "wan22_5b",
+   "aspect": "16:9",
+   "seconds": 5,
+   "seed": 21,
+   "prompt": "Slow cinematic camera push-in along a single shiny copper wire lying diagonally on a pure black background. As the camera moves closer, the copper surface gradually breaks apart into a regular 3D crystal lattice of small glowing copper-orange spheres (atoms), each sphere wrapped in a faint soft blue glow. Continuous smooth zoom, one shot, no cuts. Dark science documentary look, soft rim light, shallow depth of field, photorealistic 3D render.",
+   "negative": "text, letters, words, numbers, logo, watermark, people, hands, cut, scene change, blurry, low quality, distorted, flicker, static"
+  }
+ ]
+}

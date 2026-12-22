@@ -1,5 +1,8 @@
 # khmer-tts — Seksaa Khmer videos (voice + motion)
-Work from `ad_motion/`; Python is `../.venv/bin/python`. Outputs go to `~/Documents/Videos/seksaahub/...`.
+Work from `ad_motion/`; Python is `../.venv/bin/python`. Outputs go to `~/Documents/Videos/seksaahub/...` on the Mac.
+On the Linux PC (Ubuntu, RTX 3060; user rule 2026-12-21) every generated video goes to
+`/media/mylabs/Data/AI-Generate-Video/seksaahub/...` (same subfolders, e.g. `Video_Tutorials/Atom_Video`); renderers pick it
+when that drive exists (`VIDEO_ROOT` overrides, see `atom/render_atom.py`).
 ## Voice (Maly, VoxCPM2 clone) — always use the `khmer-vo` skill
 - Record Maly ONLY through `vo_style` with a style. Never the old REF_WAV / TARGET_* tricks for Maly.
   - `STYLE=tutorial ../.venv/bin/python <pkg>/<pkg>_vo.py` or `../.venv/bin/python -m vo_style.record <pkg> <name> <style>`

@@ -8,10 +8,12 @@ the **4090 PC** (ComfyUI: free and private) or **fal.ai** (paid cloud). Clips co
 |---|---|---|---|
 | `ltx2` | 4090 | LTX-2, text/image to video, ≤10 s | free |
 | `wan22` / `wan22_5b` | 4090 | Wan 2.2 14B / 5B, ≤5 s | free |
+| `ltxv2b` | local GPU | LTXV 2B 0.9.8 distilled: fast drafts, text/image to video, ≤10 s (fits 12 GB) | free |
 | `wan22_s2v` | 4090 | **lip-sync**: photo + VO line → talking video (long lines are split at pauses) | free |
 | `kling3` | fal | Kling 3.0 Pro, text/image to video, 3–15 s | $0.112/s |
 | `wan27` | fal | Wan 2.7, text/image to video, 2–15 s | $0.10 (720p) / $0.15 (1080p) /s |
 | `ltx25` | fal | LTX-2.5 Pro, 6/8/10 s | $0.12 / $0.17 /s |
+| `ltx25_fast` | fal | LTX-2.5 Fast: cheaper/faster tier, 6–20 s | $0.09 (720p) / $0.13 (1080p) /s |
 | `h3_lipsync` | fal | **lip-sync** MiniMax H3: photo + VO line (5 s – 15 min) | $0.08 (768P) / $0.16 (1080P) /s, ×1.2 over 15 s |
 | `kling_avatar` | fal | **lip-sync** Kling AI Avatar v2 Pro | price not published to us: needs `--yes` |
 
@@ -83,7 +85,7 @@ private faces, or client/unreleased screens. Those go to the 4090 only.
 | `@save` | Save Video |
 
 4. Use **Workflow > Export (API)** to save each into `ad_motion/ai_video/workflows/` as `ltx2_t2v.json`,
-   `ltx2_i2v.json`, `wan22_t2v.json`, `wan22_i2v.json`, `wan22_5b_ti2v.json` and `wan22_s2v.json`. Check each with
+   `ltx2_i2v.json`, `wan22_t2v.json`, `wan22_i2v.json`, `wan22_5b_t2v.json`, `wan22_5b_i2v.json` and `wan22_s2v.json`. Check each with
    `yarn ai:check <file> --mode t2v|i2v|s2v`, then commit them.
 
 On the PC itself, `SETUP=light yarn install` is enough (ai_video needs only Python and ffmpeg).
@@ -98,3 +100,9 @@ On the PC itself, `SETUP=light yarn install` is enough (ai_video needs only Pyth
 - Look at every take: hands, faces, mouth sync on the preview, warped objects, fake text or logos.
 
 Tests: `yarn test:ai` (fake ComfyUI and fake fal servers; no GPU, no key, no cost).
+
+## Linux PC (RTX 3060 12 GB, 2026-12-21)
+ComfyUI is the `aiv-comfy` service of `labs97/ai-video` (models on `/media/mylabs/Data/ai-video/models`). Installed:
+`wan22_5b` (about 35 min per 5 s clip) and `ltxv2b` (`checkpoints/ltxv-2b-0.9.8-distilled.safetensors` +
+`text_encoders/t5xxl_fp8_e4m3fn_scaled.safetensors`, 8 steps, cfg 1). LTXV license: LTXV Open Weights License 0.X
+(free for organizations under $10M/yr revenue). Not installed here: `ltx2`, `wan22`, `wan22_s2v` (too big for 12 GB).

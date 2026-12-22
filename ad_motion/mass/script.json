@@ -1,0 +1,120 @@
+[
+ {
+  "id": "00",
+  "scene": "hook_cart",
+  "chunk": 0,
+  "vo": "តើហេតុអ្វីបានជារទេះទទេងាយរុញជាងរទេះដែលផ្ទុកឥវ៉ាន់ច្រើន?",
+  "screen": "Two shopping carts, same push (arrow F): the empty one rolls fast, the loaded one barely moves · title 'What is Mass?' / 'តើម៉ាសជាអ្វី?'",
+  "keywords": [
+   [
+    "រទេះទទេ",
+    "Empty cart"
+   ],
+   [
+    "ផ្ទុកឥវ៉ាន់ច្រើន",
+    "Loaded cart"
+   ]
+  ]
+ },
+ {
+  "id": "01",
+  "scene": "definition",
+  "chunk": 0,
+  "vo": "ម៉ាស គឺជាបរិមាណរូបវន្តដែលបង្ហាញថា វត្ថុប្រឆាំងនឹងការផ្លាស់ប្តូរចលនាខ្លាំងប៉ុណ្ណា។ ឯកតារបស់វាគឺគីឡូក្រាម។",
+  "screen": "Same force F on a small and a big block: small block speeds up a lot, big block a little · chip 'Mass = resistance to change in motion (inertia)' · unit chip 'kilogram (kg)'",
+  "keywords": [
+   [
+    "ការផ្លាស់ប្តូរចលនា",
+    "Resists change in motion"
+   ],
+   [
+    "គីឡូក្រាម",
+    "Kilogram (kg)"
+   ]
+  ]
+ },
+ {
+  "id": "02",
+  "scene": "particles",
+  "chunk": 1,
+  "vo": "ប្រូតុង នឺត្រុង និងអេឡិចត្រុង សុទ្ធតែមានម៉ាស។ ម៉ាសភាគច្រើនរបស់អាតូមស្ថិតនៅក្នុងស្នូលរបស់វា។",
+  "screen": "Zoom into an atom (Atom lesson look): Proton · Neutron · Electron each get a mass tag · nucleus glows · chip 'Most of the mass is in the nucleus'",
+  "keywords": [
+   [
+    "ប្រូតុង",
+    "Proton"
+   ],
+   [
+    "នឺត្រុង",
+    "Neutron"
+   ],
+   [
+    "អេឡិចត្រុង",
+    "Electron"
+   ],
+   [
+    "ស្នូល",
+    "Nucleus"
+   ]
+  ]
+ },
+ {
+  "id": "03",
+  "scene": "mass_weight",
+  "chunk": 1,
+  "vo": "ម៉ាស និងទម្ងន់មិនដូចគ្នាទេ។ ម៉ាសនៅតែដដែល ប៉ុន្តែទម្ងន់ប្រែប្រួលទៅតាមកម្លាំងទំនាញ។",
+  "screen": "Same astronaut on Earth and on the Moon (no flags/logos) · 'Mass 60 kg' on both · Weight ≈ 588 N vs ≈ 97 N · gravity arrows 9.8 vs 1.6 m/s²",
+  "keywords": [
+   [
+    "ម៉ាស",
+    "Mass (kg)"
+   ],
+   [
+    "ទម្ងន់",
+    "Weight (N)"
+   ],
+   [
+    "កម្លាំងទំនាញ",
+    "Gravity"
+   ]
+  ]
+ },
+ {
+  "id": "04",
+  "scene": "gravity",
+  "chunk": 2,
+  "vo": "វត្ថុដែលមានម៉ាសសុទ្ធតែមានឥទ្ធិពលទំនាញ។ ផែនដីមានកម្លាំងទំនាញខ្លាំង ដោយសារវាមានម៉ាសដ៏ច្រើនសន្ធឹកសន្ធាប់។",
+  "screen": "Atoms gather into a rock, rocks into a planet · gravity field lines around Earth grow with its mass · chip 'More mass → stronger gravity'",
+  "keywords": [
+   [
+    "ឥទ្ធិពលទំនាញ",
+    "Gravity"
+   ],
+   [
+    "ម៉ាសដ៏ច្រើនសន្ធឹកសន្ធាប់",
+    "Huge mass"
+   ]
+  ]
+ },
+ {
+  "id": "05",
+  "scene": "electron",
+  "chunk": 2,
+  "vo": "អេឡិចត្រុងមិនត្រឹមតែមានម៉ាសប៉ុណ្ណោះទេ វាក៏មានបន្ទុកអគ្គិសនីអវិជ្ជមានផងដែរ។ បន្ទុកអគ្គិសនីនេះជាគន្លឹះក្នុងការសិក្សាអំពីអគ្គិសនី។",
+  "screen": "One electron highlighted: tag 'mass ≈ 9.1 × 10⁻³¹ kg' and 'charge −' · chip 'Charge is the key to electricity' · Seksaa Tech end card",
+  "keywords": [
+   [
+    "ម៉ាស",
+    "Mass"
+   ],
+   [
+    "អវិជ្ជមាន",
+    "Negative charge (−)"
+   ],
+   [
+    "គន្លឹះ",
+    "Key to electricity"
+   ]
+  ]
+ }
+]

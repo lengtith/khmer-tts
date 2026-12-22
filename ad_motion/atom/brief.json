@@ -1,0 +1,60 @@
+
+{
+  "title": "អាតូម និងធាតុផ្សំរបស់វា",
+  "english_title": "Atom and Its Components",
+  "course": "Basic Electronics",
+  "brand": "Seksaa Tech Academy",
+  "duration_seconds": 58,
+  "language": "Khmer",
+  "scenes": [
+    {
+      "scene": 1,
+      "segment": "Hook",
+      "duration_seconds": 6,
+      "visual": "Zoom from a copper wire into its atomic structure.",
+      "voice_over": "តើអ្នកដឹងទេថា ដើម្បីយល់ពីអគ្គិសនី យើងត្រូវស្គាល់អាតូមជាមុនសិន?"
+    },
+    {
+      "scene": 2,
+      "segment": "What is an Atom?",
+      "duration_seconds": 10,
+      "visual": "Zoom from everyday materials into individual atoms.",
+      "voice_over": "អាតូម គឺជាឯកតាមូលដ្ឋាននៃធាតុគីមី។ រូបធាតុជុំវិញខ្លួនយើង ដូចជា ដែក ស្ពាន់ និងទឹក សុទ្ធតែផ្សំឡើងពីអាតូម។"
+    },
+    {
+      "scene": 3,
+      "segment": "Atomic Structure",
+      "duration_seconds": 7,
+      "visual": "Reveal the nucleus and surrounding electron cloud.",
+      "voice_over": "ជាទូទៅ អាតូមផ្សំឡើងពីភាគល្អិតសំខាន់ៗបីប្រភេទ គឺ ប្រូតុង នឺត្រុង និងអេឡិចត្រុង។"
+    },
+    {
+      "scene": 4,
+      "segment": "Proton and Neutron",
+      "duration_seconds": 9,
+      "visual": "Highlight positively charged protons and electrically neutral neutrons inside the nucleus.",
+      "voice_over": "ប្រូតុងមានបន្ទុកអគ្គិសនីវិជ្ជមាន ចំណែកនឺត្រុងគ្មានបន្ទុកអគ្គិសនីសរុប។ ភាគល្អិតទាំងពីរនេះស្ថិតនៅក្នុងស្នូលអាតូម។"
+    },
+    {
+      "scene": 5,
+      "segment": "Electron",
+      "duration_seconds": 7,
+      "visual": "Highlight electrons and the probability cloud surrounding the nucleus.",
+      "voice_over": "អេឡិចត្រុងមានបន្ទុកអគ្គិសនីអវិជ្ជមាន មានម៉ាសតូចជាងប្រូតុង ហើយស្ថិតនៅក្នុងដែនជុំវិញស្នូលអាតូម។"
+    },
+    {
+      "scene": 6,
+      "segment": "Electrical Neutrality",
+      "duration_seconds": 8,
+      "visual": "Show equal numbers of protons and electrons balancing their electric charges.",
+      "voice_over": "នៅពេលចំនួនប្រូតុង និងអេឡិចត្រុងស្មើគ្នា អាតូមមានបន្ទុកអគ្គិសនីសរុបស្មើសូន្យ គឺមានលក្ខណៈអព្យាក្រឹត។"
+    },
+    {
+      "scene": 7,
+      "segment": "From Atom to Electricity",
+      "duration_seconds": 11,
+      "visual": "Show electrons drifting through a copper conductor in a closed battery and LED circuit.",
+      "voice_over": "នៅក្នុងលោហៈ អេឡិចត្រុងមួយចំនួនអាចផ្លាស់ទីបាន។ នៅពេលអេឡិចត្រុងទាំងនោះមានចលនាជាទិសដៅសរុប វាបង្កើតជាចរន្តអគ្គិសនី។ នេះជាគ្រឹះនៃការសិក្សាអេឡិចត្រូនិក។"
+    }
+  ]
+}

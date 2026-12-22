@@ -372,7 +372,7 @@ def generate(pkg, *, only=None, takes=None, force=False, dry=False, yes=False, m
                            "image": s.get("image"), "cost_usd": j["cost"],
                            "date": datetime.date.today().isoformat()})
         made.append(out)
-        log(f"    -> {out.relative_to(AD_MOTION)}")
+        log(f"    -> {out.relative_to(AD_MOTION) if out.is_relative_to(AD_MOTION) else out}")
     return made
 
 

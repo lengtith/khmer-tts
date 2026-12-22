@@ -1,0 +1,149 @@
+[
+ {
+  "id": "00",
+  "scene": "hook_wire",
+  "chunk": 0,
+  "vo": "តើអ្នកដឹងទេថា ដើម្បីយល់ពីអគ្គិសនី យើងត្រូវស្គាល់អាតូមជាមុនសិន?",
+  "screen": "AI 3D shot: slow push-in on a glowing copper wire, the metal surface dissolves into a lattice of atoms · title 'Atom and Its Components' blurs in",
+  "keywords": [
+   [
+    "អាតូម",
+    "Atom"
+   ],
+   [
+    "អគ្គិសនី",
+    "Electricity"
+   ]
+  ]
+ },
+ {
+  "id": "01",
+  "scene": "materials",
+  "chunk": 0,
+  "vo": "អាតូម គឺជាឯកតាមូលដ្ឋាននៃធាតុគីមី។ រូបធាតុជុំវិញខ្លួនយើង ដូចជា ដែក ស្ពាន់ និងទឹក សុទ្ធតែផ្សំឡើងពីអាតូម។",
+  "screen": "AI 3D shots: an iron bolt, a copper coil, a water drop, each zooming into its atoms · labels Iron (Fe) · Copper (Cu) · Water (H₂O)",
+  "keywords": [
+   [
+    "ដែក",
+    "Iron (Fe)"
+   ],
+   [
+    "ស្ពាន់",
+    "Copper (Cu)"
+   ],
+   [
+    "ទឹក",
+    "Water (H₂O)"
+   ]
+  ]
+ },
+ {
+  "id": "02",
+  "scene": "structure",
+  "chunk": 1,
+  "vo": "ជាទូទៅ អាតូមផ្សំឡើងពីភាគល្អិតសំខាន់ៗបីប្រភេទ គឺ ប្រូតុង នឺត្រុង និងអេឡិចត្រុង។",
+  "screen": "3D atom: glowing nucleus inside a soft blue electron cloud (no planet-style orbits) · three chips pop in: Proton (+) · Neutron (0) · Electron (−)",
+  "keywords": [
+   [
+    "ប្រូតុង",
+    "Proton (+)"
+   ],
+   [
+    "នឺត្រុង",
+    "Neutron (0)"
+   ],
+   [
+    "អេឡិចត្រុង",
+    "Electron (−)"
+   ]
+  ]
+ },
+ {
+  "id": "03",
+  "scene": "nucleus",
+  "chunk": 1,
+  "vo": "ប្រូតុងមានបន្ទុកអគ្គិសនីវិជ្ជមាន ចំណែកនឺត្រុងគ្មានបន្ទុកអគ្គិសនី។ ភាគល្អិតទាំងពីរនេះស្ថិតនៅក្នុងស្នូលអាតូម។",
+  "screen": "Camera dollies into the nucleus: red spheres light up with '+' (Proton), grey spheres with '0' (Neutron) · label Nucleus",
+  "keywords": [
+   [
+    "វិជ្ជមាន",
+    "Positive (+)"
+   ],
+   [
+    "គ្មានបន្ទុក",
+    "No charge (0)"
+   ],
+   [
+    "ស្នូលអាតូម",
+    "Nucleus"
+   ]
+  ]
+ },
+ {
+  "id": "04",
+  "scene": "electron",
+  "chunk": 2,
+  "vo": "អេឡិចត្រុងមានបន្ទុកអគ្គិសនីអវិជ្ជមាន មានម៉ាសតូចជាងប្រូតុង ហើយស្ថិតនៅក្នុងដែនជុំវិញស្នូលអាតូម។",
+  "screen": "Pull back out: blue electron cloud glows · electron marked '−' · mass compare: big proton vs tiny electron (≈ 1 : 1836)",
+  "keywords": [
+   [
+    "អវិជ្ជមាន",
+    "Negative (−)"
+   ],
+   [
+    "ម៉ាសតូចជាងប្រូតុង",
+    "Much lighter than a proton"
+   ],
+   [
+    "ដែនជុំវិញស្នូល",
+    "Electron cloud"
+   ]
+  ]
+ },
+ {
+  "id": "05",
+  "scene": "neutral",
+  "chunk": 2,
+  "vo": "នៅពេលចំនួនប្រូតុង និងអេឡិចត្រុងស្មើគ្នា អាតូមមានបន្ទុកអគ្គិសនីសរុបស្មើសូន្យ គឺមានលក្ខណៈអព្យាក្រឹត។",
+  "screen": "Balance: 3 protons (+) and 3 electrons (−) pair up (lithium atom) · counter '+3 − 3 = 0' · label Neutral atom",
+  "keywords": [
+   [
+    "ស្មើគ្នា",
+    "Equal numbers"
+   ],
+   [
+    "ស្មើសូន្យ",
+    "Net charge = 0"
+   ],
+   [
+    "អព្យាក្រឹត",
+    "Neutral"
+   ]
+  ]
+ },
+ {
+  "id": "06",
+  "scene": "current",
+  "chunk": 3,
+  "vo": "នៅក្នុងលោហៈ អេឡិចត្រុងមួយចំនួនអាចផ្លាស់ទីបាន។ នៅពេលអេឡិចត្រុងទាំងនោះមានចលនាជាទិសដៅសរុប វាបង្កើតជាចរន្តអគ្គិសនី។ នេះជាគ្រឹះនៃការសិក្សាអេឡិចត្រូនិក។",
+  "screen": "Inside a copper wire: free electrons drift (−) toward the battery's + side · battery + LED circuit closes, LED lights · Seksaa Tech end card",
+  "keywords": [
+   [
+    "លោហៈ",
+    "Metal"
+   ],
+   [
+    "ផ្លាស់ទីបាន",
+    "Free electrons"
+   ],
+   [
+    "ចរន្តអគ្គិសនី",
+    "Electric current"
+   ],
+   [
+    "អេឡិចត្រូនិក",
+    "Electronics"
+   ]
+  ]
+ }
+]

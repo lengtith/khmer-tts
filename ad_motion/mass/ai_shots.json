@@ -1,0 +1,13 @@
+{
+ "shots": [
+  {
+   "id": "moon_walk",
+   "model": "wan22_5b",
+   "aspect": "16:9",
+   "seconds": 5,
+   "seed": 31,
+   "prompt": "An astronaut in a plain white spacesuit with a gold visor walks slowly with light bouncing low-gravity steps across the grey dusty surface of the Moon, small rocks and craters, the blue Earth hanging in the black sky behind. Slow cinematic tracking shot, soft hard-edged sunlight, photorealistic 3D render, science documentary.",
+   "negative": "flag, flags, logo, patch, badge, text, letters, words, numbers, watermark, extra limbs, deformed body, distorted face, blurry, low quality, flicker, cut, scene change"
+  }
+ ]
+}

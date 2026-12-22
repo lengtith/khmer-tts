@@ -1,0 +1,128 @@
+[
+ {
+  "id": "00",
+  "scene": "hook_nails",
+  "chunk": 0,
+  "vo": "តើហេតុអ្វីបានជាមេដែកអាចទាក់ទាញដែក ដោយមិនចាំបាច់ប៉ះផ្ទាល់?",
+  "screen": "Bar magnet (red N / blue S) slides toward iron nails; nails jump and stick before touching · faint field glow · title 'What is a Magnetic Field?' / 'តើដែនម៉ាញេទិចជាអ្វី?'",
+  "keywords": [
+   [
+    "មេដែក",
+    "Magnet"
+   ],
+   [
+    "ដោយមិនចាំបាច់ប៉ះផ្ទាល់",
+    "No contact"
+   ]
+  ]
+ },
+ {
+  "id": "01",
+  "scene": "definition",
+  "chunk": 0,
+  "vo": "ដែនម៉ាញេទិច គឺជាដែនរូបវន្តដែលកើតមានជុំវិញមេដែក ឬបន្ទុកអគ្គិសនីដែលមានចលនា និងអាចបង្កើតកម្លាំងម៉ាញេទិច។",
+  "screen": "Iron filings scatter on a sheet, then line up around the bar magnet (code simulation of the real pattern) · chip 'Magnetic field: around magnets and moving charges' · chip 'Magnetic force'",
+  "keywords": [
+   [
+    "ដែនម៉ាញេទិច",
+    "Magnetic field"
+   ],
+   [
+    "បន្ទុកអគ្គិសនីដែលមានចលនា",
+    "Moving charges"
+   ],
+   [
+    "កម្លាំងម៉ាញេទិច",
+    "Magnetic force"
+   ]
+  ]
+ },
+ {
+  "id": "02",
+  "scene": "field_lines",
+  "chunk": 1,
+  "vo": "យើងមិនអាចមើលឃើញដែននេះដោយផ្ទាល់ទេ។ ខ្សែដែនម៉ាញេទិចត្រូវបានប្រើសម្រាប់បង្ហាញទិសដៅ និងកម្រិតខ្លាំងខ្សោយរបស់វា។",
+  "screen": "Filings fade into glowing field lines: closed loops, arrows N → S outside the magnet · lines crowd near the poles · chips 'Direction' (arrow) and 'Strength' (dense = strong)",
+  "keywords": [
+   [
+    "ខ្សែដែនម៉ាញេទិច",
+    "Field lines"
+   ],
+   [
+    "ទិសដៅ",
+    "Direction"
+   ],
+   [
+    "កម្រិតខ្លាំងខ្សោយ",
+    "Strength"
+   ]
+  ]
+ },
+ {
+  "id": "03",
+  "scene": "wire_current",
+  "chunk": 1,
+  "vo": "មិនមែនមានតែមេដែកទេដែលអាចបង្កើតដែនម៉ាញេទិច។ នៅពេលចរន្តអគ្គិសនីឆ្លងកាត់ខ្សែចម្លង វាក៏បង្កើតដែនម៉ាញេទិចជុំវិញខ្សែនោះដែរ។",
+  "screen": "Copper wire on, battery switch closes: current arrow · circular field rings grow around the wire · compass needles turn around it · chip 'Current → magnetic field'",
+  "keywords": [
+   [
+    "ចរន្តអគ្គិសនី",
+    "Current"
+   ],
+   [
+    "ជុំវិញខ្សែនោះ",
+    "Field around the wire"
+   ]
+  ]
+ },
+ {
+  "id": "04",
+  "scene": "electromagnet",
+  "chunk": 2,
+  "vo": "នៅពេលយើងរុំខ្សែចម្លងជារបុំ ដែនម៉ាញេទិចពីរង្វិលខ្សែនីមួយៗអាចរួមបញ្ចូលគ្នា។ នេះជាគោលការណ៍របស់មេដែកអគ្គិសនី។ បើដាក់ស្នូលដែកនៅកណ្ដាលរបុំ ដែនម៉ាញេទិចនឹងកាន់តែខ្លាំង។",
+  "screen": "Straight wire winds into a coil (5–6 turns), each loop's rings join into one strong field through the coil · iron core slides in, field gets stronger, it picks up nails · chip 'Electromagnet'",
+  "keywords": [
+   [
+    "របុំ",
+    "Coil"
+   ],
+   [
+    "រួមបញ្ចូលគ្នា",
+    "Fields add up"
+   ],
+   [
+    "មេដែកអគ្គិសនី",
+    "Electromagnet"
+   ],
+   [
+    "ស្នូលដែក",
+    "Iron core → stronger"
+   ]
+  ]
+ },
+ {
+  "id": "05",
+  "scene": "applications",
+  "chunk": 2,
+  "vo": "ទំនាក់ទំនងរវាងអគ្គិសនី និងដែនម៉ាញេទិច ជាគ្រឹះនៃការបង្កើតម៉ូទ័រ រ៉ឺឡេ និងម៉ាស៊ីនភ្លើង។ វាអនុញ្ញាតឱ្យយើងបម្លែងថាមពលអគ្គិសនីទៅជាថាមពលមេកានិច និងផ្ទុយមកវិញ។",
+  "screen": "Three cards: DC motor spins (electrical → mechanical), relay clicks its switch, generator turns and lights an LED (mechanical → electrical) · Seksaa Tech end card",
+  "keywords": [
+   [
+    "ម៉ូទ័រ",
+    "DC motor"
+   ],
+   [
+    "រ៉ឺឡេ",
+    "Relay"
+   ],
+   [
+    "ម៉ាស៊ីនភ្លើង",
+    "Generator"
+   ],
+   [
+    "ថាមពលមេកានិច",
+    "Electrical ⇄ Mechanical"
+   ]
+  ]
+ }
+]

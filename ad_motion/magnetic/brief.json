@@ -1,0 +1,54 @@
+
+{
+  "title": "តើដែនម៉ាញេទិចជាអ្វី?",
+  "english_title": "What is a Magnetic Field?",
+  "course": "Basic Electronics",
+  "episode": 7,
+  "duration_seconds": 58,
+  "language": "Khmer",
+  "brand": "Seksaa Tech Academy",
+  "scenes": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "segment": "Hook",
+      "visual": "A magnet attracts iron nails without physical contact.",
+      "voice_over": "តើហេតុអ្វីបានជាមេដែកអាចទាក់ទាញដែក ដោយមិនចាំបាច់ប៉ះផ្ទាល់?"
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 10,
+      "segment": "Definition",
+      "visual": "Reveal the magnetic field pattern around a permanent magnet using iron filings.",
+      "voice_over": "ដែនម៉ាញេទិច គឺជាដែនរូបវន្តដែលកើតមានជុំវិញមេដែក ឬបន្ទុកអគ្គិសនីដែលមានចលនា និងអាចបង្កើតកម្លាំងម៉ាញេទិច។"
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 8,
+      "segment": "Magnetic Field Lines",
+      "visual": "Show magnetic field lines forming closed loops around a bar magnet.",
+      "voice_over": "យើងមិនអាចមើលឃើញដែននេះដោយផ្ទាល់ទេ។ ខ្សែដែនម៉ាញេទិចត្រូវបានប្រើសម្រាប់បង្ហាញទិសដៅ និងកម្រិតខ្លាំងខ្សោយរបស់វា។"
+    },
+    {
+      "scene": 4,
+      "duration_seconds": 10,
+      "segment": "Electric Current",
+      "visual": "Show circular magnetic field lines appearing around a current-carrying copper wire.",
+      "voice_over": "មិនមែនមានតែមេដែកទេដែលអាចបង្កើតដែនម៉ាញេទិច។ នៅពេលចរន្តអគ្គិសនីឆ្លងកាត់ខ្សែចម្លង វាក៏បង្កើតដែនម៉ាញេទិចជុំវិញខ្សែនោះដែរ។"
+    },
+    {
+      "scene": 5,
+      "duration_seconds": 10,
+      "segment": "Electromagnet",
+      "visual": "Transform a straight copper wire into a coil around an iron core.",
+      "voice_over": "នៅពេលយើងរុំខ្សែចម្លងជារបុំ ដែនម៉ាញេទិចពីរង្វិលខ្សែនីមួយៗអាចរួមបញ្ចូលគ្នា។ នេះជាគោលការណ៍របស់មេដែកអគ្គិសនី។"
+    },
+    {
+      "scene": 6,
+      "duration_seconds": 14,
+      "segment": "Real Applications",
+      "visual": "Show a DC motor rotating, a relay switching and a generator producing electricity.",
+      "voice_over": "ទំនាក់ទំនងរវាងអគ្គិសនី និងដែនម៉ាញេទិច ជាគ្រឹះនៃការបង្កើតម៉ូទ័រ រ៉ឺឡេ និងម៉ាស៊ីនភ្លើង។ វាអនុញ្ញាតឱ្យយើងបម្លែងថាមពលអគ្គិសនីទៅជាថាមពលមេកានិច និងផ្ទុយមកវិញ។"
+    }
+  ]
+}

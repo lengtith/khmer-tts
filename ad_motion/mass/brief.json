@@ -1,0 +1,54 @@
+
+{
+  "title": "តើម៉ាសជាអ្វី?",
+  "english_title": "What is Mass?",
+  "course": "Basic Electronics",
+  "episode": 2,
+  "duration_seconds": 55,
+  "language": "Khmer",
+  "brand": "Seksaa Tech Academy",
+  "scenes": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "segment": "Hook",
+      "visual": "Compare pushing an empty cart and a heavily loaded cart.",
+      "voice_over": "តើហេតុអ្វីបានជារទេះទទេងាយរុញជាងរទេះដែលផ្ទុកឥវ៉ាន់ច្រើន?"
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 9,
+      "segment": "Definition",
+      "visual": "Apply equal forces to two objects with different masses.",
+      "voice_over": "ម៉ាស គឺជារូបវន្តបរិមាណដែលបង្ហាញពីភាពធន់របស់វត្ថុចំពោះការផ្លាស់ប្តូរចលនា។ ឯកតារបស់វាគឺគីឡូក្រាម។"
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 10,
+      "segment": "Mass of Particles",
+      "visual": "Zoom into an atom and highlight protons, neutrons and electrons.",
+      "voice_over": "ប្រូតុង នឺត្រុង និងអេឡិចត្រុង សុទ្ធតែមានម៉ាស។ ម៉ាសភាគច្រើនរបស់អាតូមស្ថិតនៅក្នុងស្នូលរបស់វា។"
+    },
+    {
+      "scene": 4,
+      "duration_seconds": 9,
+      "segment": "Mass and Weight",
+      "visual": "Show the same astronaut standing on Earth and the Moon.",
+      "voice_over": "ម៉ាស និងទម្ងន់មិនដូចគ្នាទេ។ ម៉ាសនៅតែដដែល ប៉ុន្តែទម្ងន់ប្រែប្រួលទៅតាមកម្លាំងទំនាញ។"
+    },
+    {
+      "scene": 5,
+      "duration_seconds": 10,
+      "segment": "Mass and Gravity",
+      "visual": "Show atoms forming rocks and rocks forming a massive planet.",
+      "voice_over": "វត្ថុដែលមានម៉ាសសុទ្ធតែមានឥទ្ធិពលទំនាញ។ ផែនដីមានកម្លាំងទំនាញខ្លាំង ដោយសារវាមានម៉ាសដ៏ច្រើនសន្ធឹកសន្ធាប់។"
+    },
+    {
+      "scene": 6,
+      "duration_seconds": 11,
+      "segment": "Connection to Electronics",
+      "visual": "Highlight an electron with its mass and negative electric charge.",
+      "voice_over": "អេឡិចត្រុងមិនត្រឹមតែមានម៉ាសប៉ុណ្ណោះទេ វាក៏មានបន្ទុកអគ្គិសនីអវិជ្ជមានផងដែរ។ បន្ទុកអគ្គិសនីនេះជាគន្លឹះក្នុងការសិក្សាអំពីអគ្គិសនី។"
+    }
+  ]
+}

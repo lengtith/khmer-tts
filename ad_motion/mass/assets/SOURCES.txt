@@ -1,0 +1,3 @@
+ai/moon_walk_t1.mp4: AI-generated, Wan 2.2 TI2V 5B (Alibaba, open weights, local 4090, faster) via ComfyUI (local), license Apache-2.0, seed 31, 2026-12-21. Prompt: An astronaut in a plain white spacesuit with a gold visor walks slowly with light bouncing low-gravity steps across the grey dusty surface of the Moon, small rocks and craters, the blue Earth hanging in the black sky behind. Slow cinematic tracking shot, soft hard-edged sunlight, photorealistic 3D render, science documentary.
+moon_walk_t1.mp4 - AI B-roll made on this PC with Wan 2.2 TI2V 5B (Apache-2.0, ComfyUI), 2026-12-21, seed 31.
+  Invented astronaut, no flag/logo/text. No credit needed. Prompt: mass/ai_shots.json
