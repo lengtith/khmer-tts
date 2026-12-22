@@ -1,0 +1,5 @@
+{"shots": [
+  {"id": "couple_phone", "model": "kling3", "image": "assets/couple_phone.png", "seconds": 5, "aspect": "16:9", "takes": 2,
+   "prompt": "A smiling Cambodian couple in traditional wedding clothes sits at a wooden table in a bright Khmer-style living room. The woman holds the phone perfectly still facing the camera and smiles; the man leans in, looks at the phone and nods happily. Gentle natural movement, slow camera push-in, warm daylight, photorealistic.",
+   "negative": "phone moving, phone rotating, text, logos, subtitles, distorted hands, extra fingers"}
+]}
