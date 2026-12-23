@@ -19,11 +19,18 @@ def letters(s):
     return _SKIP.sub("", s)
 
 
+def pick_device(torch):
+    """NVIDIA GPU (Linux PC, Colab), then Apple GPU (Mac), then CPU."""
+    if torch.cuda.is_available():
+        return "cuda"
+    return "mps" if torch.backends.mps.is_available() else "cpu"
+
+
 @functools.lru_cache(maxsize=1)
 def _model():
     import torch
     from transformers import WhisperProcessor, WhisperForConditionalGeneration
-    dev = "mps" if torch.backends.mps.is_available() else "cpu"
+    dev = pick_device(torch)
     return WhisperProcessor.from_pretrained(MODEL), WhisperForConditionalGeneration.from_pretrained(MODEL).to(dev).eval(), dev
 
 

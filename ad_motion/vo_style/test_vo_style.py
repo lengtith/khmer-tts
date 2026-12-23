@@ -302,6 +302,16 @@ def test_asr_compare_catches_missing_end_words():
     assert compare("ចំណែក អែល អែល អឹម ជាប្រភេទមួយនៃ អេអាយ។", "ចំណែក llm ជា ប្រភាព មួយ នៃ ai")["tail"] >= CUT_TAIL
 
 
+def test_asr_device_prefers_cuda_then_mps():
+    from types import SimpleNamespace as NS
+    from vo_style.asr_check import pick_device
+    fake = lambda cuda, mps: NS(cuda=NS(is_available=lambda: cuda),   # noqa: E731
+                                backends=NS(mps=NS(is_available=lambda: mps)))
+    assert pick_device(fake(True, False)) == "cuda"
+    assert pick_device(fake(False, True)) == "mps"
+    assert pick_device(fake(False, False)) == "cpu"
+
+
 def test_missing_end_words_is_flagged():
     from vo_style.check import flags, score
     p = load_preset("maly", "tutorial")
