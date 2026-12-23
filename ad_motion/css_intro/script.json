@@ -1,0 +1,330 @@
+[
+ {
+  "id": "00",
+  "scene": "hook",
+  "chunk": 0,
+  "vo": "តើអ្នកធ្លាប់ឃើញ គេហទំព័រ មួយដែលមានពណ៌ស្អាត អក្សររចនាបែបស្អាតៗ និង ប៊ូតុង គួរឱ្យចាប់អារម្មណ៍ដែរឬទេ? តើអ្នកដឹងទេថា អ្វីដែលធ្វើឱ្យ គេហទំព័រ ស្អាតបែបនេះ? ចម្លើយគឺ ស៊ីអេសអេស!",
+  "screen": "A plain white website appears. Suddenly colorful backgrounds, beautiful typography, buttons and animations transform the website. Big glowing CSS letters appear.",
+  "keywords": [
+   [
+    "គេហទំព័រ",
+    "Website"
+   ],
+   [
+    "ប៊ូតុង",
+    "Button"
+   ],
+   [
+    "ស៊ីអេសអេស",
+    "CSS"
+   ]
+  ]
+ },
+ {
+  "id": "01",
+  "scene": "introduction",
+  "chunk": 1,
+  "vo": "សួស្តីអ្នកទាំងអស់គ្នា! ស្វាគមន៍មកកាន់មេរៀន ស៊ីអេសអេស។ ថ្ងៃនេះ យើងនឹងស្គាល់ ស៊ីអេសអេស ដែលជាភាសាដ៏សំខាន់មួយ សម្រាប់ធ្វើឱ្យ គេហទំព័រ របស់យើងមើលទៅស្អាត និងទាក់ទាញ។",
+  "screen": "Friendly cartoon teacher appears on screen. A laptop displays a beautiful website. Title animation: LESSON 02 - INTRODUCTION TO CSS.",
+  "keywords": [
+   [
+    "មេរៀន ស៊ីអេសអេស",
+    "Introduction to CSS"
+   ]
+  ]
+ },
+ {
+  "id": "02",
+  "scene": "definition",
+  "chunk": 2,
+  "vo": "តោះ! មកស្គាល់ថា ស៊ីអេសអេស គឺជាអ្វី? ស៊ីអេសអេស គឺជាអក្សរកាត់មកពីពាក្យ ខាសខេឌីង ស្តាយ ស៊ីត។ វាជាភាសាដែលប្រើសម្រាប់រចនា និងតុបតែង គេហទំព័រ។",
+  "screen": "The letters C S S appear one by one. Expand the full text: Cascading Style Sheets. Show a simple website changing from plain HTML to a colorful design.",
+  "keywords": [
+   [
+    "ស៊ីអេសអេស",
+    "CSS"
+   ],
+   [
+    "ខាសខេឌីង ស្តាយ ស៊ីត",
+    "Cascading Style Sheets"
+   ]
+  ]
+ },
+ {
+  "id": "03",
+  "scene": "css_features",
+  "chunk": 3,
+  "vo": "ជាមួយ ស៊ីអេសអេស យើងអាចកំណត់ពណ៌ផ្ទៃខាងក្រោយ ទំហំ និងពណ៌អក្សរ ចម្ងាយរវាង អេលឺមិន ការរៀបចំប្លង់ និងការតុបតែងផ្សេងៗទៀត។",
+  "screen": "Show a website with different CSS properties being applied: background-color, color, font-size, margin, padding and layout. Highlight each property visually.",
+  "keywords": [
+   [
+    "ពណ៌ផ្ទៃខាងក្រោយ",
+    "background-color"
+   ],
+   [
+    "ទំហំ",
+    "font-size"
+   ],
+   [
+    "ពណ៌អក្សរ",
+    "color"
+   ],
+   [
+    "ចម្ងាយ",
+    "margin / padding"
+   ],
+   [
+    "ប្លង់",
+    "Layout"
+   ]
+  ]
+ },
+ {
+  "id": "04",
+  "scene": "html_vs_css",
+  "chunk": 4,
+  "vo": "ដើម្បីងាយយល់ សាកស្រមៃថា អេចធីអឹមអិល គឺជាគ្រោង ឬរចនាសម្ព័ន្ធនៃផ្ទះ ចំណែក ស៊ីអេសអេស គឺជាការតុបតែងផ្ទះ ដូចជាការលាបពណ៌ ជ្រើសរើសទ្វារ បង្អួច និងគ្រឿងសង្ហារឹម។",
+  "screen": "Show a simple house skeleton being built with HTML. Then CSS paints the walls, adds windows, doors, furniture and decorations. Split screen: HTML Structure vs CSS Styling.",
+  "keywords": [
+   [
+    "អេចធីអឹមអិល",
+    "HTML = Structure"
+   ],
+   [
+    "ស៊ីអេសអេស",
+    "CSS = Styling"
+   ]
+  ]
+ },
+ {
+  "id": "05",
+  "scene": "importance",
+  "chunk": 5,
+  "vo": "ហេតុអ្វីបានជា ស៊ីអេសអេស មានសារៈសំខាន់? សាកស្រមៃថា គេហទំព័រ មួយគ្មាន ស៊ីអេសអេស។ យើងនឹងឃើញតែអក្សរធម្មតា លើផ្ទៃពណ៌ស ហើយមើលទៅមិនសូវទាក់ទាញនោះទេ។",
+  "screen": "Display a plain HTML webpage with black text on a white background. Show a student looking confused. Add a big label: WITHOUT CSS.",
+  "keywords": [
+   [
+    "គ្មាន ស៊ីអេសអេស",
+    "Without CSS"
+   ]
+  ]
+ },
+ {
+  "id": "06",
+  "scene": "css_benefits",
+  "chunk": 6,
+  "vo": "ប៉ុន្តែពេលយើងប្រើ ស៊ីអេសអេស គេហទំព័រ នឹងមានពណ៌ស្អាត មានការរៀបចំត្រឹមត្រូវ មើលទៅទាក់ទាញ និងងាយស្រួលប្រើប្រាស់។ នេះហើយជាមូលហេតុដែល ស៊ីអេសអេស មានសារៈសំខាន់ក្នុងការបង្កើត គេហទំព័រ។",
+  "screen": "Transform the plain webpage into a professional modern website. Show smooth color transitions, beautiful cards, navigation bar and stylish buttons. Label: WITH CSS.",
+  "keywords": [
+   [
+    "ប្រើ ស៊ីអេសអេស",
+    "With CSS"
+   ]
+  ]
+ },
+ {
+  "id": "07",
+  "scene": "working_together",
+  "chunk": 7,
+  "vo": "តោះ! យើងមកមើលថា អេចធីអឹមអិល និង ស៊ីអេសអេស ធ្វើការជាមួយគ្នាយ៉ាងដូចម្ដេច។ អេចធីអឹមអិល បង្កើត អេលឺមិន ដូចជា ចំណងជើង កថាខណ្ឌ និង ប៊ូតុង។ បន្ទាប់មក ស៊ីអេសអេស មកកំណត់រូបរាង និង ស្តាយ របស់ អេលឺមិន ទាំងនោះ។",
+  "screen": "Show HTML code creating a heading, paragraph and button. Then CSS code styles each element. Display the final webpage next to the code editor.",
+  "keywords": [
+   [
+    "អេលឺមិន",
+    "Elements"
+   ],
+   [
+    "ចំណងជើង",
+    "Heading"
+   ],
+   [
+    "កថាខណ្ឌ",
+    "Paragraph"
+   ],
+   [
+    "ប៊ូតុង",
+    "Button"
+   ],
+   [
+    "ស្តាយ",
+    "Style"
+   ]
+  ]
+ },
+ {
+  "id": "08",
+  "scene": "css_syntax",
+  "chunk": 8,
+  "vo": "ឧទាហរណ៍ យើងចង់ប្ដូរពណ៌អក្សរទៅជាពណ៌ក្រហម។ យើងអាចសរសេរ ស៊ីអេសអេស ដោយប្រើ សេឡិចទ័រ ដើម្បីជ្រើសរើស អេលឺមិន បន្ទាប់មកសរសេរ ប្រូភើធី និង វ៉ាល្យូ ដើម្បីកំណត់ ស្តាយ។",
+  "screen": "Code editor displays: h1 { color: red; }. Highlight h1 as Selector, color as Property and red as Value. The heading on the browser turns red.",
+  "keywords": [
+   [
+    "ពណ៌ក្រហម",
+    "h1 { color: red; }"
+   ],
+   [
+    "សេឡិចទ័រ",
+    "Selector"
+   ],
+   [
+    "ប្រូភើធី",
+    "Property"
+   ],
+   [
+    "វ៉ាល្យូ",
+    "Value"
+   ]
+  ]
+ },
+ {
+  "id": "09",
+  "scene": "css_types_intro",
+  "chunk": 9,
+  "vo": "ជាទូទៅ ការប្រើប្រាស់ ស៊ីអេសអេស មានបីរបៀបសំខាន់ៗ។ គឺ អ៊ីនឡាញ ស៊ីអេសអេស អ៊ីនធើណល ស៊ីអេសអេស និង អ៊ិចធើណល ស៊ីអេសអេស។ តោះ! យើងមកស្គាល់មួយៗទាំងអស់គ្នា។",
+  "screen": "Three colorful cards appear with labels: 1. Inline CSS, 2. Internal CSS, 3. External CSS. Each card has a simple code icon.",
+  "keywords": [
+   [
+    "អ៊ីនឡាញ",
+    "1. Inline CSS"
+   ],
+   [
+    "អ៊ីនធើណល",
+    "2. Internal CSS"
+   ],
+   [
+    "អ៊ិចធើណល",
+    "3. External CSS"
+   ]
+  ]
+ },
+ {
+  "id": "10",
+  "scene": "inline_css",
+  "chunk": 10,
+  "vo": "របៀបទីមួយ គឺ អ៊ីនឡាញ ស៊ីអេសអេស។ វាជាការសរសេរ ស្តាយ ផ្ទាល់នៅក្នុង អេលឺមិន អេចធីអឹមអិល ដោយប្រើ អាទ្រីប៊ួត ឈ្មោះ ស្តាយ។ ឧទាហរណ៍ យើងអាចសរសេរ ស្តាយ ស្មើ ខាល័រ ខូឡុន រេដ ដើម្បីប្ដូរពណ៌អក្សរទៅជាពណ៌ក្រហម។",
+  "screen": "Show code: <h1 style=\"color: red;\">Hello World</h1>. Highlight the style attribute. Browser displays Hello World in red. Label: INLINE CSS.",
+  "keywords": [
+   [
+    "អ៊ីនឡាញ ស៊ីអេសអេស",
+    "Inline CSS"
+   ],
+   [
+    "អាទ្រីប៊ួត ឈ្មោះ ស្តាយ",
+    "style attribute"
+   ],
+   [
+    "ខាល័រ ខូឡុន រេដ",
+    "style=\"color: red;\""
+   ]
+  ]
+ },
+ {
+  "id": "11",
+  "scene": "internal_css",
+  "chunk": 11,
+  "vo": "របៀបទីពីរ គឺ អ៊ីនធើណល ស៊ីអេសអេស។ វាជាការសរសេរ ស៊ីអេសអេស នៅក្នុងឯកសារ អេចធីអឹមអិល ដូចគ្នា ដោយប្រើ ថេក ស្តាយ នៅក្នុងផ្នែក ហេដ។ វាសាកសមសម្រាប់ គេហទំព័រ តូចៗ ឬពេលយើងចង់សាកល្បងកូដ។",
+  "screen": "Show HTML structure with head and body. Inside head, display <style> h1 { color: blue; } </style>. The heading changes to blue in the browser. Label: INTERNAL CSS.",
+  "keywords": [
+   [
+    "អ៊ីនធើណល ស៊ីអេសអេស",
+    "Internal CSS"
+   ],
+   [
+    "ថេក ស្តាយ",
+    "<style>"
+   ],
+   [
+    "ហេដ",
+    "<head>"
+   ]
+  ]
+ },
+ {
+  "id": "12",
+  "scene": "external_css",
+  "chunk": 12,
+  "vo": "របៀបទីបី គឺ អ៊ិចធើណល ស៊ីអេសអេស។ វាជាការសរសេរ ស៊ីអេសអេស នៅក្នុងឯកសារដាច់ដោយឡែក ដែលជាទូទៅយើងដាក់ឈ្មោះថា ស្តាយ ដត ស៊ីអេសអេស។ បន្ទាប់មក យើងភ្ជាប់ឯកសារនេះទៅ អេចធីអឹមអិល ដោយប្រើ ថេក លីង នៅក្នុងផ្នែក ហេដ។",
+  "screen": "Show two separate files in VS Code: index.html and style.css. Display <link rel=\"stylesheet\" href=\"style.css\"> inside HTML head. Show the CSS file containing body { background-color: lightblue; }. Browser updates instantly.",
+  "keywords": [
+   [
+    "អ៊ិចធើណល ស៊ីអេសអេស",
+    "External CSS"
+   ],
+   [
+    "ស្តាយ ដត ស៊ីអេសអេស",
+    "style.css"
+   ],
+   [
+    "ថេក លីង",
+    "<link>"
+   ],
+   [
+    "ហេដ",
+    "<head>"
+   ]
+  ]
+ },
+ {
+  "id": "13",
+  "scene": "best_practice",
+  "chunk": 13,
+  "vo": "ក្នុងចំណោមរបៀបទាំងបី អ៊ិចធើណល ស៊ីអេសអេស គឺជារបៀបដែលគេនិយមប្រើក្នុងការអភិវឌ្ឍ គេហទំព័រ ព្រោះវាអាចជួយឱ្យយើងរៀបចំកូដបានល្អ ងាយស្រួលកែប្រែ និងអាចប្រើ ស្តាយ ដូចគ្នានៅលើទំព័រច្រើនបាន។",
+  "screen": "Show multiple HTML pages connected to one style.css file. Change one CSS property and all pages update. Display: REUSABLE, CLEAN, EASY TO MAINTAIN.",
+  "keywords": [
+   [
+    "រៀបចំកូដបានល្អ",
+    "Clean"
+   ],
+   [
+    "ងាយស្រួលកែប្រែ",
+    "Easy to maintain"
+   ],
+   [
+    "ទំព័រច្រើន",
+    "Reusable"
+   ]
+  ]
+ },
+ {
+  "id": "14",
+  "scene": "summary",
+  "chunk": 14,
+  "vo": "សរុបមក អេចធីអឹមអិល គឺជាអ្នកបង្កើតរចនាសម្ព័ន្ធ គេហទំព័រ ចំណែក ស៊ីអេសអេស គឺជាអ្នកធ្វើឱ្យ គេហទំព័រ មានរូបរាងស្អាត និងទាក់ទាញ។ ចំណុចសំខាន់ដែលយើងត្រូវចងចាំ គឺ ស៊ីអេសអេស មានបីរបៀប អ៊ីនឡាញ អ៊ីនធើណល និង អ៊ិចធើណល។",
+  "screen": "Show HTML and CSS working together. Display a beautiful completed website. Recap three CSS methods with animated icons.",
+  "keywords": [
+   [
+    "អេចធីអឹមអិល",
+    "HTML"
+   ],
+   [
+    "ស៊ីអេសអេស",
+    "CSS"
+   ],
+   [
+    "អ៊ីនឡាញ",
+    "Inline"
+   ],
+   [
+    "អ៊ីនធើណល",
+    "Internal"
+   ],
+   [
+    "អ៊ិចធើណល",
+    "External"
+   ]
+  ]
+ },
+ {
+  "id": "15",
+  "scene": "outro",
+  "chunk": 15,
+  "vo": "សម្រាប់មេរៀនបន្ទាប់ យើងនឹងចាប់ផ្ដើមរៀនអំពី ស៊ីអេសអេស សេឡិចទ័រ និងរបៀបសរសេរកូដ ស៊ីអេសអេស ជាក់ស្ដែង។ សូមកុំភ្លេចអនុវត្តកូដដោយខ្លួនឯងផងណា! ជួបគ្នាក្នុងមេរៀនបន្ទាប់។ សូមអរគុណ!",
+  "screen": "Teacher waves goodbye. Show a laptop with a beautiful website. End screen: NEXT LESSON - CSS SELECTORS. Add Subscribe and Follow animations.",
+  "keywords": [
+   [
+    "ស៊ីអេសអេស សេឡិចទ័រ",
+    "Next: CSS Selectors"
+   ]
+  ]
+ }
+]
