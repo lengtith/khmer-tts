@@ -9,7 +9,7 @@ Writes <pkg>/out/review.txt; exit 1 if anything failed.
 import json, os, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PY = str(ROOT.parent / ".venv" / "bin" / "python")
+PY = sys.executable      # the .venv python running this file (bin/python, or Scripts/python.exe on Windows)
 MAX_CHUNK = 400
 # wrong word -> word to use (CLAUDE.md "Khmer terms in voice text")
 SOCKET = r"រន្ធ ?(យូអេសប៊ី|ភ្លើង|ដោត)"   # រន្ធ = socket/port is fine; the rule is about semiconductor holes
