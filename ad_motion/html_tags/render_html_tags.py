@@ -44,7 +44,15 @@ R.CHAPTER_WHOOSH = {"tag", "paired", "element", "attr", "sum_tag", "outro"}
 R.VO_DIR = pathlib.Path(os.environ.get("VO_DIR", D.parent / "voices" / "maly" / "html_tags" / "vo"))
 R.OUT = pathlib.Path(os.environ.get("OUT", out_path(R.VERTICAL)))
 set_vertical = R.set_vertical
-durations = R.durations
+_engine_durations = R.durations
+
+
+def durations(lines, vo_secs):
+    """Engine length + the reading time of the scene (html_scenes.HOLD)."""
+    return [d + scenes.HOLD.get(l["scene"], 0.0) for l, d in zip(lines, _engine_durations(lines, vo_secs))]
+
+
+R.durations = durations
 
 if __name__ == "__main__":
     R.OUT.parent.mkdir(parents=True, exist_ok=True)

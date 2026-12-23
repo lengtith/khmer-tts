@@ -20,6 +20,8 @@ SKY, SOFT, GREEN, RED = (120, 185, 255), (176, 196, 224), (110, 225, 155), (245,
 INK, LINK = (28, 36, 52), (20, 90, 210)                                 # text / link on a white web page
 T.BG_TOP, T.BG_DEEP = (14, 56, 104), (3, 12, 26)
 LEAD, PAD = 0.5, 0.7             # same as the engine: silence before the first line / after every line
+HOLD = {"paired_ex": 1.0, "empty": 1.2, "parts": 1.0, "whole": 0.8, "href": 1.5, "click": 0.8, "sum_rest": 1.0,
+        "outro": 3.0}            # extra seconds after the voice, so students can read the code (the renderer adds them)
 VO = {l["scene"]: l for l in json.loads((D / "script.json").read_text(encoding="utf-8"))}
 NOTES = []                       # (text, box, alpha) of everything written in the last frame: read by the tests
 CUES = set()                     # (scene, phrase) used: read by the tests
@@ -43,7 +45,7 @@ def at(scene, phrase, dur):
     CUES.add((scene, phrase))
     vo, first = VO[scene]["vo"], VO[scene]["id"] == "00"
     lead = LEAD if first else 0.0
-    return lead + vo.index(phrase) / len(vo) * max(0.5, dur - lead - PAD)
+    return lead + vo.index(phrase) / len(vo) * max(0.5, dur - lead - PAD - HOLD.get(scene, 0.0))
 
 
 def come(lt, t0, d=0.5):
@@ -230,8 +232,8 @@ def finish(img):
     T.vignette(img)
 
 
-# ================================================================ 00-01 intro
-def s_title(img, lt, dur):
+# ================================================================ intro
+def title_card(img, lt, dur):
     """Frame 0 is the finished title (no fade-in); the brackets open slowly around HTML."""
     v = vert()
     W, cy = S.W, 440 if not v else 780
@@ -282,16 +284,29 @@ def three_cards(img, ks, glows, lines=None):
                     txt(img, (x, top + 138 + j * 52), s, 38, SOFT, k, "lm", "Medium")
 
 
-def s_topics(img, lt, dur):
-    t = [at("topics", p, dur) for p in ("ថេក", "អេលឺមិន", "អាទ្រីប៊ីត")]
-    heading(img, "ថ្ងៃនេះយើងរៀនអ្វី?", "In this lesson", come(lt, 0.1))
-    ks = [come(lt, x - 0.15) for x in t]
+def topics(img, lt, t):
+    heading(img, "ថ្ងៃនេះយើងរៀនអ្វី?", "In this lesson", 1)
     now = sum(lt >= x for x in t) - 1
-    three_cards(img, ks, [1.0 if i == now and lt < t[2] + 1.6 else 0.0 for i in range(3)])
+    three_cards(img, [come(lt, x - 0.15) for x in t], [1.0 if i == now and lt < t[2] + 1.6 else 0.0 for i in range(3)])
     finish(img)
 
 
-# ================================================================ 02-03 tag
+def s_title(img, lt, dur):
+    """The title from frame 0, then the three topic cards as the voice names them."""
+    t = [at("title", p, dur) for p in ("ថេក", "អេលឺមិន", "អាទ្រីប៊ីត")]
+    k = ease_io(seg(lt, t[0] - 0.8, t[0] - 0.2))
+    if k >= 1:
+        return topics(img, lt, t)
+    cards = img.copy()
+    title_card(img, lt, t[0])
+    if k > 0:
+        n = len(NOTES)
+        topics(cards, lt, t)
+        NOTES[:] = NOTES[:n] if k < 0.5 else NOTES[n:]
+        img.paste(Image.blend(img, cards, k))
+
+
+# ================================================================ tag
 def big_tag(img, cx, cy, size, k_br, k_p, k_glow=0.5):
     """< > first, close together; they open and the p lands between them."""
     f = mono(size)
@@ -344,7 +359,7 @@ def s_tag_p(img, lt, dur):
     finish(img)
 
 
-# ================================================================ 04-06 two types of tags
+# ================================================================ two types of tags
 def halves():
     return ((70, 270, 940, 960), (980, 270, 1850, 960)) if not vert() else ((60, 480, 1020, 950), (60, 990, 1020, 1600))
 
@@ -385,7 +400,7 @@ def s_paired(img, lt, dur):
 def s_paired_ex(img, lt, dur):
     v, W = vert(), S.W
     t1, t2 = at("paired_ex", "អេចមួយ", dur), at("paired_ex", "ភី", dur)
-    r1, r2 = at("paired_ex", "វែលខាំ", dur), at("paired_ex", "សិក្សាថិច", dur)
+    r1, r2 = t1 + 0.7, t2 + 0.7
     heading(img, "ឧទាហរណ៍ ថេកជាគូ", "Paired tags: example", 1)
     e, b = ((90, 320, 990, 800), (1130, 320, 1830, 800)) if not v else ((60, 520, 1020, 950), (60, 1100, 1020, 1560))
     ke = come(lt, 0.0, 0.4)
@@ -446,7 +461,7 @@ def s_empty(img, lt, dur):
     finish(img)
 
 
-# ================================================================ 07-10 element
+# ================================================================ element
 def s_element(img, lt, dur):
     v, W = vert(), S.W
     heading(img, "អេលឺមិន ជាអ្វី?", "What is an element?", come(lt, 0.1))
@@ -536,27 +551,7 @@ def s_whole(img, lt, dur):
     finish(img)
 
 
-def s_void(img, lt, dur):
-    v, W = vert(), S.W
-    heading(img, "ថេកទទេ ក៏ជាអេលឺមិន", "Empty tags are elements too", come(lt, 0.1))
-    cx, cy = (560, 550) if not v else (W / 2, 720)
-    k = come(lt, 0.2)
-    b = code(img, cx, cy, [("<br>", SKY)], 200 if not v else 190, k, glow=0.4)[0]
-    ke = come(lt, at("void", "អេលឺមិន", dur) - 0.1)
-    ring(img, b, GOLD, ke, 44, 7)
-    pair(img, cx, b[3] + 120, "អេលឺមិន", "Element", 60, ke, GOLD_HI)
-    x, y = (1060, 400) if not v else (170, 1180)
-    rows = [(True, "ជាអេលឺមិន", "It is an element", "អេលឺមិន"), (False, "មិនមានមាតិកា", "No content", "មាតិកា"),
-            (False, "មិនមានថេកបិទ", "No closing tag", "ថេកបិទ")]
-    for i, (ok, kh, en, cue) in enumerate(rows):
-        kr, yy = come(lt, at("void", cue, dur)), y + i * 155
-        mark(img, x + 30, yy, ok, kr, 36)
-        txt(img, (x + 100, yy - 26), kh, 54, WHITE, kr, "lm")
-        txt(img, (x + 100, yy + 38), en, 36, SOFT, kr, "lm", "Medium")
-    finish(img)
-
-
-# ================================================================ 11-13 attribute
+# ================================================================ attribute
 def s_attr(img, lt, dur):
     v, W = vert(), S.W
     heading(img, "អាទ្រីប៊ីត ជាអ្វី?", "What is an attribute?", come(lt, 0.1))
@@ -665,8 +660,8 @@ def s_click(img, lt, dur):
     finish(img)
 
 
-# ================================================================ 14-16 summary + ending
-DEFS = [("ប្រាប់ ប្រោស័រ", "អំពីប្រភេទមាតិកា"), ("ផ្នែកពេញលេញមួយ", "បង្កើតដោយថេក"), ("ព័ត៌មានបន្ថែម", "នៅក្នុងថេកបើក")]
+# ================================================================ summary + ending
+DEFS = [("ប្រាប់ ប្រោស័រ", "អំពីប្រភេទមាតិកា"), ("រួមបញ្ចូលថេក", "និងមាតិកា"), ("ព័ត៌មានបន្ថែម", "កំណត់លក្ខណៈ")]
 
 
 def s_sum_tag(img, lt, dur):
@@ -685,7 +680,7 @@ def s_sum_rest(img, lt, dur):
 
 def s_outro(img, lt, dur):
     v, W = vert(), S.W
-    t_n, t_e = at("outro", "ជួបគ្នា", dur), at("outro", "សូមអរគុណ", dur) - 0.5
+    t_n, t_e = at("outro", "ជួបគ្នា", dur), dur - 2.9          # the logo stays for the last ~2.5 s
     out = 1 - come(lt, t_e, 0.5)
     k0 = come(lt, 0.0, 0.4) * (1 - come(lt, t_n - 0.4, 0.4))
     cy = 470 if not v else 800
@@ -715,7 +710,7 @@ def s_outro(img, lt, dur):
     finish(img)
 
 
-SCENES = {"title": s_title, "topics": s_topics, "tag": s_tag, "tag_p": s_tag_p, "paired": s_paired, "paired_ex": s_paired_ex,
-          "empty": s_empty, "element": s_element, "parts": s_parts, "whole": s_whole, "void": s_void, "attr": s_attr,
+SCENES = {"title": s_title, "tag": s_tag, "tag_p": s_tag_p, "paired": s_paired, "paired_ex": s_paired_ex,
+          "empty": s_empty, "element": s_element, "parts": s_parts, "whole": s_whole, "attr": s_attr,
           "href": s_href, "click": s_click, "sum_tag": s_sum_tag, "sum_rest": s_sum_rest, "outro": s_outro}
 OWN_KEYWORDS = set(SCENES)

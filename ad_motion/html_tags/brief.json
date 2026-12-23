@@ -1,93 +1,81 @@
 {
- "source": "Lesson_2_HTML_TTS_Scene_Timeline.md",
+ "source": "Lesson_2_HTML_TTS_Script_3_Minutes.md",
  "title": "Lesson 2 - HTML Tags and Elements",
  "scenes": [
   {
    "scene": "01",
    "title": "Introduction",
-   "timeline": "00:00--00:20",
-   "visual": "HTML title appears. Reveal the three lesson topics one by one: Tag → Element → Attribute.",
+   "timeline": "00:00--00:10",
+   "visual": "Show the HTML title, then reveal Tag, Element, and Attribute.",
    "vo": [
-    "សួស្ដី! សូមស្វាគមន៍មកកាន់មេរៀន HTML បន្ទាប់របស់យើង។",
-    "ក្នុងមេរៀនទី ២ នេះ យើងនឹងសិក្សាអំពី Tag, Element និង Attribute ដែលជាចំណេះដឹងមូលដ្ឋានសំខាន់ៗក្នុងការសរសេរ HTML។"
+    "សួស្ដី! ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី Tag, Element និង Attribute ដែលជាមូលដ្ឋានសំខាន់ក្នុងការសរសេរ HTML។"
    ]
   },
   {
    "scene": "02",
    "title": "What is a Tag?",
-   "timeline": "00:20--01:00",
-   "visual": "Show the angle brackets first, then reveal the letter p. Highlight the paragraph example.",
+   "timeline": "00:10--00:35",
+   "visual": "Reveal the angle brackets and the letter p. Show a short paragraph example.",
    "vo": [
-    "ចាប់ផ្ដើមពី Tag ជាមុនសិន។",
-    "Tag គឺជាសញ្ញាដែលសរសេរនៅចន្លោះសញ្ញា Angle Brackets ដើម្បីប្រាប់ Browser ថា មាតិកាដែលយើងសរសេរនោះ ជាប្រភេទអ្វី។",
-    "ឧទាហរណ៍ Tag p គឺជា Tag សម្រាប់បង្កើតអត្ថបទជាឃ្លា ឬកថាខណ្ឌ។"
+    "Tag គឺជាសញ្ញាដែលសរសេរនៅចន្លោះសញ្ញា Angle Brackets ដើម្បីប្រាប់ Browser អំពីប្រភេទមាតិកា។",
+    "ឧទាហរណ៍ Tag p ប្រើសម្រាប់បង្កើតអត្ថបទជាកថាខណ្ឌ។"
    ]
   },
   {
    "scene": "03",
    "title": "Two Types of Tags",
-   "timeline": "01:00--02:00",
-   "visual": "Split the screen into two sections. On the left, animate Opening Tag, Content, and Closing Tag. On the right, show br, hr, and img without a closing tag.",
+   "timeline": "00:35--01:15",
+   "visual": "Split the screen into two sections. On the left, animate an opening tag, content, and closing tag. On the right, show br, hr, and img without a closing tag.",
    "vo": [
-    "ជាទូទៅ Tag មានពីរប្រភេទធំៗ។",
-    "ប្រភេទទីមួយ គឺ Paired Tags ឬ Container Tags។",
-    "វាជា Tag ដែលមាន Opening Tag និង Closing Tag ដើម្បីចាប់ផ្ដើម និងបញ្ចប់មាតិកា។",
-    "ឧទាហរណ៍ យើងអាចប្រើ h1 សម្រាប់បង្ហាញចំណងជើង Welcome។ យើងក៏អាចប្រើ p សម្រាប់បង្ហាញអត្ថបទ SeksaaTech ផងដែរ។",
-    "ប្រភេទទីពីរ គឺ Self-Closing Tags ឬ Empty Tags។",
-    "វាជា Tag ដែលមិនមាន Closing Tag ដូចជា br, hr និង img។"
+    "Tag មានពីរប្រភេទធំៗ។",
+    "ប្រភេទទីមួយ គឺ Paired Tags ឬ Container Tags។ វាមាន Opening Tag និង Closing Tag សម្រាប់ចាប់ផ្ដើម និងបញ្ចប់មាតិកា។ ឧទាហរណ៍ h1 និង p។",
+    "ប្រភេទទីពីរ គឺ Self-Closing Tags ឬ Empty Tags។ វាមិនមាន Closing Tag ទេ ដូចជា br, hr និង img។"
    ]
   },
   {
    "scene": "04",
    "title": "What is an Element?",
-   "timeline": "02:00--03:00",
-   "visual": "Display the paragraph example. Highlight the opening tag, content, and closing tag in sequence. Draw a border around all three parts to identify the complete element.",
+   "timeline": "01:15--01:55",
+   "visual": "Display the paragraph code. Highlight the opening tag, content, and closing tag one by one. Then outline all three parts together.",
    "vo": [
-    "បន្ទាប់មក យើងមកស្គាល់ Element វិញម្ដង។",
-    "Element គឺជាការរួមបញ្ចូលគ្នារវាង Opening Tag, Content និង Closing Tag។",
-    "ឧទាហរណ៍ យើងមានកូដមួយ គឺ p បើក បន្ទាប់មកមានអត្ថបទ This is a paragraph ហើយបិទដោយ p។",
-    "នៅទីនេះ p ដែលសរសេរនៅខាងដើម គឺជា Opening Tag។",
+    "ចំណែក Element គឺជាការរួមបញ្ចូលគ្នារវាង Opening Tag, Content និង Closing Tag។",
+    "ឧទាហរណ៍ ក្នុងកូដ Paragraph នេះ p នៅខាងដើម គឺជា Opening Tag។",
     "ពាក្យ This is a paragraph គឺជា Content។",
     "ហើយ p ដែលមានសញ្ញា Slash នៅខាងមុខ គឺជា Closing Tag។",
-    "នៅពេលយើងយកផ្នែកទាំងបីនេះមកបញ្ចូលគ្នា វាបង្កើតបានជា Paragraph Element មួយ។"
+    "ផ្នែកទាំងបីនេះរួមគ្នាបង្កើតបានជា Paragraph Element មួយ។"
    ]
   },
   {
    "scene": "05",
    "title": "What is an Attribute?",
-   "timeline": "03:00--04:00",
-   "visual": "Show an anchor example. Zoom into the opening tag, highlight href, then highlight the URL. Animate a cursor clicking the link text.",
+   "timeline": "01:55--02:30",
+   "visual": "Show an anchor example. Zoom into the opening tag and highlight href and its URL. Briefly animate a cursor clicking the link text.",
    "vo": [
     "ចំណុចចុងក្រោយ គឺ Attribute។",
-    "Attribute គឺជាព័ត៌មានបន្ថែមដែលយើងដាក់នៅក្នុង HTML Tag ដើម្បីបញ្ជាក់ពីលក្ខណៈ ឬការកំណត់បន្ថែមសម្រាប់ Element។",
-    "Attribute ត្រូវបានសរសេរនៅក្នុង Opening Tag។",
-    "ឧទាហរណ៍ យើងមាន Anchor Tag ដែលមាន Attribute ឈ្មោះ href ហើយកំណត់តំណភ្ជាប់ទៅកាន់គេហទំព័រ seksaatech dot com។",
-    "នៅក្នុងឧទាហរណ៍នេះ href គឺជា Attribute ដែលប្រើសម្រាប់កំណត់ Link របស់ Anchor Element។",
-    "ដូច្នេះ នៅពេលយើងចុចលើពាក្យ Seksaa វានឹងនាំយើងទៅកាន់ Website ដែលបានកំណត់នៅក្នុង href។"
+    "Attribute គឺជាព័ត៌មានបន្ថែមដែលដាក់នៅក្នុង Opening Tag ដើម្បីកំណត់លក្ខណៈរបស់ Element។",
+    "ឧទាហរណ៍ Anchor Tag មាន Attribute ឈ្មោះ href សម្រាប់កំណត់តំណភ្ជាប់ទៅកាន់គេហទំព័រ។",
+    "នៅពេលយើងចុចលើពាក្យ Seksaa វានឹងនាំយើងទៅកាន់ Website ដែលបានកំណត់នៅក្នុង href។"
    ]
   },
   {
    "scene": "06",
    "title": "Summary",
-   "timeline": "04:00--04:40",
-   "visual": "Show three clean concept cards. Highlight each definition as it is spoken: Tag, Element, Attribute.",
+   "timeline": "02:30--02:50",
+   "visual": "Show three concept cards. Highlight each keyword as it is spoken.",
    "vo": [
-    "ជាចុងក្រោយ យើងមកសង្ខេបមេរៀននេះទាំងអស់គ្នា។",
-    "Tag គឺជាសញ្ញាដែលប្រាប់ Browser អំពីប្រភេទមាតិកា។",
-    "Element គឺជាការរួមបញ្ចូល Tag និងមាតិកា។",
-    "ហើយ Attribute គឺជាព័ត៌មានបន្ថែមដែលដាក់នៅក្នុង Tag ដើម្បីកំណត់លក្ខណៈរបស់ Element។",
-    "នេះគឺជាចំណេះដឹងមូលដ្ឋានសំខាន់ៗ ដែលយើងត្រូវយល់ឱ្យបានច្បាស់ មុននឹងបន្តរៀន HTML ទៅមុខទៀត។"
+    "សូមសង្ខេបមេរៀននេះ។",
+    "Tag ប្រាប់ Browser អំពីប្រភេទមាតិកា។",
+    "Element គឺជាការរួមបញ្ចូល Tag និង Content។",
+    "ហើយ Attribute គឺជាព័ត៌មានបន្ថែមសម្រាប់កំណត់លក្ខណៈរបស់ Element។"
    ]
   },
   {
    "scene": "07",
-   "title": "Ending / Next Lesson",
-   "timeline": "04:40--05:00",
-   "visual": "Fade out the code examples. Reveal the next lesson title: HTML Heading Tags. Finish with the channel logo.",
+   "title": "Ending",
+   "timeline": "02:50--03:00",
+   "visual": "Reveal the next lesson title, HTML Heading Tags, then show the channel logo.",
    "vo": [
-    "សូមអរគុណសម្រាប់ការតាមដានមេរៀននេះ។",
-    "ជួបគ្នានៅក្នុងវីដេអូបន្ទាប់ ដែលយើងនឹងរៀនអំពី Heading Tag នៅក្នុង HTML។",
-    "សូមអរគុណ!"
+    "សូមអរគុណ! ជួបគ្នានៅមេរៀនបន្ទាប់ ដែលយើងនឹងរៀនអំពី Heading Tag។"
    ]
   }
  ]

@@ -33,7 +33,7 @@ def test_khmer_shaping():
 
 
 def test_script():
-    assert [l["id"] for l in LINES] == [f"{i:02d}" for i in range(17)]
+    assert [l["id"] for l in LINES] == [f"{i:02d}" for i in range(15)]
     by = {}
     for l in LINES:
         by[l["chunk"]] = by.get(l["chunk"], 0) + len(l["vo"]) + 1
@@ -47,7 +47,7 @@ def test_layout():
     """Every scene, both formats: opaque frame, text inside the canvas / FB safe area, no text on other text,
     every character in its font."""
     probs = []
-    for vert, name, f, img, notes in _each((0.0, 0.3, 0.6, 0.97)):
+    for vert, name, f, img, notes in _each((0.0, 0.2, 0.45, 0.7, 0.97)):
         assert img.size == ((1080, 1920) if vert else (1920, 1080))
         where = f"{'9:16' if vert else '16:9'} {name} {f}"
         if np.asarray(img)[..., 3].min() != 255:
@@ -79,7 +79,7 @@ def test_outputs():
     import clean_theme as T
     assert R.R.VO_DIR.parts[-3:] == ("maly", "html_tags", "vo") and R.R.XF == T.XF
     assert R.out_path(False).name == "HTML_02_Tags_Elements_KH.mp4" and R.out_path(True).name.endswith("_9x16.mp4")
-    assert 100 < sum(DURS) < 180
+    assert 80 < sum(DURS) < 180
 
 
 TESTS = [n for n in dir() if n.startswith("test_")]
