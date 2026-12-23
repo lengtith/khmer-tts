@@ -1,269 +1,269 @@
 [
- {
-  "id": "00",
-  "scene": "title",
-  "chunk": 0,
-  "vo": "សួស្ដី! ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី ថេក អេលឺមិន និងអាទ្រីប៊ីត ដែលជាមូលដ្ឋានសំខាន់ក្នុងការសរសេរ អេចធីអឹមអិល។",
-  "screen": "Title, then Tag, Element, Attribute cards",
-  "keywords": [
-   [
-    "ថេក",
-    "Tag"
-   ],
-   [
-    "អេលឺមិន",
-    "Element"
-   ],
-   [
-    "អាទ្រីប៊ីត",
-    "Attribute"
-   ]
-  ]
- },
- {
-  "id": "01",
-  "scene": "tag",
-  "chunk": 1,
-  "vo": "ថេក គឺជាសញ្ញាដែលសរសេរនៅចន្លោះ អេងហ្គល ប្រេកឃីត ដើម្បីប្រាប់ ប្រោស័រ អំពីប្រភេទមាតិកា។",
-  "screen": "< > first, then <p>, arrow to the browser",
-  "keywords": [
-   [
-    "អេងហ្គល ប្រេកឃីត",
-    "Angle brackets < >"
-   ],
-   [
-    "ប្រោស័រ",
-    "Browser"
-   ]
-  ]
- },
- {
-  "id": "02",
-  "scene": "tag_p",
-  "chunk": 1,
-  "vo": "ឧទាហរណ៍ ថេក ភី ប្រើសម្រាប់បង្កើតអត្ថបទជាកថាខណ្ឌ។",
-  "screen": "<p> = paragraph, text appears in the browser",
-  "keywords": [
-   [
-    "ថេក ភី",
-    "<p>"
-   ],
-   [
-    "កថាខណ្ឌ",
-    "Paragraph"
-   ]
-  ]
- },
- {
-  "id": "03",
-  "scene": "paired",
-  "chunk": 2,
-  "vo": "ថេក មានពីរប្រភេទធំៗ។ ប្រភេទទីមួយ គឺថេកជាគូ។ វាមានថេកបើក និងថេកបិទ សម្រាប់ចាប់ផ្ដើម និងបញ្ចប់មាតិកា។",
-  "screen": "Left: Paired (container) tags",
-  "keywords": [
-   [
-    "ថេកជាគូ",
-    "Paired tags"
-   ],
-   [
-    "ថេកបើក",
-    "Opening tag"
-   ],
-   [
-    "ថេកបិទ",
-    "Closing tag"
-   ]
-  ]
- },
- {
-  "id": "04",
-  "scene": "paired_ex",
-  "chunk": 2,
-  "vo": "ឧទាហរណ៍ អេចមួយ សម្រាប់ចំណងជើង និង ភី សម្រាប់កថាខណ្ឌ។",
-  "screen": "<h1>Welcome</h1>   <p>SeksaaTech</p>",
-  "keywords": [
-   [
-    "អេចមួយ",
-    "<h1>"
-   ],
-   [
-    "ភី",
-    "<p>"
-   ]
-  ]
- },
- {
-  "id": "05",
-  "scene": "empty",
-  "chunk": 2,
-  "vo": "ប្រភេទទីពីរ គឺថេកទទេ។ វាមិនមានថេកបិទទេ ដូចជា ប៊ីអរ អេចអរ និងអាយអឹមជី។",
-  "screen": "Right: Empty (self-closing) tags: <br> <hr> <img>",
-  "keywords": [
-   [
-    "ថេកទទេ",
-    "Empty tags"
-   ],
-   [
-    "ប៊ីអរ",
-    "<br>"
-   ],
-   [
-    "អេចអរ",
-    "<hr>"
-   ],
-   [
-    "អាយអឹមជី",
-    "<img>"
-   ]
-  ]
- },
- {
-  "id": "06",
-  "scene": "element",
-  "chunk": 3,
-  "vo": "ចំណែកអេលឺមិន ជាទូទៅ គឺជាការរួមបញ្ចូលគ្នារវាងថេកបើក មាតិកា និងថេកបិទ។",
-  "screen": "Opening tag + content + closing tag = Element",
-  "keywords": [
-   [
-    "អេលឺមិន",
-    "Element"
-   ],
-   [
-    "មាតិកា",
-    "Content"
-   ]
-  ]
- },
- {
-  "id": "07",
-  "scene": "parts",
-  "chunk": 3,
-  "vo": "ឧទាហរណ៍ ក្នុងកូដនេះ ភី នៅខាងដើម គឺជាថេកបើក។ អត្ថបទនៅចំកណ្ដាល គឺជាមាតិកា។ ហើយ ភី ដែលមានសញ្ញា ស្លាស នៅខាងមុខ គឺជាថេកបិទ។",
-  "screen": "<p>This is a paragraph</p>, 3 parts in turn",
-  "keywords": [
-   [
-    "ខាងដើម",
-    "<p>"
-   ],
-   [
-    "ចំកណ្ដាល",
-    "This is a paragraph"
-   ],
-   [
-    "ស្លាស",
-    "</p>"
-   ]
-  ]
- },
- {
-  "id": "08",
-  "scene": "whole",
-  "chunk": 3,
-  "vo": "ផ្នែកទាំងបីនេះ រួមគ្នាបង្កើតបានជាអេលឺមិនកថាខណ្ឌមួយ។",
-  "screen": "Border around all 3 parts",
-  "keywords": [
-   [
-    "អេលឺមិនកថាខណ្ឌ",
-    "Paragraph element"
-   ]
-  ]
- },
- {
-  "id": "09",
-  "scene": "attr",
-  "chunk": 4,
-  "vo": "ចំណុចចុងក្រោយ គឺអាទ្រីប៊ីត។ អាទ្រីប៊ីត គឺជាព័ត៌មានបន្ថែម ដែលដាក់នៅក្នុងថេកបើក ដើម្បីកំណត់លក្ខណៈរបស់អេលឺមិន។",
-  "screen": "Attribute, inside the opening tag",
-  "keywords": [
-   [
-    "អាទ្រីប៊ីត",
-    "Attribute"
-   ],
-   [
-    "ថេកបើក",
-    "Opening tag"
-   ]
-  ]
- },
- {
-  "id": "10",
-  "scene": "href",
-  "chunk": 4,
-  "vo": "ឧទាហរណ៍ ថេក អែងខ័រ មានអាទ្រីប៊ីតឈ្មោះ អេចរេហ្វ សម្រាប់កំណត់តំណភ្ជាប់ទៅកាន់គេហទំព័រ។",
-  "screen": "<a href=\"https://seksaatech.com\">Seksaa</a>",
-  "keywords": [
-   [
-    "អែងខ័រ",
-    "<a>"
-   ],
-   [
-    "អេចរេហ្វ",
-    "href"
-   ],
-   [
-    "តំណភ្ជាប់",
-    "https://seksaatech.com"
-   ]
-  ]
- },
- {
-  "id": "11",
-  "scene": "click",
-  "chunk": 4,
-  "vo": "នៅពេលយើងចុចលើពាក្យ សិក្សា វានឹងនាំយើងទៅកាន់គេហទំព័រ ដែលបានកំណត់នៅក្នុង អេចរេហ្វ។",
-  "screen": "Cursor clicks the link Seksaa, the website opens",
-  "keywords": [
-   [
-    "ចុចលើពាក្យ",
-    "Seksaa"
-   ],
-   [
-    "អេចរេហ្វ",
-    "href"
-   ]
-  ]
- },
- {
-  "id": "12",
-  "scene": "sum_tag",
-  "chunk": 5,
-  "vo": "សូមសង្ខេបមេរៀននេះ។ ថេក ប្រាប់ ប្រោស័រ អំពីប្រភេទមាតិកា។",
-  "screen": "Card 1: Tag",
-  "keywords": [
-   [
-    "ថេក",
-    "Tag"
-   ]
-  ]
- },
- {
-  "id": "13",
-  "scene": "sum_rest",
-  "chunk": 5,
-  "vo": "អេលឺមិន គឺជាការរួមបញ្ចូលថេក និងមាតិកា។ ហើយអាទ្រីប៊ីត គឺជាព័ត៌មានបន្ថែម សម្រាប់កំណត់លក្ខណៈរបស់អេលឺមិន។",
-  "screen": "Cards 2 and 3: Element, Attribute",
-  "keywords": [
-   [
-    "អេលឺមិន",
-    "Element"
-   ],
-   [
-    "អាទ្រីប៊ីត",
-    "Attribute"
-   ]
-  ]
- },
- {
-  "id": "14",
-  "scene": "outro",
-  "chunk": 6,
-  "vo": "សូមអរគុណ! ជួបគ្នានៅមេរៀនបន្ទាប់ ដែលយើងនឹងរៀនអំពី ថេកចំណងជើង។",
-  "screen": "Next lesson: HTML Heading Tags, then the logo",
-  "keywords": [
-   [
-    "ថេកចំណងជើង",
-    "Heading tags"
-   ]
-  ]
- }
+  {
+    "id": "00",
+    "scene": "title",
+    "chunk": 0,
+    "vo": "សួស្ដី! ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី ថេក អេលឺមិន និងអាទ្រីប៊ួត ដែលជាមូលដ្ឋានសំខាន់ក្នុងការសរសេរ អេចធីអឹមអិល។",
+    "screen": "Title, then Tag, Element, Attribute cards",
+    "keywords": [
+      [
+        "ថេក",
+        "Tag"
+      ],
+      [
+        "អេលឺមិន",
+        "Element"
+      ],
+      [
+        "អាទ្រីប៊ួត",
+        "Attribute"
+      ]
+    ]
+  },
+  {
+    "id": "01",
+    "scene": "tag",
+    "chunk": 1,
+    "vo": "ថេក គឺជាសញ្ញាដែលសរសេរនៅចន្លោះ អេងហ្គល ប្រេកឃីត ដើម្បីប្រាប់ ប្រោស័រ អំពីប្រភេទមាតិកា។",
+    "screen": "< > first, then <p>, arrow to the browser",
+    "keywords": [
+      [
+        "អេងហ្គល ប្រេកឃីត",
+        "Angle brackets < >"
+      ],
+      [
+        "ប្រោស័រ",
+        "Browser"
+      ]
+    ]
+  },
+  {
+    "id": "02",
+    "scene": "tag_p",
+    "chunk": 1,
+    "vo": "ឧទាហរណ៍ ថេក ភី ប្រើសម្រាប់បង្កើតអត្ថបទជាកថាខណ្ឌ។",
+    "screen": "<p> = paragraph, text appears in the browser",
+    "keywords": [
+      [
+        "ថេក ភី",
+        "<p>"
+      ],
+      [
+        "កថាខណ្ឌ",
+        "Paragraph"
+      ]
+    ]
+  },
+  {
+    "id": "03",
+    "scene": "paired",
+    "chunk": 2,
+    "vo": "ថេក មានពីរប្រភេទធំៗ។ ប្រភេទទីមួយ គឺថេកជាគូ។ វាមានថេកបើក និងថេកបិទ សម្រាប់ចាប់ផ្ដើម និងបញ្ចប់មាតិកា។",
+    "screen": "Left: Paired (container) tags",
+    "keywords": [
+      [
+        "ថេកជាគូ",
+        "Paired tags"
+      ],
+      [
+        "ថេកបើក",
+        "Opening tag"
+      ],
+      [
+        "ថេកបិទ",
+        "Closing tag"
+      ]
+    ]
+  },
+  {
+    "id": "04",
+    "scene": "paired_ex",
+    "chunk": 2,
+    "vo": "ឧទាហរណ៍ អេចមួយ សម្រាប់ចំណងជើង និង ភី សម្រាប់កថាខណ្ឌ។",
+    "screen": "<h1>Welcome</h1>   <p>SeksaaTech</p>",
+    "keywords": [
+      [
+        "អេចមួយ",
+        "<h1>"
+      ],
+      [
+        "ភី",
+        "<p>"
+      ]
+    ]
+  },
+  {
+    "id": "05",
+    "scene": "empty",
+    "chunk": 2,
+    "vo": "ប្រភេទទីពីរ គឺថេកទទេ។ វាមិនមានថេកបិទទេ ដូចជា ប៊ីអរ អេចអរ និងអាយអឹមជី។",
+    "screen": "Right: Empty (self-closing) tags: <br> <hr> <img>",
+    "keywords": [
+      [
+        "ថេកទទេ",
+        "Empty tags"
+      ],
+      [
+        "ប៊ីអរ",
+        "<br>"
+      ],
+      [
+        "អេចអរ",
+        "<hr>"
+      ],
+      [
+        "អាយអឹមជី",
+        "<img>"
+      ]
+    ]
+  },
+  {
+    "id": "06",
+    "scene": "element",
+    "chunk": 3,
+    "vo": "ចំណែកអេលឺមិន ជាទូទៅ គឺជាការរួមបញ្ចូលគ្នារវាងថេកបើក មាតិកា និងថេកបិទ។",
+    "screen": "Opening tag + content + closing tag = Element",
+    "keywords": [
+      [
+        "អេលឺមិន",
+        "Element"
+      ],
+      [
+        "មាតិកា",
+        "Content"
+      ]
+    ]
+  },
+  {
+    "id": "07",
+    "scene": "parts",
+    "chunk": 3,
+    "vo": "ឧទាហរណ៍ ក្នុងកូដនេះ ភី នៅខាងដើម គឺជាថេកបើក។ អត្ថបទនៅចំកណ្ដាល គឺជាមាតិកា។ ហើយ ភី ដែលមានសញ្ញា ស្លាស នៅខាងមុខ គឺជាថេកបិទ។",
+    "screen": "<p>This is a paragraph</p>, 3 parts in turn",
+    "keywords": [
+      [
+        "ខាងដើម",
+        "<p>"
+      ],
+      [
+        "ចំកណ្ដាល",
+        "This is a paragraph"
+      ],
+      [
+        "ស្លាស",
+        "</p>"
+      ]
+    ]
+  },
+  {
+    "id": "08",
+    "scene": "whole",
+    "chunk": 3,
+    "vo": "ផ្នែកទាំងបីនេះ រួមគ្នាបង្កើតបានជាអេលឺមិនកថាខណ្ឌមួយ។",
+    "screen": "Border around all 3 parts",
+    "keywords": [
+      [
+        "អេលឺមិនកថាខណ្ឌ",
+        "Paragraph element"
+      ]
+    ]
+  },
+  {
+    "id": "09",
+    "scene": "attr",
+    "chunk": 4,
+    "vo": "ចំណុចចុងក្រោយ គឺអាទ្រីប៊ួត។ អាទ្រីប៊ួត គឺជាព័ត៌មានបន្ថែម ដែលដាក់នៅក្នុងថេកបើក ដើម្បីកំណត់លក្ខណៈរបស់អេលឺមិន។",
+    "screen": "Attribute, inside the opening tag",
+    "keywords": [
+      [
+        "អាទ្រីប៊ួត",
+        "Attribute"
+      ],
+      [
+        "ថេកបើក",
+        "Opening tag"
+      ]
+    ]
+  },
+  {
+    "id": "10",
+    "scene": "href",
+    "chunk": 4,
+    "vo": "ឧទាហរណ៍ ថេក អែងខ័រ មានអាទ្រីប៊ួតឈ្មោះ អេចរេហ្វ សម្រាប់កំណត់តំណភ្ជាប់ទៅកាន់គេហទំព័រ។",
+    "screen": "<a href=\"https://seksaatech.com\">Seksaa</a>",
+    "keywords": [
+      [
+        "អែងខ័រ",
+        "<a>"
+      ],
+      [
+        "អេចរេហ្វ",
+        "href"
+      ],
+      [
+        "តំណភ្ជាប់",
+        "https://seksaatech.com"
+      ]
+    ]
+  },
+  {
+    "id": "11",
+    "scene": "click",
+    "chunk": 4,
+    "vo": "នៅពេលយើងចុចលើពាក្យ សិក្សា វានឹងនាំយើងទៅកាន់គេហទំព័រ ដែលបានកំណត់នៅក្នុង អេចរេហ្វ។",
+    "screen": "Cursor clicks the link Seksaa, the website opens",
+    "keywords": [
+      [
+        "ចុចលើពាក្យ",
+        "Seksaa"
+      ],
+      [
+        "អេចរេហ្វ",
+        "href"
+      ]
+    ]
+  },
+  {
+    "id": "12",
+    "scene": "sum_tag",
+    "chunk": 5,
+    "vo": "សូមសង្ខេបមេរៀននេះ។ ថេក ប្រាប់ ប្រោស័រ អំពីប្រភេទមាតិកា។",
+    "screen": "Card 1: Tag",
+    "keywords": [
+      [
+        "ថេក",
+        "Tag"
+      ]
+    ]
+  },
+  {
+    "id": "13",
+    "scene": "sum_rest",
+    "chunk": 5,
+    "vo": "អេលឺមិន គឺជាការរួមបញ្ចូលថេក និងមាតិកា។ ហើយអាទ្រីប៊ួត គឺជាព័ត៌មានបន្ថែម សម្រាប់កំណត់លក្ខណៈរបស់អេលឺមិន។",
+    "screen": "Cards 2 and 3: Element, Attribute",
+    "keywords": [
+      [
+        "អេលឺមិន",
+        "Element"
+      ],
+      [
+        "អាទ្រីប៊ួត",
+        "Attribute"
+      ]
+    ]
+  },
+  {
+    "id": "14",
+    "scene": "outro",
+    "chunk": 6,
+    "vo": "សូមអរគុណ! ជួបគ្នានៅមេរៀនបន្ទាប់ ដែលយើងនឹងរៀនអំពី ថេកចំណងជើង។",
+    "screen": "Next lesson: HTML Heading Tags, then the logo",
+    "keywords": [
+      [
+        "ថេកចំណងជើង",
+        "Heading tags"
+      ]
+    ]
+  }
 ]

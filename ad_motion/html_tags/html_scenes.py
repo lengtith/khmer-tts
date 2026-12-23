@@ -251,7 +251,7 @@ def title_card(img, lt, dur):
 
 
 CARDS = [("ថេក", "Tag", [("<p>", SKY)]), ("អេលឺមិន", "Element", [("<p>", SKY), ("Hi", WHITE), ("</p>", SKY)]),
-         ("អាទ្រីប៊ីត", "Attribute", [("href", GOLD), ("=", SOFT), ('"…"', GREEN)])]
+         ("អាទ្រីប៊ួត", "Attribute", [("href", GOLD), ("=", SOFT), ('"…"', GREEN)])]
 
 
 def three_cards(img, ks, glows, lines=None):
@@ -293,7 +293,7 @@ def topics(img, lt, t):
 
 def s_title(img, lt, dur):
     """The title from frame 0, then the three topic cards as the voice names them."""
-    t = [at("title", p, dur) for p in ("ថេក", "អេលឺមិន", "អាទ្រីប៊ីត")]
+    t = [at("title", p, dur) for p in ("ថេក", "អេលឺមិន", "អាទ្រីប៊ួត")]
     k = ease_io(seg(lt, t[0] - 0.8, t[0] - 0.2))
     if k >= 1:
         return topics(img, lt, t)
@@ -554,7 +554,7 @@ def s_whole(img, lt, dur):
 # ================================================================ attribute
 def s_attr(img, lt, dur):
     v, W = vert(), S.W
-    heading(img, "អាទ្រីប៊ីត ជាអ្វី?", "What is an attribute?", come(lt, 0.1))
+    heading(img, "អាទ្រីប៊ួត ជាអ្វី?", "What is an attribute?", come(lt, 0.1))
     cy = 490 if not v else 790
     k1, k2 = come(lt, 0.4), come(lt, at("attr", "ព័ត៌មានបន្ថែម", dur) - 0.2)
     b = code(img, W / 2, cy, [("<tag ", SKY), ('name="value"', (0, 0, 0)), (">", SKY)], 118, 0, W - (240 if not v else 110))
@@ -568,7 +568,7 @@ def s_attr(img, lt, dur):
     ring(img, b[1], GOLD, k2, 8)
     ly = b[1][3] + (140 if not v else 150)
     stem(img, b[1], ly - 48, GOLD, k2)
-    pair(img, (b[1][0] + b[1][2]) / 2, ly, "អាទ្រីប៊ីត", "Attribute = extra information", 62, k2, GOLD_HI)
+    pair(img, (b[1][0] + b[1][2]) / 2, ly, "អាទ្រីប៊ួត", "Attribute = extra information", 62, k2, GOLD_HI)
     k3 = come(lt, at("attr", "ថេកបើក", dur) - 0.2)
     x0, y0, x1, y1 = union(b)
     yb = y0 - 34
@@ -597,7 +597,7 @@ def s_href(img, lt, dur):
     y0 = b[0][3]
     ly = y0 + (190 if not v else 300)
     items = [((b[0][0], b[0][1], b[1][2] - (b[1][2] - b[1][0]) / 2, b[0][3]), "អែងខ័រ", "Anchor tag", SKY, 0),
-             (b[2], "អាទ្រីប៊ីត", "Attribute", GOLD, 1), (b[4], "តំណភ្ជាប់", "Link address (URL)", GREEN, 2)]
+             (b[2], "អាទ្រីប៊ួត", "Attribute", GOLD, 1), (b[4], "តំណភ្ជាប់", "Link address (URL)", GREEN, 2)]
     for bx, kh, en, col, i in items:
         k = come(lt, t[i] - 0.1)
         ring(img, bx, col, k, 7, 4)
@@ -673,7 +673,7 @@ def s_sum_tag(img, lt, dur):
 
 def s_sum_rest(img, lt, dur):
     heading(img, "សង្ខេបមេរៀន", "Summary", 1)
-    a = come(lt, at("sum_rest", "អាទ្រីប៊ីត", dur) - 0.1)
+    a = come(lt, at("sum_rest", "អាទ្រីប៊ួត", dur) - 0.1)
     three_cards(img, [1, 1, 1], [0, 1 - a, a], DEFS)
     finish(img)
 
