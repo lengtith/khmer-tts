@@ -1,0 +1,287 @@
+[
+  {
+    "id": "00",
+    "scene": "title",
+    "chunk": 0,
+    "vo": "សួស្ដីអ្នកទាំងអស់គ្នា! ស្វាគមន៍មកកាន់មេរៀន ប្រូក្រាមមីង។ ថ្ងៃនេះ យើងនឹងឆ្លើយសំណួរធំមួយ។ តើ ប្រូក្រាមមីង គឺជាអ្វី?",
+    "screen": "តើ Programming គឺជាអ្វី? (title and code icons on screen from frame 0)",
+    "keywords": [
+      [
+        "ប្រូក្រាមមីង",
+        "Programming"
+      ]
+    ]
+  },
+  {
+    "id": "01",
+    "scene": "devices",
+    "chunk": 1,
+    "vo": "កុំព្យូទ័រ មិនមែនមានតែកុំព្យូទ័រលើតុ ឬកុំព្យូទ័រយួរដៃ ប៉ុណ្ណោះទេ។ ទូរស័ព្ទដៃ រថយន្ត នាឡិកាឆ្លាតវៃ សូម្បីតែទូរទឹកកកទំនើប ក៏មានប្រព័ន្ធកុំព្យូទ័រនៅខាងក្នុងដែរ។",
+    "screen": "កុំព្យូទ័រមាននៅគ្រប់ទីកន្លែង! Six devices pop in one by one: Desktop, Laptop, Smartphone, Car, Smartwatch, Refrigerator",
+    "keywords": [
+      [
+        "កុំព្យូទ័រលើតុ",
+        "Desktop"
+      ],
+      [
+        "កុំព្យូទ័រយួរដៃ",
+        "Laptop"
+      ],
+      [
+        "ទូរស័ព្ទដៃ",
+        "Smartphone"
+      ],
+      [
+        "រថយន្ត",
+        "Car"
+      ],
+      [
+        "នាឡិកាឆ្លាតវៃ",
+        "Smartwatch"
+      ],
+      [
+        "ទូរទឹកកក",
+        "Refrigerator"
+      ]
+    ]
+  },
+  {
+    "id": "02",
+    "scene": "waiting",
+    "chunk": 1,
+    "vo": "ម៉ាស៊ីនទាំងនេះ ត្រូវការការណែនាំច្បាស់លាស់ ដើម្បីដំណើរការ។",
+    "screen": "The six devices wait with a question mark, then an instruction card reaches them",
+    "keywords": [
+      [
+        "ការណែនាំ",
+        "Instructions"
+      ]
+    ]
+  },
+  {
+    "id": "03",
+    "scene": "define",
+    "chunk": 2,
+    "vo": "ប្រូក្រាមមីង ឬការសរសេរកម្មវិធី គឺជាការផ្ដល់ការណែនាំឱ្យកុំព្យូទ័រ ដើម្បីឱ្យវាដឹងថាត្រូវធ្វើអ្វី។",
+    "screen": "Programming = ការផ្ដល់ការណែនាំឱ្យកុំព្យូទ័រ. Instruction cards move into a computer",
+    "keywords": [
+      [
+        "ប្រូក្រាមមីង",
+        "Programming"
+      ],
+      [
+        "ការណែនាំ",
+        "Instructions"
+      ]
+    ]
+  },
+  {
+    "id": "04",
+    "scene": "program",
+    "chunk": 2,
+    "vo": "កុំព្យូទ័រធ្វើតាមការណែនាំរបស់យើង មួយជំហានម្ដងៗ។ សំណុំនៃការណែនាំទាំងនេះ ហៅថា ប្រូក្រាម។",
+    "screen": "The computer does each step, then the cards stack into one: Program = សំណុំនៃការណែនាំ",
+    "keywords": [
+      [
+        "ប្រូក្រាម",
+        "Program"
+      ]
+    ]
+  },
+  {
+    "id": "05",
+    "scene": "sandwich",
+    "chunk": 3,
+    "vo": "ឧទាហរណ៍ យើងចង់ឱ្យគេធ្វើនំសាំងវិច។ យើងមិនអាចប្រាប់ត្រឹមថា ធ្វើទៅ បានទេ។ យើងត្រូវប្រាប់ជាជំហានៗ។",
+    "screen": "ឧទាហរណ៍៖ ធ្វើនំសាំងវិច. Ingredients on a table, a speech bubble with only \"ធ្វើទៅ!\" and a confused face",
+    "keywords": []
+  },
+  {
+    "id": "06",
+    "scene": "steps",
+    "chunk": 3,
+    "vo": "ទីមួយ យកនំប៉័ងពីរចំណិត។ ទីពីរ លាបប៊័រ។ ទីបី លាបដំណាប់ផ្លែឈើ។ ទីបួន បិទនំប៉័ងទាំងពីរចូលគ្នា។",
+    "screen": "Steps 1 to 4 appear with the voice and the sandwich builds itself",
+    "keywords": [
+      [
+        "នំប៉័ងពីរចំណិត",
+        "1"
+      ],
+      [
+        "លាបប៊័រ",
+        "2"
+      ],
+      [
+        "ដំណាប់ផ្លែឈើ",
+        "3"
+      ],
+      [
+        "បិទនំប៉័ង",
+        "4"
+      ]
+    ]
+  },
+  {
+    "id": "07",
+    "scene": "same",
+    "chunk": 3,
+    "vo": "ប្រូក្រាមមីង ក៏ដូចគ្នាដែរ។ ការណែនាំត្រូវតែច្បាស់លាស់ និងតាមលំដាប់លំដោយ។",
+    "screen": "The sandwich steps turn into code lines on a computer: ច្បាស់លាស់ + តាមលំដាប់",
+    "keywords": [
+      [
+        "ច្បាស់លាស់",
+        "Clear"
+      ],
+      [
+        "លំដាប់លំដោយ",
+        "In order"
+      ]
+    ]
+  },
+  {
+    "id": "08",
+    "scene": "binary",
+    "chunk": 4,
+    "vo": "ប៉ុន្តែ កុំព្យូទ័រមិនយល់ភាសាខ្មែរ ឬភាសាអង់គ្លេស ដូចមនុស្សទេ។ វាដំណើរការតែកូដម៉ាស៊ីន ដែលមានតែលេខសូន្យ និងលេខមួយប៉ុណ្ណោះ។",
+    "screen": "Machine Code = លេខ 0 និង 1: digits run across the screen",
+    "keywords": [
+      [
+        "កូដម៉ាស៊ីន",
+        "Machine Code"
+      ],
+      [
+        "លេខសូន្យ",
+        "0"
+      ],
+      [
+        "លេខមួយ",
+        "1"
+      ]
+    ]
+  },
+  {
+    "id": "09",
+    "scene": "hard",
+    "chunk": 4,
+    "vo": "ការសរសេរលេខទាំងនេះដោយផ្ទាល់ ពិតជាពិបាកណាស់សម្រាប់មនុស្ស។",
+    "screen": "A confused person in front of a wall of 0 and 1",
+    "keywords": []
+  },
+  {
+    "id": "10",
+    "scene": "languages",
+    "chunk": 5,
+    "vo": "ដូច្នេះ មនុស្សបានបង្កើតភាសាសរសេរកម្មវិធី ដូចជា ចាវ៉ាស្គ្រីប ផៃថុន និងចាវ៉ា ដើម្បីងាយស្រួលសរសេរការណែនាំ។",
+    "screen": "Programming Languages: JavaScript, Python, Java as three name cards, each with one short line of code",
+    "keywords": [
+      [
+        "ភាសាសរសេរកម្មវិធី",
+        "Programming Languages"
+      ],
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ],
+      [
+        "ផៃថុន",
+        "Python"
+      ],
+      [
+        "និងចាវ៉ា",
+        "Java"
+      ]
+    ]
+  },
+  {
+    "id": "11",
+    "scene": "translate",
+    "chunk": 5,
+    "vo": "បន្ទាប់មក មានកម្មវិធីពិសេសនៅក្នុងកុំព្យូទ័រ ជួយបកប្រែកូដរបស់យើង ឱ្យទៅជាកូដម៉ាស៊ីន ដែលកុំព្យូទ័រអាចដំណើរការបាន។",
+    "screen": "Code → translator → Machine Code (0 and 1)",
+    "keywords": [
+      [
+        "កម្មវិធីពិសេស",
+        "Translator"
+      ],
+      [
+        "កូដរបស់យើង",
+        "Code"
+      ],
+      [
+        "កូដម៉ាស៊ីន",
+        "Machine Code"
+      ]
+    ]
+  },
+  {
+    "id": "12",
+    "scene": "everyday",
+    "chunk": 6,
+    "vo": "ប្រូក្រាមមីង នៅពីក្រោយបច្ចេកវិទ្យា ដែលយើងប្រើរាល់ថ្ងៃ។ កម្មវិធីទូរស័ព្ទ គេហទំព័រ ហ្គេម ប្រព័ន្ធធនាគារ និងឧបករណ៍ឆ្លាតវៃ សុទ្ធតែដំណើរការដោយសារប្រូក្រាមមីង។",
+    "screen": "Five icons connect to a central </> symbol: Apps, Websites, Games, Banking Systems, Smart Devices",
+    "keywords": [
+      [
+        "កម្មវិធីទូរស័ព្ទ",
+        "Apps"
+      ],
+      [
+        "គេហទំព័រ",
+        "Websites"
+      ],
+      [
+        "ហ្គេម",
+        "Games"
+      ],
+      [
+        "ប្រព័ន្ធធនាគារ",
+        "Banking Systems"
+      ],
+      [
+        "ឧបករណ៍ឆ្លាតវៃ",
+        "Smart Devices"
+      ]
+    ]
+  },
+  {
+    "id": "13",
+    "scene": "summary",
+    "chunk": 7,
+    "vo": "សរុបមក ប្រូក្រាមមីង គឺជាការគិត ការរៀបចំ និងការសរសេរការណែនាំជាជំហានៗ ដើម្បីដោះស្រាយបញ្ហា។",
+    "screen": "Programming = គិត + រៀបចំ + សរសេរការណែនាំ, with a check mark on each",
+    "keywords": [
+      [
+        "ការគិត",
+        "Think"
+      ],
+      [
+        "ការរៀបចំ",
+        "Organize"
+      ],
+      [
+        "ការសរសេរការណែនាំ",
+        "Write Instructions"
+      ]
+    ]
+  },
+  {
+    "id": "14",
+    "scene": "anyone",
+    "chunk": 7,
+    "vo": "វាមិនមែនជារឿងពិបាកពេកទេ។ អ្នកណាក៏អាចរៀនបាន!",
+    "screen": "អ្នកណាក៏អាចរៀនបាន! A happy student at a computer, confetti",
+    "keywords": []
+  },
+  {
+    "id": "15",
+    "scene": "outro",
+    "chunk": 8,
+    "vo": "នៅវីដេអូបន្ទាប់ យើងនឹងស្គាល់ ចាវ៉ាស្គ្រីប។ ជួបគ្នាវីដេអូក្រោយ!",
+    "screen": "មេរៀនបន្ទាប់: Introduction to JavaScript, then the Seksaa Tech logo",
+    "keywords": [
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ]
+    ]
+  }
+]
