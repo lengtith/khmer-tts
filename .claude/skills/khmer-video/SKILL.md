@@ -29,7 +29,7 @@ Summarise the lesson, then list what clashes with CLAUDE.md or is factually wron
 one message, with a recommendation for each:
 - motion style (1 clean, 2 bright, 3 cinematic, 4 lab, 6 quantum, 7 sync)
 - voice (Maly `tutorial` is the default for lessons; Dara for Arduino / micro:bit)
-- format (16:9 + 9:16, or one)
+- format: 16:9 only (user 2026-12-24). Do not ask; add 9:16 only if the user asks or a CLAUDE.md ad rule says so
 - music (say what happens to pops and whooshes too)
 
 An ad also needs `purpose.json` and a look no earlier ad used: read those CLAUDE.md sections first.
@@ -88,8 +88,8 @@ If a word changes after this, the script, the scene cues and that chunk's record
 1. Run `status.py`, read `<pkg>/out/vo_report.txt`. MISSING WORDS, NOT RECORDED or a missing file: do not render; name the
    chunk to redo (`ONLY`, new `SEED`). STILL OFF: tell the user which chunk and let them decide.
 2. Run `lab/review.py` again if anything changed. Scene timing now follows the real voice, so also run `look.py`.
-3. Render in the background (it takes minutes): `<python> <pkg>/render_<pkg>.py`, and with `VERTICAL=1` for 9:16 if the
-   video has that format.
+3. Render in the background (it takes minutes): `<python> <pkg>/render_<pkg>.py`. This makes the 16:9 video;
+   run it with `VERTICAL=1` as well only if the user asked for 9:16.
 4. Check the file: `ffprobe` size, length and audio; frame 0 is the full first shot; a few frames across the video; the
    last line is not cut off.
 5. Report the path, length, credits needed, and anything not checked. You cannot judge Khmer pronunciation: ask the user

@@ -1,13 +1,13 @@
 # Make a Khmer lesson video with Claude Code and Google Colab
 
-This project turns a lesson text into a finished video with a Khmer voice, in 16:9 (lesson) and 9:16 (Facebook).
+This project turns a lesson text into a finished video with a Khmer voice, in 16:9.
 You do not need a GPU in your computer:
 
 | Step | Where | Who does it |
 |---|---|---|
 | 1. Write the script and the scenes | Your PC | Claude Code, you approve |
 | 2. Record the voice | Google Colab (free GPU) | You run the notebook |
-| 3. Render the videos | Your PC | Claude Code |
+| 3. Render the video | Your PC | Claude Code |
 
 Working example: [`ad_motion/html_tags`](ad_motion/html_tags) (HTML lesson 2, 1:45 long).
 
@@ -69,8 +69,7 @@ The last line must be `RESULT: PASS`. This can take a few minutes.
 ### Mac and Linux
 
 Install Python 3.11, ffmpeg and FriBiDi (`brew install fribidi`, or `sudo apt install libfribidi0`). Then use
-`.venv/bin/python` in place of `.venv\Scripts\python`, and `VERTICAL=1 command` in place of `$env:VERTICAL`. Skip steps 3
-and 4.
+`.venv/bin/python` in place of `.venv\Scripts\python`. Skip steps 3 and 4.
 
 ## Make a video
 
@@ -83,7 +82,7 @@ Put your lesson text in `temp/`, for example `temp/lesson_3.md`. Git ignores thi
 folder and ask:
 
 > Read temp/lesson_3.md and write the script for a new lesson package called html_headings. Use html_tags as the example:
-> Maly voice, tutorial style, motion style 1 clean, 16:9 and 9:16. Show me the script and wait for my approval.
+> Maly voice, tutorial style, motion style 1 clean, 16:9 only. Show me the script and wait for my approval.
 
 Claude reads the project rules in [`CLAUDE.md`](CLAUDE.md) by itself. Check the Khmer text carefully, then say:
 
@@ -156,18 +155,19 @@ If a `vo` folder is already there, rename it to `vo_v1` first.
 
 ### Step 5. Render (Claude Code)
 
-> I copied the voice into ad_motion/voices/maly/html_headings/vo. Check that every line is complete, then render both videos
-> and check them.
+> I copied the voice into ad_motion/voices/maly/html_headings/vo. Check that every line is complete, then render the 16:9
+> video and check it.
 
 Or run it yourself, in `ad_motion`:
 
 ```powershell
-$env:VERTICAL = "0"; ..\.venv\Scripts\python html_headings\render_html_headings.py   # 16:9
-$env:VERTICAL = "1"; ..\.venv\Scripts\python html_headings\render_html_headings.py   # 9:16
+..\.venv\Scripts\python html_headings\render_html_headings.py
 ```
 
-The videos are saved in `Documents\Videos\seksaahub\Video_Tutorials\`. The folder stays empty until a video is finished.
-On a 14-core laptop without a graphics card, both videos of a 1:45 lesson took about 15 minutes together.
+The video is saved in `Documents\Videos\seksaahub\Video_Tutorials\`. The folder stays empty until the video is finished.
+On a 14-core laptop without a graphics card, a 1:45 lesson took about 15 minutes in two formats, so 16:9 alone takes less.
+
+Videos are 16:9 only. If you need a 9:16 version for Facebook, ask Claude for it before the scenes are built.
 
 **Watch the whole video with sound before you post it.** Automatic checks cannot judge Khmer pronunciation.
 

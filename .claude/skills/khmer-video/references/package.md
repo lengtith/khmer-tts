@@ -14,7 +14,7 @@
 ## Copy from
 | Want | Start from |
 |---|---|
-| style 1 clean, 16:9 + 9:16 | `html_tags/` |
+| style 1 clean | `html_tags/` (older, has 9:16 too: leave that part out) |
 | style 2 bright, 16:9 only, no music | `js_programming/` |
 | style 4 lab | `prog_intro/`, `microcontroller/` |
 | style 6 quantum | `elec_units/` (own engine) |
@@ -49,7 +49,7 @@ Check that the folder still exists. Reuse helpers, but draw what this lesson nee
 
 ## Render file
 - The engine adds a music bed by default. For no music replace `R.music` (see `pops()` in `js_programming`).
-- One format only: stop with a clear message on the other `VERTICAL`, and let `sheet.py` use review's second call for other
+- 16:9 only is the default (as in `js_programming`): stop with a clear message on the other `VERTICAL`, and let `sheet.py` use review's second call for other
   moments of the same scenes.
 - Workers start fresh on Windows, so every engine override must run at import, not under `__main__`.
 - `sheet.py` and slow tests: draw scenes in parallel with `ProcessPoolExecutor` (seconds instead of minutes).
