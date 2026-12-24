@@ -15,7 +15,7 @@ from css_scenes import (S, T, NAVY, GOLD, GOLD_HI, SKY, SOFT, GREEN, INK, WHITE,
                         arrow, way_head)
 
 LEAD, PAD = C.LEAD, C.PAD
-HOLD = {"inline_style": 1.0, "inline_result": 1.2, "inline_summary": 1.8, "internal_example": 1.0, "internal_summary": 1.8,
+HOLD = {"introduction": 1.0, "inline_style": 1.0, "inline_result": 1.2, "inline_summary": 1.8, "internal_example": 1.0, "internal_summary": 1.8,
         "external_link": 1.0, "external_connect": 1.0, "external_code": 0.8, "external_summary": 1.6,
         "external_more_properties": 0.8, "summary": 3.2}      # extra seconds after the voice, to read the code
 VO = {l["scene"]: l for l in json.loads((D / "script.json").read_text(encoding="utf-8"))}
@@ -195,7 +195,7 @@ def s_inline_intro(img, lt, dur):
     n = "inline_intro"
     way_head(img, 0, come(lt, 0.0, 0.4))
     A, B, (nx, ny) = inline_boxes()
-    tf, te, th, ts = (at(n, p, dur) for p in ("ឯកសារ", "អេលឺមិន", "អេចមួយ", "សិក្សាថិច"))
+    tf, te, th, ts = (at(n, p, dur) for p in ("ហ្វាល់", "អេលឺមិន", "អេចមួយ", "សិក្សាថិច"))
     k = come(lt, 0.3)
     b = inline_code(img, A, k, 0, 0, 0, come(lt, te - 0.2)) if lt >= te - 0.3 else None
     if b is None:
@@ -342,8 +342,8 @@ def s_external_intro(img, lt, dur):
     way_head(img, 2, come(lt, 0.0, 0.4))
     box = (160, 280, 1760, 880) if not v else (50, 490, 1030, 1270)
     side = 470 if not v else 400
-    t_out, t_need = at(n, "នៅខាងក្រៅ", dur), at(n, "មានឯកសារ", dur)
-    t_c, t_n = at(n, "បង្កើតឯកសារ", dur), at(n, "ស្តាយ ដត", dur)
+    t_out, t_need = at(n, "នៅខាងក្រៅ", dur), at(n, "មានហ្វាល់", dur)
+    t_c, t_n = at(n, "បង្កើតហ្វាល់", dur), at(n, "ស្តាយ ដត", dur)
     k = come(lt, 0.2)
     x0, y0, x1, y1 = window(img, box, k, page=False)
     txt(img, ((box[0] + box[2]) / 2, box[1] + 31), "Visual Studio Code", 26, SOFT, k, weight="Medium")
@@ -479,7 +479,7 @@ def s_external_summary(img, lt, dur):
     r = link_code(img, A, 1)
     connect(img, r, F, 1)
     css_code(img, F, 1, 1, 1)
-    ring(img, F, GREEN, come(lt, at(n, "ឯកសារ", dur)), 8, 5)
+    ring(img, F, GREEN, come(lt, at(n, "ហ្វាល់", dur)), 8, 5)
     ring(img, union(r[1] + r[2][:2]), GOLD, come(lt, at(n, "លីង", dur)), 5, 4)
     box = (1220, 320, 1860, 880) if not vert() else (60, 1175, 1020, 1615)
     summary_card(img, box, 2, "ឯកសារ CSS + ថេក លីង", "Separate file + link tag", come(lt, 0.3))
