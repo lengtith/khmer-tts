@@ -556,16 +556,15 @@ def s_css_types_intro(img, lt, dur):
     finish(img)
 
 
-def way_head(img, i, k, english=False):
-    """english: only "1. Inline CSS" (lesson 1, user 2026-12-24); lesson 2 keeps Khmer + English."""
-    kh, en, _, _ = WAYS[i]
-    heading(img, f"{i + 1}. {en}" if english else f"{i + 1}. {kh} CSS", "" if english else en, k)
+def way_head(img, i, k):
+    """Title of one way: only "1. Inline CSS", in every CSS lesson (user 2026-12-24)."""
+    heading(img, f"{i + 1}. {WAYS[i][1]}", "", k)
 
 
 def s_inline_css(img, lt, dur):
     v, W = vert(), S.W
     n = "inline_css"
-    way_head(img, 0, come(lt, 0.1), english=True)
+    way_head(img, 0, come(lt, 0.1))
     t0, ta, te = at(n, "វាជាការសរសេរ", dur), at(n, "អាត្រីបយូត", dur), at(n, "ខាល័រ", dur)
     tr = at(n, "ដើម្បីប្ដូរ", dur)
     k = come(lt, t0 - 0.3)
@@ -596,7 +595,7 @@ def s_inline_css(img, lt, dur):
 def s_internal_css(img, lt, dur):
     v, W = vert(), S.W
     n = "internal_css"
-    way_head(img, 1, 1, english=True)
+    way_head(img, 1, 1)
     t0, tt, th = at(n, "វាជាការសរសេរ", dur), at(n, "ថេក ស្តាយ", dur), at(n, "ហេដ", dur)
     tu = at(n, "សាកសម", dur)
     A, B = ((70, 270, 1010, 940), (1100, 330, 1850, 730)) if not v else ((60, 480, 1020, 1050), (60, 1095, 1020, 1420))
@@ -627,7 +626,7 @@ def s_internal_css(img, lt, dur):
 def s_external_css(img, lt, dur):
     v, W = vert(), S.W
     n = "external_css"
-    way_head(img, 2, 1, english=True)
+    way_head(img, 2, 1)
     t0, tf, tl, th = (at(n, p, dur) for p in ("ឯកសារដាច់ដោយឡែក", "ស្តាយ ដត", "ថេក លីង", "ហេដ"))
     A, B, C = (((60, 270, 1130, 760), (60, 800, 1130, 1010), (1220, 400, 1860, 880)) if not v else
                ((60, 480, 1020, 920), (60, 950, 1020, 1160), (60, 1230, 1020, 1600)))

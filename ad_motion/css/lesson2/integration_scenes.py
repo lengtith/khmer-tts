@@ -212,7 +212,7 @@ def s_inline_intro(img, lt, dur):
     else:
         pg = window(img, B, 1, "index.html")
         C.page_text(img, pg, 130, INK, come(lt, ts))
-    notes(img, lt, nx, ny, [(tf, "ឯកសារ HTML", "HTML file", GOLD_HI), (te, "អេលឺមិន H1", "H1 element", SKY),
+    notes(img, lt, nx, ny, [(tf, "ហ្វាល់ HTML", "HTML file", GOLD_HI), (te, "អេលឺមិន H1", "H1 element", SKY),
                             (ts, "មាតិកា", "Content", GOLD_HI)])
     finish(img)
 
@@ -375,7 +375,7 @@ def s_external_intro(img, lt, dur):
         shape(img, done, lambda d: d.line((tx + 84, ty + 108, tx + 84, ty + 152), fill=WHITE + (255,), width=3))
         write(img, ((tx + x1) / 2, (ty + y1) / 2 + 30), "style.css", mono(84 if not v else 72), GREEN, done)
     notes(img, lt, S.W / 2, 935 if not v else 1350, [(t_out, "សរសេរ ស្តាយ នៅខាងក្រៅ", "Style outside the HTML file", GOLD_HI),
-                                                    (t_need, "ឯកសារ CSS មួយ", "One CSS file", GOLD_HI), (t_n, "ស្តាយ ដត ស៊ីអេសអេស", "style.css", GREEN)], 46)
+                                                    (t_need, "ហ្វាល់ CSS មួយ", "One CSS file", GOLD_HI), (t_n, "ស្តាយ ដត ស៊ីអេសអេស", "style.css", GREEN)], 46)
     finish(img)
 
 
@@ -434,7 +434,7 @@ def s_external_link(img, lt, dur):
     ring(img, F, GREEN, come(lt, tp), 8, 5)
     page(img, B, k, 0, 0.64)
     notes(img, lt, nx, ny, [(tl, "ថេក លីង", "<link> tag", SKY), (tr, "រ៉េល", "rel = relationship", GOLD_HI), (ts, "ស្តាយ ស៊ីត", "stylesheet", GREEN),
-                            (th, "អេចរេហ្វ", "href attribute", GOLD_HI), (tp, "ទីតាំងឯកសារ CSS", "Location of the CSS file", GREEN)], 48)
+                            (th, "អេចរេហ្វ", "href attribute", GOLD_HI), (tp, "ទីតាំងហ្វាល់ CSS", "Location of the CSS file", GREEN)], 48)
     finish(img)
 
 
@@ -449,7 +449,7 @@ def s_external_connect(img, lt, dur):
     ring(img, r[2][1], GREEN, come(lt, t2 + 0.1), 4, 4)
     connect(img, r, F, seg(lt, t2 + 0.7, t2 + 1.7))
     page(img, B, 1, 0, 0.64)
-    notes(img, lt, nx, ny, [(t1, "ឯកសារ CSS នៅទីនេះ", "The CSS file is here", GREEN), (t2, "ស្តាយ ដត ស៊ីអេសអេស", "style.css", GREEN),
+    notes(img, lt, nx, ny, [(t1, "ហ្វាល់ CSS នៅទីនេះ", "The CSS file is here", GREEN), (t2, "ស្តាយ ដត ស៊ីអេសអេស", "style.css", GREEN),
                             (t3, "លីង រួចហើយ", "Linked!", GOLD_HI)], 48)
     finish(img)
 
@@ -482,7 +482,7 @@ def s_external_summary(img, lt, dur):
     ring(img, F, GREEN, come(lt, at(n, "ហ្វាល់", dur)), 8, 5)
     ring(img, union(r[1] + r[2][:2]), GOLD, come(lt, at(n, "លីង", dur)), 5, 4)
     box = (1220, 320, 1860, 880) if not vert() else (60, 1175, 1020, 1615)
-    summary_card(img, box, 2, "ឯកសារ CSS + ថេក លីង", "Separate file + link tag", come(lt, 0.3))
+    summary_card(img, box, 2, "ហ្វាល់ CSS + ថេក លីង", "Separate file + link tag", come(lt, 0.3))
     finish(img)
 
 
