@@ -43,7 +43,7 @@ R.FOOTAGE = set()
 R.vertical = types.SimpleNamespace(SCENES=scenes.SCENES)
 R.science = types.SimpleNamespace(OWN_KEYWORDS=scenes.OWN_KEYWORDS)
 R.CHAPTER_WHOOSH = {"inline_intro", "internal_intro", "external_intro", "external_more_properties", "summary"}
-R.VO_DIR = pathlib.Path(os.environ.get("VO_DIR", D.parent.parent / "voices" / "maly" / "css" / "lesson2" / "vo"))
+R.VO_DIR = pathlib.Path(os.environ.get("VO_DIR", D.parent.parent / "voices" / "maly1" / "css" / "lesson2" / "vo"))
 R.OUT = pathlib.Path(os.environ.get("OUT", out_path(R.VERTICAL)))
 set_vertical = R.set_vertical
 _engine_durations = R.durations

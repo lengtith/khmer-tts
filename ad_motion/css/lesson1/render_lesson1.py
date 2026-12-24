@@ -41,7 +41,7 @@ R.FOOTAGE = set()
 R.vertical = types.SimpleNamespace(SCENES=scenes.SCENES)
 R.science = types.SimpleNamespace(OWN_KEYWORDS=scenes.OWN_KEYWORDS)
 R.CHAPTER_WHOOSH = {"definition", "html_vs_css", "css_benefits", "working_together", "css_types_intro", "summary", "outro"}
-R.VO_DIR = pathlib.Path(os.environ.get("VO_DIR", D.parent.parent / "voices" / "maly" / "css" / "lesson1" / "vo"))
+R.VO_DIR = pathlib.Path(os.environ.get("VO_DIR", D.parent.parent / "voices" / "maly1" / "css" / "lesson1" / "vo"))
 R.OUT = pathlib.Path(os.environ.get("OUT", out_path(R.VERTICAL)))
 set_vertical = R.set_vertical
 _engine_durations = R.durations

@@ -77,7 +77,7 @@ def test_first_frame_is_visible():
 
 def test_outputs():
     import clean_theme as T
-    assert R.R.VO_DIR.parts[-4:] == ("maly", "css", "lesson1", "vo") and R.R.XF == T.XF
+    assert R.R.VO_DIR.parts[-4:] == ("maly1", "css", "lesson1", "vo") and R.R.XF == T.XF
     assert R.out_path(False).name == "Lesson1_KH.mp4" and R.out_path(True).name.endswith("_9x16.mp4")
     assert 150 < sum(DURS) < 260
 
