@@ -300,6 +300,9 @@ def test_asr_compare_catches_missing_end_words():
     assert compare(script, "វា អាច ជួយ ពន្យល់ មេរៀន សង្ខេប អត្ថបទ ឬ រៀបចំ សេចក្តីព្រាង សារ មួយ ឱ្យ យើង")["tail"] >= CUT_TAIL
     assert compare(script, "វា អាច ជួយ ពន្យល់ មេរៀន សង្ឃាប អត្ថបទ ឬ រៀបចំ សេចក្តីព្រៀងសារ មួយ")["tail"] < CUT_TAIL   # real cut
     assert compare("ចំណែក អែល អែល អឹម ជាប្រភេទមួយនៃ អេអាយ។", "ចំណែក llm ជា ប្រភាព មួយ នៃ ai")["tail"] >= CUT_TAIL
+    for heard in ("ដូចជា chrome និង firefox", "ដូចជា ខ្រូម និង ហ្វាយអឺហ្វក់"):          # English word in the script
+        assert compare("ដូចជា Chrome និង Firefox។", heard)["tail"] >= CUT_TAIL
+    assert compare("ដូចជា Chrome និង Firefox។", "ដូចជា chrome")["tail"] < CUT_TAIL
 
 
 def test_asr_device_prefers_cuda_then_mps():

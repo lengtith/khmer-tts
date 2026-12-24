@@ -60,11 +60,19 @@ def test_first_frame_is_the_title():
     assert any(s == "តើ Programming គឺជាអ្វី?" and k >= .99 for s, _, k, _ in sc.NOTES)
 
 
-def test_no_music():
-    """The bed is silent except the pops."""
+def test_pops():
+    """Silent except the pops."""
     RC.R.load(LINES, DURS)
-    bed = RC.R.music.bed(sum(DURS) + 1, 16000)
-    assert 0 < (np.abs(bed) > 1e-4).mean() < .03
+    p = RC.pops(sum(DURS) + 1, 16000)
+    assert 0 < (np.abs(p) > 1e-4).mean() < .03
+
+
+def test_music_plays_and_fades_out():
+    if not RC.MUSIC_FILE.exists():          # not in git
+        return
+    RC.R.load(LINES, DURS)
+    m, end = RC.song(sum(DURS) + 1, 16000), int(sum(DURS) * 16000)
+    assert (np.abs(m[:end - 32000]) > 1e-3).mean() > .8 and np.abs(m[end - 1600:]).max() < 1e-3
 
 
 def test_outputs():

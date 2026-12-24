@@ -1,11 +1,11 @@
 """Render "What is Programming?" (JavaScript course, lesson 1, Seksaa Tech): motion style 2 `bright`, LDR engine,
-Maly `tutorial` VO. 16:9 ONLY and NO music (user 2026-12-23); only soft pops and whooshes.
+Maly `tutorial` VO. 16:9 ONLY (user 2026-12-23). Soft pops and whooshes + background music (user 2026-12-24) that drops while Maly speaks.
 
 cd ad_motion && ../.venv/bin/python js_programming/render_js_programming.py   -> JS_01_What_Is_Programming_KH.mp4
   STILLS=1 / PREVIEW=1 / JOBS as in render_ldr. VIDEO_ROOT = output root (see atom/render_atom.py).
 VO: ../.venv/bin/python -m vo_style.record js_programming js_programming tutorial   (no GPU: colab/khmer_vo.ipynb)
 """
-import os, pathlib, sys, types
+import os, pathlib, subprocess, sys, types
 
 import numpy as np
 from PIL import Image
@@ -53,8 +53,31 @@ def render_frame(i, lt, dur, t):
     return img
 
 
+MUSIC_FILE = D / "assets" / "music" / "fresh_start.mp3"      # not in git: see assets/SOURCES.txt. NO_MUSIC=1 = pops only
+MUSIC_GAIN = float(os.environ.get("MUSIC_GAIN", 1.0))
+
+
+def song(seconds, sr):
+    """The background song, looped if short, faded out so it ends with the picture. The engine ducks it under the voice."""
+    n = int(seconds * sr)
+    if os.environ.get("NO_MUSIC") == "1":
+        return np.zeros(n, np.float32)
+    if not MUSIC_FILE.exists():
+        raise SystemExit(f"missing {MUSIC_FILE} (see assets/SOURCES.txt), or set NO_MUSIC=1")
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(MUSIC_FILE), "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+                         check=True, capture_output=True).stdout
+    m = np.resize(np.frombuffer(raw, np.float32), n) * MUSIC_GAIN
+    t = np.arange(n) / sr
+    return (m * np.clip((sum(R.DURS) - .1 - t) / 1.6, 0, 1)).astype(np.float32)
+
+
+def bed(seconds, sr):
+    p, m = pops(seconds, sr), song(seconds, sr)
+    return p + m
+
+
 def pops(seconds, sr):
-    """Takes the place of the music bed: silence + a soft pop when each card lands."""
+    """Silence + a soft pop when each card lands."""
     out = np.zeros(int(seconds * sr), np.float32)
     x = np.arange(int(.09 * sr)) / sr
     p = (np.sin(2 * np.pi * (520 * x + 2600 * x ** 2)) * np.exp(-x * 45) * np.minimum(1, x * 400) * .5).astype(np.float32)
@@ -66,7 +89,7 @@ def pops(seconds, sr):
 
 
 R.durations, R._draw, R.render_frame = durations, draw, render_frame
-R.music = types.SimpleNamespace(bed=pops, whoosh=_whoosh)
+R.music = types.SimpleNamespace(bed=bed, whoosh=_whoosh)
 
 if __name__ == "__main__":
     if os.environ.get("STILLS") != "1" and os.environ.get("PREVIEW") != "1":

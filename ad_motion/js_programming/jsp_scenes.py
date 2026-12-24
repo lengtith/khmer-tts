@@ -18,7 +18,7 @@ GREY, STEEL, SKIN = (225, 230, 240), (150, 165, 190), (244, 190, 150)
 BREAD, CRUST, BUTTER, JAM = (250, 218, 160), (205, 135, 70), (255, 226, 90), (215, 50, 90)
 LEAD, PAD = 0.5, 0.7             # same as the engine: silence before the first line / after every line
 HOLD = {"devices": 0.4, "program": 0.6, "steps": 0.8, "same": 0.8, "languages": 1.0, "translate": 0.8, "everyday": 0.6,
-        "summary": 0.8, "anyone": 0.6, "outro": 3.0}      # extra seconds after the voice (reading time)
+        "summary": 0.8, "anyone": 0.6, "outro": 0.7}      # extra seconds after the voice (reading time)
 VO = {l["scene"]: l for l in json.loads((D / "script.json").read_text(encoding="utf-8"))}
 NOTES = []                       # (text, box, scale, font kind) of the last frame: read by the tests
 CUES = set()                     # (scene, phrase) used: read by the tests

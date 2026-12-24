@@ -15,7 +15,7 @@
 | Want | Start from |
 |---|---|
 | style 1 clean | `html_tags/` (older, has 9:16 too: leave that part out) |
-| style 2 bright, 16:9 only, no music | `js_programming/` |
+| style 2 bright, 16:9 only, song under the voice | `js_programming/` |
 | style 4 lab | `prog_intro/`, `microcontroller/` |
 | style 6 quantum | `elec_units/` (own engine) |
 | style 7 sync | `iinvited_web/` |
@@ -28,7 +28,8 @@ Check that the folder still exists. Reuse helpers, but draw what this lesson nee
 ```
 - ids `00`, `01`... in order; one scene per line, no scene used twice (cues are looked up by scene).
 - Lines with the same `chunk` are recorded together: max 400 characters, one topic per chunk.
-- `vo`: Khmer letters only, no Latin, no `៖`. Each keyword's Khmer must appear in that line's `vo`.
+- `vo`: Khmer letters, no `៖`. On trial since `js_intro` (user 2026-12-24): a word that is hard to spell in Khmer may stay
+  English if it is a keyword of that line, e.g. `["Login", "Login"]`; the review rejects any other English word. Each keyword's Khmer must appear in that line's `vo`.
 - `screen`: write English terms in English here too; it is what the user approves.
 - Length estimate: characters / 14 = seconds, plus 0.7 s per line and the scene's `HOLD`.
 
@@ -48,7 +49,9 @@ Check that the folder still exists. Reuse helpers, but draw what this lesson nee
 - Name languages and tools in text; do not draw other companies' logos.
 
 ## Render file
-- The engine adds a music bed by default. For no music replace `R.music` (see `pops()` in `js_programming`).
+- The engine adds a music bed by default. For your own song, or none, replace `R.music` (see `bed()`, `song()`,
+  `pops()` in `js_programming`; `NO_MUSIC=1` = pops only). The engine lowers it while the voice speaks. Log the song and its
+  license in `assets/SOURCES.txt`. New sound on a finished video: `AUDIO_ONLY=1`, no new render.
 - 16:9 only is the default (as in `js_programming`): stop with a clear message on the other `VERTICAL`, and let `sheet.py` use review's second call for other
   moments of the same scenes.
 - Workers start fresh on Windows, so every engine override must run at import, not under `__main__`.
