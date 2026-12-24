@@ -1,0 +1,293 @@
+[
+ {
+  "id": "00",
+  "scene": "introduction",
+  "chunk": 0,
+  "vo": "សួស្តីអ្នកទាំងអស់គ្នា! នៅក្នុងវីដេអូនេះ យើងនឹងមកសិក្សាអំពី អេចធីអឹមអិល ស៊ីអេសអេស អ៊ីនធើក្រេសិន ឬការភ្ជាប់ ស៊ីអេសអេស ទៅក្នុង អេចធីអឹមអិល។ វាមានបីវិធីគឺ អ៊ីនឡាញ ស៊ីអេសអេស អ៊ីនធើណល ស៊ីអេសអេស ហើយនិង អ៊ិចធើណល ស៊ីអេសអេស។",
+  "screen": "Friendly teacher appears. Show HTML and CSS logos connecting together. Three animated cards appear: Inline CSS, Internal CSS and External CSS.",
+  "keywords": [
+   [
+    "ការភ្ជាប់ ស៊ីអេសអេស",
+    "HTML & CSS Integration"
+   ],
+   [
+    "អ៊ីនឡាញ",
+    "1. Inline CSS"
+   ],
+   [
+    "អ៊ីនធើណល",
+    "2. Internal CSS"
+   ],
+   [
+    "អ៊ិចធើណល",
+    "3. External CSS"
+   ]
+  ]
+ },
+ {
+  "id": "01",
+  "scene": "inline_intro",
+  "chunk": 1,
+  "vo": "ទីមួយ យើងមកនិយាយអំពី អ៊ីនឡាញ ស៊ីអេសអេស។ នៅទីនេះ យើងមានឯកសារ អេចធីអឹមអិល មួយ ហើយនិងមាន អេលឺមិន មួយ គឺ អេចមួយ ដែលមានតម្លៃ សិក្សាថិច អាខាដឹមី។",
+  "screen": "Show VS Code with an HTML file open. Display the code: <h1>Seksaa Tech Academy</h1>. Highlight the h1 element and its text.",
+  "keywords": [
+   [
+    "អ៊ីនឡាញ ស៊ីអេសអេស",
+    "Inline CSS"
+   ],
+   [
+    "ឯកសារ អេចធីអឹមអិល",
+    "index.html"
+   ],
+   [
+    "អេចមួយ",
+    "<h1>"
+   ],
+   [
+    "សិក្សាថិច អាខាដឹមី",
+    "Seksaa Tech Academy"
+   ]
+  ]
+ },
+ {
+  "id": "02",
+  "scene": "inline_style",
+  "chunk": 2,
+  "vo": "ចឹងឥឡូវ យើងចង់ដាក់ ស្តាយ នៅលើ អេចមួយ នេះ។ អញ្ចឹងដើម្បីប្រើ អ៊ីនឡាញ ស្តាយ គឺយើងត្រូវសរសេរនៅក្នុង ថេកបើក។ ចឹងយើងដាក់ ស្តាយ ហើយយើងកំណត់ ស្តាយ ខាល័រ ឱ្យវា។ ឧទាហរណ៍ យើងដាក់ឱ្យវាទៅជា រេដ។",
+  "screen": "Show code: <h1 style=\"color: red;\">Seksaa Tech Academy</h1>. Highlight the opening h1 tag, style attribute, color property and red value one by one.",
+  "keywords": [
+   [
+    "ថេកបើក",
+    "Opening tag"
+   ],
+   [
+    "ស្តាយ ខាល័រ",
+    "color"
+   ],
+   [
+    "រេដ",
+    "red"
+   ]
+  ]
+ },
+ {
+  "id": "03",
+  "scene": "inline_result",
+  "chunk": 3,
+  "vo": "ចឹងយើងឃើញហើយ លទ្ធផលរបស់យើង គឺចេញមកអក្សរពណ៌ក្រហម។",
+  "screen": "Show browser preview with Seksaa Tech Academy displayed in red. Split screen showing HTML code on the left and browser result on the right.",
+  "keywords": [
+   [
+    "លទ្ធផល",
+    "Result"
+   ],
+   [
+    "ពណ៌ក្រហម",
+    "color: red;"
+   ]
+  ]
+ },
+ {
+  "id": "04",
+  "scene": "inline_summary",
+  "chunk": 4,
+  "vo": "ចឹងដើម្បីសរសេរ អ៊ីនឡាញ ស្តាយ គឺយើងត្រូវសរសេរ ស្តាយ នៅក្នុង ថេក អេចធីអឹមអិល។",
+  "screen": "Highlight the style attribute inside the h1 opening tag. Display a short summary: INLINE CSS = STYLE INSIDE HTML ELEMENT.",
+  "keywords": [
+   [
+    "អ៊ីនឡាញ ស្តាយ",
+    "Inline CSS"
+   ],
+   [
+    "ថេក អេចធីអឹមអិល",
+    "Inside the HTML tag"
+   ]
+  ]
+ },
+ {
+  "id": "05",
+  "scene": "internal_intro",
+  "chunk": 5,
+  "vo": "ហើយទីពីរ គឺ អ៊ីនធើណល ស្តាយ។ ដើម្បីប្រើប្រាស់ អ៊ីនធើណល ស្តាយ គឺយើងត្រូវសរសេរ ស្តាយ នៅក្នុង ហេដ ហើយយើងចង់កំណត់ ស្តាយ ទៅឱ្យ ថេក អេចមួយ។",
+  "screen": "Show HTML document structure. Zoom into the head section. Add a style tag and highlight its opening and closing tags. Display label: INTERNAL CSS.",
+  "keywords": [
+   [
+    "អ៊ីនធើណល ស្តាយ",
+    "Internal CSS"
+   ],
+   [
+    "ហេដ",
+    "<head>"
+   ],
+   [
+    "ថេក អេចមួយ",
+    "h1"
+   ]
+  ]
+ },
+ {
+  "id": "06",
+  "scene": "internal_example",
+  "chunk": 6,
+  "vo": "ចឹងឧទាហរណ៍ យើងដាក់ ខាល័រ រេដ។ អូខេ ឥឡូវយើងឃើញហើយ អក្សរពណ៌ក្រហម យើងប្រើជាមួយនឹង អ៊ីនធើណល ស្តាយ។",
+  "screen": "Show code inside head: <style> h1 { color: red; } </style>. Browser preview displays Seksaa Tech Academy in red. Highlight the selector and CSS declaration.",
+  "keywords": [
+   [
+    "ខាល័រ រេដ",
+    "h1 { color: red; }"
+   ],
+   [
+    "អក្សរពណ៌ក្រហម",
+    "Red text"
+   ]
+  ]
+ },
+ {
+  "id": "07",
+  "scene": "internal_summary",
+  "chunk": 7,
+  "vo": "អញ្ចឹងដើម្បីប្រើប្រាស់ អ៊ីនធើណល ស្តាយ គឺយើងត្រូវមាន ស្តាយ នៅក្នុង ហេដ។",
+  "screen": "Highlight the style tag inside the head section. Display text: INTERNAL CSS = STYLE TAG INSIDE HEAD.",
+  "keywords": [
+   [
+    "អ៊ីនធើណល ស្តាយ",
+    "Internal CSS"
+   ],
+   [
+    "ស្តាយ នៅក្នុង ហេដ",
+    "<style> inside <head>"
+   ]
+  ]
+ },
+ {
+  "id": "08",
+  "scene": "external_intro",
+  "chunk": 8,
+  "vo": "ហើយបន្ទាប់មកទៀតគឺ អ៊ិចធើណល ស្តាយ។ អ៊ិចធើណល ស្តាយ គឺជាការសរសេរ ស្តាយ នៅខាងក្រៅ។ ចឹងយើងត្រូវមានឯកសារ ស៊ីអេសអេស មួយ។ យើងទៅបង្កើតឯកសារ ស៊ីអេសអេស យើងដាក់ឈ្មោះ ស្តាយ ដត ស៊ីអេសអេស។",
+  "screen": "Show VS Code file explorer. Create a new file named style.css next to index.html. Highlight both filenames and show the CSS file opening in the editor.",
+  "keywords": [
+   [
+    "អ៊ិចធើណល ស្តាយ",
+    "External CSS"
+   ],
+   [
+    "ឯកសារ ស៊ីអេសអេស",
+    "CSS file"
+   ],
+   [
+    "ស្តាយ ដត ស៊ីអេសអេស",
+    "style.css"
+   ]
+  ]
+ },
+ {
+  "id": "09",
+  "scene": "external_link",
+  "chunk": 9,
+  "vo": "ហើយបន្ទាប់មក គឺយើងត្រូវ លីង ស្តាយ ចូលទៅក្នុង អេចធីអឹមអិល។ អញ្ចឹងយើងសរសេរ លីង ហើយសរសេរ រ៉េល ស្មើ ស្តាយ ស៊ីត ហើយ អេចរេហ្វ។ អេចរេហ្វ គឺសម្រាប់កំណត់ទីតាំងឯកសាររបស់ ស៊ីអេសអេស។",
+  "screen": "Show index.html and write: <link rel=\"stylesheet\" href=\"style.css\"> inside head. Highlight link, rel, stylesheet and href individually.",
+  "keywords": [
+   [
+    "លីង",
+    "<link>"
+   ],
+   [
+    "រ៉េល ស្មើ ស្តាយ ស៊ីត",
+    "rel=\"stylesheet\""
+   ],
+   [
+    "អេចរេហ្វ",
+    "href"
+   ]
+  ]
+ },
+ {
+  "id": "10",
+  "scene": "external_connect",
+  "chunk": 10,
+  "vo": "ចឹងឯកសារ ស៊ីអេសអេស របស់យើងគឺនៅទីនេះ។ ចឹងយើងដាក់ ស្តាយ ដត ស៊ីអេសអេស។ ឥឡូវនេះ យើងបាន លីង ស្តាយ រួចហើយ។",
+  "screen": "Show the completed link tag inside index.html. Animate a connecting line from index.html to style.css.",
+  "keywords": [
+   [
+    "ស្តាយ ដត ស៊ីអេសអេស",
+    "href=\"style.css\""
+   ],
+   [
+    "លីង ស្តាយ រួចហើយ",
+    "Linked"
+   ]
+  ]
+ },
+ {
+  "id": "11",
+  "scene": "external_code",
+  "chunk": 11,
+  "vo": "ចឹងយើងចូលមកក្នុង ស្តាយ ដត ស៊ីអេសអេស។ ហើយយើងហៅ ថេក អេចមួយ ហើយយើងកំណត់ ស្តាយ ឱ្យវា។ យើងដាក់ ខាល័រ រេដ។ យើងឃើញថា អក្សរពណ៌ក្រហម។",
+  "screen": "Open style.css in VS Code. Write: h1 { color: red; }. Show the browser preview updating with a red Seksaa Tech Academy heading.",
+  "keywords": [
+   [
+    "ថេក អេចមួយ",
+    "h1 = Selector"
+   ],
+   [
+    "ខាល័រ រេដ",
+    "color: red;"
+   ]
+  ]
+ },
+ {
+  "id": "12",
+  "scene": "external_summary",
+  "chunk": 12,
+  "vo": "អញ្ចឹងដើម្បីប្រើជាមួយនឹង អ៊ិចធើណល ស្តាយ គឺយើងត្រូវមានឯកសារ ស្តាយ ដត ស៊ីអេសអេស ហើយបន្ទាប់មក គឺយើងត្រូវ លីង ស្តាយ។",
+  "screen": "Show index.html and style.css side by side. Highlight the CSS file and the link tag. Display: EXTERNAL CSS = SEPARATE FILE + LINK TAG.",
+  "keywords": [
+   [
+    "ឯកសារ ស្តាយ ដត ស៊ីអេសអេស",
+    "Separate file"
+   ],
+   [
+    "លីង ស្តាយ",
+    "<link> tag"
+   ]
+  ]
+ },
+ {
+  "id": "13",
+  "scene": "external_more_properties",
+  "chunk": 13,
+  "vo": "ហើយយើងអាចបន្ថែម ប្រូភើធី ផ្សេងៗទៀតបាន ដូចជា ហ្វុនសាយ យើងឱ្យវា ហាសិប ភិចសែល។ នេះយើងឃើញហើយ លទ្ធផលរបស់វា គឺមានអក្សរពណ៌ក្រហម ហើយ ហ្វុនសាយ នេះ គឺទំហំរបស់វា ហាសិប ភិចសែល។",
+  "screen": "Update style.css code to: h1 { color: red; font-size: 50px; }. Highlight font-size and 50px. Browser preview shows a large red heading.",
+  "keywords": [
+   [
+    "ប្រូភើធី",
+    "Property"
+   ],
+   [
+    "ហ្វុនសាយ",
+    "font-size"
+   ],
+   [
+    "ហាសិប ភិចសែល",
+    "50px"
+   ]
+  ]
+ },
+ {
+  "id": "14",
+  "scene": "summary",
+  "chunk": 14,
+  "vo": "អញ្ចឹងនៅក្នុងការ អ៊ីនធើក្រេសិន អេចធីអឹមអិល ហើយនិង ស៊ីអេសអេស យើងមានតែប៉ុណ្ណឹងទេ។ យើងនឹងជួបគ្នានៅវីដេអូបន្ទាប់ទៀត។ សូមអរគុណ។",
+  "screen": "Show a completed webpage with a large red heading. Recap three methods: Inline CSS, Internal CSS and External CSS. Teacher waves goodbye. End screen: THANK YOU FOR WATCHING.",
+  "keywords": [
+   [
+    "អ៊ីនធើក្រេសិន",
+    "HTML & CSS Integration"
+   ],
+   [
+    "សូមអរគុណ",
+    "Thank you for watching"
+   ]
+  ]
+ }
+]

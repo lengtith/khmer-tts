@@ -57,7 +57,7 @@ def main(pkg):
     probs = lint(lines, scenes)
     ok &= not probs
     rep += ["## script", *(probs or ["OK"])]
-    test = D / f"test_{pkg}.py"
+    test = D / f"test_{D.name}.py"      # <pkg> may be a series folder: css/lesson1 -> test_lesson1.py
     if test.exists():
         r = subprocess.run([PY, str(test)], cwd=ROOT, capture_output=True, text=True)
         ok &= r.returncode == 0

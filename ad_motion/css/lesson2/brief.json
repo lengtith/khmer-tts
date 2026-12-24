@@ -1,0 +1,216 @@
+{
+ "source": "CSS.md",
+ "title": "CSS Lesson 03 - HTML & CSS Integration",
+ "scenes": [
+  {
+   "id": "00",
+   "scene": "introduction",
+   "chunk": 0,
+   "cin": "00:00 - 00:13",
+   "vo": "សួស្តីអ្នកទាំងអស់គ្នា! នៅក្នុងវីដេអូនេះ យើងនឹងមកសិក្សាអំពី HTML CSS Integration ឬការភ្ជាប់ CSS ទៅក្នុង HTML។ វាមានបីវិធីគឺ Inline CSS, Internal CSS ហើយនិង External CSS។",
+   "screen": "Friendly teacher appears. Show HTML and CSS logos connecting together. Three animated cards appear: Inline CSS, Internal CSS and External CSS.",
+   "keywords": [
+    "HTML",
+    "CSS Integration",
+    "Inline CSS",
+    "Internal CSS",
+    "External CSS"
+   ]
+  },
+  {
+   "id": "01",
+   "scene": "inline_intro",
+   "chunk": 1,
+   "cin": "00:14 - 00:23",
+   "vo": "ទីមួយ យើងមកនិយាយអំពី Inline CSS។ នៅទីនេះ យើងមាន HTML File មួយ ហើយនឹងមាន Element មួយ H1 ដែលមានតម្លៃ Seksaa Tech Academy។",
+   "screen": "Show VS Code with an HTML file open. Display the code: <h1>Seksaa Tech Academy</h1>. Highlight the h1 element and its text.",
+   "keywords": [
+    "Inline CSS",
+    "HTML File",
+    "H1 Element",
+    "Heading"
+   ]
+  },
+  {
+   "id": "02",
+   "scene": "inline_style",
+   "chunk": 2,
+   "cin": "00:23 - 00:35",
+   "vo": "ចឹងឥឡូវយើងចង់ដាក់ Style នៅលើ H1 នេះ។ អញ្ចឹងដើម្បីប្រើ Inline Style គឺយើងត្រូវសរសេរនៅក្នុង Open Tag។ ចឹងយើងដាក់ Style ហើយយើងកំណត់ Style Color ឱ្យវា។ ឧទាហរណ៍ យើងដាក់ឱ្យវាទៅជា Red។",
+   "screen": "Show code: <h1 style=\"color: red;\">Seksaa Tech Academy</h1>. Highlight the opening h1 tag, style attribute, color property and red value one by one.",
+   "keywords": [
+    "Inline Style",
+    "Style Attribute",
+    "Color Property",
+    "Red"
+   ]
+  },
+  {
+   "id": "03",
+   "scene": "inline_result",
+   "chunk": 3,
+   "cin": "00:36 - 00:39",
+   "vo": "ចឹងយើងឃើញហើយ Result របស់យើងគឺចេញមកអក្សរពណ៌ក្រហម។",
+   "screen": "Show browser preview with Seksaa Tech Academy displayed in red. Split screen showing HTML code on the left and browser result on the right.",
+   "keywords": [
+    "Inline CSS Result",
+    "Red Heading",
+    "Browser Preview"
+   ]
+  },
+  {
+   "id": "04",
+   "scene": "inline_summary",
+   "chunk": 4,
+   "cin": "00:40 - 00:44",
+   "vo": "ចឹងដើម្បីសរសេរ Inline Style គឺយើងត្រូវសរសេរ Style នៅក្នុង HTML Tag។",
+   "screen": "Highlight the style attribute inside the h1 opening tag. Display a short summary: INLINE CSS = STYLE INSIDE HTML ELEMENT.",
+   "keywords": [
+    "Inline CSS Summary",
+    "HTML Tag",
+    "Style Attribute"
+   ]
+  },
+  {
+   "id": "05",
+   "scene": "internal_intro",
+   "chunk": 5,
+   "cin": "00:44 - 00:55",
+   "vo": "ហើយទីពីរ គឺ Internal Style។ ដើម្បីប្រើប្រាស់ Internal Style គឺយើងត្រូវសរសេរ Style នៅក្នុង Head ហើយយើងចង់កំណត់ Style ទៅឱ្យ Tag H1។",
+   "screen": "Show HTML document structure. Zoom into the head section. Add a style tag and highlight its opening and closing tags. Display label: INTERNAL CSS.",
+   "keywords": [
+    "Internal CSS",
+    "Head Section",
+    "Style Tag",
+    "H1 Selector"
+   ]
+  },
+  {
+   "id": "06",
+   "scene": "internal_example",
+   "chunk": 6,
+   "cin": "00:55 - 01:00",
+   "vo": "ចឹងឧទាហរណ៍ យើងដាក់ Color Red។ អូខេ ឥឡូវយើងឃើញហើយ អក្សរពណ៌ក្រហម យើងប្រើជាមួយនឹង Internal Style។",
+   "screen": "Show code inside head: <style> h1 { color: red; } </style>. Browser preview displays Seksaa Tech Academy in red. Highlight the selector and CSS declaration.",
+   "keywords": [
+    "Internal CSS Example",
+    "Color Red",
+    "H1 Selector",
+    "Browser Result"
+   ]
+  },
+  {
+   "id": "07",
+   "scene": "internal_summary",
+   "chunk": 7,
+   "cin": "01:00 - 01:04",
+   "vo": "អញ្ចឹងដើម្បីប្រើប្រាស់ Internal Style គឺយើងត្រូវមាន Style នៅក្នុង Head។",
+   "screen": "Highlight the style tag inside the head section. Display text: INTERNAL CSS = STYLE TAG INSIDE HEAD.",
+   "keywords": [
+    "Internal CSS Summary",
+    "Style Tag",
+    "Head"
+   ]
+  },
+  {
+   "id": "08",
+   "scene": "external_intro",
+   "chunk": 8,
+   "cin": "01:05 - 01:15",
+   "vo": "ហើយបន្ទាប់មកទៀតគឺ External Style។ External Style គឺជាការសរសេរ Style នៅខាងក្រៅ។ ចឹងយើងត្រូវមាន File CSS មួយ។ យើងទៅ Create File CSS យើងដាក់ style.css។",
+   "screen": "Show VS Code file explorer. Create a new file named style.css next to index.html. Highlight both filenames and show the CSS file opening in the editor.",
+   "keywords": [
+    "External CSS",
+    "Separate CSS File",
+    "style.css",
+    "VS Code"
+   ]
+  },
+  {
+   "id": "09",
+   "scene": "external_link",
+   "chunk": 9,
+   "cin": "01:16 - 01:28",
+   "vo": "ហើយបន្ទាប់មក គឺយើងត្រូវ Link Style ចូលទៅក្នុង HTML។ អញ្ចឹងយើងសរសេរ Link ហើយសរសេរ Rel ស្មើ Stylesheet ហើយ Href។ Href គឺសម្រាប់កំណត់ទីតាំង File របស់ CSS។",
+   "screen": "Show index.html and write: <link rel=\"stylesheet\" href=\"style.css\"> inside head. Highlight link, rel, stylesheet and href individually.",
+   "keywords": [
+    "Link Tag",
+    "Rel Attribute",
+    "Stylesheet",
+    "Href Attribute"
+   ]
+  },
+  {
+   "id": "10",
+   "scene": "external_connect",
+   "chunk": 10,
+   "cin": "01:28 - 01:33",
+   "vo": "ចឹង File CSS របស់យើងគឺនៅទីនេះ។ ចឹងយើងដាក់ style.css។ ឥឡូវនេះយើងបាន Link Style រួចហើយ។",
+   "screen": "Show the completed link tag inside index.html. Animate a connecting line from index.html to style.css.",
+   "keywords": [
+    "External CSS Connection",
+    "style.css",
+    "HTML Link",
+    "CSS File"
+   ]
+  },
+  {
+   "id": "11",
+   "scene": "external_code",
+   "chunk": 11,
+   "cin": "01:33 - 01:42",
+   "vo": "ចឹងយើងចូលមកក្នុង style.css។ ហើយយើងហៅ Tag H1 ហើយយើងកំណត់ Style ឱ្យវា។ យើងដាក់ Color Red។ យើងឃើញថាអក្សរពណ៌ក្រហម។",
+   "screen": "Open style.css in VS Code. Write: h1 { color: red; }. Show the browser preview updating with a red Seksaa Tech Academy heading.",
+   "keywords": [
+    "External CSS Code",
+    "H1 Selector",
+    "Color Red",
+    "Browser Preview"
+   ]
+  },
+  {
+   "id": "12",
+   "scene": "external_summary",
+   "chunk": 12,
+   "cin": "01:43 - 01:49",
+   "vo": "អញ្ចឹងដើម្បីប្រើជាមួយនឹង External Style គឺយើងត្រូវមាន File style.css ហើយបន្ទាប់មក គឺយើងត្រូវ Link Style។",
+   "screen": "Show index.html and style.css side by side. Highlight the CSS file and the link tag. Display: EXTERNAL CSS = SEPARATE FILE + LINK TAG.",
+   "keywords": [
+    "External CSS Summary",
+    "Separate File",
+    "Link Tag",
+    "CSS Integration"
+   ]
+  },
+  {
+   "id": "13",
+   "scene": "external_more_properties",
+   "chunk": 13,
+   "cin": "01:50 - 02:00",
+   "vo": "ហើយយើងអាចបន្ថែម Property ផ្សេងៗទៀតបាន ដូចជា Font Size យើងឱ្យវា 50 Pixel។ នេះយើងឃើញហើយ Result របស់វាគឺមានអក្សរពណ៌ក្រហម ហើយ Font Size នេះគឺទំហំរបស់វា 50 Pixel។",
+   "screen": "Update style.css code to: h1 { color: red; font-size: 50px; }. Highlight font-size and 50px. Browser preview shows a large red heading.",
+   "keywords": [
+    "CSS Properties",
+    "Font Size",
+    "50px",
+    "Red Heading"
+   ]
+  },
+  {
+   "id": "14",
+   "scene": "summary",
+   "chunk": 14,
+   "cin": "02:01 - 02:08",
+   "vo": "អញ្ចឹងនៅក្នុងការ Integration HTML ហើយនឹង CSS យើងមានតែប៉ុណ្ណឹងទេ។ យើងនឹងជួបគ្នានៅវីដេអូបន្ទាប់ទៀត។ សូមអរគុណ។",
+   "screen": "Show a completed webpage with a large red heading. Recap three methods: Inline CSS, Internal CSS and External CSS. Teacher waves goodbye. End screen: THANK YOU FOR WATCHING.",
+   "keywords": [
+    "HTML CSS Integration",
+    "Lesson Summary",
+    "Inline CSS",
+    "Internal CSS",
+    "External CSS",
+    "Thank You"
+   ]
+  }
+ ]
+}
