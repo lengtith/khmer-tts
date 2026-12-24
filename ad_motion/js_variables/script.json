@@ -1,0 +1,415 @@
+[
+  {
+    "id": "00",
+    "scene": "title",
+    "chunk": 0,
+    "vo": "សួស្ដីម្ដងទៀតអ្នកទាំងអស់គ្នា! ស្វាគមន៍មកកាន់មេរៀនទីបី។",
+    "screen": "LESSON 03 | Variables in JavaScript | អថេរ ក្នុង JavaScript",
+    "keywords": []
+  },
+  {
+    "id": "01",
+    "scene": "review",
+    "chunk": 0,
+    "vo": "នៅវីដេអូមុន យើងបានដឹងហើយថា ចាវ៉ាស្គ្រីប អាចធ្វើឱ្យគេហទំព័រមានជីវិត ហើយអាចឆ្លើយតប ពេលយើងចុចប៊ូតុង។",
+    "screen": "Website: a click and its answer | JavaScript makes websites interactive.",
+    "keywords": [
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ]
+    ]
+  },
+  {
+    "id": "02",
+    "scene": "today",
+    "chunk": 0,
+    "vo": "ថ្ងៃនេះ យើងនឹងរៀនមេរៀនសំខាន់មួយ ដែលជាមូលដ្ឋានគ្រឹះនៃ ប្រូក្រាមមីង គឺ Variable ឬ អថេរ។ តើអថេរគឺជាអ្វី? តោះស្វែងយល់ជាមួយគ្នា!",
+    "screen": "VARIABLE (អថេរ) | តើ Variable គឺជាអ្វី? | a closed box with a question mark",
+    "keywords": [
+      [
+        "Variable",
+        "Variable"
+      ],
+      [
+        "អថេរ",
+        "Variable"
+      ]
+    ]
+  },
+  {
+    "id": "03",
+    "scene": "box",
+    "chunk": 1,
+    "vo": "អថេរ ប្រៀបដូចជាប្រអប់មួយ ដែលយើងប្រើសម្រាប់ផ្ទុកទិន្នន័យ។",
+    "screen": "Data drops into a box | Variable = A Container for Data",
+    "keywords": [
+      [
+        "ទិន្នន័យ",
+        "Data"
+      ]
+    ]
+  },
+  {
+    "id": "04",
+    "scene": "name_box",
+    "chunk": 1,
+    "vo": "ឧទាហរណ៍ យើងចង់រក្សាទុកឈ្មោះមនុស្សម្នាក់។ យើងត្រូវបង្កើតអថេរមួយឈ្មោះថា name ហើយដាក់តម្លៃ ដារ៉ា ចូលក្នុងប្រអប់។",
+    "screen": "Box with the label name; \"Dara\" goes in | Variable: name | Value: \"Dara\"",
+    "keywords": [
+      [
+        "name",
+        "name"
+      ],
+      [
+        "តម្លៃ",
+        "Value"
+      ]
+    ]
+  },
+  {
+    "id": "05",
+    "scene": "recall",
+    "chunk": 1,
+    "vo": "ពេលត្រូវការឈ្មោះនោះ យើងគ្រាន់តែហៅអថេរ name ហើយ ចាវ៉ាស្គ្រីប នឹងយកតម្លៃ ដារ៉ា មកឱ្យយើងប្រើប្រាស់។",
+    "screen": "name -> \"Dara\" comes out of the box",
+    "keywords": [
+      [
+        "name",
+        "name"
+      ]
+    ]
+  },
+  {
+    "id": "06",
+    "scene": "kinds",
+    "chunk": 1,
+    "vo": "អថេរអាចផ្ទុកទិន្នន័យបានច្រើនប្រភេទ ដូចជា ឈ្មោះ អាយុ និងពិន្ទុ។",
+    "screen": "Three boxes: name = \"Dara\", age = 18, score = 100",
+    "keywords": [
+      [
+        "ឈ្មោះ",
+        "name"
+      ],
+      [
+        "អាយុ",
+        "age"
+      ],
+      [
+        "ពិន្ទុ",
+        "score"
+      ]
+    ]
+  },
+  {
+    "id": "07",
+    "scene": "use_let",
+    "chunk": 2,
+    "vo": "ដើម្បីបង្កើតអថេរក្នុង ចាវ៉ាស្គ្រីប យើងប្រើពាក្យ let។",
+    "screen": "How to Create a Variable? | let is typed, a new empty box appears",
+    "keywords": [
+      [
+        "let",
+        "let"
+      ]
+    ]
+  },
+  {
+    "id": "08",
+    "scene": "examples",
+    "chunk": 2,
+    "vo": "សូមមើលឧទាហរណ៍នេះ។ យើងបង្កើតអថេរបី សម្រាប់ផ្ទុក ឈ្មោះ អាយុ និងពិន្ទុ។",
+    "screen": "let name = \"Dara\"; let age = 18; let score = 100; each line linked to its box",
+    "keywords": [
+      [
+        "ឈ្មោះ",
+        "name"
+      ],
+      [
+        "អាយុ",
+        "age"
+      ],
+      [
+        "ពិន្ទុ",
+        "score"
+      ]
+    ]
+  },
+  {
+    "id": "09",
+    "scene": "syntax",
+    "chunk": 3,
+    "vo": "តោះមើលកូដមួយបន្ទាត់នេះ ឱ្យបានច្បាស់។ ពាក្យ let ប្រាប់ ចាវ៉ាស្គ្រីប ថា យើងចង់បង្កើតអថេរថ្មី។ ចំណែក name គឺជាឈ្មោះអថេរ។",
+    "screen": "let name = \"Dara\"; | let -> Keyword | name -> Variable Name",
+    "keywords": [
+      [
+        "let",
+        "let"
+      ],
+      [
+        "name",
+        "name"
+      ]
+    ]
+  },
+  {
+    "id": "10",
+    "scene": "syntax_value",
+    "chunk": 3,
+    "vo": "សញ្ញាស្មើ មានន័យថា យើងដាក់តម្លៃចូលក្នុងអថេរ។ ហើយ ដារ៉ា គឺជាតម្លៃ ដែលយើងដាក់ចូលក្នុងអថេរនោះ។",
+    "screen": "same line | = -> Assignment Operator | \"Dara\" -> Value",
+    "keywords": [
+      [
+        "សញ្ញាស្មើ",
+        "Assignment Operator"
+      ],
+      [
+        "តម្លៃ",
+        "Value"
+      ]
+    ]
+  },
+  {
+    "id": "11",
+    "scene": "code_box",
+    "chunk": 3,
+    "vo": "ដូច្នេះ កូដមួយបន្ទាត់នេះ ដូចជាការបង្កើតប្រអប់មួយឈ្មោះថា name ហើយដាក់ពាក្យ ដារ៉ា ចូលក្នុងប្រអប់នោះ។",
+    "screen": "The code turns into the box | Create Box -> Store Value",
+    "keywords": [
+      [
+        "name",
+        "name"
+      ]
+    ]
+  },
+  {
+    "id": "12",
+    "scene": "log",
+    "chunk": 4,
+    "vo": "បង្កើតអថេររួចហើយ យើងអាចប្រើវាបានភ្លាម។ console log គឺជាពាក្យបញ្ជា ដែលប្រាប់ ចាវ៉ាស្គ្រីប ឱ្យបង្ហាញលទ្ធផលមកឱ្យយើងមើល។ ពេលដែលកូដនេះដំណើរការ វាបង្ហាញពាក្យថា ដារ៉ា។",
+    "screen": "let name = \"Dara\"; console.log(name); | Output: Dara",
+    "keywords": [
+      [
+        "console log",
+        "console.log"
+      ]
+    ]
+  },
+  {
+    "id": "13",
+    "scene": "change",
+    "chunk": 4,
+    "vo": "យើងក៏អាចប្ដូរតម្លៃអថេរបានដែរ។ ឥឡូវយើងប្ដូរតម្លៃរបស់ name ពី ដារ៉ា ទៅជា សុភា វិញ។",
+    "screen": "name = \"Sophea\"; Dara leaves the box, Sophea goes in | Output: Sophea",
+    "keywords": [
+      [
+        "name",
+        "name"
+      ]
+    ]
+  },
+  {
+    "id": "14",
+    "scene": "why",
+    "chunk": 4,
+    "vo": "នោះហើយជាមូលហេតុ ដែលគេហៅវាថា អថេរ ព្រោះតម្លៃរបស់វាអាចប្រែប្រួលបាន។",
+    "screen": "Variable = A Changeable Value | the value in the box keeps changing",
+    "keywords": [
+      [
+        "អថេរ",
+        "Variable"
+      ]
+    ]
+  },
+  {
+    "id": "15",
+    "scene": "two_words",
+    "chunk": 5,
+    "vo": "ក្នុង ចាវ៉ាស្គ្រីប មានពាក្យពីរ សម្រាប់បង្កើតអថេរ ដែលយើងត្រូវស្គាល់ គឺ let និង const។",
+    "screen": "let vs const | two boxes side by side",
+    "keywords": [
+      [
+        "let",
+        "let"
+      ],
+      [
+        "const",
+        "const"
+      ]
+    ]
+  },
+  {
+    "id": "16",
+    "scene": "let_ok",
+    "chunk": 5,
+    "vo": "យើងប្រើ let សម្រាប់អថេរ ដែលតម្លៃអាចប្រែប្រួលបាន។ ឧទាហរណ៍ យើងអាចប្ដូរពិន្ទុពីសូន្យ ទៅដប់បាន។",
+    "screen": "let score = 0; score = 10; green tick | Value Can Change",
+    "keywords": [
+      [
+        "let",
+        "let"
+      ]
+    ]
+  },
+  {
+    "id": "17",
+    "scene": "const_no",
+    "chunk": 5,
+    "vo": "ចំណែក const យើងប្រើសម្រាប់អថេរណា ដែលមិនអាចដាក់តម្លៃថ្មីបានទៀត។ ឧទាហរណ៍ អថេរ ភី មានតម្លៃបីក្បៀសដប់បួន។ បើយើងព្យាយាមប្ដូរវាទៅជាប្រាំ ចាវ៉ាស្គ្រីប នឹងបង្ហាញ Error ភ្លាមៗ។",
+    "screen": "const PI = 3.14; PI = 5; the locked box refuses 5 | Error: Cannot Reassign",
+    "keywords": [
+      [
+        "const",
+        "const"
+      ],
+      [
+        "Error",
+        "Error"
+      ]
+    ]
+  },
+  {
+    "id": "18",
+    "scene": "rule",
+    "chunk": 6,
+    "vo": "ច្បាប់ងាយៗ គឺយើងប្រើ const ជាមុនសិន។ បើយើងត្រូវការប្ដូរតម្លៃនៅពេលក្រោយ ទើបយើងប្រើ let ជំនួសវិញ។",
+    "screen": "Simple Rule: 1. Use const first. 2. Use let when the value needs to change.",
+    "keywords": [
+      [
+        "const",
+        "const"
+      ],
+      [
+        "let",
+        "let"
+      ]
+    ]
+  },
+  {
+    "id": "19",
+    "scene": "game",
+    "chunk": 7,
+    "vo": "សូមគិតដល់ហ្គេមដែលយើងធ្លាប់លេង។ ពិន្ទុប្រែប្រួលរាល់ពេល ដែលយើងប្រមូលបានកាក់។",
+    "screen": "Small game: the player collects coins, Score goes up",
+    "keywords": [
+      [
+        "ហ្គេម",
+        "Game"
+      ],
+      [
+        "ពិន្ទុ",
+        "Score"
+      ]
+    ]
+  },
+  {
+    "id": "20",
+    "scene": "game_code",
+    "chunk": 7,
+    "vo": "ក្នុងកូដនេះ ដំបូង score ស្មើសូន្យ។ បន្ទាប់មក យើងបន្ថែមដប់ ទៅលើពិន្ទុចាស់ ពិន្ទុក៏ក្លាយជាដប់។ ពេលយើងបន្ថែមដប់ម្ដងទៀត ពិន្ទុនឹងកើនដល់ម្ភៃ។",
+    "screen": "let score = 0; score = score + 10; console.log(score); // 10, then again // 20 | each line lights up",
+    "keywords": [
+      [
+        "score",
+        "score"
+      ]
+    ]
+  },
+  {
+    "id": "21",
+    "scene": "memory",
+    "chunk": 7,
+    "vo": "ពិន្ទុថ្មី ត្រូវបានរក្សាទុកនៅក្នុងអថេរ score វិញ។ ដូច្នេះ អថេរជួយឱ្យ ប្រូក្រាម របស់យើង ចងចាំទិន្នន័យ នៅពេលវាដំណើរការ។",
+    "screen": "The new score goes back into the box | Variable Stores Updated Data",
+    "keywords": [
+      [
+        "score",
+        "score"
+      ],
+      [
+        "ប្រូក្រាម",
+        "Program"
+      ]
+    ]
+  },
+  {
+    "id": "22",
+    "scene": "naming",
+    "chunk": 8,
+    "vo": "ការដាក់ឈ្មោះអថេរ មានច្បាប់តូចៗមួយចំនួន ដែលយើងគួរដឹង។",
+    "screen": "Variable Naming Rules | two columns: Good, Bad",
+    "keywords": []
+  },
+  {
+    "id": "23",
+    "scene": "good",
+    "chunk": 8,
+    "vo": "យើងត្រូវចាប់ផ្ដើមឈ្មោះអថេរដោយអក្សរ។ បើឈ្មោះមានពីរពាក្យ យើងប្រើ camelCase គឺពាក្យទីពីរ ចាប់ផ្ដើមដោយអក្សរធំ។ ហើយត្រូវជ្រើសរើសឈ្មោះ ដែលមានន័យច្បាស់លាស់។",
+    "screen": "let name; let firstName; let userAge; green ticks",
+    "keywords": [
+      [
+        "camelCase",
+        "camelCase"
+      ]
+    ]
+  },
+  {
+    "id": "24",
+    "scene": "bad",
+    "chunk": 8,
+    "vo": "កុំចាប់ផ្ដើមឈ្មោះដោយលេខ កុំប្រើសញ្ញាដកក្នុងឈ្មោះ ហើយកុំប្រើពាក្យដែល ចាវ៉ាស្គ្រីប បានកំណត់ទុករួចហើយ ដូចជាពាក្យ let។",
+    "screen": "let 1name; let first-name; let let; red crosses on the wrong part",
+    "keywords": [
+      [
+        "let",
+        "let"
+      ]
+    ]
+  },
+  {
+    "id": "25",
+    "scene": "readable",
+    "chunk": 8,
+    "vo": "ឈ្មោះអថេរល្អ ធ្វើឱ្យកូដរបស់យើងងាយស្រួលអាន ហើយអ្នកដទៃក៏ងាយស្រួលយល់ផងដែរ។",
+    "screen": "let x = 18; next to let userAge = 18; | Good Names = Readable Code",
+    "keywords": []
+  },
+  {
+    "id": "26",
+    "scene": "recap",
+    "chunk": 9,
+    "vo": "សរុបមក អថេរ គឺជាប្រអប់ផ្ទុកទិន្នន័យ។ យើងប្រើ let សម្រាប់អថេរ ដែលអាចប្ដូរតម្លៃបាន ហើយប្រើ const សម្រាប់អថេរ ដែលមិនអាចដាក់តម្លៃថ្មីបាន។",
+    "screen": "What We Learned Today: Variable = A Container for Data, let = Changeable Value, const = Cannot Reassign",
+    "keywords": [
+      [
+        "let",
+        "let"
+      ],
+      [
+        "const",
+        "const"
+      ]
+    ]
+  },
+  {
+    "id": "27",
+    "scene": "foundation",
+    "chunk": 9,
+    "vo": "អថេរ គឺជាមូលដ្ឋានគ្រឹះដំបូង ដែលអ្នកសរសេរកម្មវិធីគ្រប់រូបត្រូវដឹង។",
+    "screen": "Student, code runs with a green tick | Variables Are a Foundation of Programming!",
+    "keywords": []
+  },
+  {
+    "id": "28",
+    "scene": "outro",
+    "chunk": 10,
+    "vo": "នៅវីដេអូបន្ទាប់ យើងនឹងរៀនពីប្រភេទទិន្នន័យ ដែលអថេរអាចផ្ទុកបាន។ ជួបគ្នាវីដេអូក្រោយ!",
+    "screen": "NEXT LESSON: Data Types in JavaScript (Text, Number, Boolean) | Seksaa Tech logo | ជួបគ្នាវីដេអូក្រោយ!",
+    "keywords": [
+      [
+        "ប្រភេទទិន្នន័យ",
+        "Data Types"
+      ]
+    ]
+  }
+]

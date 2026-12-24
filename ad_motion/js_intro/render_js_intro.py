@@ -53,7 +53,7 @@ def render_frame(i, lt, dur, t):
     return img
 
 
-MUSIC_FILE = D / "assets" / "music" / "song.mp3"      # not in git. No file or NO_MUSIC=1 = pops only
+MUSIC_FILE = D.parents[1] / "music_bg" / "Fresh_Start.mp3"      # not in git. No file or NO_MUSIC=1 = pops only
 MUSIC_GAIN = float(os.environ.get("MUSIC_GAIN", 1.0))
 
 

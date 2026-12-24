@@ -73,7 +73,9 @@ def _matched(a, b):
 SPOKEN = {"llm": "អែលអែលអឹម", "ai": "អេអាយ", "led": "អិលអ៊ីឌី",   # the ASR writes Latin for what the VO spells in Khmer
           # words the script may write in English (user 2026-12-24): both sides become Khmer before comparing
           "firefox": "ហ្វាយអឺហ្វក់", "developer": "ឌីវេឡុបភ័រ", "slider": "ស្លាយឌ័រ",
-          "login": "ឡុកអ៊ីន", "engine": "អេនជីន", "safari": "សាហ្វារី", "edge": "អេដ្ជ", "chrome": "ខ្រូម", "form": "ហ្វម"}
+          "login": "ឡុកអ៊ីន", "engine": "អេនជីន", "safari": "សាហ្វារី", "edge": "អេដ្ជ", "chrome": "ខ្រូម", "form": "ហ្វម",
+          "variable": "វ៉ារីអេប៊ល", "let": "ឡេត", "const": "ខនស្ត", "name": "ណេម", "score": "ស្គ័រ",
+          "console": "ខនសូល", "log": "ឡុក", "camel": "ខេមែល", "case": "ខេស", "camelcase": "ខេមែលខេស", "error": "អេរ័រ"}
 CUT_TAIL = 0.75    # ending score below this = last words missing (llm_intro: cut endings 0.4-0.7, complete 0.8-1.0)
 
 
