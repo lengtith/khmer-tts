@@ -47,24 +47,25 @@ when that drive exists (`VIDEO_ROOT` overrides, see `atom/render_atom.py`).
 1. Script first: write `<pkg>/script.json`, show it, and WAIT until the user accepts it (they often edit it).
    Nothing is recorded or rendered before that.
 2. Auto review before recording: `../.venv/bin/python lab/review.py <pkg>` (script lint: ids, chunk <= 400, no ៖,
-   no Latin in VO, term rules, scenes exist; the package tests; 16:9 + 9:16 contact sheets of every scene).
+   no Latin in VO, term rules, scenes exist; the package tests; contact sheets of every scene in the video's format).
    Look at every sheet frame (cropped / overlapping labels, empty space, wrong facts). Fix and re-run until
    `RESULT: PASS`, then tell the user the review passed.
-3. Only then record the VO (`khmer-vo` skill) and render both formats.
+3. Only then record the VO (`khmer-vo` skill) and render (16:9 only, see Video).
 4. C/C++ programming lessons (`prog_*`) also get an English tutorial PDF next to the videos:
    write `<pkg>/handout.json` (English only, same facts as the script; code from `assets/sim/*.ino`,
    Serial Monitor output as text) and run `../.venv/bin/python lab/tutorial_pdf.py <pkg>`
    -> `<Video dir>/<Name>_EN.pdf`. Test: `lab/test_tutorial_pdf.py`. Look at the pages before reporting.
 
 ## Video
-- Every video in BOTH 16:9 (lesson) and 9:16 (Facebook), safe area clear of FB bars.
+- Videos are 16:9 ONLY (user 2026-12-24; replaces the old "both formats" rule). Do not build, review or render 9:16, and do
+  not ask about it. Make 9:16 only when the user asks for it for that video, or for Facebook ads whose own rule here says
+  9:16 (e.g. kids-class ads); then keep the safe area clear of FB bars.
 - Contact info (phone/Telegram, email) only from `ad_motion/contact.py` (EMAIL = SeksaaHub, EMAIL_TECH = Seksaa Tech kids videos).
 - iInvited footage comes from the e-invitation session (labs97/e-invitation, via SendMessage). Every request for partner-console
   or mobile-app recordings must say: use that project's QA accounts (partner console + app test accounts). No new accounts and
   no passwords (user rule 2026-12-13).
 - Kit explainers: content from kit.seksaatech.com, script approved by the user first, < 2 min, kit figures whole
   (check each for errors; redraw a wrong one).
-- Both formats unless the user picks one for that video (e.g. AI Startups episode: 9:16 only, user 2026-12-17).
 - No fade-in from black: frame 0 is the first shot, fully visible (user 2026-12-16). Reference cards/photos in the
   first scene are on screen from frame 0 (no pop-in). Check the first frame of every render.
 - Never render a cut-off VO line: read the words check at the end of `vo_report.txt` (MISSING WORDS -> `ONLY=<chunk>`).
@@ -125,7 +126,7 @@ when that drive exists (`VIDEO_ROOT` overrides, see `atom/render_atom.py`).
   Seksaa logo head, Khmer title + outlined pills/numbered chips, word-by-word karaoke captions (yellow = spoken phrase).
 - Theme `ad_motion/quantum/quantum_theme.py`, engine `quantum/render_quantum.py` (package = script.json + `<x>_scenes.py`
   with SCENES/CUES, `c.at("<Khmer phrase>")` = when Dara says it; test asserts every cue phrase exists). First package:
-  `ad_motion/elec_units/` (V/A/Ω/W). Same workflow: script accepted -> `lab/review.py` PASS -> VO -> render both formats.
+  `ad_motion/elec_units/` (V/A/Ω/W). Same workflow: script accepted -> `lab/review.py` PASS -> VO -> render 16:9.
 
 ## Style 7 `sync` (two-screen: "web + phone", "sync style"; user 2026-12-21)
 - Blush-pink bg + dot grid, laptop + phone drawn in code holding REAL recordings, pulse along an arc = live sync, glides (no bounce).

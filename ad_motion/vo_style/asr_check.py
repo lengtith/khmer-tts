@@ -70,12 +70,17 @@ def _matched(a, b):
     return sum(m.size for m in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks())
 
 
-SPOKEN = {"llm": "អែលអែលអឹម", "ai": "អេអាយ", "led": "អិលអ៊ីឌី"}   # the ASR writes Latin for what the VO spells in Khmer
+SPOKEN = {"llm": "អែលអែលអឹម", "ai": "អេអាយ", "led": "អិលអ៊ីឌី",   # the ASR writes Latin for what the VO spells in Khmer
+          # words the script may write in English (user 2026-12-24): both sides become Khmer before comparing
+          "firefox": "ហ្វាយអឺហ្វក់", "developer": "ឌីវេឡុបភ័រ", "slider": "ស្លាយឌ័រ",
+          "login": "ឡុកអ៊ីន", "engine": "អេនជីន", "safari": "សាហ្វារី", "edge": "អេដ្ជ", "chrome": "ខ្រូម", "form": "ហ្វម",
+          "variable": "វ៉ារីអេប៊ល", "let": "ឡេត", "const": "ខនស្ត", "name": "ណេម", "score": "ស្គ័រ",
+          "console": "ខនសូល", "log": "ឡុក", "camel": "ខេមែល", "case": "ខេស", "camelcase": "ខេមែលខេស", "error": "អេរ័រ"}
 CUT_TAIL = 0.75    # ending score below this = last words missing (llm_intro: cut endings 0.4-0.7, complete 0.8-1.0)
 
 
 def compare(script, heard):
-    heard = re.sub(r"[A-Za-z]+", lambda m: SPOKEN.get(m.group(0).lower(), m.group(0)), heard)
+    script, heard = (re.sub(r"[A-Za-z]+", lambda m: SPOKEN.get(m.group(0).lower(), m.group(0)), t) for t in (script, heard))
     s, h = letters(script), letters(heard)
     tail = s[-TAIL_CHARS:]
     return {"tail": _matched(tail, h[-(TAIL_CHARS * 2 + 6):]) / max(1, len(tail)),

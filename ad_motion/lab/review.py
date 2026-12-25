@@ -1,7 +1,7 @@
 """Auto review, run AFTER the user accepts the script and BEFORE recording the voice (CLAUDE.md workflow rule).
 
 cd ad_motion && ../.venv/bin/python lab/review.py <pkg>
-  1. lint script.json (ids, chunk <= 400, no ៖, no Latin in VO, Khmer term rules, scenes exist)
+  1. lint script.json (ids, chunk <= 400, no ៖, no Latin in VO unless the word is a keyword of the line, e.g. ["Login", "Login"], Khmer term rules, scenes exist)
   2. run <pkg>/test_<pkg>.py (layout, labels in canvas / not overlapping, glyphs, ...)
   3. contact sheets of every scene, 16:9 + 9:16 (<pkg>/sheet.py) -> Claude looks at each one
 Writes <pkg>/out/review.txt; exit 1 if anything failed.
@@ -29,7 +29,8 @@ def lint(lines, scenes=None):
         size[l["chunk"]] = size.get(l["chunk"], 0) + len(vo) + 1
         if "៖" in vo:
             probs.append(f"{l['id']}: ៖ in voice text (Maly stalls)")
-        if re.search(r"[A-Za-z]", vo):
+        spoken_en = {w for k in l.get("keywords") or [] for w in re.findall(r"[A-Za-z]+", k[0])}   # chosen on purpose
+        if set(re.findall(r"[A-Za-z]+", vo)) - spoken_en:
             probs.append(f"{l['id']}: Latin letters in voice text (English goes on screen only)")
         for bad, good in TERMS.items():
             hit = re.sub(SOCKET, "", vo) if bad == "រន្ធ" else vo

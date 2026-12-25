@@ -1,0 +1,249 @@
+[
+ {
+  "id": "00",
+  "scene": "title",
+  "chunk": 0,
+  "vo": "សួស្ដីអ្នកទាំងអស់គ្នា! ថ្ងៃនេះ យើងនឹងមកស្គាល់ភាសា ប្រូក្រាមមីង មួយដែលសំខាន់ គឺ ចាវ៉ាស្គ្រីប។",
+  "screen": "Title: តើ JavaScript ជាអ្វី? | pill: Introduction to JavaScript",
+  "keywords": [
+   [
+    "ចាវ៉ាស្គ្រីប",
+    "JavaScript"
+   ],
+   [
+    "ប្រូក្រាមមីង",
+    "Programming"
+   ]
+  ]
+ },
+ {
+  "id": "01",
+  "scene": "what",
+  "chunk": 1,
+  "vo": "ចាវ៉ាស្គ្រីប គឺជាភាសា ប្រូក្រាមមីង ដែលធ្វើឱ្យគេហទំព័រមានចលនា និងអាចឆ្លើយតបទៅកាន់អ្នកប្រើប្រាស់។",
+  "screen": "Laptop: a still website comes alive | JavaScript = Interactive Websites",
+  "keywords": [
+   [
+    "ចាវ៉ាស្គ្រីប",
+    "JavaScript"
+   ],
+   [
+    "គេហទំព័រ",
+    "Website"
+   ]
+  ]
+ },
+ {
+  "id": "02",
+  "scene": "action",
+  "chunk": 1,
+  "vo": "ឧទាហរណ៍ ពេលយើងចុចប៊ូតុង បំពេញ Form ឬរំកិល Slider យើងនឹងឃើញការប្រែប្រួលភ្លាមៗ។ នោះមានន័យថា ចាវ៉ាស្គ្រីប កំពុងធ្វើការ។",
+  "screen": "Website demo, mouse cursor: Button Click, Form Input, Slider | JavaScript កំពុងធ្វើការ",
+  "keywords": [
+   [
+    "ប៊ូតុង",
+    "Button"
+   ],
+   [
+    "Slider",
+    "Slider"
+   ],
+   [
+    "Form",
+    "Form"
+   ]
+  ]
+ },
+ {
+  "id": "03",
+  "scene": "can_do",
+  "chunk": 2,
+  "vo": "ចាវ៉ាស្គ្រីប អាចធ្វើឱ្យប៊ូតុងដំណើរការ បង្ហាញ ឬលាក់ព័ត៌មាន និងគណនាលទ្ធផល។",
+  "screen": "តើ JavaScript អាចធ្វើអ្វីបាន? | Make Buttons Work, Show / Hide Information, Calculate Results",
+  "keywords": [
+   [
+    "ប៊ូតុង",
+    "Button"
+   ],
+   [
+    "គណនា",
+    "Calculate"
+   ]
+  ]
+ },
+ {
+  "id": "04",
+  "scene": "no_reload",
+  "chunk": 2,
+  "vo": "វាអាចឆ្លើយតបភ្លាមៗ ដោយមិនចាំបាច់ផ្ទុកទំព័រឡើងវិញ។",
+  "screen": "Browser: content updates, reload icon stays still | No Page Reload",
+  "keywords": [
+   [
+    "ផ្ទុកទំព័រឡើងវិញ",
+    "Reload"
+   ]
+  ]
+ },
+ {
+  "id": "05",
+  "scene": "login",
+  "chunk": 3,
+  "vo": "ឧទាហរណ៍ ពេលយើងចុចប៊ូតុង Login ជាមួយពាក្យសម្ងាត់ខុស គេហទំព័រនឹងបង្ហាញសារថា ពាក្យសម្ងាត់មិនត្រឹមត្រូវ។",
+  "screen": "Login form: Username user123, Password ******** , Login button, red message: Password incorrect!",
+  "keywords": [
+   [
+    "ពាក្យសម្ងាត់",
+    "Password"
+   ],
+   [
+    "Login",
+    "Login"
+   ]
+  ]
+ },
+ {
+  "id": "06",
+  "scene": "login_how",
+  "chunk": 3,
+  "vo": "ចាវ៉ាស្គ្រីប ជួយបញ្ជូនព័ត៌មានទៅពិនិត្យ ហើយបង្ហាញលទ្ធផលមកវិញភ្លាមៗ។",
+  "screen": "Website -> JavaScript -> Server (ពិនិត្យ) -> message back on the website",
+  "keywords": [
+   [
+    "ចាវ៉ាស្គ្រីប",
+    "JavaScript"
+   ]
+  ]
+ },
+ {
+  "id": "07",
+  "scene": "browsers",
+  "chunk": 4,
+  "vo": "ចាវ៉ាស្គ្រីប ដំណើរការនៅក្នុង ប្រោស័រ ដូចជា Chrome Edge Safari និង Firefox។",
+  "screen": "JavaScript ដំណើរការនៅទីណា? | Browser: Chrome, Microsoft Edge, Safari, Firefox (names, no logos)",
+  "keywords": [
+   [
+    "ប្រោស័រ",
+    "Browser"
+   ],
+   [
+    "Firefox",
+    "Firefox"
+   ],
+   [
+    "Safari",
+    "Safari"
+   ],
+   [
+    "Edge",
+    "Edge"
+   ],
+   [
+    "Chrome",
+    "Chrome"
+   ]
+  ]
+ },
+ {
+  "id": "08",
+  "scene": "engine",
+  "chunk": 4,
+  "vo": "ប្រោស័រ ប្រើ ចាវ៉ាស្គ្រីប Engine ដើម្បីបកប្រែកូដ ទៅជាកូដម៉ាស៊ីន ដែលកុំព្យូទ័រអាចយល់បាន។",
+  "screen": "JavaScript Code -> JavaScript Engine -> Machine Code (0 និង 1)",
+  "keywords": [
+   [
+    "កូដម៉ាស៊ីន",
+    "Machine Code"
+   ],
+   [
+    "Engine",
+    "Engine"
+   ]
+  ]
+ },
+ {
+  "id": "09",
+  "scene": "result",
+  "chunk": 4,
+  "vo": "បន្ទាប់មក កុំព្យូទ័រដំណើរការកូដនោះ ហើយបង្ហាញលទ្ធផលលើអេក្រង់។",
+  "screen": "Machine Code -> computer runs it -> result on the screen",
+  "keywords": [
+   [
+    "លទ្ធផល",
+    "Result"
+   ]
+  ]
+ },
+ {
+  "id": "10",
+  "scene": "why",
+  "chunk": 5,
+  "vo": "ហេតុអ្វីយើងគួររៀន ចាវ៉ាស្គ្រីប? ព្រោះវាជាភាសាពេញនិយម សម្រាប់បង្កើតគេហទំព័រ និងកម្មវិធី។",
+  "screen": "ហេតុអ្វីគួររៀន JavaScript? | student with a laptop | ពេញនិយម (Popular)",
+  "keywords": [
+   [
+    "ពេញនិយម",
+    "Popular"
+   ]
+  ]
+ },
+ {
+  "id": "11",
+  "scene": "build",
+  "chunk": 5,
+  "vo": "បើយើងរៀនវា យើងអាចបង្កើតគេហទំព័រ ហ្គេម ឬកម្មវិធីផ្ទាល់ខ្លួនបាន។",
+  "screen": "Three cards: Website, Game, Application",
+  "keywords": [
+   [
+    "គេហទំព័រ",
+    "Website"
+   ],
+   [
+    "ហ្គេម",
+    "Game"
+   ],
+   [
+    "កម្មវិធី",
+    "Application"
+   ]
+  ]
+ },
+ {
+  "id": "12",
+  "scene": "future",
+  "chunk": 5,
+  "vo": "នេះជាជំហានដំបូង ក្នុងការក្លាយជា Developer នៅថ្ងៃអនាគត។",
+  "screen": "Steps: Learn -> Build -> Developer | Future Developer",
+  "keywords": [
+   [
+    "Developer",
+    "Developer"
+   ]
+  ]
+ },
+ {
+  "id": "13",
+  "scene": "summary",
+  "chunk": 6,
+  "vo": "សរុបមក ចាវ៉ាស្គ្រីប គឺជាភាសា ប្រូក្រាមមីង ដែលធ្វើឱ្យគេហទំព័រមានជីវិត និងសកម្មភាព។",
+  "screen": "JavaScript | Makes Websites Interactive!",
+  "keywords": [
+   [
+    "ចាវ៉ាស្គ្រីប",
+    "JavaScript"
+   ]
+  ]
+ },
+ {
+  "id": "14",
+  "scene": "outro",
+  "chunk": 7,
+  "vo": "នៅវីដេអូបន្ទាប់ យើងនឹងចាប់ផ្ដើមសរសេរកូដ ចាវ៉ាស្គ្រីប ជាមួយគ្នា។ ជួបគ្នាវីដេអូក្រោយ!",
+  "screen": "មេរៀនបន្ទាប់: Let's Write JavaScript Code! | Seksaa Tech logo | ជួបគ្នាវីដេអូក្រោយ!",
+  "keywords": [
+   [
+    "ចាវ៉ាស្គ្រីប",
+    "JavaScript"
+   ]
+  ]
+ }
+]

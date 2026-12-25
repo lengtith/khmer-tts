@@ -1,6 +1,6 @@
 ---
 name: screencast-video
-description: Use when making a Seksaa video that records a web tool's screen - MakeCode micro:bit, Scratch, or a Tinkercad build tutorial (motion style 5 `screencast`, "like Logic With Microbit / Jumping Game"). Automatic: Playwright builds the project from steps.json with a visible cursor, the renderer adds zoom, red circles, stickers, logo, Maly voice, 16:9 + 9:16.
+description: Use when making a Seksaa video that records a web tool's screen - MakeCode micro:bit, Scratch, or a Tinkercad build tutorial (motion style 5 `screencast`, "like Logic With Microbit / Jumping Game"). Automatic: Playwright builds the project from steps.json with a visible cursor, the renderer adds zoom, red circles, stickers, logo, Maly voice, 16:9.
 ---
 
 # Style 5 `screencast` (real editor screen recording)
@@ -13,7 +13,7 @@ Reference look: `ad_motion/Logic With Microbit.mp4`, `ad_motion/Jumping Game.mp4
 - Same browser profile + Seksaa account for every tool (seksaathinkercatseksaa@gmail.com); MakeCode/Scratch need no
   sign-in to record. Never type/store passwords; never "Sign in with Google" in the automated window.
 - Workflow (CLAUDE.md): script.json + steps.json shown to the user and accepted -> recording -> `lab/review.py <pkg>`
-  PASS (look at both sheets) -> Maly VO (`khmer-vo`, style tutorial) -> render both formats.
+  PASS (look at the sheets) -> Maly VO (`khmer-vo`, style tutorial) -> render 16:9 only (user 2026-12-24; 9:16 only if asked).
 - Editor stays English; Maly says block/category names in Khmer letters (forever = ហ្វរអេវើ, Logic = ឡូជីក,
   Input = អ៊ីនផុត, Basic = បេស៊ិក, show icon = សូ អាយខន, if/else = អ៊ីហ្វ/អែលស៍, simulator = ម៉ាស៊ីនក្លែងធ្វើ).
 - No subtitles. Stickers only from our own set (thinking, wow, idea, oops, check).
@@ -42,8 +42,9 @@ Reference look: `ad_motion/Logic With Microbit.mp4`, `ad_motion/Jumping Game.mp4
 ../.venv/bin/python screencast/steps.py                     # (validate via the package test)
 ../.venv/bin/python screencast/mk_record.py <pkg> --intro   # live: build.mp4/json + intro.mp4/json; fails if JS != expect_js
 ../.venv/bin/python <pkg>/test_<pkg>.py
-../.venv/bin/python lab/review.py <pkg>                     # look at h_ and v_ sheets
-<pkg>/chain.sh                                              # VO (tutorial) -> render 16:9 + 9:16 (stops on STILL OFF)
+../.venv/bin/python lab/review.py <pkg>                     # look at the h_ sheets
+<pkg>/chain.sh                                              # VO (tutorial) -> render 16:9 (stops on STILL OFF);
+                                                            # older chain.sh files also render 9:16: drop the VERTICAL=1 line in new ones
 ```
 Live driver check: `../.venv/bin/python screencast/live_mk_driver.py <outdir>` (builds the logic program, prints JS).
 
