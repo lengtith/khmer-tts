@@ -265,11 +265,10 @@ URL = [("u", "url(", SKY), ("f", '"background.jpg"', GREEN), ("u2", ")", SKY)]
 STAR = [("u", "url(", SKY), ("f", '"flower.png"', GREEN), ("u2", ")", SKY)]
 HEADS = ["Color Names", "HEX Colors", "RGB Colors", "Background Color", "Background Image", "Background Size & Position",
          "Background Repeat", "Background Attachment"]
-KH = ["ឈ្មោះពណ៌", "កូដពណ៌ HEX", "ពណ៌ RGB", "ពណ៌ផ្ទៃខាងក្រោយ", "រូបភាពផ្ទៃខាងក្រោយ", "ទំហំ និងទីតាំងរូបភាព", "បង្ហាញរូបភាពដដែលៗ", "ផ្លាស់ទី ឬនៅថេរ"]
 
 
 def head(img, i, k=1):
-    heading(img, f"{i + 1}. {HEADS[i]}", KH[i], k)
+    txt(img, (S.W / 2, 145), f"{i + 1}. {HEADS[i]}", 80, WHITE, k)      # English only (user 2026-12-25)
 
 
 def mark(img, b, n, col, k, pad=7):
@@ -312,7 +311,7 @@ def result(img, lt, dur, i, sel, prop, plain, steps):
 # ================================================================ 00-01
 def s00(img, lt, dur):
     """All on screen from frame 0; each card lights up when it is named."""
-    W, tc, tb, te = S.W, at("00", "CSS Colors", dur), at("00", "Backgrounds", dur), at("00", "ដែលជា", dur)
+    W, tc, tb, te = S.W, at("00", "CSS Color", dur), at("00", "Backgrounds", dur), at("00", "ដែលជា", dur)
     tag_pill(img, W / 2, 100, "មេរៀនទី ៤ · Lesson 04", 44, GOLD, 1)
     txt(img, (W / 2, 200), "CSS Colors & Backgrounds", 84, WHITE)
     txt(img, (W / 2, 292), "ពណ៌ និងផ្ទៃខាងក្រោយ", 50, GOLD_HI)
@@ -382,7 +381,7 @@ P0 = hello((0, 0, 0), 96, "Paragraph")
 
 def s03(img, lt, dur):
     example(img, lt, dur, "03", 0, "p", [("color", val("green"), False)],
-            [("p ដែល", 0, "sel", SKY, "សេឡិចទ័រ", "p = Selector", ()), ("color", 0, "p0", GOLD, "ប្រូភើធី", "color = Property", ()),
+            [("p ដែល", 0, "sel", SKY, "Selector", "p", ()), ("color", 0, "p0", GOLD, "Property", "color", ()),
              ("green", 0, "v0", GREEN, "តម្លៃពណ៌បៃតង", "green = Value", ())], P0, 84)
 
 
@@ -448,8 +447,8 @@ H0 = para((0, 0, 0), "Heading")
 
 def s07(img, lt, dur):
     example(img, lt, dur, "07", 1, "h1", [("color", val("#ff0000"), False)],
-            [("h1", 0, "sel", SKY, "សេឡិចទ័រ", "h1 = Selector", ()), ("color", 0, "p0", GOLD, "ប្រូភើធី", "color = Property", ()),
-             ("#ff0000", 0, "v0", GREEN, "កូដពណ៌ក្រហម", "#ff0000 = red", ())], H0, 84)
+            [("h1", 0, "sel", SKY, "Selector", "h1", ()), ("color", 0, "p0", GOLD, "Property", "color", ()),
+             ("សញ្ញាទ្រង់ជ្រូក", 0, "v0", GREEN, "កូដពណ៌ក្រហម", "#ff0000 = red", ())], H0, 84)
 
 
 def s08(img, lt, dur):
@@ -535,7 +534,7 @@ def s11(img, lt, dur):
         mark(img, b, q, CH[j][3] if j != 2 else SKY, come(lt, tr[j]) * (1 - come(lt, (tr + [te])[j + 1] - 0.1, 0.3)), 6)
     ring(img, union([b["fn"], b["fe"]]), GREEN, come(lt, te), 7, 4)
     stage(img, B, come(lt, 0.0, 0.4), lt, [(0, P0), (te + 0.4, para(BLUE_))])
-    notes(img, lt, *NOTE, [(tp, "សេឡិចទ័រ", "p = Selector", SKY), (tc, "ប្រូភើធី", "color = Property", GOLD), (tr[0], "ក្រហម 0", "Red = 0", (255, 110, 110)),
+    notes(img, lt, *NOTE, [(tp, "Selector", "p", SKY), (tc, "Property", "color", GOLD), (tr[0], "ក្រហម 0", "Red = 0", (255, 110, 110)),
                            (tr[1], "បៃតង 0", "Green = 0", (90, 235, 120)), (tr[2], "ខៀវ 255", "Blue = 255", (110, 160, 255)), (te, "បង្ហាញជាពណ៌ខៀវ", "rgb(0, 0, 255) = blue", SKY)], 52)
     finish(img)
 
@@ -554,13 +553,13 @@ def s13(img, lt, dur):
     t, tp = at(n, "កំណត់ពណ៌", dur), at(n, "background-color", dur)
     stage(img, WIDE, come(lt, 0.1), lt, [(0, PLAIN), (t + 0.3, BLUE_BG)])
     frame(img, WIDE, GOLD, come(lt, t), 12, 6)
-    notes(img, lt, *NOTE, [(t, "ពណ៌ផ្ទៃខាងក្រោយ", "Background Color", GOLD_HI), (tp, "ប្រូភើធី", "background-color", GOLD)], 52)
+    notes(img, lt, *NOTE, [(t, "ពណ៌ផ្ទៃខាងក្រោយ", "Background Color", GOLD_HI), (tp, "Property", "background-color", GOLD)], 52)
     finish(img)
 
 
 def s14(img, lt, dur):
     example(img, lt, dur, "14", 3, "body", [("background-color", val("blue"), False)],
-            [("body", 0, "sel", SKY, "សេឡិចទ័រ", "body = Selector", ()), ("background-color", 0, "p0", GOLD, "ប្រូភើធី", "background-color = Property", ()),
+            [("body", 0, "sel", SKY, "Selector", "body", ()), ("background-color", 0, "p0", GOLD, "Property", "background-color", ()),
              ("blue", 0, "v0", GREEN, "តម្លៃពណ៌ខៀវ", "blue = Value", ()), ("Body ទាំងមូល", 0, "sel", SKY, "ផ្ទៃខាងក្រោយទាំងមូល", "the whole page", ())], PLAIN, 64)
 
 
@@ -585,8 +584,8 @@ def s16(img, lt, dur):
 
 def s17(img, lt, dur):
     example(img, lt, dur, "17", 4, "body", [("background-image", URL, True)],
-            [("នៅក្នុង Code", 0, "sel", SKY, "សេឡិចទ័រ", "body = Selector", ()), ("background-image", 0, "p0", GOLD, "ប្រូភើធី", "background-image = Property", ()),
-             ("url", 0, "u", SKY, "ទីតាំងរូបភាព", "url( ) = where the image is", ("u2",)), ("background.jpg", 0, "f", GREEN, "ឈ្មោះរូបភាព", "background.jpg = file name", ())], PLAIN, 56)
+            [("នៅក្នុង Code", 0, "sel", SKY, "Selector", "body", ()), ("background-image", 0, "p0", GOLD, "Property", "background-image", ()),
+             ("url", 0, "u", SKY, "ទីតាំងរូបភាព", "url( ) = where the image is", ("u2",)), ("background.", 0, "f", GREEN, "ឈ្មោះរូបភាព", "background.jpg = file name", ())], PLAIN, 56)
 
 
 def s18(img, lt, dur):
@@ -668,7 +667,7 @@ def s22(img, lt, dur):
     t0, t1, t2, td = at(n, "background-repeat", dur), at(n, "ដដែលៗ", dur), at(n, "តែម្តង", dur), at(n, "តម្លៃ Default", dur)
     stage(img, WIDE, come(lt, 0.1), lt, [(0, tiled("no-repeat")), (t1 - 0.2, tiled("repeat")), (t2 - 0.2, tiled("no-repeat")), (td + 0.4, tiled("repeat"))])
     frame(img, WIDE, GOLD, come(lt, td), 12, 6)
-    notes(img, lt, *NOTE, [(t0, "ប្រូភើធី", "background-repeat", GOLD), (t1, "បង្ហាញដដែលៗ", "again and again", GOLD_HI), (t2, "បង្ហាញតែម្តង", "only once", GOLD_HI),
+    notes(img, lt, *NOTE, [(t0, "Property", "background-repeat", GOLD), (t1, "បង្ហាញដដែលៗ", "again and again", GOLD_HI), (t2, "បង្ហាញតែម្តង", "only once", GOLD_HI),
                            (td, "តម្លៃលំនាំដើម", "Default: repeat", GREEN)], 52)
     finish(img)
 
@@ -707,7 +706,7 @@ REPT = [("background-image", STAR, True), ("background-repeat", val("no-repeat")
 
 def s24(img, lt, dur):
     example(img, lt, dur, "24", 6, "body", REPT,
-            [("background-image", 0, "p0", GOLD, "ដាក់រូបភាព", "background-image", ("u", "f", "u2")), ("background-repeat", 0, "p1", GOLD, "ប្រូភើធី", "background-repeat", ()),
+            [("background-image", 0, "p0", GOLD, "ដាក់រូបភាព", "background-image", ("u", "f", "u2")), ("background-repeat", 0, "p1", GOLD, "Property", "background-repeat", ()),
              ("no-repeat", 0, "v0", GREEN, "បង្ហាញតែម្តង", "no-repeat = only once", ())], PLAIN, 56)
 
 
@@ -731,7 +730,7 @@ def s26(img, lt, dur):
     head(img, 7, come(lt, 0.0, 0.4))
     t0, tm, tf, ts = at(n, "background-attachment", dur), at(n, "ផ្លាស់ទី", dur), at(n, "នៅថេរ", dur), at(n, "Scroll", dur)
     scroller(img, WIDE, come(lt, 0.1), swing(lt, t0, 6.0), False)
-    notes(img, lt, *NOTE, [(t0, "ប្រូភើធី", "background-attachment", GOLD), (tm, "ផ្លាស់ទី ឬនៅថេរ?", "move or stay?", GOLD_HI), (ts, "រំកិលទំព័រ", "Scroll the page", SKY)], 52)
+    notes(img, lt, *NOTE, [(t0, "Property", "background-attachment", GOLD), (tm, "ផ្លាស់ទី ឬនៅថេរ?", "move or stay?", GOLD_HI), (ts, "រំកិលទំព័រ", "Scroll the page", SKY)], 52)
     finish(img)
 
 
@@ -756,7 +755,7 @@ ATT = [("background-image", URL, True), ("background-attachment", val("fixed"), 
 
 def s28(img, lt, dur):
     example(img, lt, dur, "28", 7, "body", ATT,
-            [("background-image", 0, "p0", GOLD, "ដាក់រូបភាព", "background-image", ("u", "f", "u2")), ("background-attachment", 0, "p1", GOLD, "ប្រូភើធី", "background-attachment", ()),
+            [("background-image", 0, "p0", GOLD, "ដាក់រូបភាព", "background-image", ("u", "f", "u2")), ("background-attachment", 0, "p1", GOLD, "Property", "background-attachment", ()),
              ("fixed", 0, "v0", GREEN, "រូបភាពនៅទីតាំងថេរ", "fixed = stays in place", ())], PLAIN, 54)
 
 

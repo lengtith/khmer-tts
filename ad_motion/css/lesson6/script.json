@@ -1,0 +1,163 @@
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា! នៅក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី The Box Model ក្នុង CSS។ Box Model ជាគ្រឹះសំខាន់សម្រាប់គ្រប់គ្រងទំហំ និងចន្លោះរបស់ HTML Elements។",
+    "screen": "Show the title 'CSS Box Model' with an animated box. Display the four parts: Content, Padding, Border, and Margin."
+  },
+  {
+    "id": "01",
+    "scene": "content",
+    "chunk": 1,
+    "vo": "ដំបូងយើងមកស្គាល់ Content។ Content គឺជាផ្នែកខាងក្នុងរបស់ Element ដែលផ្ទុកអត្ថបទ រូបភាព ឬមាតិការផ្សេងៗដែលយើងចង់បង្ហាញនៅលើគេហទំព័រ។",
+    "screen": "Highlight the Content area in a Box Model diagram. Show a div with gray background, width 200px, and height 200px."
+  },
+  {
+    "id": "02",
+    "scene": "content-example",
+    "chunk": 2,
+    "vo": "ឧទាហរណ៍ នៅទីនេះយើងមាន ឌី អៃ វី មួយ ហើយយើងកំណត់ Style ឱ្យវា ដោយប្រើ background-color ជាពណ៌ប្រផេះ width 200px និង height 200px។ ដូច្នេះយើងនឹងទទួលបានប្រអប់មួយដែលមានទទឹង និងកម្ពស់ 200 Pexcel។",
+    "screen": "Display the CSS code: div { background-color: gray; width: 200px; height: 200px; }. Show the resulting gray box."
+  },
+  {
+    "id": "03",
+    "scene": "border",
+    "chunk": 3,
+    "vo": "បន្ទាប់មកគឺ Border។ Border គឺជាស៊ុមដែលនៅជុំវិញ Element។ យើងអាចកំណត់កម្រាស់ រូបរាង និងពណ៌របស់វាបាន។",
+    "screen": "Highlight the Border area around the Content in the Box Model diagram."
+  },
+  {
+    "id": "04",
+    "scene": "border-example",
+    "chunk": 4,
+    "vo": "ឧទាហរណ៍ នៅទីនេះយើងប្រើ border: 2px solid blue។ មានន័យថា យើងកំណត់ស៊ុមដែលមានកម្រាស់ 2 Pexcel មានរូបរាង solid និងមានពណ៌ខៀវ។",
+    "screen": "Display the CSS code: div { border: 2px solid blue; }. Show a blue solid border around the box."
+  },
+  {
+    "id": "05",
+    "scene": "border-styles",
+    "chunk": 5,
+    "vo": "ក្រៅពីនេះ យើងក៏អាចផ្លាស់ប្ដូររូបរាងរបស់ Border បានដែរ ដូចជា solid, dashed, dotted និង double។ យើងក៏អាចប្រើ border-radius ដើម្បីធ្វើឱ្យជ្រុងរបស់ប្រអប់មានរាងកោង ឬមូល តាមតម្លៃដែលយើងកំណត់។",
+    "screen": "Show four border styles: solid, dashed, dotted, and double. Then animate border-radius changing a square box into a rounded box."
+  },
+  {
+    "id": "06",
+    "scene": "padding",
+    "chunk": 6,
+    "vo": "បន្ទាប់មកគឺ Padding។ Padding គឺជាចន្លោះខាងក្នុងរវាង Content និង Border។ វាជួយបង្កើតគម្លាតរវាងមាតិកា និងស៊ុមរបស់ Element។",
+    "screen": "Highlight the Padding area between Content and Border in a Box Model diagram."
+  },
+  {
+    "id": "07",
+    "scene": "padding-example",
+    "chunk": 7,
+    "vo": "ឧទាហរណ៍ នៅទីនេះយើងកំណត់ padding: 20 Pexcel។ មានន័យថា យើងបន្ថែមចន្លោះខាងក្នុង 20 Pexcel នៅគ្រប់ទិសទាំងបួន គឺខាងលើ ខាងស្ដាំ ខាងក្រោម និងខាងឆ្វេង។",
+    "screen": "Display the CSS code: div { padding: 20px; }. Animate 20px spacing appearing around the Content."
+  },
+  {
+    "id": "08",
+    "scene": "padding-shorthand",
+    "chunk": 8,
+    "vo": "បើយើងកំណត់ padding: 20 Pexcel 10 Pexcel នោះ 20 Pexcel គឺសម្រាប់ខាងលើ និងខាងក្រោម ចំណែក 10 Pexcel គឺសម្រាប់ខាងឆ្វេង និងខាងស្ដាំ។",
+    "screen": "Show padding: 20px 10px. Highlight top and bottom as 20px, left and right as 10px."
+  },
+  {
+    "id": "09",
+    "scene": "padding-shorthand",
+    "chunk": 9,
+    "vo": "បើកំណត់ padding: 20 Pexcel 10 Pexcel 5 Pexcel នោះ 20 Pexcel គឺខាងលើ 10 Pexcel គឺខាងឆ្វេង និងខាងស្ដាំ ហើយ 5 Pexcel គឺខាងក្រោម។",
+    "screen": "Show padding: 20px 10px 5px. Animate the three values on the correct sides."
+  },
+  {
+    "id": "10",
+    "scene": "padding-shorthand",
+    "chunk": 10,
+    "vo": "ហើយបើយើងកំណត់ padding: 20 Pexcel 10 Pexcel 5 Pexcel 30 Pexcel នោះតម្លៃទាំងបួនត្រូវតាមលំដាប់ គឺខាងលើ ខាងស្ដាំ ខាងក្រោម និងខាងឆ្វេង។",
+    "screen": "Show padding: 20px 10px 5px 30px. Label each side: Top 20px, Right 10px, Bottom 5px, Left 30px."
+  },
+  {
+    "id": "11",
+    "scene": "margin",
+    "chunk": 11,
+    "vo": "បន្ទាប់មកគឺ Margin។ Margin គឺជាចន្លោះខាងក្រៅរបស់ Element ដែលជួយបង្កើតគម្លាតរវាង Element មួយ និង Element ផ្សេងទៀត ដើម្បីកុំឱ្យវានៅជាប់គ្នា។",
+    "screen": "Highlight the Margin area outside the Border in the Box Model diagram."
+  },
+  {
+    "id": "12",
+    "scene": "margin-example",
+    "chunk": 12,
+    "vo": "ឧទាហរណ៍ នៅទីនេះយើងមានប្រអប់ពីរដែលនៅជិតគ្នា។ ដើម្បីបង្កើតគម្លាតរវាងប្រអប់ទាំងពីរ យើងអាចប្រើ margin: 10 Pexcel។",
+    "screen": "Show two boxes next to each other. Display the CSS code: div { margin: 10px; }. Animate the boxes moving apart."
+  },
+  {
+    "id": "13",
+    "scene": "margin-padding-comparison",
+    "chunk": 13,
+    "vo": "ចំណុចសំខាន់ដែលយើងត្រូវចងចាំ គឺ Margin និង Padding មានតួនាទីខុសគ្នា។ Margin គឺសម្រាប់កំណត់ចន្លោះខាងក្រៅរបស់ Element ចំណែក Padding គឺសម្រាប់កំណត់ចន្លោះខាងក្នុងរវាង Content និង Border។",
+    "screen": "Show a side-by-side comparison of Margin outside the Border and Padding inside the Border."
+  },
+  {
+    "id": "14",
+    "scene": "width-height",
+    "chunk": 14,
+    "vo": "បន្ទាប់មកយើងមកសិក្សាអំពី Width និង Height។ Width ប្រើសម្រាប់កំណត់ទទឹងរបស់ Element ហើយ Height ប្រើសម្រាប់កំណត់កម្ពស់របស់ Element។ តាមលំនាំដើម វាកំណត់ទំហំ Content ប៉ុណ្ណោះ ដោយមិនរាប់បញ្ចូល Padding និង Border ទេ។",
+    "screen": "Show a box and highlight its width and height dimensions. Display labels for Width and Height."
+  },
+  {
+    "id": "15",
+    "scene": "width-height-example",
+    "chunk": 15,
+    "vo": "ឧទាហរណ៍ នៅទីនេះយើងកំណត់ width: 100% និង height: 150 Pexcel។ មានន័យថា ប្រអប់របស់យើងមានទទឹងស្មើនឹង 100% នៃទំហំដែលវាអាចប្រើបាន ហើយមានកម្ពស់ 150 Pexcel។",
+    "screen": "Display the CSS code: div { width: 100%; height: 150px; }. Show the box stretching to full available width."
+  },
+  {
+    "id": "16",
+    "scene": "width-height-explanation",
+    "chunk": 16,
+    "vo": "ប៉ុន្តែបើយើងបន្ថែម Padding ឬ Border ទៀត ទំហំខាងក្រៅសរុបរបស់ប្រអប់នឹងកើនឡើង។ នេះដោយសារតែ Width និង Height តាមលំនាំដើម មិនរាប់បញ្ចូល Padding និង Border នោះទេ។",
+    "screen": "Animate padding and border being added to a box. Show its outer dimensions becoming larger."
+  },
+  {
+    "id": "17",
+    "scene": "box-sizing",
+    "chunk": 17,
+    "vo": "ដើម្បីគ្រប់គ្រងទំហំរបស់ Element ឱ្យកាន់តែងាយស្រួល យើងអាចប្រើ Property មួយឈ្មោះថា box-sizing។ Property នេះមានតួនាទីកំណត់របៀបគណនាទំហំ Width និង Height របស់ Element។",
+    "screen": "Show the title 'box-sizing' and compare content-box with border-box."
+  },
+  {
+    "id": "18",
+    "scene": "box-sizing-example",
+    "chunk": 18,
+    "vo": "នៅក្នុងឧទាហរណ៍នេះ យើងប្រើ box-sizing: border-box។ វាធ្វើឱ្យ Width និង Height ដែលយើងកំណត់ រួមបញ្ចូលទាំង Content, Padding និង Border។ ដូច្នេះទំហំខាងក្រៅរបស់ប្រអប់នឹងមិនកើនឡើងនៅពេលយើងបន្ថែម Padding ឬ Border នោះទេ។",
+    "screen": "Display the CSS code: div { box-sizing: border-box; }. Show a fixed-size box while padding and border are added inside it."
+  },
+  {
+    "id": "19",
+    "scene": "box-sizing-best-practice",
+    "chunk": 19,
+    "vo": "ជាទូទៅ អ្នកអភិវឌ្ឍន៍គេហទំព័រច្រើនប្រើ box-sizing: border-box ជាមួយ Universal Selector ដើម្បីឱ្យ Element ទាំងអស់មានការគណនាទំហំស្របគ្នា។",
+    "screen": "Display the CSS code: *, *::before, *::after { box-sizing: border-box; }. Highlight all elements on a webpage."
+  },
+  {
+    "id": "20",
+    "scene": "visual-summary",
+    "chunk": 20,
+    "vo": "ឥឡូវនេះយើងមកមើល Box Model ទាំងមូលម្ដងទៀត។ ពីខាងក្នុងទៅខាងក្រៅ គឺមាន Content, Padding, Border និង Margin។",
+    "screen": "Show a complete animated Box Model diagram. Highlight each layer from Content outward to Margin."
+  },
+  {
+    "id": "21",
+    "scene": "summary",
+    "chunk": 21,
+    "vo": "សរុបមក ក្នុងមេរៀននេះ យើងបានសិក្សាអំពី Content, Padding, Border, Margin, Width និង Height ព្រមទាំង box-sizing។",
+    "screen": "Display the six CSS concepts one by one with simple icons and labels."
+  },
+  {
+    "id": "22",
+    "scene": "outro",
+    "chunk": 22,
+    "vo": "ការយល់ដឹងអំពី CSS Box Model នឹងជួយឱ្យយើងគ្រប់គ្រងទំហំ ចន្លោះ និង Layout របស់ Elements នៅលើ Web Page បានកាន់តែល្អ។ សូមអរគុណសម្រាប់ការតាមដាន ហើយជួបគ្នានៅមេរៀនបន្ទាប់!",
+    "screen": "Show a well-designed webpage layout. End with 'Thank You' and 'See You in the Next Lesson'."
+  }
+]

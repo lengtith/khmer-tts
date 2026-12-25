@@ -3,7 +3,7 @@
     "id": "00",
     "scene": "introduction",
     "chunk": 0,
-    "vo": "សួស្តីអ្នកទាំងអស់គ្នា! នៅក្នុងមេរៀននេះ យើងនឹងមកសិក្សាអំពី CSS Colors និង Backgrounds ដែលជាផ្នែកសំខាន់មួយក្នុងការរចនា Website ឱ្យមានពណ៌ស្រស់ស្អាត និងមើលទៅទាក់ទាញ។ តោះ! យើងចាប់ផ្តើមសិក្សាទាំងអស់គ្នា!",
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា នៅក្នុងមេរៀននេះ យើងនឹងមកសិក្សាអំពី CSS Color និង Backgrounds ដែលជាផ្នែកសំខាន់មួយក្នុងការរចនា Website ឱ្យមានពណ៌ស្រស់ស្អាត និងមើលទៅទាក់ទាញ។ តោះ យើងចាប់ផ្តើមសិក្សាទាំងអស់គ្នា។",
     "screen": "A beautiful website appears · Colorful elements animate onto the page · Title 'CSS Colors & Backgrounds'",
     "keywords": [
       { "kh": "ពណ៌", "en": "Colors" },
@@ -25,7 +25,7 @@
     "id": "02",
     "scene": "color-names",
     "chunk": 2,
-    "vo": "ដំបូងយើងមកសិក្សាអំពីការកំណត់ពណ៌ដោយប្រើ Color Names។ CSS អនុញ្ញាតឱ្យយើងប្រើឈ្មោះពណ៌ដោយផ្ទាល់ ដូចជា red, blue, green និងពណ៌ផ្សេងៗជាច្រើនទៀត។",
+    "vo": "ដំបូងយើងមកសិក្សាអំពីការកំណត់ពណ៌ដោយប្រើ Color Names។ CSS អនុញ្ញាតឱ្យយើងប្រើឈ្មោះពណ៌ដោយផ្ទាល់ ដូចជា red។ blue។ green និងពណ៌ផ្សេងៗជាច្រើនទៀត។",
     "screen": "Display color name examples · Red, Blue, Green · Each color appears on a sample paragraph",
     "keywords": [
       { "kh": "ឈ្មោះពណ៌", "en": "Color Names" },
@@ -72,7 +72,7 @@
     "id": "06",
     "scene": "ហិចសា-colors-format",
     "chunk": 6,
-    "vo": "ជាទូទៅ ហិចសា Color មានទម្រង់ជា ៦ តួអក្សរ ដែលអាចប្រើលេខពីសូន្យដល់លេខប្រាំបួន និងអក្សរ A ដល់ F។ ឧទាហរណ៍ #0000ff គឺជាកូដពណ៌ខៀវ។",
+    "vo": "ជាទូទៅ ហិចសា Color មានទម្រង់ជា ៦ តួអក្សរ ដែលអាចប្រើលេខពីសូន្យដល់លេខប្រាំបួន និងអក្សរ A ដល់ F។ ឧទាហរណ៍ សញ្ញាទ្រង់ជ្រូក 0000ff គឺជាកូដពណ៌ខៀវ។",
     "screen": "Display ហិចសា format #0000ff · Highlight six characters · Show blue color preview",
     "keywords": [
       { "kh": "ទម្រង់កូដពណ៌", "en": "ហិចសា Format" },
@@ -84,7 +84,7 @@
     "id": "07",
     "scene": "ហិចសា-colors-example",
     "chunk": 7,
-    "vo": "ឥឡូវយើងមើលឧទាហរណ៍ Code ខាងក្រោម។ នៅទីនេះ យើងប្រើ h1 Selector ដើម្បីជ្រើសរើស Heading Element ហើយប្រើ color Property ជាមួយតម្លៃ #ff0000 ដើម្បីកំណត់ពណ៌អក្សរទៅជាពណ៌ក្រហម។",
+    "vo": "ឥឡូវយើងមើលឧទាហរណ៍ Code ខាងក្រោម។ នៅទីនេះ យើងប្រើ h1 Selector ដើម្បីជ្រើសរើស Heading Element ហើយប្រើ color Property ជាមួយតម្លៃ សញ្ញាទ្រង់ជ្រូក ff0000 ដើម្បីកំណត់ពណ៌អក្សរទៅជាពណ៌ក្រហម។",
     "screen": "Show CSS code editor · Type h1 selector with color: #ff0000 · Highlight the ហិចសា value",
     "keywords": [
       { "kh": "Heading", "en": "h1" },
@@ -200,7 +200,7 @@
     "id": "17",
     "scene": "background-image-example",
     "chunk": 17,
-    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ background-image Property ដើម្បីកំណត់រូបភាពផ្ទៃខាងក្រោយ ហើយប្រើ url ដើម្បីបញ្ជាក់ទីតាំងរបស់រូបភាពដែលយើងចង់ប្រើ។ នៅទីនេះ យើងប្រើរូបភាពដែលមានឈ្មោះថា background.jpg។",
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ background-image Property ដើម្បីកំណត់រូបភាពផ្ទៃខាងក្រោយ ហើយប្រើ url ដើម្បីបញ្ជាក់ទីតាំងរបស់រូបភាពដែលយើងចង់ប្រើ។ នៅទីនេះ យើងប្រើរូបភាពដែលមានឈ្មោះថា background.ជេភីជី។",
     "screen": "Show CSS code editor · Type background-image: url(\"background.jpg\"); · Highlight the property and image path",
     "keywords": [
       { "kh": "Property", "en": "background-image" },
@@ -268,7 +268,7 @@
     "id": "23",
     "scene": "background-repeat-values",
     "chunk": 23,
-    "vo": "Background Repeat មានតម្លៃសំខាន់ៗចំនួនបួន។ ទីមួយ repeat គឺបង្ហាញរូបភាពដដែលៗទាំងផ្ដេក និងបញ្ឈរ។ ទីពីរ no-repeat គឺមិនឱ្យរូបភាពបង្ហាញដដែលៗទេ។ ទីបី repeat-x គឺបង្ហាញដដែលៗតាមទិសផ្ដេក។ ហើយទីបួន repeat-y គឺបង្ហាញដដែលៗតាមទិសបញ្ឈរ។",
+    "vo": "Background Repeat មានតម្លៃសំខាន់ៗចំនួនបួន។ ទីមួយ repeat គឺបង្ហាញរូបភាពដដែលៗទាំងផ្ដេក និងបញ្ឈរ។ ទីពីរ no-repeat គឺមិនឱ្យរូបភាពបង្ហាញដដែលៗទេ។ ទីបី repeat-x គឺបង្ហាញដដែលៗតាមទិសផ្ដេក។ ហើយទីបួន repeat វៃ គឺបង្ហាញដដែលៗតាមទិសបញ្ឈរ។",
     "screen": "Display four background repeat demonstrations side by side · repeat · no-repeat · repeat-x · repeat-y · Animate each pattern",
     "keywords": [
       { "kh": "បង្ហាញដដែលៗ", "en": "repeat" },
