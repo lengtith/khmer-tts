@@ -1,0 +1,335 @@
+[
+  {
+    "id": "00",
+    "scene": "title",
+    "chunk": 0,
+    "vo": "សួស្ដីម្ដងទៀតអ្នកទាំងអស់គ្នា! ស្វាគមន៍មកកាន់មេរៀនទីប្រាំ។",
+    "screen": "LESSON 05 | Comments in JavaScript | ការសរសេរ Comment ក្នុង JavaScript",
+    "keywords": []
+  },
+  {
+    "id": "01",
+    "scene": "review",
+    "chunk": 1,
+    "vo": "នៅវីដេអូមុន យើងបានស្គាល់ ប្រភេទទិន្នន័យ ដែលប្រាប់យើងថា ទិន្នន័យនៅក្នុង អថេរ ជាប្រភេទអ្វី។",
+    "screen": "Previous Lesson: Data Types | String, Number, Boolean, Null, Undefined",
+    "keywords": [
+      [
+        "ប្រភេទទិន្នន័យ",
+        "Data Types"
+      ],
+      [
+        "អថេរ",
+        "Variable"
+      ]
+    ]
+  },
+  {
+    "id": "02",
+    "scene": "today",
+    "chunk": 2,
+    "vo": "ថ្ងៃនេះ យើងនឹងរៀនមេរៀនខ្លីមួយ ប៉ុន្តែសំខាន់ នោះគឺ Comment។ តោះចាប់ផ្ដើមទាំងអស់គ្នា!",
+    "screen": "Today's Lesson | COMMENTS | // This is a comment",
+    "keywords": [
+      [
+        "Comment",
+        "Comment"
+      ]
+    ]
+  },
+  {
+    "id": "03",
+    "scene": "what",
+    "chunk": 3,
+    "vo": "Comment គឺជាអត្ថបទ ដែលយើងសរសេរនៅក្នុងកូដ ដើម្បីពន្យល់ ឬកត់ចំណាំអ្វីមួយនៅក្នុងកូដ។",
+    "screen": "What is a Comment? | a sticky note lands on the code | Comment = A Note in Your Code",
+    "keywords": [
+      [
+        "Comment",
+        "Comment"
+      ]
+    ]
+  },
+  {
+    "id": "04",
+    "scene": "ignored",
+    "chunk": 4,
+    "vo": "ពេលកូដដំណើរការ ចាវ៉ាស្គ្រីប នឹងរំលង Comment ទាំងអស់។ Comment គឺសម្រាប់តែមនុស្សអានប៉ុណ្ណោះ។",
+    "screen": "The code runs line by line and jumps over the grey comment | JavaScript Ignores Comments",
+    "keywords": [
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ],
+      [
+        "Comment",
+        "Comment"
+      ]
+    ]
+  },
+  {
+    "id": "05",
+    "scene": "compare",
+    "chunk": 5,
+    "vo": "សូមមើលឧទាហរណ៍ទាំងពីរនេះ។ ខាងឆ្វេង គ្មាន Comment។ ខាងស្ដាំ មាន Comment ពន្យល់ពីកូដនីមួយៗ។",
+    "screen": "Without Comments: let age = 18; let doubleAge = age * 2; | With Comments: same code + // អាយុរបស់ User, // គុណនឹងពីរ",
+    "keywords": [
+      [
+        "Comment",
+        "Comment"
+      ]
+    ]
+  },
+  {
+    "id": "06",
+    "scene": "easier",
+    "chunk": 6,
+    "vo": "កូដទាំងពីរដំណើរការដូចគ្នា ប៉ុន្តែកូដដែលមាន Comment ងាយស្រួលយល់ជាង។",
+    "screen": "Same Result | Easier to Understand | green tick on the right side",
+    "keywords": [
+      [
+        "Comment",
+        "Comment"
+      ]
+    ]
+  },
+  {
+    "id": "07",
+    "scene": "single",
+    "chunk": 7,
+    "vo": "Comment ប្រភេទទីមួយ គឺ Comment មួយបន្ទាត់។ យើងប្រើសញ្ញា ស្លាស ពីរ ដើម្បីសរសេរវា។",
+    "screen": "1 Single-Line Comment | big //",
+    "keywords": [
+      [
+        "Comment",
+        "Comment"
+      ],
+      [
+        "ស្លាស",
+        "//"
+      ]
+    ]
+  },
+  {
+    "id": "08",
+    "scene": "single_rule",
+    "chunk": 8,
+    "vo": "អ្វីៗដែលនៅបន្ទាប់ពីសញ្ញា ស្លាស ពីរ ក្នុងបន្ទាត់នោះ ចាវ៉ាស្គ្រីប នឹងរំលងទាំងអស់។",
+    "screen": "let name = \"Dara\"; // ឈ្មោះរបស់ User | everything after // turns grey",
+    "keywords": [
+      [
+        "ស្លាស",
+        "//"
+      ],
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ]
+    ]
+  },
+  {
+    "id": "09",
+    "scene": "two_places",
+    "chunk": 9,
+    "vo": "យើងអាចសរសេរ Comment នៅបន្ទាត់ខាងលើកូដ ឬសរសេរនៅខាងក្រោយកូដ ដែលស្ថិតនៅក្នុងបន្ទាត់តែមួយក៏បាន។",
+    "screen": "Above the Code: // ពិន្ទុដំបូង, let score = 0; | Beside the Code: let lives = 3; // ចំនួនជីវិត",
+    "keywords": [
+      [
+        "Comment",
+        "Comment"
+      ]
+    ]
+  },
+  {
+    "id": "10",
+    "scene": "multi",
+    "chunk": 10,
+    "vo": "Comment ប្រភេទទីពីរ គឺ Comment ច្រើនបន្ទាត់។ យើងបើកដោយសញ្ញា ស្លាស ផ្កាយ ហើយបិទដោយសញ្ញា ផ្កាយ ស្លាស។",
+    "screen": "2 Multi-Line Comment | /* Open | */ Close",
+    "keywords": [
+      [
+        "Comment",
+        "Comment"
+      ],
+      [
+        "ស្លាស ផ្កាយ",
+        "/*"
+      ],
+      [
+        "ផ្កាយ ស្លាស",
+        "*/"
+      ]
+    ]
+  },
+  {
+    "id": "11",
+    "scene": "multi_rule",
+    "chunk": 11,
+    "vo": "អត្ថបទទាំងអស់ នៅចន្លោះសញ្ញាបើក និងសញ្ញាបិទ ចាវ៉ាស្គ្រីប នឹងរំលង ទោះបីមានប៉ុន្មានបន្ទាត់ក៏ដោយ។",
+    "screen": "/* three lines of text */ turn grey, then let name = \"Dara\"; runs",
+    "keywords": [
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ]
+    ]
+  },
+  {
+    "id": "12",
+    "scene": "header",
+    "chunk": 12,
+    "vo": "យើងប្រើវា ដើម្បីពន្យល់កូដដែលស្មុគស្មាញ ឬដាក់ព័ត៌មានអំពីឯកសារ ដូចជា ឈ្មោះ អ្នកសរសេរ និងកាលបរិច្ឆេទ។",
+    "screen": "/* ឈ្មោះ: Quiz Game, អ្នកសរសេរ: Dara, កាលបរិច្ឆេទ: 2026 */ | each line lights up",
+    "keywords": []
+  },
+  {
+    "id": "13",
+    "scene": "why",
+    "chunk": 13,
+    "vo": "ហេតុអ្វីបានជា Comment សំខាន់? សាកស្រមៃថា យើងបានសរសេរកូដថ្ងៃនេះ ហើយមួយខែក្រោយ យើងត្រឡប់មកមើលវាវិញម្ដងទៀត។",
+    "screen": "Why Use Comments? | calendar: Today -> 1 Month Later",
+    "keywords": [
+      [
+        "Comment",
+        "Comment"
+      ]
+    ]
+  },
+  {
+    "id": "14",
+    "scene": "forget",
+    "chunk": 14,
+    "vo": "បើឈ្មោះ អថេរ មិនច្បាស់ ហើយគ្មាន Comment យើងនឹងអាចភ្លេច ហើយឆ្ងល់ថា តើកូដនោះសរសេរដើម្បីធ្វើអ្វី?",
+    "screen": "let p = 50; let x = p * 0.1; | Hard to Understand | question marks",
+    "keywords": [
+      [
+        "អថេរ",
+        "Variable"
+      ],
+      [
+        "Comment",
+        "Comment"
+      ]
+    ]
+  },
+  {
+    "id": "15",
+    "scene": "clear",
+    "chunk": 15,
+    "vo": "ប៉ុន្តែបើយើងប្រើឈ្មោះដែលមានន័យ ហើយបន្ថែម Comment យើងនឹងយល់អំពីកូដនោះភ្លាម។",
+    "screen": "let price = 50; let discount = price * 0.1; // បញ្ចុះតម្លៃ 10% | Clear Names + Comments",
+    "keywords": [
+      [
+        "Comment",
+        "Comment"
+      ]
+    ]
+  },
+  {
+    "id": "16",
+    "scene": "team",
+    "chunk": 16,
+    "vo": "Comment ក៏ជួយឱ្យមិត្តរួមក្រុម យល់ពីកូដរបស់យើង ហើយបន្តការងារបានយ៉ាងងាយស្រួលផងដែរ។",
+    "screen": "Two students, one code | Better Teamwork",
+    "keywords": [
+      [
+        "Comment",
+        "Comment"
+      ]
+    ]
+  },
+  {
+    "id": "17",
+    "scene": "turn_off",
+    "chunk": 17,
+    "vo": "Comment មានប្រយោជន៍មួយទៀត គឺបិទកូដជាបណ្ដោះអាសន្ន ដោយមិនចាំបាច់លុបវាចោល។",
+    "screen": "Commenting Out Code | // slides in front of a line and it turns grey",
+    "keywords": [
+      [
+        "Comment",
+        "Comment"
+      ]
+    ]
+  },
+  {
+    "id": "18",
+    "scene": "off_code",
+    "chunk": 18,
+    "vo": "ឧទាហរណ៍ score ស្មើសូន្យ។ បន្ទាត់ទីពីរ ប្ដូរតម្លៃ score ទៅជាមួយរយ ប៉ុន្តែវាមានសញ្ញា ស្លាស ពីរនៅខាងមុខ។ ដូច្នេះ លទ្ធផលនៅតែសូន្យ។",
+    "screen": "let score = 0; // score = 100; console.log(score); | Output: 0",
+    "keywords": [
+      [
+        "score",
+        "score"
+      ],
+      [
+        "ស្លាស",
+        "//"
+      ]
+    ]
+  },
+  {
+    "id": "19",
+    "scene": "back_on",
+    "chunk": 19,
+    "vo": "ពេលយើងត្រូវការវាវិញ យើងគ្រាន់តែលុបសញ្ញា ស្លាស ពីរចេញ កូដនោះនឹងដំណើរការឡើងវិញ។",
+    "screen": "score = 100; is on again | Output: 100 | Shortcut: Windows Ctrl + /, Mac Cmd + /",
+    "keywords": [
+      [
+        "ស្លាស",
+        "//"
+      ]
+    ]
+  },
+  {
+    "id": "20",
+    "scene": "recap",
+    "chunk": 20,
+    "vo": "សរុបមក Comment គឺជាកំណត់ចំណាំនៅក្នុងកូដ ដែល ចាវ៉ាស្គ្រីប រំលង។ សញ្ញា ស្លាស ពីរ សម្រាប់ Comment តែមួយបន្ទាត់ ចំណែកឯ ស្លាស ផ្កាយ និង ផ្កាយ ស្លាស សម្រាប់ Comment ច្រើនបន្ទាត់។",
+    "screen": "What We Learned Today: Comment = A Note in Your Code, // = Single-Line, /* */ = Multi-Line",
+    "keywords": [
+      [
+        "Comment",
+        "Comment"
+      ],
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ],
+      [
+        "ស្លាស",
+        "//"
+      ]
+    ]
+  },
+  {
+    "id": "21",
+    "scene": "final",
+    "chunk": 21,
+    "vo": "ចូរសរសេរ Comment ឱ្យខ្លី និងច្បាស់ ដើម្បីឱ្យកូដរបស់យើង ងាយស្រួលអាន និងងាយស្រួលយល់។",
+    "screen": "/* Lesson 5: Comments */ // ព័ត៌មាន User, let name = \"Dara\"; let age = 18; console.log(name); | Write Clean Code",
+    "keywords": [
+      [
+        "Comment",
+        "Comment"
+      ]
+    ]
+  },
+  {
+    "id": "22",
+    "scene": "outro",
+    "chunk": 22,
+    "vo": "នៅវីដេអូបន្ទាប់ យើងនឹងរៀនពីរបៀបធ្វើប្រមាណវិធី និងប្រៀបធៀបតម្លៃ ក្នុង ចាវ៉ាស្គ្រីប។ ជួបគ្នាវីដេអូក្រោយ!",
+    "screen": "NEXT LESSON: Operators in JavaScript (+ - * / > <) | Seksaa Tech logo | ជួបគ្នាវីដេអូក្រោយ!",
+    "keywords": [
+      [
+        "ប្រមាណវិធី",
+        "Operators"
+      ],
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ]
+    ]
+  }
+]
