@@ -1,0 +1,403 @@
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា! 👋 នៅក្នុងមេរៀននេះ យើងនឹងមកសិក្សាអំពី CSS Typography និង Text Styling ដែលជួយឱ្យអត្ថបទនៅលើ Website មានភាពស្រស់ស្អាត ងាយស្រួលអាន និងមានរចនាប័ទ្មកាន់តែប្រសើរ។ តោះ! យើងចាប់ផ្តើមសិក្សាទាំងអស់គ្នា!",
+    "screen": "Show a beautiful website with different text styles · Animate headings and paragraphs · Title 'CSS Typography & Text Styling'",
+    "keywords": [
+      { "kh": "ការរចនាអក្សរ", "en": "Typography" },
+      { "kh": "ការកំណត់រចនាប័ទ្មអត្ថបទ", "en": "Text Styling" }
+    ]
+  },
+  {
+    "id": "01",
+    "scene": "typography-overview",
+    "chunk": 1,
+    "vo": "ជាដំបូង យើងត្រូវយល់ជាមុនសិនថា Typography គឺជាការរៀបចំ និងកំណត់រចនាប័ទ្មអក្សរ ដូចជា ប្រភេទអក្សរ ទំហំអក្សរ កម្រាស់អក្សរ និងគម្លាតរវាងបន្ទាត់ ដើម្បីធ្វើឱ្យអត្ថបទនៅលើ Website ងាយស្រួលអាន និងមានភាពទាក់ទាញ។",
+    "screen": "Display a webpage with a heading and paragraphs · Highlight font family, font size, font weight, and spacing",
+    "keywords": [
+      { "kh": "ប្រភេទអក្សរ", "en": "Font Family" },
+      { "kh": "ទំហំអក្សរ", "en": "Font Size" },
+      { "kh": "កម្រាស់អក្សរ", "en": "Font Weight" }
+    ]
+  },
+  {
+    "id": "02",
+    "scene": "font-family",
+    "chunk": 2,
+    "vo": "ដំបូង យើងមកសិក្សាអំពី font-family។ font-family គឺជា Property ដែលប្រើសម្រាប់កំណត់ប្រភេទអក្សរ ឬ Font Style ដែលយើងចង់ប្រើនៅលើ Website។",
+    "screen": "Show the same paragraph in different fonts · Arial · Times New Roman · Monospace · Highlight font-family",
+    "keywords": [
+      { "kh": "ប្រភេទអក្សរ", "en": "font-family" },
+      { "kh": "រចនាប័ទ្មអក្សរ", "en": "Font Style" }
+    ]
+  },
+  {
+    "id": "03",
+    "scene": "font-family-example",
+    "chunk": 3,
+    "vo": "នៅទីនេះ យើងមាន Paragraph Element មួយ ដែលបង្ហាញអត្ថបទថា Seksaa Tech Academy។ ដំបូង អក្សរនេះប្រើ Default Font របស់ Browser។ ឥឡូវនេះ បើយើងចង់ប្តូរទៅប្រើ Font ផ្សេង យើងត្រូវប្រើ font-family Property ហើយកំណត់ឈ្មោះ Font ដែលយើងចង់ប្រើ ដូចជា Arial ឬ Monospace ជាដើម។",
+    "screen": "Show paragraph 'Seksaa Tech Academy' in the default browser font · Open CSS editor · Type font-family: Arial · Highlight the property",
+    "keywords": [
+      { "kh": "អក្សរដើម", "en": "Default Font" },
+      { "kh": "កំណត់ប្រភេទអក្សរ", "en": "font-family" },
+      { "kh": "Arial", "en": "Arial" },
+      { "kh": "Monospace", "en": "Monospace" }
+    ]
+  },
+  {
+    "id": "04",
+    "scene": "font-family-result",
+    "chunk": 4,
+    "vo": "ដូច្នេះ នៅពេលយើងដំណើរការ Code នេះ អក្សរ Seksaa Tech Academy នឹងប្តូរទៅប្រើ Arial Font។ ហើយយើងក៏អាចប្តូរទៅប្រើ Font ផ្សេងៗទៀតបានតាមតម្រូវការរបស់យើង។",
+    "screen": "Preview the paragraph in Arial · Switch to Monospace · Compare the different font appearances",
+    "keywords": [
+      { "kh": "លទ្ធផល", "en": "Result" },
+      { "kh": "ប្រភេទអក្សរ", "en": "Font Family" }
+    ]
+  },
+  {
+    "id": "05",
+    "scene": "font-size",
+    "chunk": 5,
+    "vo": "បន្ទាប់មក យើងមកសិក្សាអំពី font-size។ font-size គឺជា Property ដែលប្រើសម្រាប់កំណត់ទំហំអក្សរ ឱ្យតូច ឬធំទៅតាមតម្រូវការរបស់យើង។",
+    "screen": "Show three paragraphs with small, medium, and large text · Highlight font-size",
+    "keywords": [
+      { "kh": "ទំហំអក្សរ", "en": "Font Size" },
+      { "kh": "Property", "en": "font-size" }
+    ]
+  },
+  {
+    "id": "06",
+    "scene": "font-size-units",
+    "chunk": 6,
+    "vo": "សម្រាប់ font-size យើងមានខ្នាតសំខាន់ៗដែលប្រើញឹកញាប់ចំនួនបី គឺ px ដែលហៅថា Pixel, em ដែលអាស្រ័យលើទំហំអក្សររបស់ Parent Element និង rem ដែលអាស្រ័យលើទំហំអក្សររបស់ Root Element។",
+    "screen": "Display three typography units side by side · px · em · rem · Animate their relationships",
+    "keywords": [
+      { "kh": "ភីកសែល", "en": "px" },
+      { "kh": "ខ្នាតធៀបនឹង Parent", "en": "em" },
+      { "kh": "ខ្នាតធៀបនឹង Root", "en": "rem" }
+    ]
+  },
+  {
+    "id": "07",
+    "scene": "font-size-px",
+    "chunk": 7,
+    "vo": "ដំបូង យើងមកសិក្សាអំពី px ឬ Pixel។ px គឺជាខ្នាតសម្រាប់កំណត់ទំហំអក្សរ ដែលមានតម្លៃជាក់លាក់។ ឧទាហរណ៍ 16px, 20px ឬ 30px។ នៅក្នុង Browser ជាទូទៅ Default Font Size របស់អក្សរគឺ 16px។",
+    "screen": "Show three text examples · 16px · 20px · 30px · Visually compare their sizes",
+    "keywords": [
+      { "kh": "ខ្នាតភីកសែល", "en": "px" },
+      { "kh": "ទំហំអក្សរ", "en": "Font Size" },
+      { "kh": "ទំហំលំនាំដើម", "en": "16px" }
+    ]
+  },
+  {
+    "id": "08",
+    "scene": "font-size-px-example",
+    "chunk": 8,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ p Selector ហើយកំណត់ font-size ជា 32px។ មានន័យថា យើងកំពុងកំណត់ទំហំអក្សររបស់ Paragraph ឱ្យមានទំហំ 32 Pixel។",
+    "screen": "Show CSS code editor · Type p { font-size: 32px; } · Highlight 32px",
+    "keywords": [
+      { "kh": "Selector", "en": "p" },
+      { "kh": "Property", "en": "font-size" },
+      { "kh": "ទំហំ 32 ភីកសែល", "en": "32px" }
+    ]
+  },
+  {
+    "id": "09",
+    "scene": "font-size-px-result",
+    "chunk": 9,
+    "vo": "នៅពេលយើងដំណើរការ Code នេះ យើងនឹងឃើញថា អក្សរ Paragraph មានទំហំធំជាងមុន។ ហើយយើងអាចប្តូរតម្លៃ px ទៅជាតម្លៃផ្សេងៗ ដើម្បីកំណត់ទំហំអក្សរតាមតម្រូវការបាន។",
+    "screen": "Preview paragraph at 32px · Change to 20px and 30px · Compare the results",
+    "keywords": [
+      { "kh": "លទ្ធផល", "en": "Result" },
+      { "kh": "ទំហំអក្សរ", "en": "Font Size" }
+    ]
+  },
+  {
+    "id": "10",
+    "scene": "font-size-em",
+    "chunk": 10,
+    "vo": "បន្ទាប់ទៀត យើងមកសិក្សាអំពី em។ em គឺជាខ្នាតដែលប្រើសម្រាប់កំណត់ទំហំអក្សរ ដោយយោងទៅតាមទំហំអក្សររបស់ Parent Element ឬ Element មេរបស់វា។",
+    "screen": "Show a body element containing a paragraph · Label body as Parent and p as Child · Highlight em",
+    "keywords": [
+      { "kh": "ខ្នាត em", "en": "em" },
+      { "kh": "Element មេ", "en": "Parent Element" },
+      { "kh": "Element កូន", "en": "Child Element" }
+    ]
+  },
+  {
+    "id": "11",
+    "scene": "font-size-em-example",
+    "chunk": 11,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងមាន body ជា Parent Element របស់ Paragraph។ យើងកំណត់ font-size របស់ body ឱ្យមានទំហំ 25px ហើយកំណត់ font-size របស់ p ជា 1em។",
+    "screen": "Show HTML body containing p · Show CSS editor · Set body font-size to 25px and p font-size to 1em",
+    "keywords": [
+      { "kh": "Element មេ", "en": "body" },
+      { "kh": "Element កូន", "en": "p" },
+      { "kh": "ទំហំអក្សរ", "en": "25px" },
+      { "kh": "ខ្នាត em", "en": "1em" }
+    ]
+  },
+  {
+    "id": "12",
+    "scene": "font-size-em-calculation",
+    "chunk": 12,
+    "vo": "ដោយសារ 1em មានន័យថា ស្មើនឹងទំហំអក្សររបស់ Parent Element ដូច្នេះ Paragraph របស់យើងនឹងមានទំហំ 25px។ ប៉ុន្តែ បើយើងប្តូរទៅជា 2em វានឹងមានទំហំ 50px ព្រោះយើងយក 2 គុណនឹង 25px។",
+    "screen": "Display calculation 1em × 25px = 25px · Change to 2em · Animate calculation 2 × 25px = 50px",
+    "keywords": [
+      { "kh": "១ ដងនៃ Parent", "en": "1em = 25px" },
+      { "kh": "២ ដងនៃ Parent", "en": "2em = 50px" }
+    ]
+  },
+  {
+    "id": "13",
+    "scene": "font-size-rem",
+    "chunk": 13,
+    "vo": "ខ្នាតមួយទៀតគឺ rem ដែលមានន័យថា Root em។ ខ្នាតនេះខុសពី em ព្រោះវាមិនយកទំហំអក្សររបស់ Parent Element មកគណនាទេ ប៉ុន្តែវាយោងទៅតាមទំហំអក្សររបស់ Root Element ដែលជា HTML Element។",
+    "screen": "Show HTML document structure · Highlight html as Root Element · Show body and p nested inside",
+    "keywords": [
+      { "kh": "ខ្នាត rem", "en": "rem" },
+      { "kh": "Element ឫស", "en": "Root Element" },
+      { "kh": "HTML", "en": "html" }
+    ]
+  },
+  {
+    "id": "14",
+    "scene": "font-size-rem-example",
+    "chunk": 14,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងបន្ថែម html Selector នៅក្នុង CSS ហើយកំណត់ font-size ឱ្យមានទំហំ 16px។ បន្ទាប់មក យើងកំណត់ font-size របស់ Paragraph ជា 1rem។",
+    "screen": "Show CSS code editor · Type html { font-size: 16px; } · Type p { font-size: 1rem; } · Highlight both values",
+    "keywords": [
+      { "kh": "Root Selector", "en": "html" },
+      { "kh": "ទំហំ Root", "en": "16px" },
+      { "kh": "ទំហំ Paragraph", "en": "1rem" }
+    ]
+  },
+  {
+    "id": "15",
+    "scene": "font-size-rem-calculation",
+    "chunk": 15,
+    "vo": "ដោយសារ Root Element របស់យើងមានទំហំ 16px ដូច្នេះ 1rem ស្មើនឹង 16px។ ហើយបើយើងប្តូរទៅជា 2rem វានឹងស្មើនឹង 32px ព្រោះយើងយក 2 គុណនឹង 16px។",
+    "screen": "Display calculation 1rem × 16px = 16px · Change to 2rem · Animate calculation 2 × 16px = 32px",
+    "keywords": [
+      { "kh": "១ rem", "en": "1rem = 16px" },
+      { "kh": "២ rem", "en": "2rem = 32px" }
+    ]
+  },
+  {
+    "id": "16",
+    "scene": "font-size-em-rem-comparison",
+    "chunk": 16,
+    "vo": "ឥឡូវយើងមកប្រៀបធៀប em និង rem។ នៅពេលយើងប្តូរទំហំអក្សររបស់ body ទៅជា 100px Paragraph ដែលប្រើ em អាចផ្លាស់ប្តូរទំហំតាម Parent របស់វា។ ប៉ុន្តែ Paragraph ដែលប្រើ rem នៅតែយោងទៅតាមទំហំរបស់ html ដដែល។ នេះគឺជាភាពខុសគ្នាសំខាន់រវាង em និង rem។",
+    "screen": "Split screen comparison · Left: body 100px with p font-size: 1em · Right: html 16px with p font-size: 1rem · Highlight the different results",
+    "keywords": [
+      { "kh": "អាស្រ័យលើ Parent", "en": "em" },
+      { "kh": "អាស្រ័យលើ Root", "en": "rem" },
+      { "kh": "ប្រៀបធៀប", "en": "Comparison" }
+    ]
+  },
+  {
+    "id": "17",
+    "scene": "font-weight",
+    "chunk": 17,
+    "vo": "បន្ទាប់មក យើងមកសិក្សាអំពី font-weight។ font-weight គឺជា Property ដែលប្រើសម្រាប់កំណត់កម្រាស់អក្សរ ឱ្យស្តើង ឬដិតទៅតាមតម្រូវការរបស់យើង។",
+    "screen": "Display the same text in different font weights · Thin · Normal · Bold · Highlight font-weight",
+    "keywords": [
+      { "kh": "កម្រាស់អក្សរ", "en": "Font Weight" },
+      { "kh": "Property", "en": "font-weight" }
+    ]
+  },
+  {
+    "id": "18",
+    "scene": "font-weight-values",
+    "chunk": 18,
+    "vo": "តម្លៃ Default របស់ font-weight គឺ normal ដែលស្មើនឹង 400។ យើងក៏អាចប្រើ bold ដើម្បីធ្វើឱ្យអក្សរមានភាពដិតជាងមុន ឬប្រើជាលេខចាប់ពី 100 រហូតដល់ 900។ លេខកាន់តែធំ ជាទូទៅអក្សរកាន់តែក្រាស់ ប៉ុន្តែវាអាស្រ័យលើ Font ដែលយើងកំពុងប្រើផងដែរ។",
+    "screen": "Display font weight scale · 100 · 200 · 300 · 400 · 500 · 600 · 700 · 800 · 900 · Highlight normal and bold",
+    "keywords": [
+      { "kh": "ស្តើង", "en": "100" },
+      { "kh": "ធម្មតា", "en": "normal / 400" },
+      { "kh": "ដិត", "en": "bold / 700" },
+      { "kh": "ក្រាស់បំផុត", "en": "900" }
+    ]
+  },
+  {
+    "id": "19",
+    "scene": "font-weight-example",
+    "chunk": 19,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ p Selector ហើយកំណត់ font-weight ជា normal។ មានន័យថា អក្សរ Paragraph នឹងបង្ហាញក្នុងកម្រាស់ធម្មតា។ បើយើងចង់ឱ្យវាដិតជាងនេះ យើងអាចប្តូរតម្លៃទៅជា bold បាន។",
+    "screen": "Show CSS code editor · Type p { font-weight: normal; } · Change normal to bold · Preview both results",
+    "keywords": [
+      { "kh": "កម្រាស់ធម្មតា", "en": "normal" },
+      { "kh": "កម្រាស់ដិត", "en": "bold" }
+    ]
+  },
+  {
+    "id": "20",
+    "scene": "text-align",
+    "chunk": 20,
+    "vo": "បន្ទាប់ទៀត យើងមកសិក្សាអំពី text-align។ text-align គឺជា Property ដែលប្រើសម្រាប់កំណត់ទីតាំង ឬការតម្រឹមអត្ថបទ ដូចជា នៅខាងឆ្វេង កណ្ដាល ឬខាងស្ដាំ។",
+    "screen": "Show a paragraph aligned left · Center · Right · Animate text moving between alignments",
+    "keywords": [
+      { "kh": "ការតម្រឹមអត្ថបទ", "en": "Text Align" },
+      { "kh": "ខាងឆ្វេង", "en": "left" },
+      { "kh": "កណ្ដាល", "en": "center" },
+      { "kh": "ខាងស្ដាំ", "en": "right" }
+    ]
+  },
+  {
+    "id": "21",
+    "scene": "text-align-values",
+    "chunk": 21,
+    "vo": "តម្លៃសំខាន់ៗរបស់ text-align មានដូចជា left សម្រាប់តម្រឹមអត្ថបទទៅខាងឆ្វេង center សម្រាប់ដាក់អត្ថបទនៅចំកណ្ដាល និង right សម្រាប់តម្រឹមអត្ថបទទៅខាងស្ដាំ។ តម្លៃ Default ជាទូទៅគឺនៅខាងឆ្វេងសម្រាប់ទំព័រដែលប្រើទិសអក្សរពីឆ្វេងទៅស្ដាំ។",
+    "screen": "Display three text alignment examples side by side · Left · Center · Right · Highlight each alignment",
+    "keywords": [
+      { "kh": "តម្រឹមឆ្វេង", "en": "left" },
+      { "kh": "តម្រឹមកណ្ដាល", "en": "center" },
+      { "kh": "តម្រឹមស្ដាំ", "en": "right" }
+    ]
+  },
+  {
+    "id": "22",
+    "scene": "text-align-example",
+    "chunk": 22,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ p Selector ហើយកំណត់ text-align ជា center។ ដូច្នេះ អត្ថបទ Paragraph របស់យើងនឹងត្រូវបានតម្រឹមទៅចំកណ្ដាល។",
+    "screen": "Show CSS code editor · Type p { text-align: center; } · Highlight center · Preview centered paragraph",
+    "keywords": [
+      { "kh": "Property", "en": "text-align" },
+      { "kh": "តម្រឹមកណ្ដាល", "en": "center" }
+    ]
+  },
+  {
+    "id": "23",
+    "scene": "text-decoration",
+    "chunk": 23,
+    "vo": "បន្ទាប់មក យើងមកសិក្សាអំពី text-decoration។ text-decoration គឺជា Property ដែលប្រើសម្រាប់បន្ថែមបន្ទាត់លើអត្ថបទ ដូចជា បន្ទាត់នៅពីក្រោម បន្ទាត់នៅពីលើ ឬបន្ទាត់កាត់ចំកណ្ដាលអក្សរ។",
+    "screen": "Show a heading with different decorative lines · Underline · Overline · Line-through · Highlight text-decoration",
+    "keywords": [
+      { "kh": "ការតុបតែងអត្ថបទ", "en": "Text Decoration" },
+      { "kh": "បន្ទាត់អក្សរ", "en": "Text Line" }
+    ]
+  },
+  {
+    "id": "24",
+    "scene": "text-decoration-values",
+    "chunk": 24,
+    "vo": "text-decoration មានតម្លៃសំខាន់ៗចំនួនបួន។ ទីមួយ underline គឺដាក់បន្ទាត់នៅពីក្រោមអក្សរ។ ទីពីរ overline គឺដាក់បន្ទាត់នៅពីលើអក្សរ។ ទីបី line-through គឺដាក់បន្ទាត់កាត់ចំកណ្ដាលអក្សរ។ ហើយទីបួន none គឺមិនបង្ហាញបន្ទាត់តុបតែងនោះទេ។",
+    "screen": "Display four text examples · underline · overline · line-through · none · Animate each decoration",
+    "keywords": [
+      { "kh": "បន្ទាត់ក្រោម", "en": "underline" },
+      { "kh": "បន្ទាត់លើ", "en": "overline" },
+      { "kh": "បន្ទាត់កណ្ដាល", "en": "line-through" },
+      { "kh": "គ្មានបន្ទាត់", "en": "none" }
+    ]
+  },
+  {
+    "id": "25",
+    "scene": "text-decoration-example",
+    "chunk": 25,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ p Selector ហើយកំណត់ text-decoration ជា none។ មានន័យថា អត្ថបទ Paragraph នឹងមិនមានបន្ទាត់តុបតែងនៅលើអក្សរទេ។",
+    "screen": "Show CSS code editor · Type p { text-decoration: none; } · Highlight none · Preview plain text",
+    "keywords": [
+      { "kh": "Property", "en": "text-decoration" },
+      { "kh": "គ្មានបន្ទាត់", "en": "none" }
+    ]
+  },
+  {
+    "id": "26",
+    "scene": "line-height",
+    "chunk": 26,
+    "vo": "បន្ទាប់ទៀត យើងមកសិក្សាអំពី line-height។ line-height គឺជា Property ដែលប្រើសម្រាប់កំណត់គម្លាតរវាងបន្ទាត់នៃអត្ថបទ ដើម្បីធ្វើឱ្យ Paragraph មានភាពស្រួលអាន និងមិនមើលទៅចង្អៀតពេក។",
+    "screen": "Show a paragraph with tightly spaced lines · Increase the spacing between lines · Highlight line-height",
+    "keywords": [
+      { "kh": "គម្លាតបន្ទាត់", "en": "Line Height" },
+      { "kh": "Property", "en": "line-height" }
+    ]
+  },
+  {
+    "id": "27",
+    "scene": "line-height-example",
+    "chunk": 27,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ p Selector ហើយកំណត់ line-height ជា 1.6។ មានន័យថា គម្លាតបន្ទាត់នឹងមានទំហំ 1.6 ដងនៃទំហំអក្សរ។ យើងក៏អាចប្តូរតម្លៃនេះទៅជា 2 ឬ 3 ដើម្បីបង្កើនគម្លាតបន្ទាត់បានផងដែរ។",
+    "screen": "Show CSS code editor · Type p { line-height: 1.6; } · Compare line-height values 1, 1.6, 2, and 3",
+    "keywords": [
+      { "kh": "Property", "en": "line-height" },
+      { "kh": "គម្លាត 1.6 ដង", "en": "1.6" },
+      { "kh": "គម្លាតបន្ទាត់", "en": "Line Spacing" }
+    ]
+  },
+  {
+    "id": "28",
+    "scene": "line-height-result",
+    "chunk": 28,
+    "vo": "នៅពេលយើងដំណើរការ Code នេះ យើងនឹងឃើញថា បន្ទាត់នីមួយៗមានគម្លាតពីគ្នាកាន់តែសមរម្យ ធ្វើឱ្យ Paragraph មើលទៅមានរបៀបរៀបរយ និងងាយស្រួលអានជាងមុន។",
+    "screen": "Preview a paragraph with line-height 1.6 · Compare before and after · Highlight readability improvement",
+    "keywords": [
+      { "kh": "គម្លាតសមរម្យ", "en": "Line Spacing" },
+      { "kh": "ងាយស្រួលអាន", "en": "Readability" }
+    ]
+  },
+  {
+    "id": "29",
+    "scene": "letter-spacing",
+    "chunk": 29,
+    "vo": "បន្ទាប់មក យើងមកសិក្សាអំពី letter-spacing។ letter-spacing គឺជា Property ដែលប្រើសម្រាប់កំណត់គម្លាតរវាងអក្សរនីមួយៗនៅក្នុងពាក្យ ឬប្រយោគ។",
+    "screen": "Show the text 'WELCOME' with normal letter spacing · Increase the spacing between individual letters · Highlight letter-spacing",
+    "keywords": [
+      { "kh": "គម្លាតរវាងអក្សរ", "en": "Letter Spacing" },
+      { "kh": "Property", "en": "letter-spacing" }
+    ]
+  },
+  {
+    "id": "30",
+    "scene": "letter-spacing-example",
+    "chunk": 30,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ h1 Selector ហើយកំណត់ letter-spacing ជា 2px។ មានន័យថា យើងកំពុងបន្ថែមគម្លាតរវាងអក្សរនីមួយៗចំនួន 2 Pixel។",
+    "screen": "Show CSS code editor · Type h1 { letter-spacing: 2px; } · Highlight 2px",
+    "keywords": [
+      { "kh": "Heading", "en": "h1" },
+      { "kh": "Property", "en": "letter-spacing" },
+      { "kh": "គម្លាត 2 ភីកសែល", "en": "2px" }
+    ]
+  },
+  {
+    "id": "31",
+    "scene": "letter-spacing-result",
+    "chunk": 31,
+    "vo": "នៅពេលយើងដំណើរការ Code នេះ អក្សរនីមួយៗនៅក្នុង Heading នឹងមានគម្លាតពីគ្នាកាន់តែច្បាស់។ ហើយយើងក៏អាចកំណត់តម្លៃផ្សេងៗដូចជា 3px, 4px ឬតម្លៃផ្សេងទៀតតាមការរចនារបស់យើង។",
+    "screen": "Preview heading with 2px letter spacing · Change to 4px · Compare normal and expanded letter spacing",
+    "keywords": [
+      { "kh": "គម្លាតអក្សរ", "en": "Letter Spacing" },
+      { "kh": "លទ្ធផល", "en": "Result" }
+    ]
+  },
+  {
+    "id": "32",
+    "scene": "summary",
+    "chunk": 32,
+    "vo": "ជាចុងក្រោយ សូមសង្ខេបមេរៀននេះបន្តិច។ នៅក្នុងមេរៀននេះ យើងបានសិក្សាអំពី font-family សម្រាប់កំណត់ប្រភេទអក្សរ font-size សម្រាប់កំណត់ទំហំអក្សរ font-weight សម្រាប់កំណត់កម្រាស់អក្សរ text-align សម្រាប់តម្រឹមអត្ថបទ text-decoration សម្រាប់តុបតែងបន្ទាត់អក្សរ line-height សម្រាប់កំណត់គម្លាតបន្ទាត់ និង letter-spacing សម្រាប់កំណត់គម្លាតរវាងអក្សរ។",
+    "screen": "Show a summary board with all seven CSS properties · Highlight each property with a small visual demonstration",
+    "keywords": [
+      { "kh": "ប្រភេទអក្សរ", "en": "font-family" },
+      { "kh": "ទំហំអក្សរ", "en": "font-size" },
+      { "kh": "កម្រាស់អក្សរ", "en": "font-weight" },
+      { "kh": "ទីតាំងអត្ថបទ", "en": "text-align" },
+      { "kh": "បន្ទាត់អក្សរ", "en": "text-decoration" },
+      { "kh": "គម្លាតបន្ទាត់", "en": "line-height" },
+      { "kh": "គម្លាតអក្សរ", "en": "letter-spacing" }
+    ]
+  },
+  {
+    "id": "33",
+    "scene": "outro",
+    "chunk": 33,
+    "vo": "ការយល់ដឹងអំពី Typography និង Text Styling នឹងជួយឱ្យយើងអាចរចនាអត្ថបទនៅលើ Website ឱ្យមានភាពស្រស់ស្អាត ងាយស្រួលអាន និងមានលក្ខណៈវិជ្ជាជីវៈកាន់តែប្រសើរ។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់! 👋",
+    "screen": "Show the completed beautiful website with styled typography · Display 'Thank You for Watching' · Fade out",
+    "keywords": [
+      { "kh": "ការរចនាអក្សរ", "en": "Typography" },
+      { "kh": "រចនាប័ទ្មអត្ថបទ", "en": "Text Styling" },
+      { "kh": "មេរៀនបន្ទាប់", "en": "Next Lesson" }
+    ]
+  }
+]
