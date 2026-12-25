@@ -11,7 +11,7 @@ import jsd_scenes as sc, style as S  # noqa: E402
 
 LINES = json.loads((D / "script.json").read_text(encoding="utf-8"))
 DURS = RC.durations(LINES, [len(l["vo"]) / 14.0 for l in LINES])
-VOICE_ONLY = ("ប្រូក្រាម", "កូដ", "ចាវ៉ា", "ហ្គេម", "ប្រោស័រ", "ហ្វម", "ស្លាយ", "ឡុកអ៊ីន", "អេនជីន", "ឌីវេឡុប", "ខ្រូម")      # English words: on screen in English (user 2026-12-23)
+VOICE_ONLY = ("ណល់", "ថែបអុស", "ស្ទ្រីង", "ប៊ូលៀន", "ប្រូក្រាម", "កូដ", "ចាវ៉ា", "ហ្គេម", "ប្រោស័រ", "ហ្វម", "ស្លាយ", "ឡុកអ៊ីន", "អេនជីន", "ឌីវេឡុប", "ខ្រូម")      # English words: on screen in English (user 2026-12-23)
 LOGO = (sc.W - 124, 34, sc.W - 36, 122)
 
 

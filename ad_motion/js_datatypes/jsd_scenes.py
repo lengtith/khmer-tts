@@ -219,7 +219,7 @@ def s_string_code(img, lt, dur):
 
 
 def s_quotes(img, lt, dur):
-    t = (.1, at("quotes", "ឬសញ្ញា", dur), at("quotes", "ចាត់ទុក", dur)); heading(img, "Quotation Marks", 1)
+    t = (.1, at("quotes", "ឬសញ្ញា", dur), at("quotes", "ថាជា", dur)); heading(img, "Quotation Marks", 1)
     for i, (a, b, c) in enumerate((("Double Quotes", '"Hello"', GOLD), ("Single Quotes", "'Hello'", ORANGE))):
         x, k = 490 + i * 940, pop(lt, t[i])
         if k < 1: ghost(img, x, 420, 820, 440, lt, 46)
@@ -332,7 +332,7 @@ VARS = {"Null": "selectedItem", "Undefined": "userName"}       # the label on a 
 
 
 def s_empty(img, lt, dur):
-    t1, t2, t3, t4 = (at("empty", w, dur) for w in ("null", "undefined", "គ្មានតម្លៃ", "អត្ថន័យ")); heading(img, "Null / Undefined", 1, 84)
+    t1, t2, t3, t4 = (at("empty", w, dur) for w in ("ណល់", "undefined", "គ្មានតម្លៃ", "អត្ថន័យ")); heading(img, "Null / Undefined", 1, 84)
     for i, (n, x, t) in enumerate((("Null", 490, t1), ("Undefined", 1430, t2))):
         k = pop(lt, t - .1); panel(img, x, 600, 820, 740, 1, tint(COL[n], .62), 50)
         if k <= .01: ghost(img, x, 330, 560, 130, lt, 34); vbox(img, x, 690, "?", (), 1.3, 1, COL[n]); continue
@@ -363,7 +363,7 @@ def s_undefined_box(img, lt, dur):
 
 
 def s_compare(img, lt, dur):
-    ts = at("compare", "null", dur) - .1, at("compare", "undefined", dur) - .1; te = at("compare", "ចេតនា", dur), at("compare", "មិនទាន់", dur); heading(img, "null vs undefined", 1, 84)
+    ts = at("compare", "ណល់", dur) - .1, at("compare", "undefined", dur) - .1; te = at("compare", "ចេតនា", dur), at("compare", "មិនទាន់", dur); heading(img, "null vs undefined", 1, 84)
     for i, (n, x, s) in enumerate((("Null", 490, "Intentionally Empty"), ("Undefined", 1430, "No Value Yet"))):
         lit = lt > ts[i]; panel(img, x, 610, 820, 760, 1, tint(COL[n], .45 if lit else .75), 50)
         txt(img, n.lower(), x, 300, 76, INK); vb(img, x, 670, VARS[n], (("null", drop(lt, te[0] - .1), 0),) if i == 0 else (), 1.2, B.squash(lt, ts[i], .4, .12)[1], COL[n])
@@ -375,7 +375,7 @@ def s_compare(img, lt, dur):
 
 
 def s_typeof(img, lt, dur):
-    t1, t2 = at("typeof", "ប្រភេទអ្វី", dur), at("typeof", "typeof", dur); heading(img, "Which Data Type?", 1)
+    t1, t2 = at("typeof", "ប្រភេទអ្វី", dur), at("typeof", "ថែបអុស", dur); heading(img, "Which Data Type?", 1)
     vbox(img, 560, 760, "name", ((DARA, 1, 0),), 1.5); q = ease_io(seg(lt, .3, 1.3)); mx, my = 1000 - 390 * q, 900 - 385 * q
     put(img, lens(), mx + 18 * math.sin(lt * 1.6), my + 10 * math.cos(lt * 1.9), 1.15); put(img, badge("q", 60), 880, 420 + bob(lt, 1, 10), pop(lt, t1) if lt < t2 else 0)
     k = pop(lt, t2 - .1)
@@ -400,7 +400,7 @@ def s_typeof_code(img, lt, dur):
 
 
 def s_typeof_null(img, lt, dur):
-    t1, t2, t3, t4 = (at("typeof_null", w, dur) for w in ("typeof", "object", "មិនមែន", "កំហុសចាស់")); heading(img, "A Special Case", 1)
+    t1, t2, t3, t4 = (at("typeof_null", w, dur) for w in ("ថែបអុស", "object", "មិនមែន", "កំហុសចាស់")); heading(img, "A Special Case", 1)
     k = pop(lt, t1 - .2)
     if k <= .01: ghost(img, 520, 440, 860, 300, lt, 44)
     panel(img, 520, 440, 860, 300, k, SKYBG, 44)
@@ -437,7 +437,7 @@ def s_output(img, lt, dur):
 
 
 def s_recap(img, lt, dur):
-    heading(img, "What We Learned Today", 1); cues = ("ស្ទ្រីង", "Number", "ប៊ូលៀន", "null", "undefined")
+    heading(img, "What We Learned Today", 1); cues = ("ស្ទ្រីង", "Number", "ប៊ូលៀន", "ណល់", "undefined")
     for i, (n, v, m) in enumerate((("String", DARA, "Text"), ("Number", "18", "Integer, Decimal"), ("Boolean", "true / false", "ពិត ឬ មិនពិត"), ("Null", "null", "Intentionally Empty"), ("Undefined", "undefined", "No Value Yet"))):
         t = at("recap", cues[i], dur) - .15; y, k = 260 + i * 168, pop(lt, t)
         if k < 1: ghost(img, W / 2, y, 1700, 146, lt, 34)
@@ -475,12 +475,12 @@ OWN_KEYWORDS = set(SCENES)
 CHAPTERS = {"kinds": NAVY, "string": GOLD, "number": SKY, "boolean": MINT, "empty": LILAC, "typeof": ORANGE, "profile": GOLD, "recap": NAVY, "outro": GOLD}   # circle wipe
 # soft pop when the voice reaches these phrases
 POPS = {"review": ["ផ្ទុក"], "today": ["ប្រភេទទិន្នន័យ"], "kinds": ["ដារ៉ា", "ដប់ប្រាំបី", "Login"], "five": ["មូលដ្ឋាន"], "string": ["អក្សរ", "ពាក្យ", "ប្រយោគ"],
-        "string_code": ["ឈ្មោះទីក្រុង", "អក្សរខ្មែរ"], "quotes": ["ឬសញ្ញា", "ចាត់ទុក"], "text_or_number": ["ដែលមាន", "ដែលគ្មាន", "លក្ខណៈពីរ"],
+        "string_code": ["ឈ្មោះទីក្រុង", "អក្សរខ្មែរ"], "quotes": ["ឬសញ្ញា", "ថាជា"], "text_or_number": ["ដែលមាន", "ដែលគ្មាន", "លក្ខណៈពីរ"],
         "number": ["ចំនួនគត់", "ចំនួនទសភាគ", "លេខអវិជ្ជមាន"], "number_code": ["តម្លៃ", "សីតុណ្ហភាព"], "math": ["បូក", "ដក", "គុណ", "ចែក"],
         "join": ["លេខប្រាំ", "ភ្ជាប់", "មួយ សូន្យ"], "boolean": ["true", "false"], "boolean_code": ["true", "false"], "decision": ["បើ true", "បើ false"],
-        "empty": ["null", "undefined", "អត្ថន័យ"], "null_box": ["យើងដាក់"], "undefined_box": ["បង្កើត", "ដាក់តម្លៃ"], "compare": ["ចេតនា", "មិនទាន់"], "typeof": ["typeof"],
+        "empty": ["ណល់", "undefined", "អត្ថន័យ"], "null_box": ["យើងដាក់"], "undefined_box": ["បង្កើត", "ដាក់តម្លៃ"], "compare": ["ចេតនា", "មិនទាន់"], "typeof": ["ថែបអុស"],
         "typeof_code": ["ឈ្មោះ", "អាយុ", "ជាសិស្ស", "ហើយ អថេរ"], "typeof_null": ["object", "កំហុសចាស់"], "profile": [c[1] for c in PROFILE],
-        "recap": ["ស្ទ្រីង", "Number", "ប៊ូលៀន", "null", "undefined"], "why": ["ត្រឹមត្រូវ"]}
+        "recap": ["ស្ទ្រីង", "Number", "ប៊ូលៀន", "ណល់", "undefined"], "why": ["ត្រឹមត្រូវ"]}
 
 
 def clicks(scene, dur):
