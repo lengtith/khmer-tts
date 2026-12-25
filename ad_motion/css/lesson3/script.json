@@ -1,0 +1,223 @@
+[
+      {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា! នៅក្នុងមេរៀននេះ យើងនឹងមកសិក្សាអំពី ស៊ីអេសអេស សុីនតាក់ ហើយនិង ស៊ីអេសអេស សេឡិចទ័រ ដែលជាមូលដ្ឋានសំខាន់ក្នុងការសរសេរ ស៊ីអេសអេស។ ចឹងនៅក្នុងមេរៀននេះ យើងមានពីរចំណុចសំខាន់ៗ គឺ ស៊ីអេសអេស សុីនតាក់ ហើយនិង ស៊ីអេសអេស សេឡិចទ័រ។ តោះ យើងចាប់ផ្តើម!",
+    "screen": "Friendly teacher appears. Show CSS logo and HTML elements. Display two animated topic cards: CSS Syntax and CSS Selectors.",
+    "keywords": [
+      ["ស៊ីអេសអេស សុីនតាក់", "CSS Syntax"],
+      ["ស៊ីអេសអេស សេឡិចទ័រ", "CSS Selectors"],
+      ["ការសរសេរ ស៊ីអេសអេស", "Writing CSS"]
+    ]
+  },
+  {
+    "id": "01",
+    "scene": "css_syntax_intro",
+    "chunk": 1,
+    "vo": "ជាដំបូង យើងមកនិយាយអំពី ស៊ីអេសអេស សុីនតាក់។ ស៊ីអេសអេស ប្រើ រូល Structure ដើម្បីកំណត់ Style ទៅលើ អេចធីអឹមអិល អេលឺមិន។ ចឹងនៅក្នុង ស៊ីអេសអេស រូល មួយ គឺយើងមានបីផ្នែកសំខាន់ៗ គឺ សេឡិចទ័រ ប្រូភើធី ហើយនិង វ៉ាល្យូ ។",
+    "screen": "Show a CSS code editor. Display three animated labels: Selector, Property and Value. Connect each label to the CSS rule structure.",
+    "keywords": [
+      ["ស៊ីអេសអេស សុីនតាក់", "CSS Syntax"],
+      ["រូល Structure", "Rule Structure"],
+      ["សេឡិចទ័រ", "Selector"],
+      ["ប្រូភើធី", "Property"],
+      ["វ៉ាល្យូ", "Value"]
+    ]
+  },
+  {
+    "id": "02",
+    "scene": "css_syntax_example",
+    "chunk": 2,
+    "vo": "អូខេ នៅទីនេះ យើងមានឧទាហរណ៍មួយ គឺ ភី ហើយយើងកំណត់ ខាល័រ ស្មើ black។ ចឹង ភី នេះ គឺជា សេឡិចទ័រ ដែលប្រើសម្រាប់ជ្រើសរើស អេលឺមិន។ ចំណែកឯ ខាល័រ គឺជា ប្រូភើធី ដែលយើងចង់កែប្រែ ហើយ black គឺជា វ៉ាល្យូ ដែលជាតម្លៃរបស់ ប្រូភើធី។",
+    "screen": "Show code: p { color: black; }. Highlight p, color and black one by one. Display labels: Selector, Property and Value.",
+    "keywords": [
+      ["ភី", "p = Selector"],
+      ["ខាល័រ", "color = Property"],
+      ["black", "black = Value"],
+      ["សេឡិចទ័រ", "Selector"],
+      ["ប្រូភើធី", "Property"],
+      ["វ៉ាល្យូ", "Value"]
+    ]
+  },
+  {
+    "id": "03",
+    "scene": "css_selectors_intro",
+    "chunk": 3,
+    "vo": "អូខេ បន្ទាប់មក យើងមកនិយាយអំពី ស៊ីអេសអេស សេឡិចទ័រ។ សេឡិចទ័រ គឺជាវិធីដែល ស៊ីអេសអេស ប្រើសម្រាប់ជ្រើសរើស អេចធីអឹមអិល អេលឺមិន ដើម្បីដាក់ Style ទៅតាមអ្វីដែលយើងចង់បាន។ ហើយនៅក្នុងមេរៀននេះ យើងមាន សេឡិចទ័រ សំខាន់ៗចំនួនបួនប្រភេទ។",
+    "screen": "Show four animated cards: Element Selector, Class Selector, ID Selector and Grouping Selector.",
+    "keywords": [
+      ["ស៊ីអេសអេស សេឡិចទ័រ", "CSS Selectors"],
+      ["អេលឺមិន", "HTML Elements"],
+      ["បួនប្រភេទ", "4 Types of Selectors"]
+    ]
+  },
+  {
+    "id": "04",
+    "scene": "element_selector_intro",
+    "chunk": 4,
+    "vo": "ទីមួយ យើងមកនិយាយអំពី អេលឺមិន សេឡិចទ័រ។ អេលឺមិន សេឡិចទ័រ គឺជាការប្រើឈ្មោះ អេចធីអឹមអិល ថេក ដើម្បីកំណត់ Style ទៅលើ អេលឺមិន។",
+    "screen": "Show an HTML page with a paragraph element. Highlight the p tag and display the title: Element Selector.",
+    "keywords": [
+      ["អេលឺមិន សេឡិចទ័រ", "Element Selector"],
+      ["អេចធីអឹមអិល ថេក", "HTML Tag"],
+      ["កំណត់ Style", "Apply CSS Style"]
+    ]
+  },
+  {
+    "id": "05",
+    "scene": "element_selector_example",
+    "chunk": 5,
+    "vo": "ឧទាហរណ៍ នៅ ទី នេះ យើងមាន Paragraph អេលឺមិន មួយ។ ចឹងដើម្បីដាក់ Style ទៅឱ្យ អេលឺមិន នេះបាន គឺយើងគ្រាន់តែប្រើ ភី នៅក្នុង ស៊ីអេសអេស បែបនេះ។",
+    "screen": "Show HTML code: <p>Hello World</p>. Then show CSS code: p { color: red; }. Highlight the p selector.",
+    "keywords": [
+      ["Paragraph", "Paragraph"],
+      ["អេលឺមិន", "Element"],
+      ["ភី", "p"],
+      ["ខាល័រ រេដ", "color: red;"]
+    ]
+  },
+  {
+    "id": "06",
+    "scene": "element_selector_result",
+    "chunk": 6,
+    "vo": "ចឹងយើងឃើញហើយ លទ្ធផលរបស់យើង គឺអក្សរ Paragraph ចេញមកជាពណ៌ក្រហម។ នេះហើយគឺជាការប្រើ អេលឺមិន សេឡិចទ័រ។",
+    "screen": "Show browser preview with the paragraph text in red. Split screen showing CSS code and browser result.",
+    "keywords": [
+      ["លទ្ធផល", "Result"],
+      ["ពណ៌ក្រហម", "Red Color"],
+      ["អេលឺមិន សេឡិចទ័រ", "Element Selector"]
+    ]
+  },
+  {
+    "id": "07",
+    "scene": "class_selector_intro",
+    "chunk": 7,
+    "vo": "ហើយទីពីរ គឺ ខ្លាស សេឡិចទ័រ។ ខ្លាស សេឡិចទ័រ ប្រើសញ្ញា ដត ឬសញ្ញាចុច ហើយយើងអាចប្រើ ខ្លាស ដូចគ្នានេះ ទៅលើ អេលឺមិន ច្រើនបាន។",
+    "screen": "Show the title Class Selector. Display a dot symbol and multiple HTML elements sharing the same class name.",
+    "keywords": [
+      ["ខ្លាស សេឡិចទ័រ", "Class Selector"],
+      ["ដត", "."],
+      ["អេលឺមិន ច្រើន", "Multiple Elements"]
+    ]
+  },
+  {
+    "id": "08",
+    "scene": "class_selector_example",
+    "chunk": 8,
+    "vo": "ឧទាហរណ៍ នៅទី នេះ យើងមាន Paragraph អេលឺមិន មួយ។ ហើយយើងបង្កើត អាត្រ៊ីប៊្យូត មួយឈ្មោះថា ខ្លាស នៅក្នុង អេលឺមិន នេះ។ ចឹងដើម្បីដាក់ Style ទៅឱ្យ ខ្លាស នេះបាន គឺយើងសរសេរសញ្ញា ដត ហើយបន្តដោយឈ្មោះ ខ្លាស បែបនេះ។",
+    "screen": "Show HTML code: <p class=\"title\">Hello World</p>. Highlight class=\"title\". Then show CSS: .title { color: blue; }. Highlight the dot and class name.",
+    "keywords": [
+      ["អាត្រ៊ីប៊្យូត", "Attribute"],
+      ["ខ្លាស", "class"],
+      ["ដត", "."],
+      ["ទីថល", "title"],
+      [".title", "Class Selector"]
+    ]
+  },
+  {
+    "id": "09",
+    "scene": "class_selector_result",
+    "chunk": 9,
+    "vo": "អូខេ ឥឡូវនេះយើងឃើញហើយ លទ្ធផលរបស់យើង គឺអក្សរប្រែទៅជាពណ៌ខៀវ។ នេះហើយគឺជាការប្រើ ខ្លាស សេឡិចទ័រ។",
+    "screen": "Show browser preview with Hello World displayed in blue. Highlight the class selector in the CSS code.",
+    "keywords": [
+      ["លទ្ធផល", "Result"],
+      ["ពណ៌ខៀវ", "Blue Color"],
+      ["ខ្លាស សេឡិចទ័រ", "Class Selector"]
+    ]
+  },
+  {
+    "id": "10",
+    "scene": "id_selector_intro",
+    "chunk": 10,
+    "vo": "ហើយទីបី គឺ អាយឌី សេឡិចទ័រ។ អាយឌី សេឡិចទ័រ ប្រើសញ្ញា ទ្រង់ជ្រូក ហើយប្រើសម្រាប់ជ្រើសរើស អេលឺមិន មួយ។ ជាទូទៅ យើងគួរប្រើឈ្មោះ អាយឌី តែមួយគត់នៅក្នុង អេចធីអឹមអិល ផេក មួយ។",
+    "screen": "Show the title ID Selector. Display a hash symbol and highlight one unique HTML element.",
+    "keywords": [
+      ["អាយឌី សេឡិចទ័រ", "ID Selector"],
+      ["ទ្រង់ជ្រូក", "#"],
+      ["អេលឺមិន មួយ", "One Element"],
+      ["អាយឌី តែមួយគត់", "Unique ID"]
+    ]
+  },
+  {
+    "id": "11",
+    "scene": "id_selector_example",
+    "chunk": 11,
+    "vo": "ឧទាហរណ៍ នៅទីនេះ យើងមាន Paragraph អេលឺមិន មួយ ហើយយើងបង្កើត អាត្រ៊ីប៊្យូត មួយឈ្មោះថា អាយឌី នៅក្នុង អេលឺមិន នេះ។ ចឹងដើម្បីដាក់ Style ទៅឱ្យ អាយឌី នេះបាន គឺយើងសរសេរសញ្ញា ទ្រង់ជ្រូក ហើយបន្តដោយឈ្មោះ អាយឌី បែបនេះ។",
+    "screen": "Show HTML code: <p id=\"message\">Hello World</p>. Highlight id=\"message\". Then show CSS: #message { color: green; }. Highlight the hash and ID name.",
+    "keywords": [
+      ["អាយឌី", "id"],
+      ["អាត្រ៊ីប៊្យូត", "Attribute"],
+      ["ទ្រង់ជ្រូក", "#"],
+      ["មេសសេក", "message"],
+      ["#message", "ID Selector"]
+    ]
+  },
+  {
+    "id": "12",
+    "scene": "id_selector_result",
+    "chunk": 12,
+    "vo": "ចឹងយើងឃើញហើយ លទ្ធផលរបស់យើង គឺអក្សរប្រែទៅជាពណ៌បៃតង។ នេះហើយគឺជាការប្រើ អាយឌី សេឡិចទ័រ។",
+    "screen": "Show browser preview with Hello World displayed in green. Split screen showing the ID attribute and ID selector.",
+    "keywords": [
+      ["លទ្ធផល", "Result"],
+      ["ពណ៌បៃតង", "Green Color"],
+      ["អាយឌី សេឡិចទ័រ", "ID Selector"]
+    ]
+  },
+  {
+    "id": "13",
+    "scene": "grouping_selector_intro",
+    "chunk": 13,
+    "vo": "ហើយទីបួន គឺ ហ្គ្រូភីង សេឡិចទ័រ។ ហ្គ្រូភីង សេឡិចទ័រ គឺអនុញ្ញាតឱ្យយើងជ្រើសរើស អេលឺមិន ច្រើន ក្នុងពេលតែមួយ ដើម្បីដាក់ Style ដូចគ្នា។",
+    "screen": "Show the title Grouping Selector. Display h1, h2 and p elements grouped together with a comma symbol.",
+    "keywords": [
+      ["ហ្គ្រូភីង សេឡិចទ័រ", "Grouping Selector"],
+      ["អេលឺមិន ច្រើន", "Multiple Elements"],
+      ["Style ដូចគ្នា", "Same Style"]
+    ]
+  },
+  {
+    "id": "14",
+    "scene": "grouping_selector_example",
+    "chunk": 14,
+    "vo": "ឧទាហរណ៍ នៅទីនេះ យើងមានបី អេលឺមិន គឺ អេចមួយ អេចពីរ ហើយនិង ភី។ ចឹងបើសិនយើងចង់ឱ្យ អេលឺមិន ទាំងបីនេះមាន Style ដូចគ្នា គឺយើងសរសេរឈ្មោះ អេលឺមិន នីមួយៗ ហើយបំបែកពីគ្នាដោយសញ្ញា ខមម៉ា បែបនេះ។",
+    "screen": "Show HTML code containing h1, h2 and p. Then show CSS code: h1, h2, p { color: purple; }. Highlight each selector and the comma separators.",
+    "keywords": [
+      ["អេចមួយ", "h1"],
+      ["អេចពីរ", "h2"],
+      ["ភី", "p"],
+      ["ខមម៉ា", ","],
+      ["ហ្គ្រូភីង សេឡិចទ័រ", "Grouping Selector"]
+    ]
+  },
+  {
+    "id": "15",
+    "scene": "grouping_selector_result",
+    "chunk": 15,
+    "vo": "ចឹងយើងឃើញហើយ អេលឺមិន ទាំងបីរបស់យើង គឺមានពណ៌ដូចគ្នា។ នេះហើយគឺជាការប្រើ ហ្គ្រូភីង សេឡិចទ័រ។",
+    "screen": "Show browser preview with h1, h2 and paragraph all displayed in purple. Highlight the three elements together.",
+    "keywords": [
+      ["អេលឺមិន ទាំងបី", "h1, h2, p"],
+      ["ពណ៌ដូចគ្នា", "Same Color"],
+      ["ហ្គ្រូភីង សេឡិចទ័រ", "Grouping Selector"]
+    ]
+  },
+  {
+    "id": "16",
+    "scene": "summary",
+    "chunk": 16,
+    "vo": "អូខេ សរុបមក នៅក្នុងមេរៀននេះ យើងបានសិក្សាអំពី ស៊ីអេសអេស សុីនតាក់ ដែលមាន សេឡិចទ័រ ប្រូភើធី ហើយនិង វ៉ាល្យូ។ ហើយយើងក៏បានស្គាល់ ស៊ីអេសអេស សេឡិចទ័រ សំខាន់ៗចំនួនបួន គឺ អេលឺមិន សេឡិចទ័រ ខ្លាស សេឡិចទ័រ អាយឌី សេឡិចទ័រ ហើយនិង ហ្គ្រូភីង សេឡិចទ័រ។ ចឹងយើងបានយល់ហើយពីរបៀបប្រើ ស៊ីអេសអេស ដើម្បីដាក់ Style ទៅលើ អេចធីអឹមអិល តាមរយៈ សេឡិចទ័រ។ ជួបគ្នានៅវីដេអូបន្ទាប់ទៀត សូមអរគុណ!",
+    "screen": "Show a complete webpage with styled heading and paragraphs. Recap CSS Syntax: Selector, Property, Value. Then show four selector cards: Element, Class, ID and Grouping Selector. Teacher waves goodbye. End screen: THANK YOU FOR WATCHING.",
+    "keywords": [
+      ["ស៊ីអេសអេស សុីនតាក់", "CSS Syntax"],
+      ["សេឡិចទ័រ ប្រូភើធី វ៉ាល្យូ", "Selector, Property, Value"],
+      ["អេលឺមិន សេឡិចទ័រ", "Element Selector"],
+      ["ខ្លាស សេឡិចទ័រ", "Class Selector"],
+      ["អាយឌី សេឡិចទ័រ", "ID Selector"],
+      ["ហ្គ្រូភីង សេឡិចទ័រ", "Grouping Selector"],
+      ["សូមអរគុណ", "Thank You"]
+    ]
+  }
+]
