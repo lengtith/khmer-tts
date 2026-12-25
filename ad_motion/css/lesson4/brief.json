@@ -1,0 +1,372 @@
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា! 👋 នៅក្នុងមេរៀននេះ យើងនឹងមកសិក្សាអំពី CSS Colors និង Backgrounds ដែលជាផ្នែកសំខាន់មួយក្នុងការរចនា Website ឱ្យមានពណ៌ស្រស់ស្អាត និងមើលទៅទាក់ទាញ។ តោះ! យើងចាប់ផ្តើមសិក្សាទាំងអស់គ្នា!",
+    "screen": "A beautiful website appears · Colorful elements animate onto the page · Title 'CSS Colors & Backgrounds'",
+    "keywords": [
+      { "kh": "ពណ៌", "en": "Colors" },
+      { "kh": "ផ្ទៃខាងក្រោយ", "en": "Backgrounds" }
+    ]
+  },
+  {
+    "id": "01",
+    "scene": "what-is-css-color",
+    "chunk": 1,
+    "vo": "ជាដំបូង យើងត្រូវយល់ជាមុនសិនថា CSS Colors គឺជាការកំណត់ពណ៌ទៅលើ HTML Elements ដូចជា ពណ៌អក្សរ ពណ៌ចំណងជើង និងពណ៌របស់ធាតុផ្សេងៗនៅលើ Website។",
+    "screen": "Show a webpage with different colored headings, paragraphs, and buttons · Highlight text elements with different colors",
+    "keywords": [
+      { "kh": "ពណ៌អក្សរ", "en": "Text Color" },
+      { "kh": "HTML Elements", "en": "HTML Elements" }
+    ]
+  },
+  {
+    "id": "02",
+    "scene": "color-names",
+    "chunk": 2,
+    "vo": "ដំបូងយើងមកសិក្សាអំពីការកំណត់ពណ៌ដោយប្រើ Color Names។ CSS អនុញ្ញាតឱ្យយើងប្រើឈ្មោះពណ៌ដោយផ្ទាល់ ដូចជា red, blue, green និងពណ៌ផ្សេងៗជាច្រើនទៀត។",
+    "screen": "Display color name examples · Red, Blue, Green · Each color appears on a sample paragraph",
+    "keywords": [
+      { "kh": "ឈ្មោះពណ៌", "en": "Color Names" },
+      { "kh": "ក្រហម", "en": "Red" },
+      { "kh": "ខៀវ", "en": "Blue" },
+      { "kh": "បៃតង", "en": "Green" }
+    ]
+  },
+  {
+    "id": "03",
+    "scene": "color-names-example",
+    "chunk": 3,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ p ដែលជា Selector សម្រាប់ជ្រើសរើស Paragraph Element ហើយប្រើ color Property ដើម្បីកំណត់ពណ៌អក្សរឱ្យទៅជា green។",
+    "screen": "Open CSS code editor · Type the following code · Highlight selector, property, and value",
+    "keywords": [
+      { "kh": "Selector", "en": "p" },
+      { "kh": "Property", "en": "color" },
+      { "kh": "តម្លៃពណ៌", "en": "green" }
+    ]
+  },
+  {
+    "id": "04",
+    "scene": "color-names-result",
+    "chunk": 4,
+    "vo": "ដូច្នេះ នៅពេលយើងដំណើរការ Code នេះ យើងនឹងឃើញអក្សរ Paragraph បង្ហាញជាពណ៌បៃតង។ ហើយយើងក៏អាចប្តូរទៅប្រើឈ្មោះពណ៌ផ្សេងៗទៀតបានផងដែរ។",
+    "screen": "Show the paragraph result in green · Change green to red and blue · Preview each result",
+    "keywords": [
+      { "kh": "លទ្ធផល", "en": "Result" },
+      { "kh": "ពណ៌បៃតង", "en": "Green" }
+    ]
+  },
+  {
+    "id": "05",
+    "scene": "ហិចសា-colors",
+    "chunk": 5,
+    "vo": "បន្ទាប់មក យើងមកសិក្សាអំពី ហិចសា Colors។ ហិចសា Color គឺជាវិធីមួយទៀតសម្រាប់កំណត់ពណ៌នៅក្នុង CSS ដោយប្រើលេខ និងអក្សរ ហើយវាត្រូវចាប់ផ្តើមដោយសញ្ញា ទ្រង់ជ្រូក។",
+    "screen": "Show a ហិចសា color palette · Zoom in on a ហិចសា color code such as #0000ff · Highlight the # symbol",
+    "keywords": [
+      { "kh": "កូដពណ៌ ហិចសា", "en": "ហិចសា Colors" },
+      { "kh": "សញ្ញា Hash", "en": "#" }
+    ]
+  },
+  {
+    "id": "06",
+    "scene": "ហិចសា-colors-format",
+    "chunk": 6,
+    "vo": "ជាទូទៅ ហិចសា Color មានទម្រង់ជា ៦ តួអក្សរ ដែលអាចប្រើលេខពីសូន្យដល់លេខប្រាំបួន និងអក្សរ A ដល់ F។ ឧទាហរណ៍ #0000ff គឺជាកូដពណ៌ខៀវ។",
+    "screen": "Display ហិចសា format #0000ff · Highlight six characters · Show blue color preview",
+    "keywords": [
+      { "kh": "ទម្រង់កូដពណ៌", "en": "ហិចសា Format" },
+      { "kh": "៦ តួអក្សរ", "en": "6 Characters" },
+      { "kh": "កូដពណ៌ខៀវ", "en": "#0000ff" }
+    ]
+  },
+  {
+    "id": "07",
+    "scene": "ហិចសា-colors-example",
+    "chunk": 7,
+    "vo": "ឥឡូវយើងមើលឧទាហរណ៍ Code ខាងក្រោម។ នៅទីនេះ យើងប្រើ h1 Selector ដើម្បីជ្រើសរើស Heading Element ហើយប្រើ color Property ជាមួយតម្លៃ #ff0000 ដើម្បីកំណត់ពណ៌អក្សរទៅជាពណ៌ក្រហម។",
+    "screen": "Show CSS code editor · Type h1 selector with color: #ff0000 · Highlight the ហិចសា value",
+    "keywords": [
+      { "kh": "Heading", "en": "h1" },
+      { "kh": "Property", "en": "color" },
+      { "kh": "កូដពណ៌ក្រហម", "en": "#ff0000" }
+    ]
+  },
+  {
+    "id": "08",
+    "scene": "ហិចសា-colors-result",
+    "chunk": 8,
+    "vo": "នៅពេលយើងដំណើរការ Code នេះ អក្សរ Heading នឹងបង្ហាញជាពណ៌ក្រហម។ ហើយយើងក៏អាចប្រើ ហិចសា Color ផ្សេងៗទៀត ដើម្បីបង្កើតពណ៌តាមតម្រូវការរបស់យើងបានដូចគ្នា។",
+    "screen": "Show heading in red · Change ហិចសា values to different colors · Preview the results",
+    "keywords": [
+      { "kh": "ពណ៌ក្រហម", "en": "Red" },
+      { "kh": "លទ្ធផល", "en": "Result" }
+    ]
+  },
+  {
+    "id": "09",
+    "scene": "rgb-colors",
+    "chunk": 9,
+    "vo": "បន្ទាប់ទៀត យើងមកសិក្សាអំពី RGB Colors។ RGB គឺមកពីពាក្យ Red, Green និង Blue ដែលមានន័យថា ពណ៌ក្រហម ពណ៌បៃតង និងពណ៌ខៀវ។",
+    "screen": "Show three color circles · Red, Green, Blue · Combine the three colors into an RGB color illustration",
+    "keywords": [
+      { "kh": "ពណ៌ក្រហម", "en": "Red" },
+      { "kh": "ពណ៌បៃតង", "en": "Green" },
+      { "kh": "ពណ៌ខៀវ", "en": "Blue" },
+      { "kh": "RGB", "en": "RGB Colors" }
+    ]
+  },
+  {
+    "id": "10",
+    "scene": "rgb-colors-format",
+    "chunk": 10,
+    "vo": "RGB មានទម្រង់ជា rgb ដែលមានតម្លៃចំនួនបីនៅខាងក្នុង គឺ Red, Green និង Blue។ តម្លៃនីមួយៗស្ថិតនៅចន្លោះពីសូន្យដល់ពីររយហាសិបប្រាំ។ តម្លៃសូន្យមានន័យថា មិនបញ្ចេញពណ៌នោះទេ ហើយតម្លៃពីររយហាសិបប្រាំមានន័យថា បញ្ចេញពណ៌នោះខ្លាំងបំផុត។",
+    "screen": "Display rgb(red, green, blue) syntax · Animate values from 0 to 255 · Show color intensity changes",
+    "keywords": [
+      { "kh": "ទម្រង់ RGB", "en": "rgb(red, green, blue)" },
+      { "kh": "តម្លៃអប្បបរមា", "en": "0" },
+      { "kh": "តម្លៃអតិបរមា", "en": "255" }
+    ]
+  },
+  {
+    "id": "11",
+    "scene": "rgb-colors-example",
+    "chunk": 11,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ p Selector ហើយកំណត់ color Property ជា rgb(0, 0, 255)។ មានន័យថា Red មានតម្លៃសូន្យ Green មានតម្លៃសូន្យ និង Blue មានតម្លៃពីររយហាសិបប្រាំ។ ដូច្នេះ វានឹងបង្ហាញជាពណ៌ខៀវ។",
+    "screen": "Show CSS code editor · Type color: rgb(0, 0, 255) · Highlight each RGB number",
+    "keywords": [
+      { "kh": "Red", "en": "0" },
+      { "kh": "Green", "en": "0" },
+      { "kh": "Blue", "en": "255" },
+      { "kh": "ពណ៌ខៀវ", "en": "Blue" }
+    ]
+  },
+  {
+    "id": "12",
+    "scene": "rgb-colors-result",
+    "chunk": 12,
+    "vo": "នៅពេលយើងដំណើរការ Code នេះ អក្សរ Paragraph នឹងបង្ហាញជាពណ៌ខៀវ។ យើងអាចផ្លាស់ប្តូរតម្លៃ RGB ទាំងបី ដើម្បីបង្កើតពណ៌ផ្សេងៗតាមដែលយើងចង់បាន។",
+    "screen": "Show blue paragraph result · Change RGB values · Preview red, green, and purple results",
+    "keywords": [
+      { "kh": "តម្លៃ RGB", "en": "RGB Values" },
+      { "kh": "ពណ៌ខុសៗគ្នា", "en": "Different Colors" }
+    ]
+  },
+  {
+    "id": "13",
+    "scene": "background-color",
+    "chunk": 13,
+    "vo": "ឥឡូវយើងមកសិក្សាអំពី Background Color។ CSS អាចកំណត់ពណ៌ផ្ទៃខាងក្រោយរបស់ HTML Elements បាន តាមរយៈ background-color Property។",
+    "screen": "Show a webpage with a plain white background · Change the entire background to blue · Highlight the background area",
+    "keywords": [
+      { "kh": "ពណ៌ផ្ទៃខាងក្រោយ", "en": "Background Color" },
+      { "kh": "Property", "en": "background-color" }
+    ]
+  },
+  {
+    "id": "14",
+    "scene": "background-color-example",
+    "chunk": 14,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ body Selector ហើយកំណត់ background-color ជា blue។ មានន័យថា យើងកំពុងកំណត់ពណ៌ផ្ទៃខាងក្រោយរបស់ Body ទាំងមូលឱ្យទៅជាពណ៌ខៀវ។",
+    "screen": "Show CSS code editor · Type body { background-color: blue; } · Highlight the property and value",
+    "keywords": [
+      { "kh": "Body Selector", "en": "body" },
+      { "kh": "Property", "en": "background-color" },
+      { "kh": "តម្លៃ", "en": "blue" }
+    ]
+  },
+  {
+    "id": "15",
+    "scene": "background-color-result",
+    "chunk": 15,
+    "vo": "នៅពេលយើងដំណើរការ Code នេះ ផ្ទៃខាងក្រោយរបស់ Website នឹងប្រែទៅជាពណ៌ខៀវ។ ហើយយើងក៏អាចប្រើ Color Names, ហិចសា Colors ឬ RGB Colors ដើម្បីកំណត់ Background Color បានដូចគ្នា។",
+    "screen": "Show the full webpage with blue background · Switch between color name, ហិចសា, and RGB examples",
+    "keywords": [
+      { "kh": "ផ្ទៃខាងក្រោយ", "en": "Background" },
+      { "kh": "កូដពណ៌", "en": "ហិចសា / RGB" }
+    ]
+  },
+  {
+    "id": "16",
+    "scene": "background-image",
+    "chunk": 16,
+    "vo": "បន្ទាប់មក យើងមកសិក្សាអំពី Background Image។ ក្រៅពីការកំណត់ពណ៌ផ្ទៃខាងក្រោយ យើងក៏អាចប្រើរូបភាពមកធ្វើជាផ្ទៃខាងក្រោយរបស់ Website បានផងដែរ។",
+    "screen": "Show a plain webpage · A beautiful background image fades in behind the content",
+    "keywords": [
+      { "kh": "រូបភាពផ្ទៃខាងក្រោយ", "en": "Background Image" }
+    ]
+  },
+  {
+    "id": "17",
+    "scene": "background-image-example",
+    "chunk": 17,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ background-image Property ដើម្បីកំណត់រូបភាពផ្ទៃខាងក្រោយ ហើយប្រើ url ដើម្បីបញ្ជាក់ទីតាំងរបស់រូបភាពដែលយើងចង់ប្រើ។ នៅទីនេះ យើងប្រើរូបភាពដែលមានឈ្មោះថា background.jpg។",
+    "screen": "Show CSS code editor · Type background-image: url(\"background.jpg\"); · Highlight the property and image path",
+    "keywords": [
+      { "kh": "Property", "en": "background-image" },
+      { "kh": "ទីតាំងរូបភាព", "en": "url()" },
+      { "kh": "ឈ្មោះរូបភាព", "en": "background.jpg" }
+    ]
+  },
+  {
+    "id": "18",
+    "scene": "background-image-result",
+    "chunk": 18,
+    "vo": "ដូច្នេះ នៅពេលយើងដំណើរការ Code នេះ រូបភាព background.jpg នឹងបង្ហាញជាផ្ទៃខាងក្រោយរបស់ Body។",
+    "screen": "Preview the webpage with background.jpg displayed behind the content",
+    "keywords": [
+      { "kh": "រូបភាពផ្ទៃខាងក្រោយ", "en": "Background Image" },
+      { "kh": "Body", "en": "body" }
+    ]
+  },
+  {
+    "id": "19",
+    "scene": "background-size-position",
+    "chunk": 19,
+    "vo": "បន្ទាប់ទៀត យើងមកសិក្សាអំពី Background Size និង Background Position។ Property ទាំងពីរនេះប្រើសម្រាប់កំណត់ទំហំ និងទីតាំងរបស់រូបភាព Background ឱ្យសមស្របទៅនឹងផ្ទៃដែលយើងចង់បង្ហាញ។",
+    "screen": "Show a background image in different sizes and positions · Highlight size and position controls",
+    "keywords": [
+      { "kh": "ទំហំរូបភាព", "en": "Background Size" },
+      { "kh": "ទីតាំងរូបភាព", "en": "Background Position" }
+    ]
+  },
+  {
+    "id": "20",
+    "scene": "background-size-position-example",
+    "chunk": 20,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ background-size: cover ដើម្បីធ្វើឱ្យរូបភាពពង្រីក ឬបង្រួមទៅតាមផ្ទៃដែលត្រូវបង្ហាញ ដោយគ្របដណ្តប់ផ្ទៃទាំងមូល។ ហើយ background-position: center គឺប្រើសម្រាប់ដាក់រូបភាពនៅចំកណ្តាល។",
+    "screen": "Show CSS code editor · Type background-size: cover and background-position: center · Highlight each property",
+    "keywords": [
+      { "kh": "គ្របដណ្តប់ផ្ទៃ", "en": "cover" },
+      { "kh": "ទីតាំងកណ្តាល", "en": "center" }
+    ]
+  },
+  {
+    "id": "21",
+    "scene": "background-size-position-result",
+    "chunk": 21,
+    "vo": "នៅពេលយើងដំណើរការ Code នេះ រូបភាពនឹងត្រូវបានកំណត់ឱ្យគ្របដណ្តប់ផ្ទៃ ហើយបង្ហាញនៅចំកណ្តាល។ វាជួយឱ្យ Background Image មើលទៅស្អាត និងសមស្របទៅនឹងទំហំផ្ទៃរបស់ Website។",
+    "screen": "Preview full-screen background image · Demonstrate cover and center positioning",
+    "keywords": [
+      { "kh": "លទ្ធផល", "en": "Result" },
+      { "kh": "រូបភាពពេញផ្ទៃ", "en": "Cover" },
+      { "kh": "កណ្តាល", "en": "Center" }
+    ]
+  },
+  {
+    "id": "22",
+    "scene": "background-repeat",
+    "chunk": 22,
+    "vo": "បន្ទាប់មក យើងមកសិក្សាអំពី Background Repeat។ background-repeat Property ប្រើសម្រាប់កំណត់ថា រូបភាព Background ត្រូវបង្ហាញដដែលៗ ឬបង្ហាញតែម្តង។ តម្លៃ Default របស់វាគឺ repeat ដែលមានន័យថា រូបភាពនឹងបង្ហាញដដែលៗ។",
+    "screen": "Show a small background pattern repeated across a webpage · Highlight the repeated image pattern",
+    "keywords": [
+      { "kh": "ការបង្ហាញរូបភាពដដែលៗ", "en": "Background Repeat" },
+      { "kh": "តម្លៃលំនាំដើម", "en": "Default: repeat" }
+    ]
+  },
+  {
+    "id": "23",
+    "scene": "background-repeat-values",
+    "chunk": 23,
+    "vo": "Background Repeat មានតម្លៃសំខាន់ៗចំនួនបួន។ ទីមួយ repeat គឺបង្ហាញរូបភាពដដែលៗទាំងផ្ដេក និងបញ្ឈរ។ ទីពីរ no-repeat គឺមិនឱ្យរូបភាពបង្ហាញដដែលៗទេ។ ទីបី repeat-x គឺបង្ហាញដដែលៗតាមទិសផ្ដេក។ ហើយទីបួន repeat-y គឺបង្ហាញដដែលៗតាមទិសបញ្ឈរ។",
+    "screen": "Display four background repeat demonstrations side by side · repeat · no-repeat · repeat-x · repeat-y · Animate each pattern",
+    "keywords": [
+      { "kh": "បង្ហាញដដែលៗ", "en": "repeat" },
+      { "kh": "មិនបង្ហាញដដែលៗ", "en": "no-repeat" },
+      { "kh": "ទិសផ្ដេក", "en": "repeat-x" },
+      { "kh": "ទិសបញ្ឈរ", "en": "repeat-y" }
+    ]
+  },
+  {
+    "id": "24",
+    "scene": "background-repeat-example",
+    "chunk": 24,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ background-image ដើម្បីដាក់រូបភាព ហើយប្រើ background-repeat: no-repeat ដើម្បីកំណត់ឱ្យរូបភាពបង្ហាញតែម្តង ដោយមិនចម្លងឡើងវិញទេ។",
+    "screen": "Show CSS code editor · Type background-image and background-repeat: no-repeat · Highlight no-repeat",
+    "keywords": [
+      { "kh": "រូបភាព Background", "en": "background-image" },
+      { "kh": "មិនចម្លងរូបភាព", "en": "no-repeat" }
+    ]
+  },
+  {
+    "id": "25",
+    "scene": "background-repeat-result",
+    "chunk": 25,
+    "vo": "ដូច្នេះ នៅពេលយើងដំណើរការ Code នេះ រូបភាព Background នឹងបង្ហាញតែមួយកន្លែងប៉ុណ្ណោះ ហើយមិនបង្ហាញដដែលៗនៅផ្នែកផ្សេងទៀតនោះទេ។",
+    "screen": "Preview a single background image without repetition · Compare with the default repeat behavior",
+    "keywords": [
+      { "kh": "បង្ហាញតែម្តង", "en": "no-repeat" },
+      { "kh": "លទ្ធផល", "en": "Result" }
+    ]
+  },
+  {
+    "id": "26",
+    "scene": "background-attachment",
+    "chunk": 26,
+    "vo": "បន្ទាប់ទៀត យើងមកសិក្សាអំពី Background Attachment។ background-attachment Property ប្រើសម្រាប់កំណត់ពីរបៀបដែល Background Image ផ្លាស់ទី ឬនៅថេរ នៅពេលយើង Scroll ទំព័រ Website។",
+    "screen": "Show a long webpage · Scroll down while observing the background image behavior",
+    "keywords": [
+      { "kh": "ការកំណត់ទីតាំង Background", "en": "Background Attachment" },
+      { "kh": "រំកិលទំព័រ", "en": "Scroll" }
+    ]
+  },
+  {
+    "id": "27",
+    "scene": "background-attachment-values",
+    "chunk": 27,
+    "vo": "Background Attachment មានតម្លៃសំខាន់ៗដូចជា scroll និង fixed។ scroll គឺជាតម្លៃ Default ដែលអនុញ្ញាតឱ្យ Background ផ្លាស់ទីទៅតាមការរំកិលទំព័រ។ ចំណែក fixed គឺរក្សា Background Image ឱ្យនៅទីតាំងថេរនៅពេលយើង Scroll ទំព័រ។",
+    "screen": "Split screen comparison · Left: background-attachment: scroll · Right: background-attachment: fixed · Scroll both pages",
+    "keywords": [
+      { "kh": "ផ្លាស់ទីតាមទំព័រ", "en": "scroll" },
+      { "kh": "នៅទីតាំងថេរ", "en": "fixed" }
+    ]
+  },
+  {
+    "id": "28",
+    "scene": "background-attachment-example",
+    "chunk": 28,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ background-image ដើម្បីដាក់រូបភាព Background ហើយប្រើ background-attachment: fixed ដើម្បីកំណត់ឱ្យរូបភាពនៅទីតាំងថេរ នៅពេលយើង Scroll ទំព័រ។",
+    "screen": "Show CSS code editor · Type background-image and background-attachment: fixed · Highlight fixed",
+    "keywords": [
+      { "kh": "រូបភាព Background", "en": "background-image" },
+      { "kh": "នៅទីតាំងថេរ", "en": "fixed" }
+    ]
+  },
+  {
+    "id": "29",
+    "scene": "background-attachment-result",
+    "chunk": 29,
+    "vo": "នៅពេលយើងដំណើរការ Code នេះ ហើយធ្វើការ Scroll ទំព័រ យើងនឹងឃើញថា Background Image នៅតែរក្សាទីតាំងរបស់វា ខណៈដែលមាតិកានៅលើទំព័រផ្លាស់ទី។",
+    "screen": "Preview a long webpage · Scroll down · Keep the background visually fixed while page content moves",
+    "keywords": [
+      { "kh": "ផ្ទៃខាងក្រោយនៅថេរ", "en": "Fixed Background" },
+      { "kh": "មាតិកាទំព័រ", "en": "Page Content" }
+    ]
+  },
+  {
+    "id": "30",
+    "scene": "summary",
+    "chunk": 30,
+    "vo": "ជាចុងក្រោយ សូមសង្ខេបមេរៀននេះបន្តិច។ ថ្ងៃនេះ យើងបានសិក្សាអំពីការកំណត់ពណ៌ដោយប្រើ Color Names, ហិចសា Colors និង RGB Colors។ ហើយយើងក៏បានសិក្សាអំពី Background Color, Background Image, Background Size, Background Position, Background Repeat និង Background Attachment ផងដែរ។",
+    "screen": "Show a summary board · Display all CSS properties with short labels · Highlight each topic one by one",
+    "keywords": [
+      { "kh": "ឈ្មោះពណ៌", "en": "Color Names" },
+      { "kh": "កូដពណ៌", "en": "ហិចសា / RGB" },
+      { "kh": "ពណ៌ផ្ទៃខាងក្រោយ", "en": "Background Color" },
+      { "kh": "រូបភាពផ្ទៃខាងក្រោយ", "en": "Background Image" },
+      { "kh": "ការកំណត់ Background", "en": "Background Properties" }
+    ]
+  },
+  {
+    "id": "31",
+    "scene": "outro",
+    "chunk": 31,
+    "vo": "ការយល់ដឹងអំពី CSS Colors និង Backgrounds នឹងជួយឱ្យយើងអាចរចនា Website ឱ្យមានពណ៌ស្រស់ស្អាត និងមានភាពទាក់ទាញកាន់តែខ្លាំង។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់! 👋",
+    "screen": "Show the completed beautiful website · Display 'Thank You for Watching' · Fade out with next lesson teaser",
+    "keywords": [
+      { "kh": "CSS Colors", "en": "CSS Colors" },
+      { "kh": "CSS Backgrounds", "en": "CSS Backgrounds" },
+      { "kh": "មេរៀនបន្ទាប់", "en": "Next Lesson" }
+    ]
+  }
+]

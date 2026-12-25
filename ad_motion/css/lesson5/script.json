@@ -3,7 +3,7 @@
     "id": "00",
     "scene": "introduction",
     "chunk": 0,
-    "vo": "សួស្តីអ្នកទាំងអស់គ្នា! 👋 នៅក្នុងមេរៀននេះ យើងនឹងមកសិក្សាអំពី CSS Typography និង Text Styling ដែលជួយឱ្យអត្ថបទនៅលើ Website មានភាពស្រស់ស្អាត ងាយស្រួលអាន និងមានរចនាប័ទ្មកាន់តែប្រសើរ។ តោះ! យើងចាប់ផ្តើមសិក្សាទាំងអស់គ្នា!",
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា! នៅក្នុងមេរៀននេះ យើងនឹងមកសិក្សាអំពី CSS Typography និង Text Styling ដែលជួយឱ្យអត្ថបទនៅលើ Website មានភាពស្រស់ស្អាត ងាយស្រួលអាន និងមានរចនាប័ទ្មកាន់តែប្រសើរ។ តោះ! យើងចាប់ផ្តើមសិក្សាទាំងអស់គ្នា!",
     "screen": "Show a beautiful website with different text styles · Animate headings and paragraphs · Title 'CSS Typography & Text Styling'",
     "keywords": [
       { "kh": "ការរចនាអក្សរ", "en": "Typography" },
@@ -26,11 +26,10 @@
     "id": "02",
     "scene": "font-family",
     "chunk": 2,
-    "vo": "ដំបូង យើងមកសិក្សាអំពី font-family។ font-family គឺជា Property ដែលប្រើសម្រាប់កំណត់ប្រភេទអក្សរ ឬ Font Style ដែលយើងចង់ប្រើនៅលើ Website។",
+    "vo": "ទីមួយ យើងមកសិក្សាអំពី font-family។ font-family គឺជា Property ដែលប្រើសម្រាប់កំណត់ប្រភេទអក្សរ ដែលយើងចង់ប្រើនៅលើ Website។",
     "screen": "Show the same paragraph in different fonts · Arial · Times New Roman · Monospace · Highlight font-family",
     "keywords": [
-      { "kh": "ប្រភេទអក្សរ", "en": "font-family" },
-      { "kh": "រចនាប័ទ្មអក្សរ", "en": "Font Style" }
+      { "kh": "ប្រភេទអក្សរ", "en": "font-family" }
     ]
   },
   {
@@ -72,7 +71,7 @@
     "id": "06",
     "scene": "font-size-units",
     "chunk": 6,
-    "vo": "សម្រាប់ font-size យើងមានខ្នាតសំខាន់ៗដែលប្រើញឹកញាប់ចំនួនបី គឺ px ដែលហៅថា Pixel, em ដែលអាស្រ័យលើទំហំអក្សររបស់ Parent Element និង rem ដែលអាស្រ័យលើទំហំអក្សររបស់ Root Element។",
+    "vo": "សម្រាប់ font-size យើងមានខ្នាតសំខាន់ៗដែលប្រើញឹកញាប់ចំនួនបី គឺ ភីអិច ដែលហៅថា Pixel, អុី អឹម ដែលអាស្រ័យលើទំហំអក្សររបស់ Parent Element និង អរ អី អឹម ដែលអាស្រ័យលើទំហំអក្សររបស់ Root Element។",
     "screen": "Display three typography units side by side · px · em · rem · Animate their relationships",
     "keywords": [
       { "kh": "ភីកសែល", "en": "px" },
@@ -84,7 +83,7 @@
     "id": "07",
     "scene": "font-size-px",
     "chunk": 7,
-    "vo": "ដំបូង យើងមកសិក្សាអំពី px ឬ Pixel។ px គឺជាខ្នាតសម្រាប់កំណត់ទំហំអក្សរ ដែលមានតម្លៃជាក់លាក់។ ឧទាហរណ៍ 16px, 20px ឬ 30px។ នៅក្នុង Browser ជាទូទៅ Default Font Size របស់អក្សរគឺ 16px។",
+    "vo": "ដំបូង យើងមកសិក្សាអំពី ភីអិច ឬ Pixel។ px គឺជាខ្នាតសម្រាប់កំណត់ទំហំអក្សរ ដែលមានតម្លៃជាក់លាក់។ ឧទាហរណ៍ 16px, 20px ឬ 30px។ នៅក្នុង Browser ជាទូទៅ Default Font Size របស់អក្សរគឺ 16px។",
     "screen": "Show three text examples · 16px · 20px · 30px · Visually compare their sizes",
     "keywords": [
       { "kh": "ខ្នាតភីកសែល", "en": "px" },
@@ -119,7 +118,7 @@
     "id": "10",
     "scene": "font-size-em",
     "chunk": 10,
-    "vo": "បន្ទាប់ទៀត យើងមកសិក្សាអំពី em។ em គឺជាខ្នាតដែលប្រើសម្រាប់កំណត់ទំហំអក្សរ ដោយយោងទៅតាមទំហំអក្សររបស់ Parent Element ឬ Element មេរបស់វា។",
+    "vo": "បន្ទាប់មក យើងមកសិក្សាអំពី អុី អឹម។ អុី អឹម គឺជាខ្នាតដែលប្រើសម្រាប់កំណត់ទំហំអក្សរ ដោយយោងទៅតាមទំហំអក្សររបស់ Parent Element ឬ Element មេរបស់វា។",
     "screen": "Show a body element containing a paragraph · Label body as Parent and p as Child · Highlight em",
     "keywords": [
       { "kh": "ខ្នាត em", "en": "em" },
@@ -144,8 +143,8 @@
     "id": "12",
     "scene": "font-size-em-calculation",
     "chunk": 12,
-    "vo": "ដោយសារ 1em មានន័យថា ស្មើនឹងទំហំអក្សររបស់ Parent Element ដូច្នេះ Paragraph របស់យើងនឹងមានទំហំ 25px។ ប៉ុន្តែ បើយើងប្តូរទៅជា 2em វានឹងមានទំហំ 50px ព្រោះយើងយក 2 គុណនឹង 25px។",
-    "screen": "Display calculation 1em × 25px = 25px · Change to 2em · Animate calculation 2 × 25px = 50px",
+    "vo": "ដោយសារ 1​អុី អឹម មានន័យថា ស្មើនឹងទំហំអក្សររបស់ Parent Element ដូច្នេះ Paragraph របស់យើងនឹងមានទំហំ 25 Pixel។ ប៉ុន្តែ បើយើងប្តូរទៅជា 2 អុី អឹម វានឹងមានទំហំ 50 Pixel ព្រោះយើងយក 2 គុណនឹង 25 Pixel។",
+    "screen": "Display calculation 1em × 25px = 25px · Change to 2em · Ani​​mate calculation 2 × 25px = 50px",
     "keywords": [
       { "kh": "១ ដងនៃ Parent", "en": "1em = 25px" },
       { "kh": "២ ដងនៃ Parent", "en": "2em = 50px" }
@@ -155,7 +154,7 @@
     "id": "13",
     "scene": "font-size-rem",
     "chunk": 13,
-    "vo": "ខ្នាតមួយទៀតគឺ rem ដែលមានន័យថា Root em។ ខ្នាតនេះខុសពី em ព្រោះវាមិនយកទំហំអក្សររបស់ Parent Element មកគណនាទេ ប៉ុន្តែវាយោងទៅតាមទំហំអក្សររបស់ Root Element ដែលជា HTML Element។",
+    "vo": "ខ្នាតមួយទៀតគឺ អរ អុី អឹម ដែលមានន័យថា Root អរ អុី អឹម។ ខ្នាតនេះខុសពី អុី អឹម ព្រោះវាមិនយកទំហំអក្សររបស់ Parent Element មកគណនាទេ ប៉ុន្តែវាយោងទៅតាមទំហំអក្សររបស់ Root Element ដែលជា អេច ធី អឹម អិល Element។",
     "screen": "Show HTML document structure · Highlight html as Root Element · Show body and p nested inside",
     "keywords": [
       { "kh": "ខ្នាត rem", "en": "rem" },
@@ -167,7 +166,7 @@
     "id": "14",
     "scene": "font-size-rem-example",
     "chunk": 14,
-    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងបន្ថែម html Selector នៅក្នុង CSS ហើយកំណត់ font-size ឱ្យមានទំហំ 16px។ បន្ទាប់មក យើងកំណត់ font-size របស់ Paragraph ជា 1rem។",
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងបន្ថែម html Selector នៅក្នុង CSS ហើយកំណត់ font-size ឱ្យមានទំហំ 16px។ បន្ទាប់មក យើងកំណត់ font-size របស់ Paragraph ជា 1 អរ អុី អឹម។",
     "screen": "Show CSS code editor · Type html { font-size: 16px; } · Type p { font-size: 1rem; } · Highlight both values",
     "keywords": [
       { "kh": "Root Selector", "en": "html" },
@@ -179,7 +178,7 @@
     "id": "15",
     "scene": "font-size-rem-calculation",
     "chunk": 15,
-    "vo": "ដោយសារ Root Element របស់យើងមានទំហំ 16px ដូច្នេះ 1rem ស្មើនឹង 16px។ ហើយបើយើងប្តូរទៅជា 2rem វានឹងស្មើនឹង 32px ព្រោះយើងយក 2 គុណនឹង 16px។",
+    "vo": "ដោយសារ Root Element របស់យើងមានទំហំ 16 Pixel ដូច្នេះ 1 អរ អុី អឹម ស្មើនឹង 16 Pixel។ ហើយបើយើងប្តូរទៅជា 2 អរ អុី អឹម វានឹងស្មើនឹង 32 Pixel ព្រោះយើងយក 2 គុណនឹង 16 Pixel។",
     "screen": "Display calculation 1rem × 16px = 16px · Change to 2rem · Animate calculation 2 × 16px = 32px",
     "keywords": [
       { "kh": "១ rem", "en": "1rem = 16px" },
@@ -190,7 +189,7 @@
     "id": "16",
     "scene": "font-size-em-rem-comparison",
     "chunk": 16,
-    "vo": "ឥឡូវយើងមកប្រៀបធៀប em និង rem។ នៅពេលយើងប្តូរទំហំអក្សររបស់ body ទៅជា 100px Paragraph ដែលប្រើ em អាចផ្លាស់ប្តូរទំហំតាម Parent របស់វា។ ប៉ុន្តែ Paragraph ដែលប្រើ rem នៅតែយោងទៅតាមទំហំរបស់ html ដដែល។ នេះគឺជាភាពខុសគ្នាសំខាន់រវាង em និង rem។",
+    "vo": "ឥឡូវយើងមកប្រៀបធៀប អុី អឹម និង អរ អុី អឹម។ នៅពេលយើងប្តូរទំហំអក្សររបស់ body ទៅជា 100px Paragraph ដែលប្រើ អុី អឹម នឹងផ្លាស់ប្តូរទំហំតាម Parent របស់វា។ ប៉ុន្តែ Paragraph ដែលប្រើ អរ អុី អឹម នៅតែយោងទៅតាមទំហំរបស់ html ដដែល។ នេះគឺជាភាពខុសគ្នាសំខាន់រវាង អុី អឹម និង អរ អុី អឹម។",
     "screen": "Split screen comparison · Left: body 100px with p font-size: 1em · Right: html 16px with p font-size: 1rem · Highlight the different results",
     "keywords": [
       { "kh": "អាស្រ័យលើ Parent", "en": "em" },
@@ -250,7 +249,7 @@
     "id": "21",
     "scene": "text-align-values",
     "chunk": 21,
-    "vo": "តម្លៃសំខាន់ៗរបស់ text-align មានដូចជា left សម្រាប់តម្រឹមអត្ថបទទៅខាងឆ្វេង center សម្រាប់ដាក់អត្ថបទនៅចំកណ្ដាល និង right សម្រាប់តម្រឹមអត្ថបទទៅខាងស្ដាំ។ តម្លៃ Default ជាទូទៅគឺនៅខាងឆ្វេងសម្រាប់ទំព័រដែលប្រើទិសអក្សរពីឆ្វេងទៅស្ដាំ។",
+    "vo": "តម្លៃសំខាន់ៗរបស់ text-align មានដូចជា left សម្រាប់តម្រឹមអត្ថបទទៅខាងឆ្វេង។ center សម្រាប់ដាក់អត្ថបទនៅចំកណ្ដាល។ និង right សម្រាប់តម្រឹមអត្ថបទទៅខាងស្ដាំ។ តម្លៃ Default ជាទូទៅគឺនៅខាងឆ្វេងសម្រាប់ទំព័រដែលប្រើទិសអក្សរពីឆ្វេងទៅស្ដាំ។",
     "screen": "Display three text alignment examples side by side · Left · Center · Right · Highlight each alignment",
     "keywords": [
       { "kh": "តម្រឹមឆ្វេង", "en": "left" },
@@ -297,8 +296,8 @@
     "id": "25",
     "scene": "text-decoration-example",
     "chunk": 25,
-    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ p Selector ហើយកំណត់ text-decoration ជា none។ មានន័យថា អត្ថបទ Paragraph នឹងមិនមានបន្ទាត់តុបតែងនៅលើអក្សរទេ។",
-    "screen": "Show CSS code editor · Type p { text-decoration: none; } · Highlight none · Preview plain text",
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ a Selector ហើយកំណត់ text-decoration ជា none។ ជាទូទៅ Link មានបន្ទាត់នៅពីក្រោមអក្សរ។ ដូច្នេះ នៅពេលយើងប្រើ none បន្ទាត់នោះនឹងបាត់ទៅ។",
+    "screen": "Show CSS code editor · Show a link with its default underline · Type a { text-decoration: none; } · Highlight none · Preview the link without the underline",
     "keywords": [
       { "kh": "Property", "en": "text-decoration" },
       { "kh": "គ្មានបន្ទាត់", "en": "none" }
@@ -308,7 +307,7 @@
     "id": "26",
     "scene": "line-height",
     "chunk": 26,
-    "vo": "បន្ទាប់ទៀត យើងមកសិក្សាអំពី line-height។ line-height គឺជា Property ដែលប្រើសម្រាប់កំណត់គម្លាតរវាងបន្ទាត់នៃអត្ថបទ ដើម្បីធ្វើឱ្យ Paragraph មានភាពស្រួលអាន និងមិនមើលទៅចង្អៀតពេក។",
+    "vo": "បន្ទាប់មកទៀត យើងមកសិក្សាអំពី line-height។ line-height គឺជា Property ដែលប្រើសម្រាប់កំណត់គម្លាតរវាងបន្ទាត់នៃអត្ថបទ ដើម្បីធ្វើឱ្យ Paragraph ងាយស្រួលអាន និងមិនមើលទៅចង្អៀតពេក។",
     "screen": "Show a paragraph with tightly spaced lines · Increase the spacing between lines · Highlight line-height",
     "keywords": [
       { "kh": "គម្លាតបន្ទាត់", "en": "Line Height" },
@@ -353,7 +352,7 @@
     "id": "30",
     "scene": "letter-spacing-example",
     "chunk": 30,
-    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ h1 Selector ហើយកំណត់ letter-spacing ជា 2px។ មានន័យថា យើងកំពុងបន្ថែមគម្លាតរវាងអក្សរនីមួយៗចំនួន 2 Pixel។",
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ អេច 1 Selector ហើយកំណត់ letter-spacing ជា 2 Pexcel។ មានន័យថា យើងកំពុងបន្ថែមគម្លាតរវាងអក្សរនីមួយៗចំនួន 2 Pixel។",
     "screen": "Show CSS code editor · Type h1 { letter-spacing: 2px; } · Highlight 2px",
     "keywords": [
       { "kh": "Heading", "en": "h1" },
@@ -365,7 +364,7 @@
     "id": "31",
     "scene": "letter-spacing-result",
     "chunk": 31,
-    "vo": "នៅពេលយើងដំណើរការ Code នេះ អក្សរនីមួយៗនៅក្នុង Heading នឹងមានគម្លាតពីគ្នាកាន់តែច្បាស់។ ហើយយើងក៏អាចកំណត់តម្លៃផ្សេងៗដូចជា 3px, 4px ឬតម្លៃផ្សេងទៀតតាមការរចនារបស់យើង។",
+    "vo": "នៅពេលយើងដំណើរការ Code នេះ អក្សរនីមួយៗនៅក្នុង Heading នឹងមានគម្លាតពីគ្នាកាន់តែច្បាស់។ ហើយយើងក៏អាចកំណត់តម្លៃផ្សេងៗដូចជា 3 Pexcel, 4 Pexcel ឬតម្លៃផ្សេងទៀតតាមការរចនារបស់យើង។",
     "screen": "Preview heading with 2px letter spacing · Change to 4px · Compare normal and expanded letter spacing",
     "keywords": [
       { "kh": "គម្លាតអក្សរ", "en": "Letter Spacing" },
@@ -392,7 +391,7 @@
     "id": "33",
     "scene": "outro",
     "chunk": 33,
-    "vo": "ការយល់ដឹងអំពី Typography និង Text Styling នឹងជួយឱ្យយើងអាចរចនាអត្ថបទនៅលើ Website ឱ្យមានភាពស្រស់ស្អាត ងាយស្រួលអាន និងមានលក្ខណៈវិជ្ជាជីវៈកាន់តែប្រសើរ។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់! 👋",
+    "vo": "ការយល់ដឹងអំពី Typography និង Text Styling នឹងជួយឱ្យយើងអាចរចនាអត្ថបទនៅលើ Website ឱ្យមានភាពស្រស់ស្អាត​ និង ងាយស្រួលអាន។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់!",
     "screen": "Show the completed beautiful website with styled typography · Display 'Thank You for Watching' · Fade out",
     "keywords": [
       { "kh": "ការរចនាអក្សរ", "en": "Typography" },

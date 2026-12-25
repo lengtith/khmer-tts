@@ -3,7 +3,7 @@
     "id": "00",
     "scene": "introduction",
     "chunk": 0,
-    "vo": "សួស្តីអ្នកទាំងអស់គ្នា! 👋 នៅក្នុងមេរៀននេះ យើងនឹងមកសិក្សាអំពី CSS Colors និង Backgrounds ដែលជាផ្នែកសំខាន់មួយក្នុងការរចនា Website ឱ្យមានពណ៌ស្រស់ស្អាត និងមើលទៅទាក់ទាញ។ តោះ! យើងចាប់ផ្តើមសិក្សាទាំងអស់គ្នា!",
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា! នៅក្នុងមេរៀននេះ យើងនឹងមកសិក្សាអំពី CSS Colors និង Backgrounds ដែលជាផ្នែកសំខាន់មួយក្នុងការរចនា Website ឱ្យមានពណ៌ស្រស់ស្អាត និងមើលទៅទាក់ទាញ។ តោះ! យើងចាប់ផ្តើមសិក្សាទាំងអស់គ្នា!",
     "screen": "A beautiful website appears · Colorful elements animate onto the page · Title 'CSS Colors & Backgrounds'",
     "keywords": [
       { "kh": "ពណ៌", "en": "Colors" },
@@ -361,7 +361,7 @@
     "id": "31",
     "scene": "outro",
     "chunk": 31,
-    "vo": "ការយល់ដឹងអំពី CSS Colors និង Backgrounds នឹងជួយឱ្យយើងអាចរចនា Website ឱ្យមានពណ៌ស្រស់ស្អាត និងមានភាពទាក់ទាញកាន់តែខ្លាំង។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់! 👋",
+    "vo": "ការយល់ដឹងអំពី CSS Colors និង Backgrounds នឹងជួយឱ្យយើងអាចរចនា Website ឱ្យមានពណ៌ស្រស់ស្អាត និងមានភាពទាក់ទាញកាន់តែខ្លាំង។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់!",
     "screen": "Show the completed beautiful website · Display 'Thank You for Watching' · Fade out with next lesson teaser",
     "keywords": [
       { "kh": "CSS Colors", "en": "CSS Colors" },
