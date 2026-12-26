@@ -244,7 +244,7 @@ def s_notequal(img, lt, dur):
 
 
 def s_logic(img, lt, dur):
-    num_head(img, 2, "Logical Operators", LILAC); ts = [at("logic", w, dur) - .1 for w in ("គឺ និង", "ឬ មិន", "មិន។")]
+    num_head(img, 2, "Logical Operators", LILAC); ts = [at("logic", w, dur) - .1 for w in ("និង។", "ឬ។", "មិន។")]
     for i, (s, n, kh, c) in enumerate((("&&", "AND", "និង", SKY), ("||", "OR", "ឬ", GOLD), ("!", "NOT", "មិន", ORANGE))):
         x, k = 350 + i * 610, pop(lt, ts[i])
         if not slot(img, x, 500, 550, 600, lt, k, 46): continue
@@ -379,7 +379,7 @@ CHAPTERS = {"compare": SKY, "assign": ORANGE, "logic": LILAC, "game": MINT, "rec
 # soft pop when the voice reaches these phrases
 POPS = {"review": ["សញ្ញាសម្រាប់", "វិធីសរសេរ", "ការភ្ជាប់"], "today": ["ប្រៀបធៀប", "ផ្សំ"], "compare": ["ស្មើគ្នា", "ធំជាង", "តូចជាង"], "bool": ["true", "false"], "bigger": ["true", "false"],
         "orequal": ["true", "false"], "age": ["true", "false"], "assign": ["ដាក់តម្លៃ", "វាមិនមែន"], "loose": ["បម្លែង", "true"], "strict": ["ទាំងតម្លៃ", "និងប្រភេទទិន្នន័យ", "false"],
-        "prefer": ["ស្មើបីដង"], "notequal": ["សញ្ញាឧទាន", "សញ្ញាស្មើពីរដង", "true"], "logic": ["ផ្សំ", "បញ្ច្រាស", "គឺ និង", "ឬ មិន", "មិន។"], "and": ["true", "ទាំងពីរ", "លទ្ធផលគឺ false"],
+        "prefer": ["ស្មើបីដង"], "notequal": ["សញ្ញាឧទាន", "សញ្ញាស្មើពីរដង", "true"], "logic": ["ផ្សំ", "បញ្ច្រាស", "និង។", "ឬ។", "មិន។"], "and": ["true", "ទាំងពីរ", "លទ្ធផលគឺ false"],
         "andex": ["អាយុចាប់ពី", "ហើយត្រូវមាន", "true"], "or": ["true", "យ៉ាងហោច"], "orex": ["មិនមែន", "ប៉ុន្តែ", "ដូច្នេះ"], "not": ["ពី true", "ពី false"], "notex": ["សញ្ញាឧទាន", "true"],
         "game": ["ដប់ពិន្ទុ", "ពិន្ទុសរុប"], "gamecheck": ["true", "false"], "gameplay": ["នៅសល់", "true", "អាចលេង"], "recap": ["សញ្ញាប្រៀបធៀប", "យើងគួរប្រើ", "ហើយ សញ្ញា"], "outro": ["សម្រេចចិត្ត", "តាមលក្ខខណ្ឌ"]}
 
