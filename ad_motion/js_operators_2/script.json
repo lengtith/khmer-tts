@@ -1,0 +1,396 @@
+[
+  {
+    "id": "00",
+    "scene": "title",
+    "chunk": 0,
+    "vo": "សួស្ដីម្ដងទៀតអ្នកទាំងអស់គ្នា! ស្វាគមន៍មកកាន់មេរៀនទីប្រាំមួយ ភាគទីពីរ។",
+    "screen": "LESSON 06 | Operators in JavaScript | Part 2 | សញ្ញាប្រមាណវិធី ក្នុង JavaScript",
+    "keywords": []
+  },
+  {
+    "id": "01",
+    "scene": "review",
+    "chunk": 1,
+    "vo": "នៅភាគទីមួយ យើងបានរៀនពីសញ្ញាសម្រាប់គណនា វិធីសរសេរកូដឱ្យខ្លី និងការភ្ជាប់ ស្ទ្រីង។",
+    "screen": "Part 1: + - * / % | += ++ | \"A\" + \"B\"",
+    "keywords": [
+      [
+        "ស្ទ្រីង",
+        "String"
+      ]
+    ]
+  },
+  {
+    "id": "02",
+    "scene": "today",
+    "chunk": 2,
+    "vo": "ថ្ងៃនេះ យើងនឹងរៀនពីរបៀបឱ្យ ចាវ៉ាស្គ្រីប ប្រៀបធៀបតម្លៃ និងផ្សំលក្ខខណ្ឌ។",
+    "screen": "Today's Lesson | 1 Comparison | 2 Logical",
+    "keywords": [
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ]
+    ]
+  },
+  {
+    "id": "03",
+    "scene": "compare",
+    "chunk": 3,
+    "vo": "ដំបូង គឺ សញ្ញាប្រៀបធៀប។ យើងប្រើវាដើម្បីប្រៀបធៀបតម្លៃពីរ ថាតើវាស្មើគ្នា ធំជាង ឬតូចជាង។",
+    "screen": "1 Comparison Operators | 10 ? 5",
+    "keywords": [
+      [
+        "សញ្ញាប្រៀបធៀប",
+        "Comparison Operators"
+      ]
+    ]
+  },
+  {
+    "id": "04",
+    "scene": "bool",
+    "chunk": 4,
+    "vo": "លទ្ធផលនៃការប្រៀបធៀប គឺជា ប៊ូលៀន។ វាមានតែពីរប៉ុណ្ណោះ គឺ true មានន័យថា ពិត ឬ false មានន័យថា មិនពិត។",
+    "screen": "Result: Boolean | true = ពិត | false = មិនពិត",
+    "keywords": [
+      [
+        "ប៊ូលៀន",
+        "Boolean"
+      ],
+      [
+        "true",
+        "true"
+      ],
+      [
+        "false",
+        "false"
+      ]
+    ]
+  },
+  {
+    "id": "05",
+    "scene": "bigger",
+    "chunk": 5,
+    "vo": "ឧទាហរណ៍ ដប់ ធំជាងប្រាំ គឺ true។ ប្រាំបី តូចជាងបី គឺ false។",
+    "screen": "10 > 5 -> true | 8 < 3 -> false",
+    "keywords": [
+      [
+        "true",
+        "true"
+      ],
+      [
+        "false",
+        "false"
+      ]
+    ]
+  },
+  {
+    "id": "06",
+    "scene": "orequal",
+    "chunk": 6,
+    "vo": "យើងក៏មានសញ្ញា ធំជាងឬស្មើ និងតូចជាងឬស្មើ។ ប្រាំ ធំជាងឬស្មើប្រាំ គឺ true ព្រោះវាស្មើគ្នា។ បី តូចជាងឬស្មើពីរ គឺ false។",
+    "screen": "5 >= 5 -> true | 3 <= 2 -> false",
+    "keywords": [
+      [
+        "true",
+        "true"
+      ],
+      [
+        "false",
+        "false"
+      ]
+    ]
+  },
+  {
+    "id": "07",
+    "scene": "age",
+    "chunk": 7,
+    "vo": "តោះសាកល្បងជាមួយ អថេរមួយតំណាងឱ្យអាយុ ដែលមានតម្លៃ ស្មើនឹងដប់ប្រាំបី។ អាយុ ធំជាងឬស្មើដប់ប្រាំបី គឺ true។ ប៉ុន្តែ អាយុ ធំជាងម្ភៃ គឺ false។",
+    "screen": "let age = 18; | age >= 18 -> true | age > 20 -> false",
+    "keywords": [
+      [
+        "អថេរ",
+        "Variable"
+      ],
+      [
+        "true",
+        "true"
+      ],
+      [
+        "false",
+        "false"
+      ]
+    ]
+  },
+  {
+    "id": "08",
+    "scene": "assign",
+    "chunk": 8,
+    "vo": "ប្រយ័ត្នច្រឡំ! សញ្ញាស្មើមួយ ប្រើសម្រាប់ដាក់តម្លៃទៅក្នុង អថេរ។ វាមិនមែនប្រើសម្រាប់ប្រៀបធៀបតម្លៃទេ។",
+    "screen": "= Store a Value | age = 18 | Not for Comparing",
+    "keywords": [
+      [
+        "អថេរ",
+        "Variable"
+      ]
+    ]
+  },
+  {
+    "id": "09",
+    "scene": "loose",
+    "chunk": 9,
+    "vo": "ដើម្បីធ្វើការប្រៀបធៀប យើងមានសញ្ញាស្មើពីរដង និងស្មើបីដង។ សញ្ញាស្មើពីរដង អាចបម្លែងប្រភេទទិន្នន័យមុនប្រៀបធៀប។ ដូច្នេះ លេខប្រាំ និងអក្សរប្រាំ គឺ true។",
+    "screen": "5 == \"5\" -> true | Number, String | Converts the Type First",
+    "keywords": [
+      [
+        "ប្រភេទទិន្នន័យ",
+        "Data Type"
+      ],
+      [
+        "true",
+        "true"
+      ]
+    ]
+  },
+  {
+    "id": "10",
+    "scene": "strict",
+    "chunk": 10,
+    "vo": "ចំណែកសញ្ញាស្មើបីដង គឺពិនិត្យទាំងតម្លៃ និងប្រភេទទិន្នន័យ។ លេខ និងអក្សរ មិនមែនជាប្រភេទតែមួយទេ ដូច្នេះលទ្ធផលគឺ false។",
+    "screen": "5 === \"5\" -> false | Value + Type",
+    "keywords": [
+      [
+        "ប្រភេទទិន្នន័យ",
+        "Data Type"
+      ],
+      [
+        "false",
+        "false"
+      ]
+    ]
+  },
+  {
+    "id": "11",
+    "scene": "prefer",
+    "chunk": 11,
+    "vo": "ដូច្នេះ ពេលប្រៀបធៀប យើងគួរប្រើសញ្ញាស្មើបីដង ដើម្បីកុំឱ្យមានកំហុសដែលយើងមិនបានគិតមុន។",
+    "screen": "Prefer ===",
+    "keywords": []
+  },
+  {
+    "id": "12",
+    "scene": "notequal",
+    "chunk": 12,
+    "vo": "បើយើងចង់ពិនិត្យថាតម្លៃមិនស្មើគ្នា យើងប្រើសញ្ញាឧទាន ជាមួយនឹងសញ្ញាស្មើពីរដង។ ឧទាហរណ៍ ប្រាំ មិនស្មើបី គឺ true។",
+    "screen": "!== Not Equal | 5 !== 3 -> true",
+    "keywords": [
+      [
+        "true",
+        "true"
+      ]
+    ]
+  },
+  {
+    "id": "13",
+    "scene": "logic",
+    "chunk": 13,
+    "vo": "បន្ទាប់មក គឺ សញ្ញាតក្កវិជ្ជា។ យើងប្រើវាដើម្បីផ្សំលក្ខខណ្ឌ ឬបញ្ច្រាសលទ្ធផល។ វាមានចំនួនបី គឺ និង ឬ មិន។",
+    "screen": "2 Logical Operators | AND && | OR || | NOT !",
+    "keywords": [
+      [
+        "សញ្ញាតក្កវិជ្ជា",
+        "Logical Operators"
+      ]
+    ]
+  },
+  {
+    "id": "14",
+    "scene": "and",
+    "chunk": 14,
+    "vo": "សញ្ញា និង ឱ្យលទ្ធផល true តែពេលលក្ខខណ្ឌទាំងពីរមានតម្លៃពិតដូចគ្នា។ បើមានមួយ false លទ្ធផលគឺ false។",
+    "screen": "AND && | true && true -> true | true && false -> false",
+    "keywords": [
+      [
+        "សញ្ញា និង",
+        "AND &&"
+      ],
+      [
+        "true",
+        "true"
+      ],
+      [
+        "false",
+        "false"
+      ]
+    ]
+  },
+  {
+    "id": "15",
+    "scene": "andex",
+    "chunk": 15,
+    "vo": "ឧទាហរណ៍ ដើម្បីចូលក្នុងកម្មវិធីបាន អ្នកត្រូវមានអាយុចាប់ពីដប់ប្រាំបីឆ្នាំឡើងទៅ ហើយត្រូវមានអត្តសញ្ញាណប័ណ្ណ។ បើអ្នកមានអាយុម្ភៃឆ្នាំ និងមានអត្តសញ្ញាណប័ណ្ណ នោះលទ្ធផលគឺ true។",
+    "screen": "let age = 20; let hasID = true; | age >= 18 && hasID -> true | ID Card",
+    "keywords": [
+      [
+        "អត្តសញ្ញាណប័ណ្ណ",
+        "ID Card"
+      ],
+      [
+        "true",
+        "true"
+      ]
+    ]
+  },
+  {
+    "id": "16",
+    "scene": "or",
+    "chunk": 16,
+    "vo": "សញ្ញា ឬ យើងសរសេរវាដោយបន្ទាត់ឈរពីរ។ វាឱ្យលទ្ធផល true ពេលមានលក្ខខណ្ឌយ៉ាងហោចណាស់មួយជា true។",
+    "screen": "OR || | true || false -> true | false || false -> false",
+    "keywords": [
+      [
+        "សញ្ញា ឬ",
+        "OR ||"
+      ],
+      [
+        "true",
+        "true"
+      ]
+    ]
+  },
+  {
+    "id": "17",
+    "scene": "orex",
+    "chunk": 17,
+    "vo": "ឧទាហរណ៍ ថ្ងៃនេះមិនមែនចុងសប្ដាហ៍ទេ ប៉ុន្តែជាថ្ងៃបុណ្យ។ ដូច្នេះ យើងនៅតែបានឈប់សម្រាក។",
+    "screen": "let isWeekend = false; let isHoliday = true; | isWeekend || isHoliday -> true",
+    "keywords": []
+  },
+  {
+    "id": "18",
+    "scene": "not",
+    "chunk": 18,
+    "vo": "សញ្ញា មិន សរសេរជាសញ្ញាឧទាន។ វាបញ្ច្រាសលទ្ធផល ពី true ទៅ false ឬពី false ទៅ true។",
+    "screen": "NOT ! | !true -> false | !false -> true",
+    "keywords": [
+      [
+        "សញ្ញា មិន",
+        "NOT !"
+      ],
+      [
+        "true",
+        "true"
+      ],
+      [
+        "false",
+        "false"
+      ]
+    ]
+  },
+  {
+    "id": "19",
+    "scene": "notex",
+    "chunk": 19,
+    "vo": "ឧទាហរណ៍ អ្នកប្រើមិនទាន់ Login ទេ គឺ false។ ប៉ុន្តែបើយើងដាក់សញ្ញាឧទានពីមុខ វានឹងក្លាយទៅជា true។",
+    "screen": "let isLoggedIn = false; | !isLoggedIn -> true",
+    "keywords": [
+      [
+        "Login",
+        "Login"
+      ],
+      [
+        "false",
+        "false"
+      ],
+      [
+        "true",
+        "true"
+      ]
+    ]
+  },
+  {
+    "id": "20",
+    "scene": "game",
+    "chunk": 20,
+    "vo": "ឥឡូវនេះ តោះប្រើសញ្ញាទាំងនេះក្នុងហ្គេមមួយ។ អ្នកលេងមានពិន្ទុប៉ែតសិបប្រាំ ហើយទទួលបានដប់ពិន្ទុទៀត។ ពិន្ទុសរុប គឺកៅសិបប្រាំ។",
+    "screen": "Game | let playerScore = 85; | playerScore += 10; -> 95",
+    "keywords": [
+      [
+        "ហ្គេម",
+        "Game"
+      ]
+    ]
+  },
+  {
+    "id": "21",
+    "scene": "gamecheck",
+    "chunk": 21,
+    "vo": "តើពិន្ទុដល់កៅសិបហើយឬនៅ? true។ តើស្មើពិន្ទុខ្ពស់បំផុត មួយរយ ហើយឬនៅ? false។",
+    "screen": "let highScore = 100; | playerScore >= 90 -> true | playerScore === highScore -> false",
+    "keywords": [
+      [
+        "true",
+        "true"
+      ],
+      [
+        "false",
+        "false"
+      ]
+    ]
+  },
+  {
+    "id": "22",
+    "scene": "gameplay",
+    "chunk": 22,
+    "vo": "ហ្គេមមិនទាន់ចប់ ហើយអ្នកលេងនៅសល់ជីវិតបី។ លក្ខខណ្ឌទាំងពីរគឺ true ដូច្នេះអ្នកលេងអាចលេងបន្តបាន។",
+    "screen": "let isGameOver = false; let livesLeft = 3; | !isGameOver && livesLeft > 0 -> true | Keep Playing",
+    "keywords": [
+      [
+        "ហ្គេម",
+        "Game"
+      ],
+      [
+        "true",
+        "true"
+      ]
+    ]
+  },
+  {
+    "id": "23",
+    "scene": "recap",
+    "chunk": 23,
+    "vo": "សរុបមក សញ្ញាប្រៀបធៀប ឱ្យលទ្ធផល true ឬ false។ យើងគួរប្រើសញ្ញាស្មើបីដង។ ហើយ សញ្ញាតក្កវិជ្ជា ជួយផ្សំលក្ខខណ្ឌ ឬបញ្ច្រាសលទ្ធផល។",
+    "screen": "What We Learned Today: > < >= <= Compare | === !== Value + Type | && || ! Logic",
+    "keywords": [
+      [
+        "សញ្ញាប្រៀបធៀប",
+        "Comparison Operators"
+      ],
+      [
+        "សញ្ញាតក្កវិជ្ជា",
+        "Logical Operators"
+      ],
+      [
+        "true",
+        "true"
+      ],
+      [
+        "false",
+        "false"
+      ]
+    ]
+  },
+  {
+    "id": "24",
+    "scene": "outro",
+    "chunk": 24,
+    "vo": "នៅវីដេអូបន្ទាប់ យើងនឹងរៀនពីរបៀបឱ្យ ចាវ៉ាស្គ្រីប ចេះសម្រេចចិត្ត តាមលក្ខខណ្ឌ។ ជួបគ្នាវីដេអូក្រោយ!",
+    "screen": "NEXT LESSON: Conditional Statements (if / else) | Seksaa Tech logo | ជួបគ្នាវីដេអូក្រោយ!",
+    "keywords": [
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ]
+    ]
+  }
+]
