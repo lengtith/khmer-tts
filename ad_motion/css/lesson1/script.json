@@ -243,7 +243,7 @@
   "id": "12",
   "scene": "external_css",
   "chunk": 12,
-  "vo": "របៀបទីបី គឺ អ៊ិចធើណល ស៊ីអេសអេស។ វាជាការសរសេរ ស៊ីអេសអេស នៅក្នុងឯកសារដាច់ដោយឡែក ដែលជាទូទៅយើងដាក់ឈ្មោះថា ស្តាយ ដត ស៊ីអេសអេស។ បន្ទាប់មក យើងភ្ជាប់ឯកសារនេះទៅ អេចធីអឹមអិល ដោយប្រើ ថេក លីង នៅក្នុងផ្នែក ហេដ។",
+  "vo": "របៀបទីបី គឺ អ៊ិចធើណល ស៊ីអេសអេស។ វាជាការសរសេរ ស៊ីអេសអេស នៅក្នុងឯកសារដាច់ដោយឡែក ដែលជាទូទៅយើងដាក់ឈ្មោះថា ស្តាយ ដត ស៊ីអេសអេស។ បន្ទាប់មក យើងភ្ជាប់ឯកសារនេះទៅ អេចធីអឹមអិល ដោយប្រើ ថេក លីង នៅក្នុងផ្នែក ហ៊ែដ។",
   "screen": "Show two separate files in VS Code: index.html and style.css. Display <link rel=\"stylesheet\" href=\"style.css\"> inside HTML head. Show the CSS file containing body { background-color: lightblue; }. Browser updates instantly.",
   "keywords": [
    [
@@ -259,7 +259,7 @@
     "<link>"
    ],
    [
-    "ហេដ",
+    "ហ៊ែដ",
     "<head>"
    ]
   ]

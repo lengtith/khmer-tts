@@ -11,14 +11,14 @@
     "scene": "content",
     "chunk": 1,
     "vo": "ដំបូងយើងមកស្គាល់ Content។ Content គឺជាផ្នែកខាងក្នុងរបស់ Element ដែលផ្ទុកអត្ថបទ។ រូបភាព ឬមាតិការផ្សេងៗដែលយើងចង់បង្ហាញនៅលើគេហទំព័រ។",
-    "screen": "Highlight the Content area in a Box Model diagram. Show a div with gray background, វីត 200px, and ហៃ 200px."
+    "screen": "Highlight the Content area in a Box Model diagram. Show a div with gray background, width 200px, and height 200px."
   },
   {
     "id": "02",
     "scene": "content-example",
     "chunk": 2,
     "vo": "ឧទាហរណ៍ នៅទីនេះយើងមាន ឌី អៃ វី មួយ ហើយយើងកំណត់ Style ឱ្យវា ដោយប្រើ background-color ជាពណ៌ប្រផេះ។​ វីត 200px និង ហៃ 200px។ ដូច្នេះយើងនឹងទទួលបានប្រអប់មួយដែលមានទទឹង និងកម្ពស់ 200px។",
-    "screen": "Display the CSS code: div { background-color: gray; វីត: 200px; ហៃ: 200px; }. Show the resulting gray box."
+    "screen": "Display the CSS code: div { background-color: gray; width: 200px; height: 200px; }. Show the resulting gray box."
   },
   {
     "id": "03",
@@ -64,14 +64,14 @@
   },
   {
     "id": "09",
-    "scene": "padding-shorthand",
+    "scene": "padding-shorthand-3",
     "chunk": 9,
     "vo": "បើកំណត់ padding: 20 Pixel 10 Pixel 5 Pixel។ នោះ 20 Pixel គឺខាងលើ 10 Pixel គឺខាងឆ្វេង និងខាងស្ដាំ ហើយ 5 Pixel គឺខាងក្រោម។",
     "screen": "Show padding: 20px 10px 5px. Animate the three values on the correct sides."
   },
   {
     "id": "10",
-    "scene": "padding-shorthand",
+    "scene": "padding-shorthand-4",
     "chunk": 10,
     "vo": "ហើយបើយើងកំណត់ padding: 20 Pixel 10 Pixel 5 Pixel 30 Pixel។ នោះតម្លៃទាំងបួនត្រូវតាមលំដាប់ គឺខាងលើ ខាងស្ដាំ ខាងក្រោម និងខាងឆ្វេង។",
     "screen": "Show padding: 20px 10px 5px 30px. Label each side: Top 20px, Right 10px, Bottom 5px, Left 30px."
@@ -99,21 +99,21 @@
   },
   {
     "id": "14",
-    "scene": "វីត-ហៃ",
+    "scene": "width-height",
     "chunk": 14,
     "vo": "បន្ទាប់មកយើងមកសិក្សាអំពី វីត និង ហៃ។ វីត ប្រើសម្រាប់កំណត់ទទឹងរបស់ Element ហើយ ហៃ ប្រើសម្រាប់កំណត់កម្ពស់របស់ Element។ តាមលំនាំដើម វាកំណត់ទំហំ Content ប៉ុណ្ណោះ ដោយមិនរាប់បញ្ចូល Padding និង Border ទេ។",
-    "screen": "Show a box and highlight its វីត and ហៃ dimensions. Display labels for វីត and ហៃ."
+    "screen": "Show a box and highlight its width and height dimensions. Display labels for width and height."
   },
   {
     "id": "15",
-    "scene": "វីត-ហៃ-example",
+    "scene": "width-height-example",
     "chunk": 15,
     "vo": "ឧទាហរណ៍ នៅទីនេះយើងកំណត់ វីត: 100% និង ហៃ: 150 Pixel។ មានន័យថា ប្រអប់របស់យើងមានទទឹងស្មើនឹង 100% នៃទំហំដែលវាអាចប្រើបាន ហើយមានកម្ពស់ 150 Pixel។",
-    "screen": "Display the CSS code: div { វីត: 100%; ហៃ: 150px; }. Show the box stretching to full available វីត."
+    "screen": "Display the CSS code: div { width: 100%; height: 150px; }. Show the box stretching to full available width."
   },
   {
     "id": "16",
-    "scene": "វីត-ហៃ-explanation",
+    "scene": "width-height-explanation",
     "chunk": 16,
     "vo": "ប៉ុន្តែបើយើងបន្ថែម Padding ឬ Border ទៀត ទំហំខាងក្រៅសរុបរបស់ប្រអប់នឹងកើនឡើង។ នេះដោយសារតែ វីត និង ហៃ តាមលំនាំដើម មិនរាប់បញ្ចូល Padding និង Border នោះទេ។",
     "screen": "Animate padding and border being added to a box. Show its outer dimensions becoming larger."

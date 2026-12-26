@@ -1,0 +1,170 @@
+[
+  {
+    "id": "00",
+    "scene": "hook",
+    "chunk": 0,
+    "vo": "តើអ្នកធ្លាប់សង្កេតឃើញទេថា នៅលើ Website មួយចំនួន មានប្រអប់ដែលមានស៊ុមស្អាតៗ ជ្រុងមូល និងមានស្រមោលធ្វើឱ្យមើលទៅទាក់ទាញ? តើគេប្រើ CSS អ្វីដើម្បីបង្កើតវា? នៅក្នុងមេរៀននេះ យើងនឹងមកសិក្សាអំពី Borders និង Shadows ក្នុង CSS។",
+    "screen": "Show several beautiful UI cards with borders, rounded corners and shadows. Display title 'Borders and Shadows'.",
+    "keywords": [["Website", "Website"], ["CSS", "CSS"], ["Borders", "Borders"], ["Shadows", "Shadows"]]
+  },
+  {
+    "id": "01",
+    "scene": "introduction",
+    "chunk": 1,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា។ ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី CSS Properties សំខាន់ៗចំនួនបួន គឺ Border, Border Radius, Box Shadow និង Text Shadow ដែលជួយឱ្យយើងរចនា User Interface ឬ UI នៅលើ Website ឱ្យកាន់តែស្អាត និងទាក់ទាញ។",
+    "screen": "Show four property names with simple animations: Border, Border Radius, Box Shadow, Text Shadow.",
+    "keywords": [["CSS Properties", "CSS Properties"], ["Border", "Border"], ["Border Radius", "Border Radius"], ["Box Shadow", "Box Shadow"], ["Text Shadow", "Text Shadow"], ["User Interface", "User Interface"], ["UI", "UI"], ["Website", "Website"]]
+  },
+  {
+    "id": "02",
+    "scene": "border",
+    "chunk": 2,
+    "vo": "ដំបូងយើងមកសិក្សាអំពី Border។ Border គឺជាបន្ទាត់ ឬស៊ុមដែលនៅជុំវិញ អេច ធី អឹម អិល Element។ យើងអាចកំណត់កម្រាស់ ប្រភេទ និងពណ៌របស់វាបានតាមតម្រូវការ។",
+    "screen": "Show a div element and highlight its four surrounding border edges.",
+    "keywords": [["Border", "Border"], ["អេច ធី អឹម អិល Element", "HTML Element"]]
+  },
+  {
+    "id": "03",
+    "scene": "border-example",
+    "chunk": 3,
+    "vo": "ឥឡូវនេះយើងមាន ឌី អៃ វី មួយ ហើយចង់បន្ថែមស៊ុមឱ្យវា។ ដូច្នេះយើងប្រើ Property ឈ្មោះថា border ហើយកំណត់តម្លៃ 2 Pixel សូរ លីត red។ នៅទីនេះ 2 Pixel គឺជាកម្រាស់របស់ស៊ុម សូរ លីត គឺជាប្រភេទបន្ទាត់ជាប់គ្នា និង red គឺជាពណ៌ក្រហម។",
+    "screen": "Show CSS code: div { border: 2px solid red; }. Highlight 2px, solid and red one by one. Show the resulting red border.",
+    "keywords": [["ឌី អៃ វី", "div"], ["Property", "Property"], ["border", "border"], ["2 Pixel", "2px"], ["សូរ លីត", "solid"], ["red", "red"]]
+  },
+  {
+    "id": "04",
+    "scene": "border-types",
+    "chunk": 4,
+    "vo": "ក្រៅពី សូរ លីត ដែលជាបន្ទាត់ជាប់គ្នា យើងក៏មានប្រភេទ Border ផ្សេងៗទៀតដូចជា dotted ដែលជាបន្ទាត់ចំណុចៗ dashed ដែលជាបន្ទាត់ដាច់ៗ និង double ដែលជាបន្ទាត់ពីរជាន់។ យើងអាចជ្រើសរើសប្រភេទណាមួយតាមការរចនារបស់យើង។",
+    "screen": "Show four boxes side by side with border styles: solid, dotted, dashed and double.",
+    "keywords": [["សូរ លីត", "solid"], ["Border", "Border"], ["dotted", "dotted"], ["dashed", "dashed"], ["double", "double"]]
+  },
+  {
+    "id": "05",
+    "scene": "border-radius",
+    "chunk": 5,
+    "vo": "បន្ទាប់មកគឺ Border Radius។ Property នេះប្រើសម្រាប់ធ្វើឱ្យជ្រុងរបស់ Element មានរាងមូល ឬកោង។ វាជួយឱ្យប្រអប់ Button និង Card មើលទៅទន់ និងស្អាតជាងមុន។",
+    "screen": "Show a square box transforming into a rounded box. Display property name border-radius.",
+    "keywords": [["Border Radius", "border-radius"], ["Property", "Property"], ["Element", "Element"], ["Button", "Button"], ["Card", "Card"]]
+  },
+  {
+    "id": "06",
+    "scene": "border-radius-example",
+    "chunk": 6,
+    "vo": "ឥឡូវនេះយើងចង់ធ្វើឱ្យជ្រុងទាំងបួនរបស់ ឌី អៃ វី មានរាងមូលស្មើៗគ្នា។ ដូច្នេះយើងប្រើ Property border-radius ហើយកំណត់តម្លៃ 10 Pixel។ មានន័យថាជ្រុងទាំងបួនរបស់វា នឹងមានកម្រិតកោង 10 Pixel ដូចគ្នា។",
+    "screen": "Show: div { border-radius: 10px; }. Highlight all four rounded corners.",
+    "keywords": [["ឌី អៃ វី", "div"], ["Property", "Property"], ["border-radius", "border-radius"], ["10 Pixel", "10px"]]
+  },
+  {
+    "id": "07",
+    "scene": "border-radius-two-values",
+    "chunk": 7,
+    "vo": "ប៉ុន្តែយើងក៏អាចកំណត់តម្លៃ Border Radius ឱ្យជ្រុងនីមួយៗមានភាពខុសគ្នាបានផងដែរ។ នៅពេលយើងកំណត់ពីរតម្លៃ គឺតម្លៃទីមួយសម្រាប់ជ្រុងខាងលើឆ្វេង និងខាងក្រោមស្តាំ ចំណែកតម្លៃទីពីរសម្រាប់ជ្រុងខាងលើស្តាំ និងខាងក្រោមឆ្វេង។",
+    "screen": "Show: border-radius: 10px 30px;. Highlight top-left and bottom-right as 10px, then top-right and bottom-left as 30px.",
+    "keywords": [["Border Radius", "border-radius"], ["ពីរតម្លៃ", "Two Values"]]
+  },
+  {
+    "id": "08",
+    "scene": "border-radius-three-values",
+    "chunk": 8,
+    "vo": "ចំណែកឯនៅពេលយើងកំណត់បីតម្លៃវិញ តម្លៃទីមួយសម្រាប់ជ្រុងខាងលើឆ្វេង តម្លៃទីពីរសម្រាប់ជ្រុងខាងលើស្តាំ និងខាងក្រោមឆ្វេង ហើយតម្លៃទីបីសម្រាប់ជ្រុងខាងក្រោមស្តាំ។",
+    "screen": "Show: border-radius: 10px 30px 3px;. Highlight the three groups of corners with their corresponding values.",
+    "keywords": [["បីតម្លៃ", "Three Values"]]
+  },
+  {
+    "id": "09",
+    "scene": "border-radius-four-values",
+    "chunk": 9,
+    "vo": "ហើយនៅពេលយើងកំណត់បួនតម្លៃ គឺតម្លៃនីមួយៗនឹងត្រូវបានកំណត់ទៅតាមលំដាប់ពីជ្រុងខាងលើឆ្វេង ខាងលើស្តាំ ខាងក្រោមស្តាំ និងខាងក្រោមឆ្វេង។ ឧទាហរណ៍ 10 Pixel 30 Pixel 3 Pixel 15 Pixel។",
+    "screen": "Show: border-radius: 10px 30px 3px 15px;. Highlight corners clockwise: top-left 10px, top-right 30px, bottom-right 3px, bottom-left 15px.",
+    "keywords": [["បួនតម្លៃ", "Four Values"], ["តាមលំដាប់", "Clockwise"], ["10 Pixel 30 Pixel 3 Pixel 15 Pixel", "10px 30px 3px 15px"]]
+  },
+  {
+    "id": "10",
+    "scene": "box-shadow",
+    "chunk": 10,
+    "vo": "បន្ទាប់មកយើងមកសិក្សាអំពី Box Shadow។ Box Shadow គឺជា Property ដែលប្រើសម្រាប់បន្ថែមស្រមោលទៅលើប្រអប់ ឬ Element ដើម្បីធ្វើឱ្យវាមើលទៅមានជម្រៅ និងលេចធ្លោជាងមុន។",
+    "screen": "Show a plain card with a shadow gradually appearing underneath it.",
+    "keywords": [["Box Shadow", "box-shadow"], ["Property", "Property"], ["Element", "Element"], ["ស្រមោល", "Shadow"]]
+  },
+  {
+    "id": "11",
+    "scene": "box-shadow-example",
+    "chunk": 11,
+    "vo": "ឥឡូវនេះយើងចង់ដាក់ស្រមោលឱ្យប្រអប់មួយនេះ។ ដូច្នេះយើងប្រើ Property box-shadow ហើយកំណត់តម្លៃ 5 Pixel 6 Pixel 10 Pixel gray។ តម្លៃទាំងនេះមានន័យថា 5 Pixel ជាចម្ងាយស្រមោលតាមទិសផ្ដេក 6 Pixel ជាចម្ងាយស្រមោលតាមទិសបញ្ឈរ 10 Pixel ជាកម្រិតព្រាលរបស់ស្រមោល និង gray គឺជាពណ៌របស់ស្រមោល។",
+    "screen": "Show: div { box-shadow: 5px 6px 10px gray; }. Highlight each value with arrows showing shadow direction and blur.",
+    "keywords": [["Property", "Property"], ["box-shadow", "box-shadow"], ["5 Pixel 6 Pixel 10 Pixel gray", "5px 6px 10px gray"], ["ទិសផ្ដេក", "Offset X"], ["ទិសបញ្ឈរ", "Offset Y"], ["កម្រិតព្រាល", "Blur"], ["ពណ៌របស់ស្រមោល", "Color"]]
+  },
+  {
+    "id": "12",
+    "scene": "box-shadow-horizontal",
+    "chunk": 12,
+    "vo": "យើងមកមើលតម្លៃដំបូង គឺ 5 Pixel ដែលប្រើសម្រាប់កំណត់ចម្ងាយស្រមោលទៅខាងឆ្វេង ឬខាងស្តាំ។ នៅពេលយើងប្តូរទៅជា 15 Pixel ស្រមោលនឹងផ្លាស់ទីទៅខាងស្តាំកាន់តែឆ្ងាយ។ ប៉ុន្តែបើកំណត់ជាតម្លៃអវិជ្ជមាន ឧទាហរណ៍ ដក 15 Pixel វានឹងផ្លាស់ទីទៅខាងឆ្វេងវិញ។",
+    "screen": "Animate horizontal shadow movement. Compare 15px and -15px.",
+    "keywords": [["5 Pixel", "5px"], ["ខាងឆ្វេង ឬខាងស្តាំ", "Horizontal Offset"], ["15 Pixel", "15px"], ["ដក 15 Pixel", "-15px"]]
+  },
+  {
+    "id": "13",
+    "scene": "box-shadow-vertical",
+    "chunk": 13,
+    "vo": "ចំណែកឯតម្លៃទីពីរ គឺប្រើសម្រាប់កំណត់ចម្ងាយស្រមោលតាមទិសបញ្ឈរ។ បើកំណត់ជា 20 Pixel ស្រមោលនឹងផ្លាស់ទីទៅខាងក្រោម។ ហើយបើកំណត់ជា ដក 20 Pixel វានឹងផ្លាស់ទីទៅខាងលើវិញ។",
+    "screen": "Animate vertical shadow movement. Compare 20px and -20px.",
+    "keywords": [["ទិសបញ្ឈរ", "Vertical Offset"], ["20 Pixel", "20px"], ["ខាងក្រោម", "Bottom"], ["ដក 20 Pixel", "-20px"], ["ខាងលើ", "Top"]]
+  },
+  {
+    "id": "14",
+    "scene": "box-shadow-blur",
+    "chunk": 14,
+    "vo": "តម្លៃទីបី គឺសម្រាប់កំណត់កម្រិតព្រាលរបស់ស្រមោល ឬ Blur Radius។ ប្រសិនបើយើងកំណត់ជា 0 Pixel ស្រមោលនឹងមានគែមច្បាស់។ ប៉ុន្តែនៅពេលបង្កើនទៅជា 10 Pixel ឬ 20 Pixel ស្រមោលនឹងកាន់តែព្រាល និងទន់ជាងមុន។",
+    "screen": "Show shadow blur comparison: 0px, 10px and 20px.",
+    "keywords": [["Blur Radius", "Blur Radius"], ["0 Pixel", "0px"], ["10 Pixel", "10px"], ["20 Pixel", "20px"]]
+  },
+  {
+    "id": "15",
+    "scene": "box-shadow-color",
+    "chunk": 15,
+    "vo": "ចំណែកឯតម្លៃចុងក្រោយ គឺសម្រាប់កំណត់ពណ៌របស់ស្រមោល។ យើងអាចប្រើពណ៌ធម្មតាដូចជា gray ឬ red ហើយក៏អាចប្រើពណ៌ប្រភេទ RGBA ដើម្បីគ្រប់គ្រងកម្រិតថ្លា ឬភាពស្រអាប់របស់ស្រមោលបានផងដែរ។",
+    "screen": "Show gray, red and rgba shadow color variations.",
+    "keywords": [["ពណ៌របស់ស្រមោល", "Shadow Color"], ["gray", "gray"], ["red", "red"], ["RGBA", "RGBA"], ["ភាពស្រអាប់", "Opacity"]]
+  },
+  {
+    "id": "16",
+    "scene": "box-shadow-rgba",
+    "chunk": 16,
+    "vo": "ឧទាហរណ៍នៅទីនេះ យើងកំណត់ box-shadow ដោយដាក់តម្លៃពីរដំបូងជាសូន្យ កម្រិតព្រាល 15 Pixel និងប្រើពណ៌ខ្មៅដែលមានភាពស្រអាប់ 30 ភាគរយ។ មានន័យថាស្រមោលមិនផ្លាស់ទីទៅឆ្វេង ស្តាំ លើ ឬក្រោមទេ ប៉ុន្តែវានឹងបង្ហាញជុំវិញប្រអប់។",
+    "screen": "Show: div { box-shadow: 0 0 15px rgba(0, 0, 0, 0.3); }. Highlight the shadow around the entire box.",
+    "keywords": [["box-shadow", "box-shadow"], ["សូន្យ", "0 0"], ["15 Pixel", "15px"], ["ពណ៌ខ្មៅ", "rgba(0, 0, 0, 0.3)"], ["30 ភាគរយ", "0.3 = 30%"]]
+  },
+  {
+    "id": "17",
+    "scene": "text-shadow",
+    "chunk": 17,
+    "vo": "បន្ទាប់មកគឺ Text Shadow។ Text Shadow មានមុខងារស្រដៀងគ្នាទៅនឹង Box Shadow ដែរ ប៉ុន្តែវាប្រើសម្រាប់បន្ថែមស្រមោលទៅលើអក្សរ ដើម្បីធ្វើឱ្យអត្ថបទមើលទៅលេចធ្លោ និងទាក់ទាញជាងមុន។",
+    "screen": "Show a plain heading transforming into text with a blue shadow.",
+    "keywords": [["Text Shadow", "text-shadow"], ["Box Shadow", "box-shadow"], ["អក្សរ", "Text"]]
+  },
+  {
+    "id": "18",
+    "scene": "text-shadow-example",
+    "chunk": 18,
+    "vo": "ឥឡូវនេះយើងមានអក្សរ អេចមួយ មួយ ហើយចង់បន្ថែមស្រមោលឱ្យវា។ ដូច្នេះយើងប្រើ Property text-shadow ហើយកំណត់តម្លៃ 5 Pixel 5 Pixel 10 Pixel blue។ តម្លៃដំបូងគឺស្រមោលទៅខាងស្តាំ 5 Pixel តម្លៃទីពីរគឺទៅខាងក្រោម 5 Pixel តម្លៃទីបីគឺកម្រិតព្រាល 10 Pixel និងតម្លៃចុងក្រោយគឺពណ៌ខៀវ។",
+    "screen": "Show: h1 { text-shadow: 5px 5px 10px blue; }. Highlight the shadow direction, blur and color.",
+    "keywords": [["អេចមួយ", "h1"], ["Property", "Property"], ["text-shadow", "text-shadow"], ["5 Pixel 5 Pixel 10 Pixel blue", "5px 5px 10px blue"], ["កម្រិតព្រាល", "Blur"], ["ពណ៌ខៀវ", "blue"]]
+  },
+  {
+    "id": "19",
+    "scene": "summary",
+    "chunk": 19,
+    "vo": "ជាចុងក្រោយ យើងមកសង្ខេបមេរៀនថ្ងៃនេះបន្តិច។ Border ប្រើសម្រាប់បន្ថែមស៊ុមជុំវិញ Element។ Border Radius ប្រើសម្រាប់ធ្វើឱ្យជ្រុងមានរាងមូល។ Box Shadow ប្រើសម្រាប់បន្ថែមស្រមោលទៅលើប្រអប់។ ហើយ Text Shadow ប្រើសម្រាប់បន្ថែមស្រមោលទៅលើអក្សរ។",
+    "screen": "Display four properties with their visual examples and short descriptions.",
+    "keywords": [["សង្ខេប", "Summary"], ["Border", "Border"], ["Element", "Element"], ["Border Radius", "Border Radius"], ["Box Shadow", "Box Shadow"], ["Text Shadow", "Text Shadow"]]
+  },
+  {
+    "id": "20",
+    "scene": "outro",
+    "chunk": 20,
+    "vo": "ការយល់ដឹងអំពី CSS Properties ទាំងនេះ នឹងជួយឱ្យយើងអាចរចនា Website និង User Interface បានកាន់តែស្អាត ទំនើប និងទាក់ទាញ។ សូមអរគុណសម្រាប់ការទស្សនា ហើយជួបគ្នានៅក្នុងមេរៀនបន្ទាប់។",
+    "screen": "Show a finished modern website UI with rounded cards, borders and shadows. Fade out with 'Thank You'.",
+    "keywords": [["CSS Properties", "CSS Properties"], ["Website", "Website"], ["User Interface", "User Interface"], ["សូមអរគុណ", "Thank You"]]
+  }
+]
