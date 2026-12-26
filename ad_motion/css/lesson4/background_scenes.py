@@ -585,7 +585,7 @@ def s16(img, lt, dur):
 def s17(img, lt, dur):
     example(img, lt, dur, "17", 4, "body", [("background-image", URL, True)],
             [("នៅក្នុង Code", 0, "sel", SKY, "Selector", "body", ()), ("background-image", 0, "p0", GOLD, "Property", "background-image", ()),
-             ("url", 0, "u", SKY, "ទីតាំងរូបភាព", "url( ) = where the image is", ("u2",)), ("background.", 0, "f", GREEN, "ឈ្មោះរូបភាព", "background.jpg = file name", ())], PLAIN, 56)
+             ("url", 0, "u", SKY, "ទីតាំងរូបភាព", "url( ) = where the image is", ("u2",)), ("background ដោត", 0, "f", GREEN, "ឈ្មោះរូបភាព", "background.jpg = file name", ())], PLAIN, 56)
 
 
 def s18(img, lt, dur):

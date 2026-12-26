@@ -200,20 +200,20 @@
     "id": "17",
     "scene": "background-image-example",
     "chunk": 17,
-    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ background-image Property ដើម្បីកំណត់រូបភាពផ្ទៃខាងក្រោយ ហើយប្រើ url ដើម្បីបញ្ជាក់ទីតាំងរបស់រូបភាពដែលយើងចង់ប្រើ។ នៅទីនេះ យើងប្រើរូបភាពដែលមានឈ្មោះថា background.ជេភីជី។",
-    "screen": "Show CSS code editor · Type background-image: url(\"background.jpg\"); · Highlight the property and image path",
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ background-image Property ដើម្បីកំណត់រូបភាពផ្ទៃខាងក្រោយ ហើយប្រើ url ដើម្បីបញ្ជាក់ទីតាំងរបស់រូបភាពដែលយើងចង់ប្រើ។ នៅទីនេះ យើងប្រើរូបភាពដែលមានឈ្មោះថា background ដោត ជេ ភី ជី។",
+    "screen": "Show CSS code editor · Type background-image: url(\"background ដោតជេ ភី ជី\"); · Highlight the property and image path",
     "keywords": [
       { "kh": "Property", "en": "background-image" },
       { "kh": "ទីតាំងរូបភាព", "en": "url()" },
-      { "kh": "ឈ្មោះរូបភាព", "en": "background.jpg" }
+      { "kh": "ឈ្មោះរូបភាព", "en": "background.ជេ ភី ជី" }
     ]
   },
   {
     "id": "18",
     "scene": "background-image-result",
     "chunk": 18,
-    "vo": "ដូច្នេះ នៅពេលយើងដំណើរការ Code នេះ រូបភាព background.jpg នឹងបង្ហាញជាផ្ទៃខាងក្រោយរបស់ Body។",
-    "screen": "Preview the webpage with background.jpg displayed behind the content",
+    "vo": "ដូច្នេះ នៅពេលយើងដំណើរការ Code នេះ រូបភាព background ដោត ជេ ភី ជី នឹងបង្ហាញជាផ្ទៃខាងក្រោយរបស់ Body។",
+    "screen": "Preview the webpage with background ដោត ជេ ភី ជី displayed behind the content",
     "keywords": [
       { "kh": "រូបភាពផ្ទៃខាងក្រោយ", "en": "Background Image" },
       { "kh": "Body", "en": "body" }

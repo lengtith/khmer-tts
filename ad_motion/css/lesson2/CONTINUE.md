@@ -1,6 +1,6 @@
 # CSS Lesson 2: continue here
 
-Stopped by the user on 2026-12-26, about 11:20. **The new video is not made yet.**
+**Update 2026-12-26, 14:40: the new video is made and checked. Only step 4 is left (user watches it with sound).**
 To continue, tell Claude: "read ad_motion/css/lesson2/CONTINUE.md and continue".
 
 ## What changed
@@ -14,12 +14,16 @@ To continue, tell Claude: "read ad_motion/css/lesson2/CONTINUE.md and continue".
 - [x] Old video (24 Dec) copied to `Lesson2_KH_v1.mp4`.
 
 ## To do
-- [ ] **1. Check that every voice line is complete.** The check was stopped before it gave any result.
+- [x] **1. Check that every voice line is complete.** The check was stopped before it gave any result.
       Listen to the endings of 03, 10 and 11 first: their sound stops more suddenly than the others (may be normal).
       `out/vo_report.txt` is from the OLD voice (24 Dec): do not use it.
-- [ ] **2. Render 16:9** (about 2:38 long), only if step 1 is good. It starts again from the beginning.
-- [ ] **3. Check the video:** size 1920x1080, length, sound, first frame, last line not cut off.
+- [x] **2. Render 16:9** (about 2:38 long), only if step 1 is good. It starts again from the beginning.
+- [x] **3. Check the video:** size 1920x1080, length, sound, first frame, last line not cut off.
 - [ ] **4. User watches it once with sound.**
+
+Results: all 15 voice lines complete (low scores on 01, 06, 08, 09 are only English words written differently);
+video 1920x1080, 2:38, sound -16.3 LUFS, tests 5/5. `Lesson2_KH_v1.mp4` was missing, so it was made again before the render.
+The voice check is slow because the model has `use_cache=False`; with `generation_config.use_cache = True` it takes about 7 min.
 
 ## Commands (Git Bash)
 Wait until no other render is running (a lesson 1 render was running at 11:20): two together are slow and fill the memory.
