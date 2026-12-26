@@ -3,7 +3,7 @@
   "id": "00",
   "scene": "introduction",
   "chunk": 0,
-  "vo": "សួស្តីអ្នកទាំងអស់គ្នា! នៅក្នុងវីដេអូនេះ យើងនឹងមកសិក្សាអំពី អេចធីអឹមអិល ស៊ីអេសអេស អ៊ីនធើក្រេសិន ឬការភ្ជាប់ ស៊ីអេសអេស ទៅក្នុង អេចធីអឹមអិល។ វាមានបីវិធីគឺ អ៊ីនឡាញ ស៊ីអេសអេស, អ៊ីនធើណល ស៊ីអេសអេស។ ហើយនិង អ៊ិចធើណល ស៊ីអេសអេស។ តោះ យើងចាប់ផ្តើម!",
+  "vo": "សួស្តីអ្នកទាំងអស់គ្នា! នៅក្នុងវីដេអូនេះ យើងនឹងមកសិក្សាអំពី អេចធីអឹមអិល ស៊ីអេសអេស អ៊ីនធើក្រេសិន ឬការភ្ជាប់ ស៊ីអេសអេស ទៅក្នុង អេចធីអឹមអិល។ វាមានបីវិធីគឺ អ៊ីនឡាញ ស៊ីអេសអេស, អ៊ីនធើណល ស៊ីអេសអេស។ ហើយនិង អ៊ិចធើណល ស៊ី អេស អេស ។ តោះ យើងចាប់ផ្តើម!",
   "screen": "Friendly teacher appears. Show HTML and CSS logos connecting together. Three animated cards appear: Inline CSS, Internal CSS and External CSS.",
   "keywords": [
    [
@@ -53,7 +53,7 @@
   "id": "02",
   "scene": "inline_style",
   "chunk": 2,
-  "vo": "ចឹងឥឡូវ យើងចង់ដាក់ ស្តាយ នៅលើ អេចមួយ នេះ។ អញ្ចឹងដើម្បីប្រើ អ៊ីនឡាញ ស្តាយ គឺយើងត្រូវសរសេរនៅក្នុង ថេកបើក។ ចឹងយើងដាក់ ស្តាយ ហើយយើងកំណត់ ស្តាយ ខាល័រ ឱ្យវា។ ឧទាហរណ៍ យើងដាក់ឱ្យវាទៅជា រេដ។",
+  "vo": "ឥឡូវ យើងចង់ដាក់ ស្តាយ នៅលើ អេចមួយ នេះ។ អញ្ចឹងដើម្បីប្រើ អ៊ីនឡាញ ស្តាយ គឺយើងត្រូវសរសេរនៅក្នុង ថេកបើក។ ចឹងយើងដាក់ ស្តាយ ហើយយើងកំណត់ ស្តាយ ខាល័រ ឱ្យវា។ ឧទាហរណ៍ យើងដាក់ឱ្យវាទៅជា រេដ។",
   "screen": "Show code: <h1 style=\"color: red;\">Seksaa Tech Academy</h1>. Highlight the opening h1 tag, style attribute, color property and red value one by one.",
   "keywords": [
    [
@@ -91,7 +91,7 @@
   "id": "04",
   "scene": "inline_summary",
   "chunk": 4,
-  "vo": "ចឹងដើម្បីសរសេរ អ៊ីនឡាញ ស្តាយ គឺយើងត្រូវសរសេរ ស្តាយ នៅក្នុង ថេក អេចធីអឹមអិល។",
+  "vo": "ដើម្បីសរសេរ អ៊ីនឡាញ ស្តាយ គឺយើងត្រូវសរសេរ ស្តាយ នៅក្នុង ថេក អេចធីអឹមអិល។",
   "screen": "Highlight the style attribute inside the h1 opening tag. Display a short summary: INLINE CSS = STYLE INSIDE HTML ELEMENT.",
   "keywords": [
    [
@@ -129,7 +129,7 @@
   "id": "06",
   "scene": "internal_example",
   "chunk": 6,
-  "vo": "ចឹងឧទាហរណ៍ យើងដាក់ ខាល័រ រេដ។ អូខេ ឥឡូវយើងឃើញហើយ អក្សរពណ៌ក្រហម យើងប្រើជាមួយនឹង អ៊ីនធើណល ស្តាយ។",
+  "vo": "ឧទាហរណ៍ យើងដាក់ ខាល័រ រេដ។ អូខេ ឥឡូវយើងឃើញហើយ អក្សរពណ៌ក្រហម យើងប្រើជាមួយនឹង អ៊ីនធើណល ស្តាយ។",
   "screen": "Show code inside head: <style> h1 { color: red; } </style>. Browser preview displays Seksaa Tech Academy in red. Highlight the selector and CSS declaration.",
   "keywords": [
    [
@@ -205,7 +205,7 @@
   "id": "10",
   "scene": "external_connect",
   "chunk": 10,
-  "vo": "ចឹងហ្វាល់ ស៊ីអេសអេស របស់យើងគឺនៅទីនេះ។ ចឹងយើងដាក់ ស្តាយ ដត ស៊ីអេសអេស។ ឥឡូវនេះ យើងបាន លីង ស្តាយ រួចហើយ។",
+  "vo": "ចឹងហ្វាល់ ស៊ីអេសអេស របស់យើងគឺនៅទីនេះ។ យើងដាក់ ស្តាយ ដត ស៊ីអេសអេស។ ឥឡូវនេះ យើងបាន លីង ស្តាយ រួចហើយ។",
   "screen": "Show the completed link tag inside index.html. Animate a connecting line from index.html to style.css.",
   "keywords": [
    [
@@ -222,7 +222,7 @@
   "id": "11",
   "scene": "external_code",
   "chunk": 11,
-  "vo": "ចឹងយើងចូលមកក្នុង ស្តាយ ដត ស៊ីអេសអេស។ ហើយយើងហៅ ថេក អេចមួយ ហើយយើងកំណត់ ស្តាយ ឱ្យវា។ យើងដាក់ ខាល័រ រេដ។ យើងឃើញថា អក្សរពណ៌ក្រហម។",
+  "vo": "យើងចូលមកក្នុង ស្តាយ ដត ស៊ីអេសអេស។ ហើយយើងហៅ ថេក អេចមួយ ហើយយើងកំណត់ ស្តាយ ឱ្យវា។ យើងដាក់ ខាល័រ រេដ។ យើងឃើញថា អក្សរពណ៌ក្រហម។",
   "screen": "Open style.css in VS Code. Write: h1 { color: red; }. Show the browser preview updating with a red Seksaa Tech Academy heading.",
   "keywords": [
    [
