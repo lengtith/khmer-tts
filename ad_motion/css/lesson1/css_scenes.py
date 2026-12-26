@@ -533,26 +533,25 @@ WAYS = [("អ៊ីនឡាញ", "Inline CSS", [("style", GOLD), ("=", SOFT), (
 
 def s_css_types_intro(img, lt, dur):
     v, W = vert(), S.W
-    heading(img, "របៀបប្រើ CSS ទាំងបី", "Three ways to use CSS", come(lt, 0.1))
+    heading(img, "Three ways to use CSS", "", come(lt, 0.1))       # English only (user 2026-12-26)
     ts = [at("css_types_intro", w[3], dur) for w in WAYS]
     end = at("css_types_intro", "តោះ", dur)
     now = sum(lt >= t for t in ts) - 1 if lt < end else -1
-    for i, (kh, en, c, _) in enumerate(WAYS):
+    for i, (_, en, c, _) in enumerate(WAYS):
         k, g = max(0.3 * come(lt, 0.2 + 0.15 * i), come(lt, ts[i] - 0.15)), 1.0 if i == now else 0.0
         up = 26 * (1 - k)
         if not v:
             cx, y0 = 360 + i * 600, 320 + up
             card(img, (cx - 260, y0, cx + 260, y0 + 540), k, GOLD if g else WHITE, glow=g)
-            n, cc, tx, a = (cx, y0 + 90), (cx, y0 + 230), (cx, y0 + 375), "mm"
+            n, cc, tx, a = (cx, y0 + 90), (cx, y0 + 230), (cx, y0 + 410), "mm"
         else:
             y0 = 520 + i * 350 + up
             card(img, (70, y0, W - 70, y0 + 310), k, GOLD if g else WHITE, glow=g)
-            n, cc, tx, a = (160, y0 + 155), (415, y0 + 155), (640, y0 + 115), "lm"
+            n, cc, tx, a = (160, y0 + 155), (415, y0 + 155), (640, y0 + 155), "lm"
         shape(img, k, lambda d: d.ellipse((n[0] - 48, n[1] - 48, n[0] + 48, n[1] + 48), fill=GOLD + (255,)))
         txt(img, n, str(i + 1), 56, NAVY, k)
         code(img, cc[0], cc[1], c, 76, k, 440 if not v else 370)
-        txt(img, tx, kh, 60, WHITE, k, a)
-        txt(img, (tx[0], tx[1] + 82), en, 46, GOLD_HI, k, a, "Medium")
+        txt(img, tx, en, 58 if not v else 52, WHITE, k, a)
     finish(img)
 
 
