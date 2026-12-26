@@ -3,7 +3,7 @@
     "id": "00",
     "scene": "hook",
     "chunk": 0,
-    "vo": "តើអ្នកធ្លាប់សង្កេតឃើញទេថា នៅលើ Website មួយចំនួន មានប្រអប់ដែលមានស៊ុមស្អាតៗ ជ្រុងមូល និងមានស្រមោលធ្វើឱ្យមើលទៅទាក់ទាញ? តើគេប្រើ CSS អ្វីដើម្បីបង្កើតវា? នៅក្នុងមេរៀននេះ យើងនឹងមកសិក្សាអំពី Borders និង Shadows ក្នុង CSS។",
+    "vo": "តើអ្នកធ្លាប់សង្កេតឃើញទេថា នៅលើ វេបសាយ មួយចំនួន មានប្រអប់ដែលមានស៊ុមស្អាតៗ ជ្រុងមូល និងមានស្រមោលធ្វើឱ្យមើលទៅទាក់ទាញ? តើគេប្រើ CSS អ្វីដើម្បីបង្កើតវា? នៅក្នុងមេរៀននេះ យើងនឹងមកសិក្សាអំពី Borders និង Shadows ក្នុង CSS។",
     "screen": "Show several beautiful UI cards with borders, rounded corners and shadows. Display title 'Borders and Shadows'.",
     "keywords": [["Website", "Website"], ["CSS", "CSS"], ["Borders", "Borders"], ["Shadows", "Shadows"]]
   },
@@ -35,7 +35,7 @@
     "id": "04",
     "scene": "border-types",
     "chunk": 4,
-    "vo": "ក្រៅពី សូរ លីត ដែលជាបន្ទាត់ជាប់គ្នា យើងក៏មានប្រភេទ Border ផ្សេងៗទៀតដូចជា dotted ដែលជាបន្ទាត់ចំណុចៗ dashed ដែលជាបន្ទាត់ដាច់ៗ និង double ដែលជាបន្ទាត់ពីរជាន់។ យើងអាចជ្រើសរើសប្រភេទណាមួយតាមការរចនារបស់យើង។",
+    "vo": "ក្រៅពី សូរ លីត ដែលជាបន្ទាត់ជាប់គ្នា យើងក៏មានប្រភេទ Border ផ្សេងៗទៀតដូចជា dotted ដែលជាបន្ទាត់ចំណុចៗ dashed ដែលជាបន្ទាត់ដាច់ៗ និង double ដែលជាបន្ទាត់ពីរជាន់។ យើងអាចជ្រើសរើសប្រភេទណាមួយតាមការរចនារបស់យើង​ ។",
     "screen": "Show four boxes side by side with border styles: solid, dotted, dashed and double.",
     "keywords": [["សូរ លីត", "solid"], ["Border", "Border"], ["dotted", "dotted"], ["dashed", "dashed"], ["double", "double"]]
   },
@@ -75,7 +75,7 @@
     "id": "09",
     "scene": "border-radius-four-values",
     "chunk": 9,
-    "vo": "ហើយនៅពេលយើងកំណត់បួនតម្លៃ គឺតម្លៃនីមួយៗនឹងត្រូវបានកំណត់ទៅតាមលំដាប់ពីជ្រុងខាងលើឆ្វេង ខាងលើស្តាំ ខាងក្រោមស្តាំ និងខាងក្រោមឆ្វេង។ ឧទាហរណ៍ 10 Pixel 30 Pixel 3 Pixel 15 Pixel។",
+    "vo": "ហើយនៅពេលយើងកំណត់បួនតម្លៃ គឺតម្លៃនីមួយៗនឹងត្រូវបានកំណត់ទៅតាមលំដាប់ពីជ្រុងខាងលើឆ្វេង ខាងលើស្តាំ ខាងក្រោមស្តាំ និងខាងក្រោមឆ្វេង។ ឧទាហរណ៍ 10 Pixel។ 30 Pixel។ 3 Pixel។ 15 Pixel។",
     "screen": "Show: border-radius: 10px 30px 3px 15px;. Highlight corners clockwise: top-left 10px, top-right 30px, bottom-right 3px, bottom-left 15px.",
     "keywords": [["បួនតម្លៃ", "Four Values"], ["តាមលំដាប់", "Clockwise"], ["10 Pixel 30 Pixel 3 Pixel 15 Pixel", "10px 30px 3px 15px"]]
   },
@@ -91,7 +91,7 @@
     "id": "11",
     "scene": "box-shadow-example",
     "chunk": 11,
-    "vo": "ឥឡូវនេះយើងចង់ដាក់ស្រមោលឱ្យប្រអប់មួយនេះ។ ដូច្នេះយើងប្រើ Property box-shadow ហើយកំណត់តម្លៃ 5 Pixel 6 Pixel 10 Pixel gray។ តម្លៃទាំងនេះមានន័យថា 5 Pixel ជាចម្ងាយស្រមោលតាមទិសផ្ដេក 6 Pixel ជាចម្ងាយស្រមោលតាមទិសបញ្ឈរ 10 Pixel ជាកម្រិតព្រាលរបស់ស្រមោល និង gray គឺជាពណ៌របស់ស្រមោល។",
+    "vo": "ឥឡូវនេះយើងចង់ដាក់ស្រមោលឱ្យប្រអប់មួយនេះ។ ដូច្នេះយើងប្រើ Property box-shadow ហើយកំណត់តម្លៃ 5 Pixel។ 6 Pixel។ 10 Pixel។ និង gray។ តម្លៃទាំងនេះមានន័យថា 5 Pixel ជាចម្ងាយស្រមោលតាមទិសផ្ដេក 6 Pixel ជាចម្ងាយស្រមោលតាមទិសបញ្ឈរ 10 Pixel ជាកម្រិតព្រាលរបស់ស្រមោល និង gray គឺជាពណ៌របស់ស្រមោល។",
     "screen": "Show: div { box-shadow: 5px 6px 10px gray; }. Highlight each value with arrows showing shadow direction and blur.",
     "keywords": [["Property", "Property"], ["box-shadow", "box-shadow"], ["5 Pixel 6 Pixel 10 Pixel gray", "5px 6px 10px gray"], ["ទិសផ្ដេក", "Offset X"], ["ទិសបញ្ឈរ", "Offset Y"], ["កម្រិតព្រាល", "Blur"], ["ពណ៌របស់ស្រមោល", "Color"]]
   },
@@ -107,7 +107,7 @@
     "id": "13",
     "scene": "box-shadow-vertical",
     "chunk": 13,
-    "vo": "ចំណែកឯតម្លៃទីពីរ គឺប្រើសម្រាប់កំណត់ចម្ងាយស្រមោលតាមទិសបញ្ឈរ។ បើកំណត់ជា 20 Pixel ស្រមោលនឹងផ្លាស់ទីទៅខាងក្រោម។ ហើយបើកំណត់ជា ដក 20 Pixel វានឹងផ្លាស់ទីទៅខាងលើវិញ។",
+    "vo": "ចំណែកឯតម្លៃទីពីរ គឺប្រើសម្រាប់កំណត់ចម្ងាយស្រមោលតាមទិសបញ្ឈរ។ បើកំណត់ជា 20 Pixel ស្រមោលនឹងផ្លាស់ទីទៅខាងក្រោម។ ហើយបើកំណត់ជា ដក់ 20 Pixel វានឹងផ្លាស់ទីទៅខាងលើវិញ។",
     "screen": "Animate vertical shadow movement. Compare 20px and -20px.",
     "keywords": [["ទិសបញ្ឈរ", "Vertical Offset"], ["20 Pixel", "20px"], ["ខាងក្រោម", "Bottom"], ["ដក 20 Pixel", "-20px"], ["ខាងលើ", "Top"]]
   },
@@ -115,7 +115,7 @@
     "id": "14",
     "scene": "box-shadow-blur",
     "chunk": 14,
-    "vo": "តម្លៃទីបី គឺសម្រាប់កំណត់កម្រិតព្រាលរបស់ស្រមោល ឬ Blur Radius។ ប្រសិនបើយើងកំណត់ជា 0 Pixel ស្រមោលនឹងមានគែមច្បាស់។ ប៉ុន្តែនៅពេលបង្កើនទៅជា 10 Pixel ឬ 20 Pixel ស្រមោលនឹងកាន់តែព្រាល និងទន់ជាងមុន។",
+    "vo": "តម្លៃទីបី គឺសម្រាប់កំណត់កម្រិតព្រាលរបស់ស្រមោល ឬ Blur។ ប្រសិនបើយើងកំណត់ជា 0 Pixel ស្រមោលនឹងមានគែមច្បាស់។ ប៉ុន្តែនៅពេលបង្កើនទៅជា 10 Pixel ឬ 20 Pixel ស្រមោលនឹងកាន់តែព្រាល និងទន់ជាងមុន។",
     "screen": "Show shadow blur comparison: 0px, 10px and 20px.",
     "keywords": [["Blur Radius", "Blur Radius"], ["0 Pixel", "0px"], ["10 Pixel", "10px"], ["20 Pixel", "20px"]]
   },
@@ -147,7 +147,7 @@
     "id": "18",
     "scene": "text-shadow-example",
     "chunk": 18,
-    "vo": "ឥឡូវនេះយើងមានអក្សរ អេចមួយ មួយ ហើយចង់បន្ថែមស្រមោលឱ្យវា។ ដូច្នេះយើងប្រើ Property text-shadow ហើយកំណត់តម្លៃ 5 Pixel 5 Pixel 10 Pixel blue។ តម្លៃដំបូងគឺស្រមោលទៅខាងស្តាំ 5 Pixel តម្លៃទីពីរគឺទៅខាងក្រោម 5 Pixel តម្លៃទីបីគឺកម្រិតព្រាល 10 Pixel និងតម្លៃចុងក្រោយគឺពណ៌ខៀវ។",
+    "vo": "ឥឡូវនេះយើងមានអក្សរ អេចមួយ ហើយចង់បន្ថែមស្រមោលឱ្យវា។ ដូច្នេះយើងប្រើ Property text-shadow ហើយកំណត់តម្លៃ 5 Pixel។ 5 Pixel។ 10 Pixel។ និង blue។ តម្លៃដំបូងគឺស្រមោលទៅខាងស្តាំ 5 Pixel តម្លៃទីពីរគឺទៅខាងក្រោម 5 Pixel តម្លៃទីបីគឺកម្រិតព្រាល 10 Pixel និងតម្លៃចុងក្រោយគឺពណ៌ខៀវ។",
     "screen": "Show: h1 { text-shadow: 5px 5px 10px blue; }. Highlight the shadow direction, blur and color.",
     "keywords": [["អេចមួយ", "h1"], ["Property", "Property"], ["text-shadow", "text-shadow"], ["5 Pixel 5 Pixel 10 Pixel blue", "5px 5px 10px blue"], ["កម្រិតព្រាល", "Blur"], ["ពណ៌ខៀវ", "blue"]]
   },
