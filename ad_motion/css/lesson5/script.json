@@ -71,7 +71,7 @@
     "id": "06",
     "scene": "font-size-units",
     "chunk": 6,
-    "vo": "សម្រាប់ font-size យើងមានខ្នាតសំខាន់ៗដែលប្រើញឹកញាប់ចំនួនបី គឺ ភីអិច ដែលហៅថា Pixel, អុី អឹម ដែលអាស្រ័យលើទំហំអក្សររបស់ Parent Element និង អរ អី អឹម ដែលអាស្រ័យលើទំហំអក្សររបស់ Root Element។",
+    "vo": "សម្រាប់ font-size យើងមានខ្នាតសំខាន់ៗដែលប្រើញឹកញាប់ចំនួនបី គឺ ភីអិច ដែលហៅថា Pixel, អុី អឹម ដែលអាស្រ័យលើទំហំអក្សររបស់ Parent Element និង អរ អុី អឹម ដែលអាស្រ័យលើទំហំអក្សររបស់ Root Element។",
     "screen": "Display three typography units side by side · px · em · rem · Animate their relationships",
     "keywords": [
       { "kh": "ភីកសែល", "en": "px" },
