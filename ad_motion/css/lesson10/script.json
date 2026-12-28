@@ -3,7 +3,7 @@
     "id": "00",
     "scene": "introduction",
     "chunk": 0,
-    "vo": "សួស្តីអ្នកទាំងអស់គ្នា ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី Flexbox Layout ដែលជាវិធីសាស្ត្រសំខាន់មួយសម្រាប់រៀបចំ Layout នៅលើ Web Page ឬ Website ឱ្យមានភាពស្រស់ស្អាត និងងាយស្រួលក្នុងការគ្រប់គ្រងទីតាំងរបស់ Elements។",
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី Flexbox ឡេអៅ ដែលជាវិធីសាស្ត្រសំខាន់មួយសម្រាប់រៀបចំ ឡេអៅ នៅលើ Web Page ឬ Website ឱ្យមានភាពស្រស់ស្អាត និងងាយស្រួលក្នុងការគ្រប់គ្រងទីតាំងរបស់ Elements។",
     "screen": "Show a modern website layout with several boxes. Animate the boxes arranging horizontally using Flexbox. Display title 'CSS Flexbox Layout'.",
     "keywords": [["CSS Flexbox", "CSS Flexbox"], ["Flexbox Layout", "Flexbox Layout"], ["Web Design", "Web Design"], ["Web Page", "Web Page"], ["Website", "Website"], ["Elements", "Elements"]]
   },
@@ -11,7 +11,7 @@
     "id": "01",
     "scene": "what-is-flexbox",
     "chunk": 1,
-    "vo": "ដំបូង យើងមកស្គាល់ថា តើ Flexbox គឺជាអ្វី? Flexbox គឺជា CSS Layout Model ដែលប្រើសម្រាប់រៀបចំ និងគ្រប់គ្រងទីតាំងរបស់ Elements នៅក្នុង Container មួយ។",
+    "vo": "ដំបូង យើងមកស្គាល់ថា តើ Flexbox គឺជាអ្វី? Flexbox គឺជា CSS ឡេអៅ Model ដែលប្រើសម្រាប់រៀបចំ និងគ្រប់គ្រងទីតាំងរបស់ Elements នៅក្នុង Container មួយ។",
     "screen": "Show a parent container with three child boxes. Highlight how Flexbox arranges the child elements.",
     "keywords": [["What is Flexbox", "What is Flexbox"], ["CSS Layout Model", "CSS Layout Model"], ["Elements", "Elements"], ["Container", "Container"]]
   },
@@ -27,7 +27,7 @@
     "id": "03",
     "scene": "html-structure",
     "chunk": 3,
-    "vo": "នៅក្នុងកូដ អេច ធី អឹម អិល នេះ យើងមាន ឌី អៃ វី ធំមួយដែលមាន Class ឈ្មោះថា Parent។ ហើយនៅខាងក្នុង ឌី អៃ វី ធំនេះ មាន ឌី អៃ វី តូចៗចំនួនបីទៀត ដែលមាន Class ជា Box 1, Box 2 និង Box 3។",
+    "vo": "នៅក្នុងកូដ អេច ធី អឹម អិល នេះ យើងមាន ឌី អៃ វី ធំមួយដែលមាន Class ឈ្មោះថា Parent។ ហើយនៅខាងក្នុង ឌី អៃ វី ធំនេះ មាន ឌី អៃ វី តូចៗចំនួនបីទៀត ដែលមាន Class ជា Box 1។ Box 2 និង Box 3។",
     "screen": "Show HTML code with a parent div containing three child div elements: box1, box2, and box3. Highlight the parent-child relationship.",
     "keywords": [["HTML", "HTML"], ["div", "div"], ["parent", "parent"], ["box1", "box1"], ["box2", "box2"], ["box3", "box3"], ["Class", "Class"], ["Parent", "Parent"], ["Box", "Box"]]
   },
@@ -395,7 +395,7 @@
     "id": "49",
     "scene": "outro",
     "chunk": 49,
-    "vo": "ការយល់ដឹងអំពី Flexbox នឹងជួយឱ្យយើងអាចរៀបចំ Layout និងគ្រប់គ្រងទីតាំងរបស់ Elements នៅលើ Website បានយ៉ាងងាយស្រួល។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់។",
+    "vo": "ការយល់ដឹងអំពី Flexbox នឹងជួយឱ្យយើងអាចរៀបចំ ឡេអៅ និងគ្រប់គ្រងទីតាំងរបស់ Elements នៅលើ Website បានយ៉ាងងាយស្រួល។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់។",
     "screen": "Show a polished website layout built with Flexbox. Display 'Thank You' and 'See You Next Lesson'.",
     "keywords": [["Thank You", "Thank You"], ["Flexbox Layout", "Flexbox Layout"], ["Next Lesson", "Next Lesson"], ["Elements", "Elements"], ["Website", "Website"]]
   }

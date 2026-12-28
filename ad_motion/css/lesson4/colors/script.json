@@ -1,0 +1,122 @@
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា នៅក្នុងមេរៀននេះ យើងនឹងមកសិក្សាអំពី CSS Colors ដែលជាផ្នែកសំខាន់មួយក្នុងការរចនា Website ឱ្យមានពណ៌ស្រស់ស្អាត និងមើលទៅទាក់ទាញ។ តោះ យើងចាប់ផ្តើមសិក្សាទាំងអស់គ្នា។",
+    "screen": "A beautiful website appears · Colorful elements animate onto the page · Title 'CSS Colors'",
+    "keywords": [["CSS Colors", "CSS Colors"], ["Website", "Website"]]
+  },
+  {
+    "id": "01",
+    "scene": "what-is-css-color",
+    "chunk": 1,
+    "vo": "ជាដំបូង យើងត្រូវយល់ជាមុនសិនថា CSS Colors គឺជាការកំណត់ពណ៌ទៅលើ HTML Elements ដូចជា ពណ៌អក្សរ ពណ៌ចំណងជើង និងពណ៌របស់ធាតុផ្សេងៗនៅលើ Website។",
+    "screen": "Show a webpage with different colored headings, paragraphs, and buttons · Highlight text elements with different colors",
+    "keywords": [["Text Color", "Text Color"], ["HTML Elements", "HTML Elements"], ["CSS Colors", "CSS Colors"], ["Website", "Website"]]
+  },
+  {
+    "id": "02",
+    "scene": "color-names",
+    "chunk": 2,
+    "vo": "ដំបូងយើងមកសិក្សាអំពីការកំណត់ពណ៌ដោយប្រើ Color Names។ CSS អនុញ្ញាតឱ្យយើងប្រើឈ្មោះពណ៌ដោយផ្ទាល់ ដូចជា red។ blue។ green និងពណ៌ផ្សេងៗជាច្រើនទៀត។",
+    "screen": "Display color name examples · Red, Blue, Green · Each color appears on a sample paragraph",
+    "keywords": [["Color Names", "Color Names"], ["Red", "Red"], ["Blue", "Blue"], ["Green", "Green"], ["CSS", "CSS"], ["red", "red"], ["blue", "blue"], ["green", "green"]]
+  },
+  {
+    "id": "03",
+    "scene": "color-names-example",
+    "chunk": 3,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ p ដែលជា Selector សម្រាប់ជ្រើសរើស Paragraph Element ហើយប្រើ color Property ដើម្បីកំណត់ពណ៌អក្សរឱ្យទៅជា green។",
+    "screen": "Open CSS code editor · Type the following code · Highlight selector, property, and value",
+    "keywords": [["p", "p"], ["color", "color"], ["green", "green"], ["Code", "Code"], ["Selector", "Selector"], ["Paragraph Element", "Paragraph Element"], ["color Property", "color Property"]]
+  },
+  {
+    "id": "04",
+    "scene": "color-names-result",
+    "chunk": 4,
+    "vo": "ដូច្នេះ នៅពេលយើងដំណើរការ Code នេះ យើងនឹងឃើញអក្សរ Paragraph បង្ហាញជាពណ៌បៃតង។ ហើយយើងក៏អាចប្តូរទៅប្រើឈ្មោះពណ៌ផ្សេងៗទៀតបានផងដែរ។",
+    "screen": "Show the paragraph result in green · Change green to red and blue · Preview each result",
+    "keywords": [["Result", "Result"], ["Green", "Green"], ["Code", "Code"], ["Paragraph", "Paragraph"]]
+  },
+  {
+    "id": "05",
+    "scene": "hex-colors",
+    "chunk": 5,
+    "vo": "បន្ទាប់មក យើងមកសិក្សាអំពី ហិចសា Colors។ ហិចសា Color គឺជាវិធីមួយទៀតសម្រាប់កំណត់ពណ៌នៅក្នុង CSS ដោយប្រើលេខ និងអក្សរ ហើយវាត្រូវចាប់ផ្តើមដោយសញ្ញា ទ្រង់ជ្រូក។",
+    "screen": "Show a HEX color palette · Zoom in on a HEX color code such as #0000ff · Highlight the # symbol",
+    "keywords": [["HEX Colors", "HEX Colors"], ["#", "#"], ["Color", "Color"], ["CSS", "CSS"]]
+  },
+  {
+    "id": "06",
+    "scene": "hex-colors-format",
+    "chunk": 6,
+    "vo": "ជាទូទៅ ហិចសា Color មានទម្រង់ជា ប្រាំមួយ តួអក្សរ ដែលអាចប្រើលេខពីសូន្យដល់លេខប្រាំបួន និងអក្សរ A ដល់ F។ ឧទាហរណ៍ សញ្ញាទ្រង់ជ្រូក 0000ff គឺជាកូដពណ៌ខៀវ។",
+    "screen": "Display HEX format #0000ff · Highlight six characters · Show blue color preview",
+    "keywords": [["HEX Format", "HEX Format"], ["6 Characters", "6 Characters"], ["#0000ff", "#0000ff"], ["Color", "Color"], ["A", "A"], ["F", "F"]]
+  },
+  {
+    "id": "07",
+    "scene": "hex-colors-example",
+    "chunk": 7,
+    "vo": "ឥឡូវយើងមើលឧទាហរណ៍ Code ខាងក្រោម។ នៅទីនេះ យើងប្រើ h1 Selector ដើម្បីជ្រើសរើស Heading Element ហើយប្រើ color Property ជាមួយតម្លៃ សញ្ញាទ្រង់ជ្រូក ff0000 ដើម្បីកំណត់ពណ៌អក្សរទៅជាពណ៌ក្រហម។",
+    "screen": "Show CSS code editor · Type h1 selector with color: #ff0000 · Highlight the HEX value",
+    "keywords": [["h1", "h1"], ["color", "color"], ["#ff0000", "#ff0000"], ["Code", "Code"], ["Selector", "Selector"], ["Heading Element", "Heading Element"], ["color Property", "color Property"]]
+  },
+  {
+    "id": "08",
+    "scene": "hex-colors-result",
+    "chunk": 8,
+    "vo": "នៅពេលយើងដំណើរការ Code នេះ អក្សរ Heading នឹងបង្ហាញជាពណ៌ក្រហម។ ហើយយើងក៏អាចប្រើ ហិចសា Color ផ្សេងៗទៀត ដើម្បីបង្កើតពណ៌តាមតម្រូវការរបស់យើងបានដូចគ្នា។",
+    "screen": "Show heading in red · Change HEX values to different colors · Preview the results",
+    "keywords": [["Red", "Red"], ["Result", "Result"], ["Code", "Code"], ["Heading", "Heading"], ["Color", "Color"]]
+  },
+  {
+    "id": "09",
+    "scene": "rgb-colors",
+    "chunk": 9,
+    "vo": "បន្ទាប់ទៀត យើងមកសិក្សាអំពី RGB Colors។ RGB គឺមកពីពាក្យ Red, Green និង Blue ដែលមានន័យថា ពណ៌ក្រហម ពណ៌បៃតង និងពណ៌ខៀវ។",
+    "screen": "Show three color circles · Red, Green, Blue · Combine the three colors into an RGB color illustration",
+    "keywords": [["Red", "Red"], ["Green", "Green"], ["Blue", "Blue"], ["RGB Colors", "RGB Colors"]]
+  },
+  {
+    "id": "10",
+    "scene": "rgb-colors-format",
+    "chunk": 10,
+    "vo": "RGB មានទម្រង់ជា rgb ដែលមានតម្លៃចំនួនបីនៅខាងក្នុង គឺ Red, Green និង Blue។ តម្លៃនីមួយៗស្ថិតនៅចន្លោះពីសូន្យដល់ពីររយហាសិបប្រាំ។ តម្លៃសូន្យមានន័យថា មិនបញ្ចេញពណ៌នោះទេ ហើយតម្លៃពីររយហាសិបប្រាំមានន័យថា បញ្ចេញពណ៌នោះខ្លាំងបំផុត។",
+    "screen": "Display rgb(red, green, blue) syntax · Animate values from 0 to 255 · Show color intensity changes",
+    "keywords": [["rgb(red, green, blue)", "rgb(red, green, blue)"], ["0", "0"], ["255", "255"], ["RGB", "RGB"], ["Red", "Red"], ["Green", "Green"], ["Blue", "Blue"]]
+  },
+  {
+    "id": "11",
+    "scene": "rgb-colors-example",
+    "chunk": 11,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ p Selector ហើយកំណត់ color Property ជា rgb(0, 0, 255)។ មានន័យថា Red មានតម្លៃសូន្យ Green មានតម្លៃសូន្យ និង Blue មានតម្លៃពីររយហាសិបប្រាំ។ ដូច្នេះ វានឹងបង្ហាញជាពណ៌ខៀវ។",
+    "screen": "Show CSS code editor · Type color: rgb(0, 0, 255) · Highlight each RGB number",
+    "keywords": [["0", "0"], ["255", "255"], ["Blue", "Blue"], ["Code", "Code"], ["p Selector", "p Selector"], ["color Property", "color Property"], ["rgb", "rgb"], ["Red", "Red"], ["Green", "Green"]]
+  },
+  {
+    "id": "12",
+    "scene": "rgb-colors-result",
+    "chunk": 12,
+    "vo": "នៅពេលយើងដំណើរការ Code នេះ អក្សរ Paragraph នឹងបង្ហាញជាពណ៌ខៀវ។ យើងអាចផ្លាស់ប្តូរតម្លៃ RGB ទាំងបី ដើម្បីបង្កើតពណ៌ផ្សេងៗតាមដែលយើងចង់បាន។",
+    "screen": "Show blue paragraph result · Change RGB values · Preview red, green, and purple results",
+    "keywords": [["RGB Values", "RGB Values"], ["Different Colors", "Different Colors"], ["Code", "Code"], ["Paragraph", "Paragraph"]]
+  },
+  {
+    "id": "13",
+    "scene": "summary",
+    "chunk": 13,
+    "vo": "ជាចុងក្រោយ សូមសង្ខេបមេរៀននេះបន្តិច។ ថ្ងៃនេះ យើងបានសិក្សាអំពីការកំណត់ពណ៌ដោយប្រើ Color Names, ហិចសា Colors និង RGB Colors។",
+    "screen": "Show a summary board · Color Names, HEX Colors, RGB Colors · Highlight each topic one by one",
+    "keywords": [["Color Names", "Color Names"], ["HEX Colors", "HEX Colors"], ["RGB Colors", "RGB Colors"]]
+  },
+  {
+    "id": "14",
+    "scene": "outro",
+    "chunk": 14,
+    "vo": "ការយល់ដឹងអំពី CSS Colors នឹងជួយឱ្យយើងអាចរចនា Website ឱ្យមានពណ៌ស្រស់ស្អាត និងទាក់ទាញ។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ នៅមេរៀនបន្ទាប់ យើងនឹងសិក្សាអំពី CSS Backgrounds។",
+    "screen": "Show the completed colorful website · Display 'Thank You for Watching' · Next lesson: CSS Backgrounds",
+    "keywords": [["CSS Colors", "CSS Colors"], ["CSS Backgrounds", "CSS Backgrounds"], ["Website", "Website"]]
+  }
+]

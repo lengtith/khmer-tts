@@ -1,0 +1,162 @@
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា នៅក្នុងមេរៀននេះ យើងនឹងមកសិក្សាអំពី CSS Backgrounds ដែលប្រើសម្រាប់កំណត់ពណ៌ និងរូបភាពផ្ទៃខាងក្រោយរបស់ Website ឱ្យមើលទៅស្រស់ស្អាត និងទាក់ទាញ។ តោះ យើងចាប់ផ្តើមសិក្សាទាំងអស់គ្នា។",
+    "screen": "A website with a plain background changes to a color, then to an image · Title 'CSS Backgrounds'",
+    "keywords": [["CSS Backgrounds", "CSS Backgrounds"], ["Website", "Website"]]
+  },
+  {
+    "id": "01",
+    "scene": "background-color",
+    "chunk": 1,
+    "vo": "ឥឡូវយើងមកសិក្សាអំពី Background Color។ CSS អាចកំណត់ពណ៌ផ្ទៃខាងក្រោយរបស់ HTML Elements បាន តាមរយៈ background-color Property។",
+    "screen": "Show a webpage with a plain white background · Change the entire background to blue · Highlight the background area",
+    "keywords": [["Background Color", "Background Color"], ["background-color", "background-color"], ["CSS", "CSS"], ["HTML Elements", "HTML Elements"], ["background-color Property", "background-color Property"]]
+  },
+  {
+    "id": "02",
+    "scene": "background-color-example",
+    "chunk": 2,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ body Selector ហើយកំណត់ background-color ជា blue។ មានន័យថា យើងកំពុងកំណត់ពណ៌ផ្ទៃខាងក្រោយរបស់ Body ទាំងមូលឱ្យទៅជាពណ៌ខៀវ។",
+    "screen": "Show CSS code editor · Type body { background-color: blue; } · Highlight the property and value",
+    "keywords": [["body", "body"], ["background-color", "background-color"], ["blue", "blue"], ["Code", "Code"], ["body Selector", "body Selector"], ["Body", "Body"]]
+  },
+  {
+    "id": "03",
+    "scene": "background-color-result",
+    "chunk": 3,
+    "vo": "នៅពេលយើងដំណើរការ Code នេះ ផ្ទៃខាងក្រោយរបស់ Website នឹងប្រែទៅជាពណ៌ខៀវ។ ហើយយើងក៏អាចប្រើ Color Names, ហិចសា Colors ឬ RGB Colors ដើម្បីកំណត់ Background Color បានដូចគ្នា។",
+    "screen": "Show the full webpage with blue background · Switch between color name, HEX, and RGB examples",
+    "keywords": [["Background", "Background"], ["HEX / RGB", "HEX / RGB"], ["Code", "Code"], ["Website", "Website"], ["Color Names", "Color Names"], ["Colors", "Colors"]]
+  },
+  {
+    "id": "04",
+    "scene": "background-image",
+    "chunk": 4,
+    "vo": "បន្ទាប់មក យើងមកសិក្សាអំពី Background Image។ ក្រៅពីការកំណត់ពណ៌ផ្ទៃខាងក្រោយ យើងក៏អាចប្រើរូបភាពមកធ្វើជាផ្ទៃខាងក្រោយរបស់ Website បានផងដែរ។",
+    "screen": "Show a plain webpage · A beautiful background image fades in behind the content",
+    "keywords": [["Background Image", "Background Image"], ["Website", "Website"]]
+  },
+  {
+    "id": "05",
+    "scene": "background-image-example",
+    "chunk": 5,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ background-image Property ដើម្បីកំណត់រូបភាពផ្ទៃខាងក្រោយ ហើយប្រើ url ដើម្បីបញ្ជាក់ទីតាំងរបស់រូបភាពដែលយើងចង់ប្រើ។ នៅទីនេះ យើងប្រើរូបភាពដែលមានឈ្មោះថា background ដត ជេ ភី ជី។",
+    "screen": "Show CSS code editor · Type background-image: url(\"background.jpg\"); · Highlight the property and image path",
+    "keywords": [["background-image", "background-image"], ["url()", "url()"], ["background.jpg", "background.jpg"], ["Code", "Code"], ["background-image Property", "background-image Property"]]
+  },
+  {
+    "id": "06",
+    "scene": "background-image-result",
+    "chunk": 6,
+    "vo": "ដូច្នេះ នៅពេលយើងដំណើរការ Code នេះ រូបភាព background ដត ជេ ភី ជី នឹងបង្ហាញជាផ្ទៃខាងក្រោយរបស់ Body។",
+    "screen": "Preview the webpage with background.jpg displayed behind the content",
+    "keywords": [["Background Image", "Background Image"], ["body", "body"], ["Code", "Code"], ["background", "background"], ["Body", "Body"]]
+  },
+  {
+    "id": "07",
+    "scene": "background-size-position",
+    "chunk": 7,
+    "vo": "បន្ទាប់ទៀត យើងមកសិក្សាអំពី Background Size និង Background Position។ Property ទាំងពីរនេះប្រើសម្រាប់កំណត់ទំហំ និងទីតាំងរបស់រូបភាព Background ឱ្យសមស្របទៅនឹងផ្ទៃដែលយើងចង់បង្ហាញ។",
+    "screen": "Show a background image in different sizes and positions · Highlight size and position controls",
+    "keywords": [["Background Size", "Background Size"], ["Background Position", "Background Position"], ["Property", "Property"]]
+  },
+  {
+    "id": "08",
+    "scene": "background-size-position-example",
+    "chunk": 8,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ background-size: cover ដើម្បីធ្វើឱ្យរូបភាពពង្រីក ឬបង្រួមទៅតាមផ្ទៃដែលត្រូវបង្ហាញ ដោយគ្របដណ្តប់ផ្ទៃទាំងមូល។ ហើយ background-position: center គឺប្រើសម្រាប់ដាក់រូបភាពនៅចំកណ្តាល។",
+    "screen": "Show CSS code editor · Type background-size: cover and background-position: center · Highlight each property",
+    "keywords": [["cover", "cover"], ["center", "center"], ["Code", "Code"], ["background-size", "background-size"], ["background-position", "background-position"]]
+  },
+  {
+    "id": "09",
+    "scene": "background-size-position-result",
+    "chunk": 9,
+    "vo": "នៅពេលយើងដំណើរការ Code នេះ រូបភាពនឹងត្រូវបានកំណត់ឱ្យគ្របដណ្តប់ផ្ទៃ ហើយបង្ហាញនៅចំកណ្តាល។ វាជួយឱ្យ Background Image មើលទៅស្អាត និងសមស្របទៅនឹងទំហំផ្ទៃរបស់ Website។",
+    "screen": "Preview full-screen background image · Demonstrate cover and center positioning",
+    "keywords": [["Result", "Result"], ["Cover", "Cover"], ["Center", "Center"], ["Code", "Code"], ["Background Image", "Background Image"], ["Website", "Website"]]
+  },
+  {
+    "id": "10",
+    "scene": "background-repeat",
+    "chunk": 10,
+    "vo": "បន្ទាប់មក យើងមកសិក្សាអំពី Background Repeat។ background-repeat Property ប្រើសម្រាប់កំណត់ថា រូបភាព Background ត្រូវបង្ហាញដដែលៗ ឬបង្ហាញតែម្តង។ តម្លៃ Default របស់វាគឺ repeat ដែលមានន័យថា រូបភាពនឹងបង្ហាញដដែលៗ។",
+    "screen": "Show a small background pattern repeated across a webpage · Highlight the repeated image pattern",
+    "keywords": [["Background Repeat", "Background Repeat"], ["Default: repeat", "Default: repeat"], ["background-repeat Property", "background-repeat Property"]]
+  },
+  {
+    "id": "11",
+    "scene": "background-repeat-values",
+    "chunk": 11,
+    "vo": "Background Repeat មានតម្លៃសំខាន់ៗចំនួនបួន។ ទីមួយ repeat គឺបង្ហាញរូបភាពដដែលៗទាំងផ្ដេក និងបញ្ឈរ។ ទីពីរ no-repeat គឺមិនឱ្យរូបភាពបង្ហាញដដែលៗទេ។ ទីបី repeat-x គឺបង្ហាញដដែលៗតាមទិសផ្ដេក។ ហើយទីបួន repeat វ៉ាយ គឺបង្ហាញដដែលៗតាមទិសបញ្ឈរ។",
+    "screen": "Display four background repeat demonstrations side by side · repeat · no-repeat · repeat-x · repeat-y · Animate each pattern",
+    "keywords": [["repeat", "repeat"], ["no-repeat", "no-repeat"], ["repeat-x", "repeat-x"], ["repeat-y", "repeat-y"], ["Background Repeat", "Background Repeat"]]
+  },
+  {
+    "id": "12",
+    "scene": "background-repeat-example",
+    "chunk": 12,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ background-image ដើម្បីដាក់រូបភាព ហើយប្រើ background-repeat: no-repeat ដើម្បីកំណត់ឱ្យរូបភាពបង្ហាញតែម្តង ដោយមិនចម្លងឡើងវិញទេ។",
+    "screen": "Show CSS code editor · Type background-image and background-repeat: no-repeat · Highlight no-repeat",
+    "keywords": [["background-image", "background-image"], ["no-repeat", "no-repeat"], ["Code", "Code"]]
+  },
+  {
+    "id": "13",
+    "scene": "background-repeat-result",
+    "chunk": 13,
+    "vo": "ដូច្នេះ នៅពេលយើងដំណើរការ Code នេះ រូបភាព Background នឹងបង្ហាញតែមួយកន្លែងប៉ុណ្ណោះ ហើយមិនបង្ហាញដដែលៗនៅផ្នែកផ្សេងទៀតនោះទេ។",
+    "screen": "Preview a single background image without repetition · Compare with the default repeat behavior",
+    "keywords": [["no-repeat", "no-repeat"], ["Result", "Result"], ["Code", "Code"], ["Background", "Background"]]
+  },
+  {
+    "id": "14",
+    "scene": "background-attachment",
+    "chunk": 14,
+    "vo": "បន្ទាប់ទៀត យើងមកសិក្សាអំពី Background Attachment។ background-attachment Property ប្រើសម្រាប់កំណត់ពីរបៀបដែល Background Image ផ្លាស់ទី ឬនៅថេរ នៅពេលយើង Scroll ទំព័រ Website។",
+    "screen": "Show a long webpage · Scroll down while observing the background image behavior",
+    "keywords": [["Background Attachment", "Background Attachment"], ["Scroll", "Scroll"], ["background-attachment Property", "background-attachment Property"], ["Background Image", "Background Image"], ["Website", "Website"]]
+  },
+  {
+    "id": "15",
+    "scene": "background-attachment-values",
+    "chunk": 15,
+    "vo": "Background Attachment មានតម្លៃសំខាន់ៗដូចជា scroll និង fixed។ scroll គឺជាតម្លៃ Default ដែលអនុញ្ញាតឱ្យ Background ផ្លាស់ទីទៅតាមការរំកិលទំព័រ។ ចំណែក fixed គឺរក្សា Background Image ឱ្យនៅទីតាំងថេរនៅពេលយើង Scroll ទំព័រ។",
+    "screen": "Split screen comparison · Left: background-attachment: scroll · Right: background-attachment: fixed · Scroll both pages",
+    "keywords": [["scroll", "scroll"], ["fixed", "fixed"], ["Background Attachment", "Background Attachment"], ["Default", "Default"], ["Background Image", "Background Image"], ["Scroll", "Scroll"]]
+  },
+  {
+    "id": "16",
+    "scene": "background-attachment-example",
+    "chunk": 16,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ background-image ដើម្បីដាក់រូបភាព Background ហើយប្រើ background-attachment: fixed ដើម្បីកំណត់ឱ្យរូបភាពនៅទីតាំងថេរ នៅពេលយើង Scroll ទំព័រ។",
+    "screen": "Show CSS code editor · Type background-image and background-attachment: fixed · Highlight fixed",
+    "keywords": [["background-image", "background-image"], ["fixed", "fixed"], ["Code", "Code"], ["Background", "Background"], ["background-attachment", "background-attachment"], ["Scroll", "Scroll"]]
+  },
+  {
+    "id": "17",
+    "scene": "background-attachment-result",
+    "chunk": 17,
+    "vo": "នៅពេលយើងដំណើរការ Code នេះ ហើយធ្វើការ Scroll ទំព័រ យើងនឹងឃើញថា Background Image នៅតែរក្សាទីតាំងរបស់វា ខណៈដែលមាតិកានៅលើទំព័រផ្លាស់ទី។",
+    "screen": "Preview a long webpage · Scroll down · Keep the background visually fixed while page content moves",
+    "keywords": [["Fixed Background", "Fixed Background"], ["Page Content", "Page Content"], ["Code", "Code"], ["Scroll", "Scroll"], ["Background Image", "Background Image"]]
+  },
+  {
+    "id": "18",
+    "scene": "summary",
+    "chunk": 18,
+    "vo": "ជាចុងក្រោយ សូមសង្ខេបមេរៀននេះបន្តិច។ ថ្ងៃនេះ យើងបានសិក្សាអំពី Background Color, Background Image, Background Size, Background Position, Background Repeat និង Background Attachment។",
+    "screen": "Show a summary board · Display the six background properties with short labels · Highlight each one by one",
+    "keywords": [["Background Color", "Background Color"], ["Background Image", "Background Image"], ["Background Size", "Background Size"], ["Background Position", "Background Position"], ["Background Repeat", "Background Repeat"], ["Background Attachment", "Background Attachment"]]
+  },
+  {
+    "id": "19",
+    "scene": "outro",
+    "chunk": 19,
+    "vo": "ការយល់ដឹងអំពី CSS Backgrounds នឹងជួយឱ្យយើងអាចរចនាផ្ទៃខាងក្រោយរបស់ Website ឱ្យស្រស់ស្អាត និងទាក់ទាញ។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់។",
+    "screen": "Show the completed beautiful website · Display 'Thank You for Watching' · See You Next Lesson",
+    "keywords": [["CSS Backgrounds", "CSS Backgrounds"], ["Website", "Website"]]
+  }
+]
