@@ -1,0 +1,402 @@
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី Flexbox Layout ដែលជាវិធីសាស្ត្រសំខាន់មួយសម្រាប់រៀបចំ Layout នៅលើ Web Page ឬ Website ឱ្យមានភាពស្រស់ស្អាត និងងាយស្រួលក្នុងការគ្រប់គ្រងទីតាំងរបស់ Elements។",
+    "screen": "Show a modern website layout with several boxes. Animate the boxes arranging horizontally using Flexbox. Display title 'CSS Flexbox Layout'.",
+    "keywords": [["CSS Flexbox", "CSS Flexbox"], ["Flexbox Layout", "Flexbox Layout"], ["Web Design", "Web Design"], ["Web Page", "Web Page"], ["Website", "Website"], ["Elements", "Elements"]]
+  },
+  {
+    "id": "01",
+    "scene": "what-is-flexbox",
+    "chunk": 1,
+    "vo": "ដំបូង យើងមកស្គាល់ថា តើ Flexbox គឺជាអ្វី? Flexbox គឺជា CSS Layout Model ដែលប្រើសម្រាប់រៀបចំ និងគ្រប់គ្រងទីតាំងរបស់ Elements នៅក្នុង Container មួយ។",
+    "screen": "Show a parent container with three child boxes. Highlight how Flexbox arranges the child elements.",
+    "keywords": [["What is Flexbox", "What is Flexbox"], ["CSS Layout Model", "CSS Layout Model"], ["Elements", "Elements"], ["Container", "Container"]]
+  },
+  {
+    "id": "02",
+    "scene": "parent-child",
+    "chunk": 2,
+    "vo": "នៅក្នុង Flexbox យើងមានធាតុសំខាន់ពីរ គឺ Parent Element ឬធាតុមេ និង Child Element ឬធាតុកូន។",
+    "screen": "Show a large parent container surrounding three smaller child boxes. Label Parent Element and Child Elements.",
+    "keywords": [["Parent Element", "Parent Element"], ["Child Element", "Child Element"], ["Flexbox", "Flexbox"]]
+  },
+  {
+    "id": "03",
+    "scene": "html-structure",
+    "chunk": 3,
+    "vo": "នៅក្នុងកូដ អេច ធី អឹម អិល នេះ យើងមាន ឌី អៃ វី ធំមួយដែលមាន Class ឈ្មោះថា Parent។ ហើយនៅខាងក្នុង ឌី អៃ វី ធំនេះ មាន ឌី អៃ វី តូចៗចំនួនបីទៀត ដែលមាន Class ជា Box 1, Box 2 និង Box 3។",
+    "screen": "Show HTML code with a parent div containing three child div elements: box1, box2, and box3. Highlight the parent-child relationship.",
+    "keywords": [["HTML", "HTML"], ["div", "div"], ["parent", "parent"], ["box1", "box1"], ["box2", "box2"], ["box3", "box3"], ["Class", "Class"], ["Parent", "Parent"], ["Box", "Box"]]
+  },
+  {
+    "id": "04",
+    "scene": "css-connection",
+    "chunk": 4,
+    "vo": "បន្ទាប់មក យើងបានភ្ជាប់ អេច ធី អឹម អិល File នេះទៅកាន់ CSS File មួយឈ្មោះថា ស្តាយ ដត ស៊ីអេសអេស ដើម្បីសរសេរកូដសម្រាប់កំណត់ Style ទៅលើ Elements ទាំងនេះ។",
+    "screen": "Show HTML code with link rel stylesheet href style.css. Then transition to the style.css file.",
+    "keywords": [["HTML CSS Connection", "HTML CSS Connection"], ["style.css", "style.css"], ["File", "File"], ["Style", "Style"], ["Elements", "Elements"]]
+  },
+  {
+    "id": "05",
+    "scene": "css-styling",
+    "chunk": 5,
+    "vo": "នៅក្នុង ស្តាយ ដត ស៊ីអេសអេស យើងបានកំណត់ វីត, ហៃ និង Background Color ទៅឱ្យ Parent និង Box នីមួយៗ ដើម្បីឱ្យយើងអាចមើលឃើញធាតុនីមួយៗបានច្បាស់។",
+    "screen": "Show CSS styling for parent, box1, box2, and box3 with different background colors, width, and height.",
+    "keywords": [["Width", "Width"], ["Height", "Height"], ["Background Color", "Background Color"], ["Parent", "Parent"], ["Box", "Box"]]
+  },
+  {
+    "id": "06",
+    "scene": "flex-container",
+    "chunk": 6,
+    "vo": "ដំបូង យើងមកសិក្សាអំពី Flex Container។ ដើម្បីបង្កើត Flex Container យើងត្រូវកំណត់ Display Property ឱ្យមានតម្លៃជា Flex។",
+    "screen": "Highlight the parent CSS selector and show display: flex; in the code editor.",
+    "keywords": [["Flex Container", "Flex Container"], ["display: flex", "display: flex"], ["Display Property", "Display Property"]]
+  },
+  {
+    "id": "07",
+    "scene": "display-flex-result",
+    "chunk": 7,
+    "vo": "នៅពេលយើងកំណត់ Display ជា Flex នោះ Child Elements ទាំងអស់នឹងត្រូវរៀបចំជាជួរដេកពីឆ្វេងទៅស្ដាំតាមលំនាំដើម។",
+    "screen": "Animate three vertically stacked boxes changing into a horizontal row after applying display: flex.",
+    "keywords": [["display: flex", "display: flex"], ["Flex Items", "Flex Items"], ["Row", "Row"], ["Display", "Display"], ["Child Elements", "Child Elements"]]
+  },
+  {
+    "id": "08",
+    "scene": "flex-basis-intro",
+    "chunk": 8,
+    "vo": "បន្ទាប់មកទៀត យើងមាន Flex-Basis ដែលប្រើសម្រាប់កំណត់ទំហំដើមរបស់ Flex Item ឬ Child Element នៅក្នុង Flex Container។",
+    "screen": "Highlight the three child boxes and show flex-basis as the property controlling their initial main size.",
+    "keywords": [["flex-basis", "flex-basis"], ["Flex Item", "Flex Item"], ["Flex-Basis", "Flex-Basis"], ["Child Element", "Child Element"], ["Flex Container", "Flex Container"]]
+  },
+  {
+    "id": "09",
+    "scene": "flex-basis-selector",
+    "chunk": 9,
+    "vo": "ឧទាហរណ៍ យើងអាចប្រើ nth-of-type ជាមួយ ឌី អៃ វី ដែលនៅក្នុង Parent ដើម្បីជ្រើសរើស Box តាមលំដាប់របស់វា។",
+    "screen": "Show CSS selector .parent div:nth-of-type(2). Highlight the second child box.",
+    "keywords": [["nth-of-type", "nth-of-type"], ["CSS Selector", "CSS Selector"], ["Parent", "Parent"], ["Box", "Box"]]
+  },
+  {
+    "id": "10",
+    "scene": "flex-basis-example",
+    "chunk": 10,
+    "vo": "នៅទីនេះ យើងប្រើ nth-of-type ជាមួយលេខពីរ ដើម្បីជ្រើសរើស Box ទីពីរ ហើយកំណត់ Flex-Basis ឱ្យស្មើនឹង 500 Pixel។",
+    "screen": "Show code: .parent div:nth-of-type(2) { flex-basis: 500px; }. Highlight Box 2.",
+    "keywords": [["flex-basis: 500px", "flex-basis: 500px"], ["Box 2", "Box 2"], ["nth-of-type", "nth-of-type"], ["Flex-Basis", "Flex-Basis"], ["Pixel", "Pixel"]]
+  },
+  {
+    "id": "11",
+    "scene": "flex-basis-result",
+    "chunk": 11,
+    "vo": "លទ្ធផលគឺ Box ទីពីរនឹងមានទំហំដើមតាម Main Axis ស្មើនឹង 500 Pixel។ យើងក៏អាចប្តូរលេខ Index ទៅជាលេខបី ដើម្បីជ្រើសរើស Box ទីបីបានដែរ។",
+    "screen": "Show Box 2 becoming wider. Then change nth-of-type(2) to nth-of-type(3) and highlight Box 3.",
+    "keywords": [["flex-basis", "flex-basis"], ["Index", "Index"], ["Box 3", "Box 3"], ["Main Axis", "Main Axis"], ["Pixel", "Pixel"]]
+  },
+  {
+    "id": "12",
+    "scene": "flex-direction-intro",
+    "chunk": 12,
+    "vo": "បន្ទាប់មក យើងមាន Flex-Direction ដែលប្រើសម្រាប់កំណត់ទិសដៅនៃការរៀបចំ Flex Items នៅក្នុង Flex Container។",
+    "screen": "Show arrows demonstrating different directions in which flex items can be arranged.",
+    "keywords": [["flex-direction", "flex-direction"], ["Flex Items", "Flex Items"], ["Flex-Direction", "Flex-Direction"], ["Flex Container", "Flex Container"]]
+  },
+  {
+    "id": "13",
+    "scene": "flex-direction-values",
+    "chunk": 13,
+    "vo": "Flex-Direction មានតម្លៃសំខាន់ៗចំនួនបួន គឺ Row, Row-Reverse, Column និង Column-Reverse។",
+    "screen": "Display four small diagrams showing row, row-reverse, column, and column-reverse.",
+    "keywords": [["row", "row"], ["row-reverse", "row-reverse"], ["column", "column"], ["column-reverse", "column-reverse"], ["Flex-Direction", "Flex-Direction"], ["Row", "Row"], ["Row-Reverse", "Row-Reverse"], ["Column", "Column"]]
+  },
+  {
+    "id": "14",
+    "scene": "flex-direction-default",
+    "chunk": 14,
+    "vo": "តម្លៃ Default របស់ Flex-Direction គឺ Row។ ដូច្នេះ បើសិនជាយើងមិនបានកំណត់ Flex-Direction ទេ Items ទាំងអស់នឹងរៀបជាជួរដេកពីឆ្វេងទៅស្ដាំដោយស្វ័យប្រវត្តិ។",
+    "screen": "Show three boxes in a horizontal row. Display a small label 'Default: row'.",
+    "keywords": [["Default", "Default"], ["row", "row"], ["Horizontal", "Horizontal"], ["Flex-Direction", "Flex-Direction"], ["Row", "Row"], ["Items", "Items"]]
+  },
+  {
+    "id": "15",
+    "scene": "flex-direction-row",
+    "chunk": 15,
+    "vo": "បើយើងកំណត់ Flex-Direction ជា Row ដូចគ្នា នោះលទ្ធផលមិនមានអ្វីផ្លាស់ប្តូរទេ ព្រោះវាស្មើនឹងតម្លៃ Default រួចហើយ។",
+    "screen": "Show code: flex-direction: row; Compare before and after. The boxes remain in the same horizontal order.",
+    "keywords": [["flex-direction: row", "flex-direction: row"], ["Default Value", "Default Value"], ["Flex-Direction", "Flex-Direction"], ["Row", "Row"]]
+  },
+  {
+    "id": "16",
+    "scene": "flex-direction-row-reverse",
+    "chunk": 16,
+    "vo": "ប៉ុន្តែ បើយើងប្តូរទៅជា Row-Reverse វិញ នោះ Items ទាំងអស់នឹងចាប់ផ្តើមពីខាងស្ដាំ ហើយរៀបត្រឡប់មកខាងឆ្វេង។",
+    "screen": "Show code: flex-direction: row-reverse; Animate boxes reversing their horizontal order.",
+    "keywords": [["row-reverse", "row-reverse"], ["Reverse Order", "Reverse Order"], ["Row-Reverse", "Row-Reverse"], ["Items", "Items"]]
+  },
+  {
+    "id": "17",
+    "scene": "flex-direction-column",
+    "chunk": 17,
+    "vo": "បន្ទាប់មក បើយើងកំណត់ជា Column នោះ Items ទាំងអស់នឹងរៀបជាជួរឈរ គឺពីលើចុះក្រោម។",
+    "screen": "Show code: flex-direction: column; Animate the boxes moving into a vertical column.",
+    "keywords": [["column", "column"], ["Vertical", "Vertical"], ["Column", "Column"], ["Items", "Items"]]
+  },
+  {
+    "id": "18",
+    "scene": "flex-direction-column-reverse",
+    "chunk": 18,
+    "vo": "ហើយបើយើងកំណត់ជា Column-Reverse វិញ នោះ Items នឹងរៀបបញ្ច្រាសលំដាប់ពីក្រោមឡើងលើ។",
+    "screen": "Show code: flex-direction: column-reverse; Animate the vertical boxes reversing their order.",
+    "keywords": [["column-reverse", "column-reverse"], ["Reverse Vertical Order", "Reverse Vertical Order"], ["Column-Reverse", "Column-Reverse"], ["Items", "Items"]]
+  },
+  {
+    "id": "19",
+    "scene": "flex-flow-intro",
+    "chunk": 19,
+    "vo": "បន្ទាប់មកទៀត យើងមាន Flex-Flow។ Flex-Flow គឺជា Shorthand Property ដែលអាចប្រើសម្រាប់កំណត់ Flex-Direction និង Flex-Wrap នៅក្នុង Property តែមួយ។",
+    "screen": "Show flex-flow with two highlighted values: direction and wrapping behavior.",
+    "keywords": [["flex-flow", "flex-flow"], ["Shorthand Property", "Shorthand Property"], ["Flex-Flow", "Flex-Flow"], ["Flex-Direction", "Flex-Direction"], ["Flex-Wrap", "Flex-Wrap"]]
+  },
+  {
+    "id": "20",
+    "scene": "flex-flow-nowrap",
+    "chunk": 20,
+    "vo": "នៅទីនេះ យើងលុប Flex-Direction ចេញ ហើយប្រើ Flex-Flow ជំនួសវិញ ដោយកំណត់ Row និង No-Wrap។ No-Wrap គឺជាតម្លៃ Default ដែលធ្វើឱ្យ Items នៅតែមួយជួរ។",
+    "screen": "Show code: flex-flow: row nowrap; Display several boxes in a single row.",
+    "keywords": [["flex-flow: row nowrap", "flex-flow: row nowrap"], ["nowrap", "nowrap"], ["Flex-Direction", "Flex-Direction"], ["Flex-Flow", "Flex-Flow"], ["Row", "Row"], ["No-Wrap", "No-Wrap"], ["Default", "Default"], ["Items", "Items"]]
+  },
+  {
+    "id": "21",
+    "scene": "flex-flow-wrap",
+    "chunk": 21,
+    "vo": "ប៉ុន្តែ បើយើងប្តូរតម្លៃទៅជា Wrap វិញ នោះ Items នឹងអាចចុះទៅបន្ទាត់ថ្មី នៅពេលមិនមានចន្លោះគ្រប់គ្រាន់នៅក្នុង Parent Container។",
+    "screen": "Show code: flex-flow: row wrap; Animate boxes moving to a second row when the container becomes full.",
+    "keywords": [["flex-flow", "flex-flow"], ["wrap", "wrap"], ["New Line", "New Line"], ["Wrap", "Wrap"], ["Items", "Items"], ["Parent Container", "Parent Container"]]
+  },
+  {
+    "id": "22",
+    "scene": "flex-grow-intro",
+    "chunk": 22,
+    "vo": "បន្ទាប់មកទៀត យើងមាន Flex-Grow ដែលប្រើសម្រាប់កំណត់ថា Flex Item មួយគួរពង្រីកទំហំប៉ុនណា ដើម្បីចែករំលែកចន្លោះទំនេរនៅក្នុង Container។",
+    "screen": "Show three boxes inside a parent container with unused empty space. Highlight flex-grow.",
+    "keywords": [["flex-grow", "flex-grow"], ["Free Space", "Free Space"], ["Flex-Grow", "Flex-Grow"], ["Flex Item", "Flex Item"], ["Container", "Container"]]
+  },
+  {
+    "id": "23",
+    "scene": "flex-grow-example",
+    "chunk": 23,
+    "vo": "ឧទាហរណ៍ នៅពេលយើងប្រើ Flex-Flow ហើយឃើញថានៅមានចន្លោះទំនេរនៅក្នុងជួរដេក យើងអាចកំណត់ Flex-Grow ឱ្យ Box ទីមួយ។",
+    "screen": "Show code selecting Box 1 and applying flex-grow: 1. Highlight the unused space.",
+    "keywords": [["flex-grow: 1", "flex-grow: 1"], ["Box 1", "Box 1"], ["Flex-Flow", "Flex-Flow"], ["Flex-Grow", "Flex-Grow"]]
+  },
+  {
+    "id": "24",
+    "scene": "flex-grow-multiple",
+    "chunk": 24,
+    "vo": "យើងក៏អាចកំណត់ Flex-Grow ឱ្យ Box ទីបីផងដែរ។ នៅពេលនេះ Box ទីមួយ និង Box ទីបី នឹងចែករំលែកចន្លោះទំនេរ ដើម្បីបំពេញជួរដេក។",
+    "screen": "Show Box 1 and Box 3 both expanding. Display code with flex-grow: 1 on both items.",
+    "keywords": [["flex-grow", "flex-grow"], ["Box 1", "Box 1"], ["Box 3", "Box 3"], ["Flex-Grow", "Flex-Grow"]]
+  },
+  {
+    "id": "25",
+    "scene": "flex-shrink-intro",
+    "chunk": 25,
+    "vo": "បន្ទាប់មកទៀត យើងមាន Flex-Shrink ដែលប្រើសម្រាប់គ្រប់គ្រងការបង្រួមទំហំរបស់ Flex Items នៅពេលទំហំសរុបរបស់វាធំជាង Parent Container។",
+    "screen": "Show multiple boxes wider than their parent container. Highlight the overflow area.",
+    "keywords": [["flex-shrink", "flex-shrink"], ["Overflow", "Overflow"], ["Flex-Shrink", "Flex-Shrink"], ["Flex Items", "Flex Items"], ["Parent Container", "Parent Container"]]
+  },
+  {
+    "id": "26",
+    "scene": "flex-shrink-zero",
+    "chunk": 26,
+    "vo": "នៅក្នុងឧទាហរណ៍នេះ យើងកំណត់ Flex-Shrink ឱ្យស្មើនឹងសូន្យ។ មានន័យថា Items មិនត្រូវបង្រួមទំហំរបស់វាទេ ហើយប្រសិនបើវាធំជាង Parent Container នោះអាចបង្កើត Horizontal Scrollbar បាន។",
+    "screen": "Show code: flex-shrink: 0; Display boxes overflowing the parent and a horizontal scrollbar.",
+    "keywords": [["flex-shrink: 0", "flex-shrink: 0"], ["Horizontal Scrollbar", "Horizontal Scrollbar"], ["Flex-Shrink", "Flex-Shrink"], ["Items", "Items"], ["Parent Container", "Parent Container"]]
+  },
+  {
+    "id": "27",
+    "scene": "flex-shrink-one",
+    "chunk": 27,
+    "vo": "ប៉ុន្តែ បើយើងកំណត់ Flex-Shrink ឱ្យស្មើនឹងមួយវិញ នោះ Items អាចបង្រួមទំហំរបស់វា ដើម្បីឱ្យស្របទៅនឹងទំហំរបស់ Parent Container។",
+    "screen": "Show code: flex-shrink: 1; Animate the boxes shrinking to fit inside the parent.",
+    "keywords": [["flex-shrink: 1", "flex-shrink: 1"], ["Shrink Items", "Shrink Items"], ["Flex-Shrink", "Flex-Shrink"], ["Parent Container", "Parent Container"]]
+  },
+  {
+    "id": "28",
+    "scene": "flex-wrap-intro",
+    "chunk": 28,
+    "vo": "បន្ទាប់មកទៀត យើងមាន Flex-Wrap ដែលប្រើសម្រាប់កំណត់ថា Items គួរតែបន្តនៅជួរដដែល ឬចុះទៅបន្ទាត់ថ្មី នៅពេលមាន Items ច្រើន។",
+    "screen": "Show a parent container with many child boxes and highlight the wrapping behavior.",
+    "keywords": [["flex-wrap", "flex-wrap"], ["Items", "Items"], ["Flex-Wrap", "Flex-Wrap"]]
+  },
+  {
+    "id": "29",
+    "scene": "flex-wrap-values",
+    "chunk": 29,
+    "vo": "Flex-Wrap មានតម្លៃសំខាន់ៗដូចជា No-Wrap, Wrap និង Wrap-Reverse។ តម្លៃ Default របស់វាគឺ No-Wrap។",
+    "screen": "Display three diagrams labeled nowrap, wrap, and wrap-reverse.",
+    "keywords": [["nowrap", "nowrap"], ["wrap", "wrap"], ["wrap-reverse", "wrap-reverse"], ["Flex-Wrap", "Flex-Wrap"], ["No-Wrap", "No-Wrap"], ["Wrap-Reverse", "Wrap-Reverse"], ["Default", "Default"]]
+  },
+  {
+    "id": "30",
+    "scene": "flex-wrap-nowrap",
+    "chunk": 30,
+    "vo": "នៅពេលយើងប្រើ No-Wrap Items នឹងព្យាយាមស្ថិតនៅក្នុងជួរដេកតែមួយ ហើយអាចបង្រួមទំហំរបស់វា ប្រសិនបើ Flex-Shrink អនុញ្ញាត។",
+    "screen": "Show code: flex-wrap: nowrap; Display several boxes shrinking to fit in one row.",
+    "keywords": [["flex-wrap: nowrap", "flex-wrap: nowrap"], ["Flex Shrink", "Flex Shrink"], ["No-Wrap Items", "No-Wrap Items"]]
+  },
+  {
+    "id": "31",
+    "scene": "flex-wrap-wrap",
+    "chunk": 31,
+    "vo": "ប៉ុន្តែ បើយើងចង់រក្សាទំហំដែលបានកំណត់របស់ Items យើងអាចប្រើ Flex-Wrap ជា Wrap។ នៅពេលមិនមានចន្លោះគ្រប់គ្រាន់ Item បន្ទាប់នឹងចុះទៅបន្ទាត់ថ្មីដោយស្វ័យប្រវត្តិ។",
+    "screen": "Show code: flex-wrap: wrap; Animate full-size boxes moving to a second row instead of shrinking.",
+    "keywords": [["flex-wrap: wrap", "flex-wrap: wrap"], ["New Line", "New Line"], ["Item Size", "Item Size"], ["Items", "Items"], ["Flex-Wrap", "Flex-Wrap"]]
+  },
+  {
+    "id": "32",
+    "scene": "justify-content-intro",
+    "chunk": 32,
+    "vo": "បន្ទាប់មកទៀត យើងមាន Justify-Content ដែលប្រើសម្រាប់គ្រប់គ្រងការរៀបចំទីតាំងរបស់ Items តាម Main Axis។ នៅពេល Flex-Direction ជា Row វានឹងគ្រប់គ្រងទីតាំងតាមទិសដេក។",
+    "screen": "Show a horizontal flex container with boxes moving along the horizontal axis.",
+    "keywords": [["justify-content", "justify-content"], ["Main Axis", "Main Axis"], ["Horizontal", "Horizontal"], ["Justify-Content", "Justify-Content"], ["Items", "Items"], ["Flex-Direction", "Flex-Direction"], ["Row", "Row"]]
+  },
+  {
+    "id": "33",
+    "scene": "justify-content-values",
+    "chunk": 33,
+    "vo": "Justify-Content មានតម្លៃសំខាន់ៗដូចជា Flex-Start, Center, Flex-End, Space-Between, Space-Around និង Space-Evenly។",
+    "screen": "Display six small diagrams showing each justify-content value.",
+    "keywords": [["flex-start", "flex-start"], ["center", "center"], ["flex-end", "flex-end"], ["space-between", "space-between"], ["space-around", "space-around"], ["space-evenly", "space-evenly"], ["Justify-Content", "Justify-Content"], ["Flex-Start", "Flex-Start"], ["Center", "Center"], ["Flex-End", "Flex-End"], ["Space-Between", "Space-Between"], ["Space-Around", "Space-Around"], ["Space-Evenly", "Space-Evenly"]]
+  },
+  {
+    "id": "34",
+    "scene": "justify-content-start",
+    "chunk": 34,
+    "vo": "ដំបូង គឺ Flex-Start។ វាជាតម្លៃ Default ដែលធ្វើឱ្យ Items ចាប់ផ្តើមពីដើមនៃ Main Axis។ ដូច្នេះ បើយើងកំណត់ Flex-Start នោះលទ្ធផលមិនមានអ្វីផ្លាស់ប្តូរទេ។",
+    "screen": "Show code: justify-content: flex-start; Keep all boxes aligned at the beginning of the row.",
+    "keywords": [["justify-content: flex-start", "justify-content: flex-start"], ["Default", "Default"], ["Flex-Start", "Flex-Start"], ["Items", "Items"], ["Main Axis", "Main Axis"]]
+  },
+  {
+    "id": "35",
+    "scene": "justify-content-center",
+    "chunk": 35,
+    "vo": "បន្ទាប់មក បើយើងកំណត់ទៅជា Center នោះ Items ទាំងអស់នឹងផ្លាស់ទីមកនៅចំកណ្ដាលនៃ Main Axis។",
+    "screen": "Show code: justify-content: center; Animate the boxes moving to the center.",
+    "keywords": [["justify-content: center", "justify-content: center"], ["Center", "Center"], ["Items", "Items"], ["Main Axis", "Main Axis"]]
+  },
+  {
+    "id": "36",
+    "scene": "justify-content-end",
+    "chunk": 36,
+    "vo": "ចំណែកឯ Flex-End វិញ នឹងធ្វើឱ្យ Items ទាំងអស់ទៅបង្ហាញនៅផ្នែកចុងបញ្ចប់នៃ Main Axis ដែលនៅខាងស្ដាំ នៅពេលប្រើ Row។",
+    "screen": "Show code: justify-content: flex-end; Move all boxes to the right side of the container.",
+    "keywords": [["justify-content: flex-end", "justify-content: flex-end"], ["End", "End"], ["Flex-End", "Flex-End"], ["Items", "Items"], ["Main Axis", "Main Axis"], ["Row", "Row"]]
+  },
+  {
+    "id": "37",
+    "scene": "justify-content-between",
+    "chunk": 37,
+    "vo": "បន្ទាប់មកទៀត គឺ Space-Between។ វាធ្វើឱ្យ Items ស្ថិតនៅពេញជួរដេក ដោយមានចន្លោះស្មើៗគ្នារវាង Items ប៉ុន្តែមិនមានចន្លោះនៅគែមខាងដើម និងខាងចុងទេ។",
+    "screen": "Show code: justify-content: space-between; Display boxes at both ends with equal spaces between them.",
+    "keywords": [["justify-content: space-between", "justify-content: space-between"], ["Equal Space", "Equal Space"], ["Space-Between", "Space-Between"], ["Items", "Items"]]
+  },
+  {
+    "id": "38",
+    "scene": "justify-content-around",
+    "chunk": 38,
+    "vo": "ចំណែក Space-Around វិញ នឹងបង្កើតចន្លោះនៅជុំវិញ Items នីមួយៗ។ ចន្លោះរវាង Items នឹងមានទំហំធំជាងចន្លោះនៅគែមខាងដើម និងខាងចុងពីរដង។",
+    "screen": "Show code: justify-content: space-around; Use measurement guides to compare outer and inner spacing.",
+    "keywords": [["justify-content: space-around", "justify-content: space-around"], ["Spacing", "Spacing"], ["Space-Around", "Space-Around"], ["Items", "Items"]]
+  },
+  {
+    "id": "39",
+    "scene": "justify-content-evenly",
+    "chunk": 39,
+    "vo": "ចុងក្រោយ គឺ Space-Evenly ដែលធ្វើឱ្យចន្លោះទាំងអស់មានទំហំស្មើៗគ្នា ទាំងនៅគែមខាងដើម ចន្លោះរវាង Items និងគែមខាងចុង។",
+    "screen": "Show code: justify-content: space-evenly; Display equal spacing between all boxes and container edges.",
+    "keywords": [["justify-content: space-evenly", "justify-content: space-evenly"], ["Equal Spacing", "Equal Spacing"], ["Space-Evenly", "Space-Evenly"], ["Items", "Items"]]
+  },
+  {
+    "id": "40",
+    "scene": "align-items-intro",
+    "chunk": 40,
+    "vo": "បន្ទាប់មកទៀត យើងមាន Align-Items ដែលប្រើសម្រាប់គ្រប់គ្រងទីតាំងរបស់ Items តាម Cross Axis។ នៅពេល Flex-Direction ជា Row វានឹងគ្រប់គ្រងការរៀបចំតាមទិសឈរ។",
+    "screen": "Show a tall parent container with child boxes moving vertically along the cross axis.",
+    "keywords": [["align-items", "align-items"], ["Cross Axis", "Cross Axis"], ["Vertical", "Vertical"], ["Align-Items", "Align-Items"], ["Flex-Direction", "Flex-Direction"], ["Row", "Row"]]
+  },
+  {
+    "id": "41",
+    "scene": "align-items-height",
+    "chunk": 41,
+    "vo": "ដើម្បីមើលឃើញការផ្លាស់ប្តូរបានច្បាស់ យើងត្រូវកំណត់ ហៃ ឱ្យ Parent Container ជាមុនសិន ដើម្បីមានកន្លែងសម្រាប់រៀបចំ Items តាមទិសឈរ។",
+    "screen": "Show CSS code setting a fixed height on the parent container. Highlight the vertical empty space.",
+    "keywords": [["height", "height"], ["Parent Container", "Parent Container"], ["Items", "Items"]]
+  },
+  {
+    "id": "42",
+    "scene": "align-items-start",
+    "chunk": 42,
+    "vo": "ដំបូង គឺ Flex-Start ដែលធ្វើឱ្យ Items ស្ថិតនៅផ្នែកដើមនៃ Cross Axis។ ចំណែកតម្លៃ Default របស់ Align-Items គឺ Stretch ដែលពង្រីក Items ឱ្យពេញកម្ពស់ ប្រសិនបើយើងមិនបានកំណត់ ហៃ ឱ្យវាទេ។",
+    "screen": "Show code: align-items: flex-start; Align all boxes to the top of the container. Then show a small label 'Default: stretch' with boxes that have no height filling the container height.",
+    "keywords": [["align-items: flex-start", "align-items: flex-start"], ["Default: stretch", "Default: stretch"], ["Flex-Start", "Flex-Start"], ["Items", "Items"], ["Cross Axis", "Cross Axis"], ["Align-Items", "Align-Items"], ["Stretch", "Stretch"]]
+  },
+  {
+    "id": "43",
+    "scene": "align-items-center",
+    "chunk": 43,
+    "vo": "ប៉ុន្តែ បើយើងប្តូរទៅជា Center នោះ Items ទាំងអស់នឹងផ្លាស់ទីមកនៅចំកណ្ដាលតាមទិសឈររបស់ Parent Container។",
+    "screen": "Show code: align-items: center; Animate boxes moving to the vertical center.",
+    "keywords": [["align-items: center", "align-items: center"], ["Vertical Center", "Vertical Center"], ["Items", "Items"], ["Parent Container", "Parent Container"]]
+  },
+  {
+    "id": "44",
+    "scene": "align-items-end",
+    "chunk": 44,
+    "vo": "ហើយបើយើងកំណត់ទៅជា Flex-End វិញ នោះ Items ទាំងអស់នឹងបង្ហាញនៅផ្នែកចុងបញ្ចប់នៃ Cross Axis ដែលនៅខាងក្រោម នៅពេលប្រើ Row។",
+    "screen": "Show code: align-items: flex-end; Move boxes to the bottom of the parent container.",
+    "keywords": [["align-items: flex-end", "align-items: flex-end"], ["Bottom", "Bottom"], ["Flex-End", "Flex-End"], ["Items", "Items"], ["Cross Axis", "Cross Axis"], ["Row", "Row"]]
+  },
+  {
+    "id": "45",
+    "scene": "gap-intro",
+    "chunk": 45,
+    "vo": "បន្ទាប់មកទៀត យើងមាន Gap។ Gap គឺជា Property ដែលប្រើសម្រាប់បង្កើតចន្លោះរវាង Flex Items ឬ Child Elements ទាំងអស់។",
+    "screen": "Show three child boxes with no spacing, then highlight the gap between them.",
+    "keywords": [["gap", "gap"], ["Flex Items", "Flex Items"], ["Spacing", "Spacing"], ["Gap", "Gap"], ["Property", "Property"], ["Child Elements", "Child Elements"]]
+  },
+  {
+    "id": "46",
+    "scene": "gap-single-value",
+    "chunk": 46,
+    "vo": "ឧទាហរណ៍ នៅពេលយើងកំណត់ Gap ឱ្យស្មើនឹង 10 Pixel នោះចន្លោះរវាង Items ទាំងអស់នឹងមានទំហំ 10 Pixel។",
+    "screen": "Show code: gap: 10px; Display equal 10px spacing between boxes.",
+    "keywords": [["gap: 10px", "gap: 10px"], ["10px", "10px"], ["Gap", "Gap"], ["Pixel", "Pixel"], ["Items", "Items"]]
+  },
+  {
+    "id": "47",
+    "scene": "gap-two-values",
+    "chunk": 47,
+    "vo": "ហើយបើយើងកំណត់ Gap ជាពីរតម្លៃ ឧទាហរណ៍ Gap ស្មើនឹង 10 Pixel និង 30 Pixel នោះតម្លៃទីមួយនឹងកំណត់ Row Gap ឬចន្លោះរវាងជួរដេក ហើយតម្លៃទីពីរនឹងកំណត់ Column Gap ឬចន្លោះរវាងជួរឈរ។",
+    "screen": "Show code: gap: 10px 30px; Display a two-row flex layout with vertical row gaps of 10px and horizontal column gaps of 30px.",
+    "keywords": [["gap: 10px 30px", "gap: 10px 30px"], ["row-gap", "row-gap"], ["column-gap", "column-gap"], ["Gap", "Gap"], ["Pixel", "Pixel"], ["Row Gap", "Row Gap"], ["Column Gap", "Column Gap"]]
+  },
+  {
+    "id": "48",
+    "scene": "flexbox-summary",
+    "chunk": 48,
+    "vo": "សរុបមកវិញ នៅក្នុងមេរៀននេះ យើងបានសិក្សាអំពី Flex Container, Flex-Basis, Flex-Direction, Flex-Flow, Flex-Grow, Flex-Shrink, Flex-Wrap, Justify-Content, Align-Items និង Gap។",
+    "screen": "Display all Flexbox properties as a clean animated summary with small visual examples.",
+    "keywords": [["Flexbox Summary", "Flexbox Summary"], ["CSS Properties", "CSS Properties"], ["Flex Container", "Flex Container"], ["Flex-Basis", "Flex-Basis"], ["Flex-Direction", "Flex-Direction"], ["Flex-Flow", "Flex-Flow"], ["Flex-Grow", "Flex-Grow"], ["Flex-Shrink", "Flex-Shrink"], ["Flex-Wrap", "Flex-Wrap"], ["Justify-Content", "Justify-Content"], ["Align-Items", "Align-Items"], ["Gap", "Gap"]]
+  },
+  {
+    "id": "49",
+    "scene": "outro",
+    "chunk": 49,
+    "vo": "ការយល់ដឹងអំពី Flexbox នឹងជួយឱ្យយើងអាចរៀបចំ Layout និងគ្រប់គ្រងទីតាំងរបស់ Elements នៅលើ Website បានយ៉ាងងាយស្រួល។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់។",
+    "screen": "Show a polished website layout built with Flexbox. Display 'Thank You' and 'See You Next Lesson'.",
+    "keywords": [["Thank You", "Thank You"], ["Flexbox Layout", "Flexbox Layout"], ["Next Lesson", "Next Lesson"], ["Elements", "Elements"], ["Website", "Website"]]
+  }
+]
