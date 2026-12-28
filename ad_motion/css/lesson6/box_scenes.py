@@ -325,7 +325,7 @@ def s06(img, lt, dur):
 def s07(img, lt, dur):
     n = "07"
     head(img, 2)
-    t = at(n, "20 Pixel", dur)
+    t = at(n, "20 ភិច សែល", dur)
     ts = [at(n, p, dur) for p in ("ខាងលើ", "ខាងស្ដាំ", "ខាងក្រោម", "ខាងឆ្វេង")]
     p = track(lt, [(0, 0), (t + 0.3, 20)], 0.9)
     to = web(img, B, come(lt, 0.0, 0.4), 4, [bx(8, 8, 168 - 2 * p, 24, (p,) * 4, 2, fill=WHITE, padc=PADC)])
@@ -334,7 +334,7 @@ def s07(img, lt, dur):
     for (cx, cy), tt in zip(((x + w / 2, y + 12), (x + w - 12, y + h / 2), (x + w / 2, y + h - 12), (x + 12, y + h / 2)), ts):
         write(img, to(cx, cy), "20px", f, (10, 90, 50), come(lt, tt))
     typing(img, lt, dur, n, [BORDER, ("padding", val("20px", "v1"), False)],
-           [("padding", 0, "p1", GOLD, "Property", "padding", ()), ("20 Pixel", 0, "v1", GREEN, "ចន្លោះខាងក្នុង 20 Pixel", "padding: 20px;", ()),
+           [("padding", 0, "p1", GOLD, "Property", "padding", ()), ("20 ភិច សែល", 0, "v1", GREEN, "ចន្លោះខាងក្នុង 20 Pixel", "padding: 20px;", ()),
             ("គ្រប់ទិស", 0, "v1", GREEN, "គ្រប់ទិសទាំងបួន", "top, right, bottom, left", ())], 60)
     finish(img)
 
@@ -377,19 +377,19 @@ def sides(img, lt, dur, n, old, vals, tv, ts):
 
 def s08(img, lt, dur):
     n = "08"
-    t1, t2 = at(n, "20 Pixel", dur, 1), at(n, "10 Pixel", dur, 1)
-    sides(img, lt, dur, n, (0,) * 4, (20, 10), [at(n, "20 Pixel", dur), at(n, "10 Pixel", dur)], (t1, t2, t1, t2))
+    t1, t2 = at(n, "20 ភិច សែល", dur, 1), at(n, "10 ភិច សែល", dur, 1)
+    sides(img, lt, dur, n, (0,) * 4, (20, 10), [at(n, "20 ភិច សែល", dur), at(n, "10 ភិច សែល", dur)], (t1, t2, t1, t2))
 
 
 def s09(img, lt, dur):
     n = "09"
-    t1, t2, t3 = at(n, "20 Pixel", dur, 1), at(n, "10 Pixel", dur, 1), at(n, "5 Pixel", dur, 1)
-    sides(img, lt, dur, n, (20, 10, 20, 10), (20, 10, 5), [at(n, f"{v} Pixel", dur) for v in (20, 10, 5)], (t1, t2, t3, t2))
+    t1, t2, t3 = at(n, "20 ភិច សែល", dur, 1), at(n, "10 ភិច សែល", dur, 1), at(n, "5 ភិច សែល", dur, 1)
+    sides(img, lt, dur, n, (20, 10, 20, 10), (20, 10, 5), [at(n, f"{v} ភិច សែល", dur) for v in (20, 10, 5)], (t1, t2, t3, t2))
 
 
 def s10(img, lt, dur):
     n = "10"
-    sides(img, lt, dur, n, (20, 10, 5, 10), (20, 10, 5, 30), [at(n, f"{v} Pixel", dur) for v in (20, 10, 5, 30)], [at(n, kh, dur) for kh, _ in SIDES])
+    sides(img, lt, dur, n, (20, 10, 5, 10), (20, 10, 5, 30), [at(n, f"{v} ភិច សែល", dur) for v in (20, 10, 5, 30)], [at(n, kh, dur) for kh, _ in SIDES])
 
 
 # ================================================================ 4 Margin

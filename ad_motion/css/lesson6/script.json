@@ -52,28 +52,28 @@
     "id": "07",
     "scene": "padding-example",
     "chunk": 7,
-    "vo": "ឧទាហរណ៍ នៅទីនេះយើងកំណត់ padding: 20 Pixel។ មានន័យថា យើងបន្ថែមចន្លោះខាងក្នុង 20 Pixel នៅគ្រប់ទិសទាំងបួន គឺខាងលើ ខាងស្ដាំ ខាងក្រោម និងខាងឆ្វេង។",
+    "vo": "ឧទាហរណ៍ នៅទីនេះយើងកំណត់ padding 20 ភិច សែល។ មានន័យថា យើងបន្ថែមចន្លោះខាងក្នុង 20 Pixel នៅគ្រប់ទិសទាំងបួន គឺខាងលើ ខាងស្ដាំ ខាងក្រោម និងខាងឆ្វេង។",
     "screen": "Display the CSS code: div { padding: 20px; }. Animate 20px spacing appearing around the Content."
   },
   {
     "id": "08",
     "scene": "padding-shorthand",
     "chunk": 8,
-    "vo": "បើយើងកំណត់ padding: 20 Pixel 10 Pixel។ នោះ 20 Pixel គឺសម្រាប់ខាងលើ និងខាងក្រោម ចំណែក 10 Pixel គឺសម្រាប់ខាងឆ្វេង និងខាងស្ដាំ។",
+    "vo": "បើយើងកំណត់ padding: 20 ភិច សែល 10 ភិច សែល។ នោះ 20 ភិច សែល គឺសម្រាប់ខាងលើ និងខាងក្រោម ចំណែក 10 ភិច សែល គឺសម្រាប់ខាងឆ្វេង និងខាងស្ដាំ។",
     "screen": "Show padding: 20px 10px. Highlight top and bottom as 20px, left and right as 10px."
   },
   {
     "id": "09",
     "scene": "padding-shorthand-3",
     "chunk": 9,
-    "vo": "បើកំណត់ padding: 20 Pixel 10 Pixel 5 Pixel។ នោះ 20 Pixel គឺខាងលើ 10 Pixel គឺខាងឆ្វេង និងខាងស្ដាំ ហើយ 5 Pixel គឺខាងក្រោម។",
+    "vo": "បើកំណត់ padding: 20 ភិច សែល 10 ភិច សែល 5 ភិច សែល។ នោះ 20 ភិច សែល គឺខាងលើ 10 ភិច សែល គឺខាងឆ្វេង និងខាងស្ដាំ ហើយ 5 ភិច សែល គឺខាងក្រោម។",
     "screen": "Show padding: 20px 10px 5px. Animate the three values on the correct sides."
   },
   {
     "id": "10",
     "scene": "padding-shorthand-4",
     "chunk": 10,
-    "vo": "ហើយបើយើងកំណត់ padding: 20 Pixel 10 Pixel 5 Pixel 30 Pixel។ នោះតម្លៃទាំងបួនត្រូវតាមលំដាប់ គឺខាងលើ ខាងស្ដាំ ខាងក្រោម និងខាងឆ្វេង។",
+    "vo": "ហើយបើយើងកំណត់ padding: 20 ភិច សែល 10 ភិច សែល 5 ភិច សែល 30 ភិច សែល។ នោះតម្លៃទាំងបួនត្រូវតាមលំដាប់ គឺខាងលើ ខាងស្ដាំ ខាងក្រោម និងខាងឆ្វេង។",
     "screen": "Show padding: 20px 10px 5px 30px. Label each side: Top 20px, Right 10px, Bottom 5px, Left 30px."
   },
   {

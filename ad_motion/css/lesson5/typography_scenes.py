@@ -333,7 +333,7 @@ def s07(img, lt, dur):
     n = "07"
     head(img, 1, 1, "px")
     t0 = at(n, "px គឺ", dur)
-    ts = [at(n, p, dur) for p in ("16px,", "20px", "30px")]
+    ts = [at(n, p, dur) for p in ("ដប់ប្រាំមួយ px", "ម៉ាភី px", "សាម សិប px")]
     td = at(n, "Default Font Size", dur)
     write(img, (960, 330), "px = Pixel", mono(100), SKY, come(lt, 0.3))
     for j, (px, t) in enumerate(zip((16, 20, 30), ts)):
@@ -452,7 +452,7 @@ def s14(img, lt, dur):
     head(img, 1, 1, "rem")
     view(img, B, come(lt, 0.0, 0.4), para(16))
     typed(img, lt, dur, n, [("html", "font-size", "16px"), ("p", "font-size", "1rem")],
-          [("html Selector", 0, "s0", SKY, "Root Element", "html", ()), ("font-size", 0, "p0", GOLD, "Property", "font-size", ()), ("16px", 0, "v0", GREEN, "ទំហំអក្សររបស់ html", "16px", ()),
+          [("html Selector", 0, "s0", SKY, "Root Element", "html", ()), ("font-size", 0, "p0", GOLD, "Property", "font-size", ()), ("16 ភី អិច", 0, "v0", GREEN, "ទំហំអក្សររបស់ html", "16px", ()),
            ("font-size", 1, "p1", GOLD, "Paragraph", "p", ("s1",)), ("1 អរ", 0, "v1", GREEN, "ទំហំអក្សររបស់ p", "1rem", ())], 50)
     finish(img)
 
@@ -686,13 +686,13 @@ def s30(img, lt, dur):
     head(img, 6)
     view(img, B, come(lt, 0.0, 0.4), wel(0))
     typed(img, lt, dur, n, [("h1", "letter-spacing", "2px")],
-          [("អេច 1", 0, "s0", SKY, "Selector", "h1", ()), ("letter-spacing", 0, "p0", GOLD, "Property", "letter-spacing", ()), ("2 Pexcel", 0, "v0", GREEN, "បន្ថែមគម្លាត 2 Pixel", "letter-spacing: 2px;", ())], 62)
+          [("អេច 1", 0, "s0", SKY, "Selector", "h1", ()), ("letter-spacing", 0, "p0", GOLD, "Property", "letter-spacing", ()), ("2 ភិច សែល", 0, "v0", GREEN, "បន្ថែមគម្លាត 2 Pixel", "letter-spacing: 2px;", ())], 62)
     finish(img)
 
 
 def s31(img, lt, dur):
     n = "31"
-    t, t3, t4 = at(n, "នឹងមានគម្លាត", dur), at(n, "3 Pexcel", dur), at(n, "4 Pexcel", dur)
+    t, t3, t4 = at(n, "នឹងមានគម្លាត", dur), at(n, "3 ភិច សែល", dur), at(n, "4 ភិច សែល", dur)
     changing(img, lt, 6, "h1", "letter-spacing", [(t, "2px", "គម្លាតច្បាស់ជាងមុន", "letter-spacing: 2px;", GREEN), (t3, "3px", "គម្លាត 3 Pixel", "letter-spacing: 3px;", GOLD_HI), (t4, "4px", "គម្លាត 4 Pixel", "letter-spacing: 4px;", SKY)])
     view(img, B, 1, wel(track(lt, [(0, 0.0), (t, 2.0), (t3, 3.0), (t4, 4.0)])))
     frame(img, B, GOLD, come(lt, t) * (1 - come(lt, t + 1.8, 0.4)), 10, 5)

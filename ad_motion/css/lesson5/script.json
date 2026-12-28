@@ -83,7 +83,7 @@
     "id": "07",
     "scene": "font-size-px",
     "chunk": 7,
-    "vo": "ដំបូង យើងមកសិក្សាអំពី ភីអិច ឬ Pixel។ px គឺជាខ្នាតសម្រាប់កំណត់ទំហំអក្សរ ដែលមានតម្លៃជាក់លាក់។ ឧទាហរណ៍ 16px, 20px ឬ 30px។ នៅក្នុង Browser ជាទូទៅ Default Font Size របស់អក្សរគឺ 16px។",
+    "vo": "ដំបូង យើងមកសិក្សាអំពី ភីអិច ឬ Pixel។ px គឺជាខ្នាតសម្រាប់កំណត់ទំហំអក្សរ ដែលមានតម្លៃជាក់លាក់។ ឧទាហរណ៍ ដប់ប្រាំមួយ px, ម៉ាភី px ឬ សាម សិប px។ នៅក្នុង Browser ជាទូទៅ Default Font Size របស់អក្សរគឺ 16px។",
     "screen": "Show three text examples · 16px · 20px · 30px · Visually compare their sizes",
     "keywords": [
       { "kh": "ខ្នាតភីកសែល", "en": "px" },
@@ -143,7 +143,7 @@
     "id": "12",
     "scene": "font-size-em-calculation",
     "chunk": 12,
-    "vo": "ដោយសារ 1​អុី អឹម មានន័យថា ស្មើនឹងទំហំអក្សររបស់ Parent Element ដូច្នេះ Paragraph របស់យើងនឹងមានទំហំ 25 Pixel។ ប៉ុន្តែ បើយើងប្តូរទៅជា 2 អុី អឹម វានឹងមានទំហំ 50 Pixel ព្រោះយើងយក 2 គុណនឹង 25 Pixel។",
+    "vo": "ដោយសារ 1​អុី អឹម មានន័យថា ស្មើនឹងទំហំអក្សររបស់ Parent Element ដូច្នេះ Paragraph របស់យើងនឹងមានទំហំ 25 Pixel។ ប៉ុន្តែ បើយើងប្តូរទៅជា 2 អុី អឹម វានឹងមានទំហំ 50 Pixel ព្រោះយើងយក 2 គុណនឹង 25 ភិច សែល។",
     "screen": "Display calculation 1em × 25px = 25px · Change to 2em · Ani​​mate calculation 2 × 25px = 50px",
     "keywords": [
       { "kh": "១ ដងនៃ Parent", "en": "1em = 25px" },
@@ -166,7 +166,7 @@
     "id": "14",
     "scene": "font-size-rem-example",
     "chunk": 14,
-    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងបន្ថែម html Selector នៅក្នុង CSS ហើយកំណត់ font-size ឱ្យមានទំហំ 16px។ បន្ទាប់មក យើងកំណត់ font-size របស់ Paragraph ជា 1 អរ អុី អឹម។",
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងបន្ថែម html Selector នៅក្នុង CSS ហើយកំណត់ font-size ឱ្យមានទំហំ 16 ភី អិច។ បន្ទាប់មក យើងកំណត់ font-size របស់ Paragraph ជា 1 អរ អុី អឹម។",
     "screen": "Show CSS code editor · Type html { font-size: 16px; } · Type p { font-size: 1rem; } · Highlight both values",
     "keywords": [
       { "kh": "Root Selector", "en": "html" },
@@ -189,7 +189,7 @@
     "id": "16",
     "scene": "font-size-em-rem-comparison",
     "chunk": 16,
-    "vo": "ឥឡូវយើងមកប្រៀបធៀប អុី អឹម និង អរ អុី អឹម។ នៅពេលយើងប្តូរទំហំអក្សររបស់ body ទៅជា 100px Paragraph ដែលប្រើ អុី អឹម នឹងផ្លាស់ប្តូរទំហំតាម Parent របស់វា។ ប៉ុន្តែ Paragraph ដែលប្រើ អរ អុី អឹម នៅតែយោងទៅតាមទំហំរបស់ html ដដែល។ នេះគឺជាភាពខុសគ្នាសំខាន់រវាង អុី អឹម និង អរ អុី អឹម។",
+    "vo": "ឥឡូវយើងមកប្រៀបធៀប អុី អឹម និង អរ អុី អឹម។ នៅពេលយើងប្តូរទំហំអក្សររបស់ body ទៅជា 100px ។ Paragraph ដែលប្រើ អុី អឹម នឹងផ្លាស់ប្តូរទំហំតាម Parent របស់វា។ ប៉ុន្តែ Paragraph ដែលប្រើ អរ អុី អឹម នៅតែយោងទៅតាមទំហំរបស់ html ដដែល។ នេះគឺជាភាពខុសគ្នាសំខាន់រវាង អុី អឹម និង អរ អុី អឹម។",
     "screen": "Split screen comparison · Left: body 100px with p font-size: 1em · Right: html 16px with p font-size: 1rem · Highlight the different results",
     "keywords": [
       { "kh": "អាស្រ័យលើ Parent", "en": "em" },
@@ -352,7 +352,7 @@
     "id": "30",
     "scene": "letter-spacing-example",
     "chunk": 30,
-    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ អេច 1 Selector ហើយកំណត់ letter-spacing ជា 2 Pexcel។ មានន័យថា យើងកំពុងបន្ថែមគម្លាតរវាងអក្សរនីមួយៗចំនួន 2 Pixel។",
+    "vo": "ឧទាហរណ៍ នៅក្នុង Code នេះ យើងប្រើ អេច 1 Selector ហើយកំណត់ letter-spacing ជា 2 ភិច សែល។ មានន័យថា យើងកំពុងបន្ថែមគម្លាតរវាងអក្សរនីមួយៗចំនួន 2 ភិច សែល។",
     "screen": "Show CSS code editor · Type h1 { letter-spacing: 2px; } · Highlight 2px",
     "keywords": [
       { "kh": "Heading", "en": "h1" },
@@ -364,7 +364,7 @@
     "id": "31",
     "scene": "letter-spacing-result",
     "chunk": 31,
-    "vo": "នៅពេលយើងដំណើរការ Code នេះ អក្សរនីមួយៗនៅក្នុង Heading នឹងមានគម្លាតពីគ្នាកាន់តែច្បាស់។ ហើយយើងក៏អាចកំណត់តម្លៃផ្សេងៗដូចជា 3 Pexcel, 4 Pexcel ឬតម្លៃផ្សេងទៀតតាមការរចនារបស់យើង។",
+    "vo": "នៅពេលយើងដំណើរការ Code នេះ អក្សរនីមួយៗនៅក្នុង Heading នឹងមានគម្លាតពីគ្នាកាន់តែច្បាស់។ ហើយយើងក៏អាចកំណត់តម្លៃផ្សេងៗដូចជា 3 ភិច សែល, 4 ភិច សែល ឬតម្លៃផ្សេងទៀតតាមការរចនារបស់យើង។",
     "screen": "Preview heading with 2px letter spacing · Change to 4px · Compare normal and expanded letter spacing",
     "keywords": [
       { "kh": "គម្លាតអក្សរ", "en": "Letter Spacing" },

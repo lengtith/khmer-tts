@@ -429,7 +429,7 @@ def s_grouping_selector_result(img, lt, dur):
 def s_summary(img, lt, dur):
     v, W, n = vert(), S.W, "summary"
     ts = [at(n, p[1], dur) for p in PARTS]
-    tk = [at(n, s[0], dur) for s in SELS]
+    tk = [at(n, p, dur) for p in (SELS[0][0], "ខ្លះសេឡិចទ័រ", SELS[2][0], SELS[3][0])]    # voice spelling of "class" in line 16
     t_u, t_b, t_e = at(n, "ចឹងយើងបានយល់", dur), at(n, "ជួបគ្នា", dur), dur - 3.0
     out = 1 - come(lt, t_e, 0.5)
     k = come(lt, 0.0, 0.4) * out
