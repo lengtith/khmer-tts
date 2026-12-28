@@ -1,0 +1,43 @@
+
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី CSS Pseudo-Classes ដែលប្រើសម្រាប់ផ្លាស់ប្ដូរ Style របស់ Element នៅពេលវាផ្លាស់ប្ដូរស្ថានភាព ដូចជា ពេលយើងដាក់ Mouse លើ Element ឬពេលយើងចុចលើវា។",
+    "screen": "Show a modern website interface with buttons, links, and a list. Display title 'CSS Pseudo-Classes'.",
+    "keywords": [["CSS Pseudo-Classes", "CSS Pseudo-Classes"], ["CSS", "CSS"], ["HTML Elements", "HTML Elements"], ["Web Design", "Web Design"]]
+  },
+  {
+    "id": "01",
+    "scene": "html-elements-introduction",
+    "chunk": 1,
+    "vo": "នៅក្នុង HTML Code នេះ យើងមាន Button, Anchor Tag ឬ A Tag និង List ដែលយើងបានភ្ជាប់ជាមួយ CSS រួចហើយ។",
+    "screen": "Show HTML code containing a button, anchor tag, and unordered list with CSS already connected.",
+    "keywords": [["HTML Code", "HTML Code"], ["Button", "Button"], ["Anchor Tag", "Anchor Tag"], ["List", "List"], ["CSS", "CSS"]]
+  },
+  {
+    "id": "02",
+    "scene": "hover-introduction",
+    "chunk": 2,
+    "vo": "ដំបូង យើងនិយាយពី :hover ដែលគេប្រើសម្រាប់ផ្លាស់ប្ដូរ Style នៅពេលយើងដាក់ Mouse ឬ Cursor នៅពីលើ Element។",
+    "screen": "Show a mouse cursor moving over a button and highlight the :hover pseudo-class.",
+    "keywords": [["hover", ":hover"], ["Mouse Cursor", "Mouse Cursor"], ["Button Hover", "Button Hover"], ["CSS Selector", "CSS Selector"]]
+  },
+  {
+    "id": "03",
+    "scene": "hover-button-example",
+    "chunk": 3,
+    "vo": "ឥឡូវយើងប្រើ :hover ជាមួយ Button ដោយសរសេរ Button Hover។ យើងកំណត់ Background Color ទៅជាពណ៌ទឹកក្រូច និង Text Color ទៅជាពណ៌ស។",
+    "screen": "Show CSS code: button:hover { background-color: orange; color: white; } Then demonstrate the button changing to orange with white text when the cursor hovers over it.",
+    "keywords": [["button:hover", "button:hover"], ["background-color", "background-color"], ["orange", "orange"], ["color", "color"], ["white", "white"]]
+  },
+  {
+    "id": "04",
+    "scene": "active-introduction",
+    "chunk": 4,
+    "vo": "បន្ទាប់មក យើងមាន :active ដែលគេប្រើសម្រាប់ផ្លាស់ប្ដូរ Style នៅពេលយើងកំពុងចុចលើ Element។",
+    "screen": "Show a mouse cursor pressing and holding a button. Highlight the :active pseudo-class.",
+    "keywords": [["active", ":active"], ["Button Click", "Button Click"], ["CSS Pseudo-Class", "CSS Pseudo-Class"]]
+  }
+]

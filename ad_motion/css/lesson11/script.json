@@ -155,7 +155,7 @@
     "id": "19",
     "scene": "grid-area-intro",
     "chunk": 19,
-    "vo": "ចុងក្រោយ យើងមាន Grid-Area ដែលប្រើសម្រាប់ដាក់ឈ្មោះឱ្យ Box នីមួយៗ ដើម្បីរៀបចំទីតាំងដោយប្រើឈ្មោះជំនួសឱ្យលេខ។",
+    "vo": "ចុងក្រោយ យើងមាន Grid អេរៀ ដែលប្រើសម្រាប់ដាក់ឈ្មោះឱ្យ Box នីមួយៗ ដើម្បីរៀបចំទីតាំងដោយប្រើឈ្មោះជំនួសឱ្យលេខ។",
     "screen": "Show code: .box1 { grid-area: box1; } and repeat the pattern for box2 through box6.",
     "keywords": [["grid-area", "grid-area"], ["Named Grid Areas", "Named Grid Areas"], ["grid-area: box1", "grid-area: box1"], ["Grid-Area", "Grid-Area"], ["Box", "Box"]]
   },
@@ -163,7 +163,7 @@
     "id": "20",
     "scene": "grid-template-areas-example",
     "chunk": 20,
-    "vo": "បន្ទាប់ពីដាក់ឈ្មោះរួចហើយ យើងកំណត់ Grid-Template-Areas នៅលើ Parent ដោយសរសេរឈ្មោះទាំងនោះនៅក្នុង Double Quotes។",
+    "vo": "បន្ទាប់ពីដាក់ឈ្មោះរួចហើយ យើងកំណត់ Grid Template អេរៀ នៅលើ Parent ដោយសរសេរឈ្មោះទាំងនោះនៅក្នុង Double Quotes។",
     "screen": "Show code: grid-template-areas: \"box1 box2 box3\" \"box4 box5 box6\";",
     "keywords": [["grid-template-areas", "grid-template-areas"], ["Double Quotes", "Double Quotes"], ["Grid-Template-Areas", "Grid-Template-Areas"], ["Parent", "Parent"]]
   },
@@ -171,7 +171,7 @@
     "id": "21",
     "scene": "grid-area-columns-code",
     "chunk": 21,
-    "vo": "បើយើងសរសេរឈ្មោះ Box 1 ជាប់គ្នាពីរដងក្នុងជួរដេកតែមួយ នោះ Box 1 នឹងកាន់កាប់ពីរជួរឈរ។",
+    "vo": "ប្រសិនបើយើងសរសេរឈ្មោះ Box ទីមួយ ពីរដងជាប់គ្នា នៅក្នុងជួរដេកតែមួយ នោះ Box ទីមួយនឹងលាតសន្ធឹងកាត់ពីរជួរឈរ។",
     "screen": "Show code: grid-template-areas: \"box1 box1 box2\" \"box3 box4 box5\" \"box6 box6 box6\";",
     "keywords": [["box1 box1", "box1 box1"], ["Grid Area Columns", "Grid Area Columns"], ["Box", "Box"]]
   },
