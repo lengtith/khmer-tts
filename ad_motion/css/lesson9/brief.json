@@ -1,0 +1,379 @@
+
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី CSS Positioning ដែលជាមុខងារសំខាន់សម្រាប់កំណត់ទីតាំងរបស់ HTML Elements នៅលើ Web Page។",
+    "screen": "Show a web page with several elements. Highlight one element and show it moving to a new position.",
+    "keywords": ["CSS Positioning", "HTML Elements", "Web Page"]
+  },
+  {
+    "id": "01",
+    "scene": "overview",
+    "chunk": 1,
+    "vo": "CSS Positioning គឺជាការកំណត់ទីតាំងរបស់ Element ដើម្បីឱ្យយើងអាចគ្រប់គ្រងថា Element មួយគួរបង្ហាញនៅកន្លែងណានៅលើ Web Page។",
+    "screen": "Display multiple HTML elements and demonstrate how their positions can be controlled.",
+    "keywords": ["Position", "Element", "Layout"]
+  },
+  {
+    "id": "02",
+    "scene": "concept",
+    "chunk": 2,
+    "vo": "នៅក្នុង CSS យើងប្រើ Property មួយឈ្មោះថា Position ដើម្បីកំណត់របៀបដែល Element ត្រូវដាក់ទីតាំង។",
+    "screen": "Show CSS code: position: static; Highlight the position property.",
+    "keywords": ["position property", "CSS"]
+  },
+  {
+    "id": "03",
+    "scene": "position-values",
+    "chunk": 3,
+    "vo": "Position Property មានតម្លៃសំខាន់ៗចំនួនប្រាំ គឺ Static, Relative, Absolute, Fixed និង Sticky។",
+    "screen": "Display five cards labeled Static, Relative, Absolute, Fixed, and Sticky.",
+    "keywords": ["static", "relative", "absolute", "fixed", "sticky"]
+  },
+  {
+    "id": "04",
+    "scene": "static-intro",
+    "chunk": 4,
+    "vo": "ដំបូងយើងមកសិក្សាអំពី Static។ Static គឺជា Default Position របស់ HTML Elements ដែលមានន័យថា Element នឹងបង្ហាញតាមលំដាប់ធម្មតារបស់វា។",
+    "screen": "Show three boxes arranged naturally in normal document flow.",
+    "keywords": ["Static", "Default Position"]
+  },
+  {
+    "id": "05",
+    "scene": "static-example",
+    "chunk": 5,
+    "vo": "ឧទាហរណ៍ នៅពេលយើងបង្កើត Div ចំនួនបី វានឹងបង្ហាញតាមលំដាប់ពីលើចុះក្រោម ដោយមិនមានការផ្លាស់ប្តូរទីតាំងពិសេសទេ។",
+    "screen": "Show three stacked div elements with labels Box 1, Box 2, and Box 3.",
+    "keywords": ["Div", "Normal Flow"]
+  },
+  {
+    "id": "06",
+    "scene": "static-code",
+    "chunk": 6,
+    "vo": "យើងអាចសរសេរ CSS ដូចនេះ ដោយកំណត់ Position ឱ្យស្មើនឹង Static។",
+    "screen": "Show code: .box { position: static; }",
+    "keywords": ["position: static", "CSS Code"]
+  },
+  {
+    "id": "07",
+    "scene": "static-note",
+    "chunk": 7,
+    "vo": "សូមចងចាំថា Static គឺជា Default Value ដូច្នេះបើមិនសរសេរ Position Property ក៏ Element នៅតែប្រើ Static ដែរ។",
+    "screen": "Compare an element without a position declaration and one with position: static. Both appear in normal flow.",
+    "keywords": ["Default Value", "Static"]
+  },
+  {
+    "id": "08",
+    "scene": "relative-intro",
+    "chunk": 8,
+    "vo": "បន្ទាប់មកគឺ Relative។ Relative អនុញ្ញាតឱ្យយើងផ្លាស់ប្តូរទីតាំងរបស់ Element ដោយយោងតាមទីតាំងដើមរបស់វា។",
+    "screen": "Show a box moving slightly from its original position while its original space remains.",
+    "keywords": ["Relative", "Original Position"]
+  },
+  {
+    "id": "09",
+    "scene": "relative-properties",
+    "chunk": 9,
+    "vo": "នៅពេលប្រើ Relative យើងអាចប្រើ Top, Right, Bottom និង Left ដើម្បីកំណត់ថា Element ត្រូវផ្លាស់ទីទៅទិសណា។",
+    "screen": "Display arrows pointing up, right, down, and left around a highlighted box.",
+    "keywords": ["top", "right", "bottom", "left"]
+  },
+  {
+    "id": "10",
+    "scene": "relative-code",
+    "chunk": 10,
+    "vo": "ឧទាហរណ៍ យើងកំណត់ Position ជា Relative ហើយកំណត់ Top ឱ្យស្មើនឹងម្ភៃ Pixel។",
+    "screen": "Show code: .box { position: relative; top: 20px; }",
+    "keywords": ["position: relative", "top: 20px"]
+  },
+  {
+    "id": "11",
+    "scene": "relative-result",
+    "chunk": 11,
+    "vo": "លទ្ធផលគឺ Element នឹងផ្លាស់ទីចុះក្រោមចំនួនម្ភៃ Pixel ពីទីតាំងដើមរបស់វា ប៉ុន្តែទំហំកន្លែងដើមនៅតែរក្សាទុកដដែល។",
+    "screen": "Animate a box moving down 20px. Keep a faint placeholder showing its original space.",
+    "keywords": ["Relative Position", "20px", "Original Space"]
+  },
+  {
+    "id": "12",
+    "scene": "relative-note",
+    "chunk": 12,
+    "vo": "ចំណុចសំខាន់គឺ Relative ផ្លាស់ប្តូរទីតាំងដែលយើងមើលឃើញ ប៉ុន្តែមិនដកកន្លែងដើមរបស់ Element ចេញពី Document Flow ទេ។",
+    "screen": "Show original placeholder space remaining after the box moves.",
+    "keywords": ["Document Flow", "Relative"]
+  },
+  {
+    "id": "13",
+    "scene": "absolute-intro",
+    "chunk": 13,
+    "vo": "បន្ទាប់គឺ Absolute។ Absolute អនុញ្ញាតឱ្យយើងដាក់ Element នៅទីតាំងជាក់លាក់មួយ ដោយមិនរក្សាកន្លែងដើមរបស់វានៅក្នុង Document Flow ទេ។",
+    "screen": "Show a box removed from normal flow and placed at a specific location.",
+    "keywords": ["Absolute", "Document Flow"]
+  },
+  {
+    "id": "14",
+    "scene": "absolute-properties",
+    "chunk": 14,
+    "vo": "ដូចជា Relative ដែរ Absolute ក៏អាចប្រើ Top, Right, Bottom និង Left ដើម្បីកំណត់ទីតាំងរបស់ Element បានដែរ។",
+    "screen": "Show top, right, bottom, and left measurements around an absolutely positioned box.",
+    "keywords": ["top", "right", "bottom", "left"]
+  },
+  {
+    "id": "15",
+    "scene": "absolute-parent",
+    "chunk": 15,
+    "vo": "ជាទូទៅ Absolute នឹងយោងតាម Parent Element ដែលមាន Position ផ្សេងពី Static ដូចជា Relative, Absolute, Fixed ឬ Sticky។",
+    "screen": "Show a parent container with position: relative and a child element with position: absolute.",
+    "keywords": ["Parent Element", "Position Relative", "Position Absolute"]
+  },
+  {
+    "id": "16",
+    "scene": "absolute-code",
+    "chunk": 16,
+    "vo": "ឧទាហរណ៍ យើងកំណត់ Parent ឱ្យមាន Position ជា Relative ហើយ Child ឱ្យមាន Position ជា Absolute ជាមួយ Top និង Right។",
+    "screen": "Show code: .parent { position: relative; } .child { position: absolute; top: 10px; right: 10px; }",
+    "keywords": ["position: relative", "position: absolute", "top", "right"]
+  },
+  {
+    "id": "17",
+    "scene": "absolute-result",
+    "chunk": 17,
+    "vo": "លទ្ធផលគឺ Child Element នឹងបង្ហាញនៅជ្រុងខាងលើផ្នែកខាងស្តាំរបស់ Parent Container។",
+    "screen": "Show a child badge positioned at the top-right corner of its parent container.",
+    "keywords": ["Absolute Position", "Parent Container"]
+  },
+  {
+    "id": "18",
+    "scene": "absolute-use-case",
+    "chunk": 18,
+    "vo": "Absolute ត្រូវបានប្រើជាញឹកញាប់សម្រាប់បង្កើត Badge លើរូបភាព Icon នៅជ្រុង Card ឬ Element ដែលត្រូវដាក់នៅទីតាំងជាក់លាក់។",
+    "screen": "Show a product card with a small sale badge positioned at its top-right corner.",
+    "keywords": ["Badge", "Card", "Absolute"]
+  },
+  {
+    "id": "19",
+    "scene": "fixed-intro",
+    "chunk": 19,
+    "vo": "បន្ទាប់មកគឺ Fixed។ Fixed គឺជា Position ដែលធ្វើឱ្យ Element នៅជាប់ទីតាំងដដែលនៅលើ Browser Viewport ទោះបីយើង Scroll ទំព័រក៏ដោយ។",
+    "screen": "Show a navigation button staying in the same viewport position while the page scrolls.",
+    "keywords": ["Fixed", "Viewport", "Scroll"]
+  },
+  {
+    "id": "20",
+    "scene": "fixed-properties",
+    "chunk": 20,
+    "vo": "យើងអាចប្រើ Top, Right, Bottom និង Left ដើម្បីកំណត់ទីតាំងរបស់ Fixed Element នៅលើអេក្រង់។",
+    "screen": "Show a fixed element with distance markers from the viewport edges.",
+    "keywords": ["top", "right", "bottom", "left"]
+  },
+  {
+    "id": "21",
+    "scene": "fixed-code",
+    "chunk": 21,
+    "vo": "ឧទាហរណ៍ យើងអាចកំណត់ Position ជា Fixed ហើយកំណត់ Bottom និង Right ដើម្បីដាក់ Button នៅជ្រុងខាងក្រោមផ្នែកខាងស្តាំ។",
+    "screen": "Show code: .button { position: fixed; bottom: 20px; right: 20px; }",
+    "keywords": ["position: fixed", "bottom", "right"]
+  },
+  {
+    "id": "22",
+    "scene": "fixed-result",
+    "chunk": 22,
+    "vo": "នៅពេលយើង Scroll ទំព័រឡើងលើ ឬចុះក្រោម Button នោះនឹងនៅជាប់ទីតាំងដដែលនៅលើអេក្រង់។",
+    "screen": "Scroll a long web page while a floating button remains fixed at the bottom-right.",
+    "keywords": ["Fixed Button", "Scrolling"]
+  },
+  {
+    "id": "23",
+    "scene": "fixed-use-case",
+    "chunk": 23,
+    "vo": "Fixed ត្រូវបានប្រើសម្រាប់ Navigation Bar, Chat Button ឬ Back to Top Button ដែលយើងចង់ឱ្យវានៅជាប់លើអេក្រង់ជានិច្ច។",
+    "screen": "Show a fixed navbar, floating chat button, and back-to-top button.",
+    "keywords": ["Navigation Bar", "Chat Button", "Back to Top"]
+  },
+  {
+    "id": "24",
+    "scene": "sticky-intro",
+    "chunk": 24,
+    "vo": "ចុងក្រោយគឺ Sticky។ Sticky ជា Position ដែលរួមបញ្ចូលលក្ខណៈរបស់ Relative និង Fixed។",
+    "screen": "Show a section heading moving with the page and then sticking to the top while scrolling.",
+    "keywords": ["Sticky", "Relative", "Fixed"]
+  },
+  {
+    "id": "25",
+    "scene": "sticky-behavior",
+    "chunk": 25,
+    "vo": "ដំបូង Element នឹងស្ថិតនៅទីតាំងធម្មតារបស់វា ប៉ុន្តែនៅពេល Scroll ដល់ទីតាំងដែលបានកំណត់ វានឹងជាប់នៅទីតាំងនោះ។",
+    "screen": "Animate a heading scrolling normally and sticking to the top edge of the viewport.",
+    "keywords": ["Sticky Behavior", "Scroll"]
+  },
+  {
+    "id": "26",
+    "scene": "sticky-code",
+    "chunk": 26,
+    "vo": "ដើម្បីប្រើ Sticky យើងត្រូវកំណត់ Position ជា Sticky ហើយកំណត់ Top ឬ Bottom ដើម្បីប្រាប់ថាវាត្រូវជាប់នៅទីតាំងណា។",
+    "screen": "Show code: .header { position: sticky; top: 0; }",
+    "keywords": ["position: sticky", "top: 0"]
+  },
+  {
+    "id": "27",
+    "scene": "sticky-result",
+    "chunk": 27,
+    "vo": "ឧទាហរណ៍ នៅពេលកំណត់ Top ស្មើនឹងសូន្យ Header នឹងជាប់នៅផ្នែកខាងលើនៃអេក្រង់ នៅពេល Scroll ដល់ទីតាំងរបស់វា។",
+    "screen": "Show a sticky header reaching the top of the viewport and remaining there during scrolling.",
+    "keywords": ["Sticky Header", "Viewport"]
+  },
+  {
+    "id": "28",
+    "scene": "sticky-parent",
+    "chunk": 28,
+    "vo": "សូមចងចាំថា Sticky Element ត្រូវបានកំណត់ដោយទំហំ និងព្រំដែនរបស់ Parent Container របស់វាផងដែរ។",
+    "screen": "Show a sticky element staying within the boundaries of its parent container.",
+    "keywords": ["Parent Container", "Sticky Boundary"]
+  },
+  {
+    "id": "29",
+    "scene": "sticky-use-case",
+    "chunk": 29,
+    "vo": "Sticky ត្រូវបានប្រើសម្រាប់ Header, Menu ឬ Section Title ដែលយើងចង់ឱ្យវានៅជាប់ផ្នែកខាងលើ នៅពេលអ្នកប្រើប្រាស់ Scroll ទំព័រ។",
+    "screen": "Show a documentation page with a sticky section title and navigation menu.",
+    "keywords": ["Sticky Header", "Menu", "Section Title"]
+  },
+  {
+    "id": "30",
+    "scene": "Z អិនដិច-intro",
+    "chunk": 30,
+    "vo": "ក្រៅពី Position យើងក៏មាន Property មួយទៀតឈ្មោះថា Z អិនដិច ដែលប្រើសម្រាប់គ្រប់គ្រងលំដាប់ខាងមុខ និងខាងក្រោយរបស់ Elements។",
+    "screen": "Show three overlapping colored boxes with different stacking orders.",
+    "keywords": ["Z អិនដិច", "Stacking Order"]
+  },
+  {
+    "id": "31",
+    "scene": "Z អិនដិច-concept",
+    "chunk": 31,
+    "vo": "Z អិនដិច ដែលមានតម្លៃខ្ពស់ជាង ជាទូទៅនឹងបង្ហាញនៅពីលើ Element ដែលមានតម្លៃទាបជាង នៅក្នុង Stacking Context ដូចគ្នា។",
+    "screen": "Show Box 3 with Z អិនដិច 3 appearing above Box 2 with Z អិនដិច 2 and Box 1 with Z អិនដិច 1.",
+    "keywords": ["Z អិនដិច", "Stacking Context"]
+  },
+  {
+    "id": "32",
+    "scene": "Z អិនដិច-code",
+    "chunk": 32,
+    "vo": "ឧទាហរណ៍ យើងអាចកំណត់ Z អិនដិច ឱ្យ Element មួយស្មើនឹងដប់ ដើម្បីឱ្យវាបង្ហាញនៅពីលើ Element ផ្សេងទៀតដែលមានតម្លៃទាបជាង។",
+    "screen": "Show code: .box { position: relative; Z អិនដិច: 10; }",
+    "keywords": ["Z អិនដិច: 10", "position: relative"]
+  },
+  {
+    "id": "33",
+    "scene": "Z អិនដិច-note",
+    "chunk": 33,
+    "vo": "ចំណុចសំខាន់គឺ Z អិនដិច មិនមែនមានន័យថាតម្លៃខ្ពស់ជាងនឹងបង្ហាញនៅពីលើគ្រប់ Element ទាំងអស់នោះទេ ព្រោះវាអាស្រ័យលើ Stacking Context ផងដែរ។",
+    "screen": "Show two separate stacking contexts and demonstrate that a child with a high Z អិនដិច cannot escape its parent's stacking context.",
+    "keywords": ["Stacking Context", "Z អិនដិច"]
+  },
+  {
+    "id": "34",
+    "scene": "comparison",
+    "chunk": 34,
+    "vo": "ឥឡូវនេះ យើងមកប្រៀបធៀប Position ទាំងប្រាំ ដើម្បីឱ្យកាន់តែងាយយល់។",
+    "screen": "Display five labeled boxes: Static, Relative, Absolute, Fixed, and Sticky.",
+    "keywords": ["Position Comparison"]
+  },
+  {
+    "id": "35",
+    "scene": "comparison-static-relative",
+    "chunk": 35,
+    "vo": "Static គឺជាទីតាំងធម្មតា។ Relative អាចផ្លាស់ទីពីទីតាំងដើម ប៉ុន្តែនៅតែរក្សាកន្លែងដើមរបស់វា។",
+    "screen": "Compare a static box with a relatively positioned box and show the reserved original space.",
+    "keywords": ["Static", "Relative"]
+  },
+  {
+    "id": "36",
+    "scene": "comparison-absolute-fixed",
+    "chunk": 36,
+    "vo": "Absolute ដាក់ Element នៅទីតាំងជាក់លាក់ ដោយយោងតាម Positioning Ancestor របស់វា។ ចំណែក Fixed គឺយោងតាម Viewport ហើយនៅជាប់ទីតាំងដដែលពេល Scroll។",
+    "screen": "Split screen: absolute box positioned inside a parent and fixed box staying at viewport corner while scrolling.",
+    "keywords": ["Absolute", "Fixed", "Viewport"]
+  },
+  {
+    "id": "37",
+    "scene": "comparison-sticky",
+    "chunk": 37,
+    "vo": "ចំណែក Sticky ដំបូងវាបង្ហាញតាមលំដាប់ធម្មតា បន្ទាប់មកវានឹងជាប់នៅទីតាំងដែលបានកំណត់ នៅពេល Scroll ដល់ទីតាំងនោះ។",
+    "screen": "Show a sticky element transitioning from normal flow to its sticky position.",
+    "keywords": ["Sticky", "Scroll"]
+  },
+  {
+    "id": "38",
+    "scene": "practical-example-intro",
+    "chunk": 38,
+    "vo": "ដើម្បីឱ្យកាន់តែច្បាស់ យើងមកមើលឧទាហរណ៍ជាក់ស្តែងមួយ ដោយប្រើ Position ដើម្បីបង្កើត Product Card។",
+    "screen": "Show a modern product card with an image, title, price, and sale badge.",
+    "keywords": ["Practical Example", "Product Card"]
+  },
+  {
+    "id": "39",
+    "scene": "practical-parent",
+    "chunk": 39,
+    "vo": "ដំបូង យើងកំណត់ Product Card ឱ្យមាន Position ជា Relative ដើម្បីឱ្យវាធ្វើជា Parent សម្រាប់ Element ខាងក្នុង។",
+    "screen": "Show code: .product-card { position: relative; } Highlight the card container.",
+    "keywords": ["Product Card", "position: relative"]
+  },
+  {
+    "id": "40",
+    "scene": "practical-badge",
+    "chunk": 40,
+    "vo": "បន្ទាប់មក យើងកំណត់ Sale Badge ឱ្យមាន Position ជា Absolute ហើយដាក់វានៅជ្រុងខាងលើផ្នែកខាងស្តាំ។",
+    "screen": "Show code: .sale-badge { position: absolute; top: 10px; right: 10px; }",
+    "keywords": ["Sale Badge", "position: absolute"]
+  },
+  {
+    "id": "41",
+    "scene": "practical-result",
+    "chunk": 41,
+    "vo": "លទ្ធផលគឺ Sale Badge នឹងបង្ហាញនៅជ្រុងខាងលើផ្នែកខាងស្តាំរបស់ Product Card ដោយមិនប៉ះពាល់ដល់ទីតាំងរបស់ Element ផ្សេងទៀត។",
+    "screen": "Show the finished product card with a sale badge in the top-right corner.",
+    "keywords": ["Product Card", "Sale Badge"]
+  },
+  {
+    "id": "42",
+    "scene": "common-mistakes",
+    "chunk": 42,
+    "vo": "កំហុសដែលអ្នកចាប់ផ្តើមរៀន CSS ជួបញឹកញាប់ គឺការប្រើ Absolute ដោយមិនបានកំណត់ Position របស់ Parent ឱ្យបានត្រឹមត្រូវ។",
+    "screen": "Show an absolute child unexpectedly positioned relative to the page, then fix it by setting the parent to position: relative.",
+    "keywords": ["Common Mistakes", "Absolute", "Parent"]
+  },
+  {
+    "id": "43",
+    "scene": "best-practice",
+    "chunk": 43,
+    "vo": "ដូច្នេះ មុននឹងប្រើ Absolute សូមពិនិត្យមើល Parent Element ជាមុនសិន ហើយប្រើ Relative នៅលើ Parent ប្រសិនបើយើងចង់ឱ្យ Child យោងតាម Parent នោះ។",
+    "screen": "Show a clean parent-relative and child-absolute layout with clear positioning guides.",
+    "keywords": ["Best Practice", "Relative Parent", "Absolute Child"]
+  },
+  {
+    "id": "44",
+    "scene": "lesson-summary",
+    "chunk": 44,
+    "vo": "សរុបមក នៅក្នុងមេរៀននេះ យើងបានសិក្សាអំពី Static, Relative, Absolute, Fixed, Sticky និង Z អិនដិច ដែលជាចំណេះដឹងសំខាន់សម្រាប់រៀបចំ Layout នៅក្នុង Website។",
+    "screen": "Show all five position types and Z អិនដិច in a clean summary layout.",
+    "keywords": ["Lesson Summary", "CSS Positioning", "Z អិនដិច"]
+  },
+  {
+    "id": "45",
+    "scene": "practice",
+    "chunk": 45,
+    "vo": "សូមអ្នកទាំងអស់គ្នាសាកល្បងប្រើ Position ទាំងនេះនៅក្នុង Project តូចមួយ ដើម្បីស្វែងយល់ពីរបៀបដែល Element ផ្លាស់ប្តូរទីតាំងនៅលើ Web Page។",
+    "screen": "Show a code editor and browser preview with a student practicing CSS positioning.",
+    "keywords": ["Practice", "CSS Project"]
+  },
+  {
+    "id": "46",
+    "scene": "outro",
+    "chunk": 46,
+    "vo": "សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់! សូមអរគុណ! ",
+    "screen": "Show a friendly outro screen with the text 'Thank You' and 'See You Next Lesson'.",
+    "keywords": ["Thank You", "Next Lesson"]
+  }
+]
