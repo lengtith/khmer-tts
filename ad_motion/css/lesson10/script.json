@@ -155,7 +155,7 @@
     "id": "19",
     "scene": "flex-flow-intro",
     "chunk": 19,
-    "vo": "បន្ទាប់មកទៀត យើងមាន Flex-Flow។ Flex-Flow គឺជា Shorthand Property ដែលអាចប្រើសម្រាប់កំណត់ Flex-Direction និង Flex-Wrap នៅក្នុង Property តែមួយ។",
+    "vo": "បន្ទាប់មកទៀត យើងមាន Flex-Flow។ Flex-Flow គឺជា Shorthand Property ដែលអាចប្រើសម្រាប់កំណត់ Flex-Direction និង Flex រ៉េប នៅក្នុង Property តែមួយ។",
     "screen": "Show flex-flow with two highlighted values: direction and wrapping behavior.",
     "keywords": [["flex-flow", "flex-flow"], ["Shorthand Property", "Shorthand Property"], ["Flex-Flow", "Flex-Flow"], ["Flex-Direction", "Flex-Direction"], ["Flex-Wrap", "Flex-Wrap"]]
   },
@@ -163,7 +163,7 @@
     "id": "20",
     "scene": "flex-flow-nowrap",
     "chunk": 20,
-    "vo": "នៅទីនេះ យើងលុប Flex-Direction ចេញ ហើយប្រើ Flex-Flow ជំនួសវិញ ដោយកំណត់ Row និង No-Wrap។ No-Wrap គឺជាតម្លៃ Default ដែលធ្វើឱ្យ Items នៅតែមួយជួរ។",
+    "vo": "នៅទីនេះ យើងលុប Flex-Direction ចេញ ហើយប្រើ Flex-Flow ជំនួសវិញ ដោយកំណត់ Row និង No រ៉េប។ No រ៉េប គឺជាតម្លៃ Default ដែលធ្វើឱ្យ Items នៅតែមួយជួរ។",
     "screen": "Show code: flex-flow: row nowrap; Display several boxes in a single row.",
     "keywords": [["flex-flow: row nowrap", "flex-flow: row nowrap"], ["nowrap", "nowrap"], ["Flex-Direction", "Flex-Direction"], ["Flex-Flow", "Flex-Flow"], ["Row", "Row"], ["No-Wrap", "No-Wrap"], ["Default", "Default"], ["Items", "Items"]]
   },
@@ -171,7 +171,7 @@
     "id": "21",
     "scene": "flex-flow-wrap",
     "chunk": 21,
-    "vo": "ប៉ុន្តែ បើយើងប្តូរតម្លៃទៅជា Wrap វិញ នោះ Items នឹងអាចចុះទៅបន្ទាត់ថ្មី នៅពេលមិនមានចន្លោះគ្រប់គ្រាន់នៅក្នុង Parent Container។",
+    "vo": "ប៉ុន្តែ បើយើងប្តូរតម្លៃទៅជា រ៉េប វិញ នោះ Items នឹងអាចចុះទៅបន្ទាត់ថ្មី នៅពេលមិនមានចន្លោះគ្រប់គ្រាន់នៅក្នុង Parent Container។",
     "screen": "Show code: flex-flow: row wrap; Animate boxes moving to a second row when the container becomes full.",
     "keywords": [["flex-flow", "flex-flow"], ["wrap", "wrap"], ["New Line", "New Line"], ["Wrap", "Wrap"], ["Items", "Items"], ["Parent Container", "Parent Container"]]
   },
@@ -227,7 +227,7 @@
     "id": "28",
     "scene": "flex-wrap-intro",
     "chunk": 28,
-    "vo": "បន្ទាប់មកទៀត យើងមាន Flex-Wrap ដែលប្រើសម្រាប់កំណត់ថា Items គួរតែបន្តនៅជួរដដែល ឬចុះទៅបន្ទាត់ថ្មី នៅពេលមាន Items ច្រើន។",
+    "vo": "បន្ទាប់មកទៀត យើងមាន Flex រ៉េប ដែលប្រើសម្រាប់កំណត់ថា Items គួរតែបន្តនៅជួរដដែល ឬចុះទៅបន្ទាត់ថ្មី នៅពេលមាន Items ច្រើន។",
     "screen": "Show a parent container with many child boxes and highlight the wrapping behavior.",
     "keywords": [["flex-wrap", "flex-wrap"], ["Items", "Items"], ["Flex-Wrap", "Flex-Wrap"]]
   },
@@ -235,7 +235,7 @@
     "id": "29",
     "scene": "flex-wrap-values",
     "chunk": 29,
-    "vo": "Flex-Wrap មានតម្លៃសំខាន់ៗដូចជា No-Wrap, Wrap និង Wrap-Reverse។ តម្លៃ Default របស់វាគឺ No-Wrap។",
+    "vo": "Flex រ៉េប មានតម្លៃសំខាន់ៗដូចជា No រ៉េប, រ៉េប និង រ៉េប Reverse។ តម្លៃ Default របស់វាគឺ No រ៉េប។",
     "screen": "Display three diagrams labeled nowrap, wrap, and wrap-reverse.",
     "keywords": [["nowrap", "nowrap"], ["wrap", "wrap"], ["wrap-reverse", "wrap-reverse"], ["Flex-Wrap", "Flex-Wrap"], ["No-Wrap", "No-Wrap"], ["Wrap-Reverse", "Wrap-Reverse"], ["Default", "Default"]]
   },
@@ -243,7 +243,7 @@
     "id": "30",
     "scene": "flex-wrap-nowrap",
     "chunk": 30,
-    "vo": "នៅពេលយើងប្រើ No-Wrap Items នឹងព្យាយាមស្ថិតនៅក្នុងជួរដេកតែមួយ ហើយអាចបង្រួមទំហំរបស់វា ប្រសិនបើ Flex-Shrink អនុញ្ញាត។",
+    "vo": "នៅពេលយើងប្រើ No រ៉េប Items នឹងព្យាយាមស្ថិតនៅក្នុងជួរដេកតែមួយ ហើយអាចបង្រួមទំហំរបស់វា ប្រសិនបើ Flex-Shrink អនុញ្ញាត។",
     "screen": "Show code: flex-wrap: nowrap; Display several boxes shrinking to fit in one row.",
     "keywords": [["flex-wrap: nowrap", "flex-wrap: nowrap"], ["Flex Shrink", "Flex Shrink"], ["No-Wrap Items", "No-Wrap Items"]]
   },
@@ -251,7 +251,7 @@
     "id": "31",
     "scene": "flex-wrap-wrap",
     "chunk": 31,
-    "vo": "ប៉ុន្តែ បើយើងចង់រក្សាទំហំដែលបានកំណត់របស់ Items យើងអាចប្រើ Flex-Wrap ជា Wrap។ នៅពេលមិនមានចន្លោះគ្រប់គ្រាន់ Item បន្ទាប់នឹងចុះទៅបន្ទាត់ថ្មីដោយស្វ័យប្រវត្តិ។",
+    "vo": "ប៉ុន្តែ បើយើងចង់រក្សាទំហំដែលបានកំណត់របស់ Items យើងអាចប្រើ Flex រ៉េប ជា រ៉េប។ នៅពេលមិនមានចន្លោះគ្រប់គ្រាន់ Item បន្ទាប់នឹងចុះទៅបន្ទាត់ថ្មីដោយស្វ័យប្រវត្តិ។",
     "screen": "Show code: flex-wrap: wrap; Animate full-size boxes moving to a second row instead of shrinking.",
     "keywords": [["flex-wrap: wrap", "flex-wrap: wrap"], ["New Line", "New Line"], ["Item Size", "Item Size"], ["Items", "Items"], ["Flex-Wrap", "Flex-Wrap"]]
   },
@@ -387,7 +387,7 @@
     "id": "48",
     "scene": "flexbox-summary",
     "chunk": 48,
-    "vo": "សរុបមកវិញ នៅក្នុងមេរៀននេះ យើងបានសិក្សាអំពី Flex Container, Flex-Basis, Flex-Direction, Flex-Flow, Flex-Grow, Flex-Shrink, Flex-Wrap, Justify-Content, Align-Items និង Gap។",
+    "vo": "សរុបមកវិញ នៅក្នុងមេរៀននេះ យើងបានសិក្សាអំពី Flex Container, Flex-Basis, Flex-Direction, Flex-Flow, Flex-Grow, Flex-Shrink, Flex រ៉េប, Justify-Content, Align-Items និង Gap។",
     "screen": "Display all Flexbox properties as a clean animated summary with small visual examples.",
     "keywords": [["Flexbox Summary", "Flexbox Summary"], ["CSS Properties", "CSS Properties"], ["Flex Container", "Flex Container"], ["Flex-Basis", "Flex-Basis"], ["Flex-Direction", "Flex-Direction"], ["Flex-Flow", "Flex-Flow"], ["Flex-Grow", "Flex-Grow"], ["Flex-Shrink", "Flex-Shrink"], ["Flex-Wrap", "Flex-Wrap"], ["Justify-Content", "Justify-Content"], ["Align-Items", "Align-Items"], ["Gap", "Gap"]]
   },

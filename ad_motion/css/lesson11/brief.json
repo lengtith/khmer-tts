@@ -1,0 +1,459 @@
+
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា! 👋 ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី CSS Grid ដែលជាប្រព័ន្ធសម្រាប់រៀបចំ Layout នៅលើ Web Page ឬ Website។",
+    "screen": "Show a modern website layout with multiple boxes arranged in rows and columns. Display title 'CSS Grid'.",
+    "keywords": ["CSS Grid", "Web Design", "Layout"]
+  },
+  {
+    "id": "01",
+    "scene": "what-is-grid",
+    "chunk": 1,
+    "vo": "CSS Grid គឺជា Layout System មួយនៅក្នុង CSS ដែលជួយឱ្យយើងរៀបចំ Elements ជាជួរដេក ឬ Row និងជួរឈរ ឬ Column បានយ៉ាងងាយស្រួល។",
+    "screen": "Show a grid layout with clearly labeled rows and columns.",
+    "keywords": ["CSS Grid", "Rows", "Columns"]
+  },
+  {
+    "id": "02",
+    "scene": "grid-vs-flexbox",
+    "chunk": 2,
+    "vo": "នៅក្នុងមេរៀនមុន យើងបានសិក្សាអំពី Flexbox រួចមកហើយ។ CSS Grid មានលក្ខណៈស្រដៀងនឹង Flexbox ដែរ ប៉ុន្តែ Grid មានសមត្ថភាពក្នុងការរៀបចំ Layout ទាំងពីរទិសដៅ គឺទាំង Row និង Column ក្នុងពេលតែមួយ។",
+    "screen": "Compare Flexbox one-dimensional layout with CSS Grid two-dimensional layout.",
+    "keywords": ["Flexbox", "CSS Grid", "One Dimension", "Two Dimensions"]
+  },
+  {
+    "id": "03",
+    "scene": "html-css-structure",
+    "chunk": 3,
+    "vo": "ដំបូង យើងមាន HTML Code និង CSS Code ដែលបានភ្ជាប់ CSS File ទៅក្នុង HTML File រួចជាស្រេច។",
+    "screen": "Show an HTML file linked to style.css using a stylesheet link element.",
+    "keywords": ["HTML", "CSS", "style.css"]
+  },
+  {
+    "id": "04",
+    "scene": "parent-child-structure",
+    "chunk": 4,
+    "vo": "នៅក្នុង HTML Code នេះ យើងមាន Div ធំមួយដែលមាន Class ឈ្មោះថា Parent។ ហើយនៅខាងក្នុងវា មាន Div តូចៗចំនួនប្រាំមួយទៀត ដែលជាធាតុកូន ឬ Child Elements។",
+    "screen": "Show a parent div containing six child div elements labeled Box 1 through Box 6.",
+    "keywords": ["Parent", "Child Elements", "HTML Div"]
+  },
+  {
+    "id": "05",
+    "scene": "initial-result",
+    "chunk": 5,
+    "vo": "នៅពេលយើងមិនទាន់កំណត់ CSS Grid ទេ Box ទាំងប្រាំមួយនេះនឹងបង្ហាញតាមលំដាប់ធម្មតារបស់ HTML ដោយមួយៗចុះទៅបន្ទាត់ថ្មី។",
+    "screen": "Show six block boxes stacked vertically in the browser preview.",
+    "keywords": ["HTML Elements", "Initial Result"]
+  },
+  {
+    "id": "06",
+    "scene": "display-grid-intro",
+    "chunk": 6,
+    "vo": "ដូចទៅនឹង Flexbox ដែរ នៅក្នុង CSS Grid យើងប្រើ Display Property ដើម្បីកំណត់ Parent Element ឱ្យក្លាយជា Grid Container។",
+    "screen": "Highlight the parent CSS selector and display the CSS property display.",
+    "keywords": ["display", "Grid Container"]
+  },
+  {
+    "id": "07",
+    "scene": "display-grid-code",
+    "chunk": 7,
+    "vo": "ឥឡូវនេះ យើងសាកល្បងកំណត់ Class Parent ឱ្យមាន Display ស្មើនឹង Grid។",
+    "screen": "Show code: .parent { display: grid; }",
+    "keywords": ["display: grid", "CSS Code"]
+  },
+  {
+    "id": "08",
+    "scene": "display-grid-result",
+    "chunk": 8,
+    "vo": "យើងឃើញថា បន្ទាប់ពីកំណត់ Display ជា Grid រួចមក វាមិនទាន់មានការផ្លាស់ប្តូរទីតាំងច្បាស់លាស់នៅឡើយទេ។ ដូច្នេះ យើងត្រូវកំណត់ Grid Template Columns បន្ថែមទៀត។",
+    "screen": "Show the browser preview after display: grid, then highlight grid-template-columns in the editor.",
+    "keywords": ["grid-template-columns", "Grid Layout"]
+  },
+  {
+    "id": "09",
+    "scene": "grid-template-columns-intro",
+    "chunk": 9,
+    "vo": "Grid-Template-Columns គឺជា Property ដែលប្រើសម្រាប់កំណត់ចំនួនជួរឈរ និងទំហំរបស់ Column នីមួយៗនៅក្នុង Grid Container។",
+    "screen": "Show a grid with three vertical columns and highlight each column width.",
+    "keywords": ["grid-template-columns", "Columns"]
+  },
+  {
+    "id": "10",
+    "scene": "grid-template-columns-example",
+    "chunk": 10,
+    "vo": "ឧទាហរណ៍ យើងកំណត់ Grid-Template-Columns ឱ្យមានតម្លៃ 150 Pixel ចំនួនបី។ មានន័យថា យើងនឹងទទួលបានបីជួរឈរ ដែលមួយៗមានទំហំ 150 Pixel។",
+    "screen": "Show code: grid-template-columns: 150px 150px 150px; Display three columns of equal width.",
+    "keywords": ["150px", "Three Columns"]
+  },
+  {
+    "id": "11",
+    "scene": "grid-gap-intro",
+    "chunk": 11,
+    "vo": "បន្ទាប់មកទៀត យើងមាន Grid-Gap ដែលប្រើសម្រាប់បង្កើតចន្លោះរវាង Grid Items នីមួយៗ ដើម្បីឱ្យ Layout មើលទៅមានរបៀបរៀបរយ និងងាយស្រួលមើល។",
+    "screen": "Show a grid with boxes touching each other, then highlight the gaps between them.",
+    "keywords": ["grid-gap", "Grid Items", "Spacing"]
+  },
+  {
+    "id": "12",
+    "scene": "grid-row-column-gap",
+    "chunk": 12,
+    "vo": "យើងក៏អាចប្រើ Grid-Row-Gap សម្រាប់កំណត់ចន្លោះរវាងជួរដេក និង Grid-Column-Gap សម្រាប់កំណត់ចន្លោះរវាងជួរឈរបានដែរ។",
+    "screen": "Show a grid and highlight row gaps vertically and column gaps horizontally with measurement guides.",
+    "keywords": ["row-gap", "column-gap"]
+  },
+  {
+    "id": "13",
+    "scene": "grid-gap-example",
+    "chunk": 13,
+    "vo": "ឥឡូវនេះ យើងសាកល្បងប្រើ Grid-Gap ដើម្បីបង្កើតចន្លោះរវាង Items ទាំងអស់។ យើងនឹងឃើញថា Box នីមួយៗមានចន្លោះពីគ្នា ហើយមើលទៅស្អាតជាងមុន។",
+    "screen": "Show code: gap: 15px; Display the grid with equal spacing between all items.",
+    "keywords": ["gap", "Grid Spacing"]
+  },
+  {
+    "id": "14",
+    "scene": "repeat-function-intro",
+    "chunk": 14,
+    "vo": "បន្ទាប់មក យើងមាន Repeat Function ដែលជួយឱ្យយើងសរសេរ Grid-Template-Columns បានខ្លីជាងមុន នៅពេលមាន Columns ច្រើនដែលមានទំហំដូចគ្នា។",
+    "screen": "Show repeated column values and transition into the repeat function.",
+    "keywords": ["repeat()", "grid-template-columns"]
+  },
+  {
+    "id": "15",
+    "scene": "repeat-function-example",
+    "chunk": 15,
+    "vo": "ឧទាហរណ៍ យើងអាចសរសេរ Repeat ដោយកំណត់តម្លៃទីមួយជាលេខបី ដើម្បីបង្កើតបីជួរឈរ ហើយតម្លៃទីពីរគឺ 150 Pixel សម្រាប់ទំហំរបស់ Column នីមួយៗ។",
+    "screen": "Show code: grid-template-columns: repeat(3, 150px); Display three equal columns.",
+    "keywords": ["repeat(3, 150px)", "Three Columns"]
+  },
+  {
+    "id": "16",
+    "scene": "repeat-change-count",
+    "chunk": 16,
+    "vo": "យើងក៏អាចប្តូរលេខបីទៅជាលេខពីរ ឬបួនបានដែរ ដើម្បីកំណត់ចំនួនជួរឈរតាមតម្រូវការរបស់យើង។",
+    "screen": "Animate repeat(3, 150px) changing to repeat(2, 150px) and repeat(4, 150px).",
+    "keywords": ["repeat()", "Two Columns", "Four Columns"]
+  },
+  {
+    "id": "17",
+    "scene": "fraction-intro",
+    "chunk": 17,
+    "vo": "បន្ទាប់មកទៀត យើងមាន Fraction ដែលសរសេរកាត់ថា FR។ វាជា Unit មួយដែលប្រើសម្រាប់ចែកចន្លោះទំនេរនៅក្នុង Grid Container ទៅឱ្យ Columns ឬ Rows។",
+    "screen": "Show a grid container divided into three equal fractional sections.",
+    "keywords": ["fr", "Fraction", "Grid Sizing"]
+  },
+  {
+    "id": "18",
+    "scene": "fraction-example",
+    "chunk": 18,
+    "vo": "ឧទាហរណ៍ យើងកំណត់ Grid-Template-Columns ឱ្យមានតម្លៃ 1FR ចំនួនបី។ នោះមានន័យថា Columns ទាំងបីនឹងចែកទំហំទំនេរដែលមាននៅក្នុង Container ស្មើៗគ្នា។",
+    "screen": "Show code: grid-template-columns: 1fr 1fr 1fr; Display three equal columns filling the container.",
+    "keywords": ["1fr", "Three Equal Columns"]
+  },
+  {
+    "id": "19",
+    "scene": "fraction-repeat",
+    "chunk": 19,
+    "vo": "យើងក៏អាចសរសេរជាទម្រង់ Repeat Function បានដូចគ្នា ដោយប្រើ Repeat បីដង ជាមួយនឹង 1FR ដើម្បីបង្កើត Columns បីដែលមានទំហំស្មើគ្នា។",
+    "screen": "Show code: grid-template-columns: repeat(3, 1fr); Compare it with three separate 1fr values.",
+    "keywords": ["repeat(3, 1fr)", "Responsive Grid"]
+  },
+  {
+    "id": "20",
+    "scene": "fraction-responsive",
+    "chunk": 20,
+    "vo": "ចំណុចពិសេសរបស់ Fraction គឺវាអាចចែកទំហំទំនេរនៅក្នុង Container បានដោយស្វ័យប្រវត្តិ។ ដូច្នេះ Columns អាចពង្រីក ឬបង្រួមទៅតាមទំហំរបស់ Container បាន។",
+    "screen": "Resize the browser container and show three fractional columns adjusting their widths.",
+    "keywords": ["Fraction", "Responsive Layout"]
+  },
+  {
+    "id": "21",
+    "scene": "fixed-vs-fraction",
+    "chunk": 21,
+    "vo": "បើយើងប្រើទំហំថេរដូចជា 150 Pixel នោះ Columns នឹងនៅតែព្យាយាមរក្សាទំហំដែលបានកំណត់ ហើយអាចធ្វើឱ្យមានចន្លោះទំនេរ ឬ Overflow នៅពេល Container មានទំហំតូច។",
+    "screen": "Compare fixed 150px columns with a narrow container and show horizontal overflow.",
+    "keywords": ["Fixed Width", "Overflow", "150px"]
+  },
+  {
+    "id": "22",
+    "scene": "fraction-screen-fit",
+    "chunk": 22,
+    "vo": "ចំណែក Fraction វិញ អាចចែកទំហំទំនេរដែលមាននៅក្នុង Container បានសមស្របជាងមុន។ ប៉ុន្តែសូមចងចាំថា Fraction មិនអាចធានាថាគ្មាន Overflow គ្រប់ករណីទេ ប្រសិនបើ Content មានទំហំធំពេក។",
+    "screen": "Compare a fixed-width grid and a fractional grid while resizing the viewport. Show how fr tracks adapt.",
+    "keywords": ["fr", "Responsive", "Overflow"]
+  },
+  {
+    "id": "23",
+    "scene": "auto-sizing-intro",
+    "chunk": 23,
+    "vo": "បន្ទាប់មក យើងមានតម្លៃ Auto ដែលប្រើសម្រាប់ឱ្យ Browser កំណត់ទំហំ Track ដោយផ្អែកលើ Content និងទំហំទំនេរដែលមាននៅក្នុង Grid Container។",
+    "screen": "Show grid columns using auto sizing and demonstrate their widths adjusting to content.",
+    "keywords": ["auto", "Grid Sizing"]
+  },
+  {
+    "id": "24",
+    "scene": "auto-sizing-example",
+    "chunk": 24,
+    "vo": "ឧទាហរណ៍ យើងអាចកំណត់ Grid-Template-Columns ជា Auto ចំនួនពីរ បី ឬបួន ដើម្បីបង្កើតចំនួនជួរឈរតាមតម្រូវការរបស់យើង។",
+    "screen": "Show code using grid-template-columns: auto auto auto; Then demonstrate two and four auto columns.",
+    "keywords": ["auto", "Grid Columns"]
+  },
+  {
+    "id": "25",
+    "scene": "auto-repeat",
+    "chunk": 25,
+    "vo": "យើងក៏អាចប្រើ Auto ជាមួយ Repeat Function បានដែរ ដូចជា Repeat បីដង ជាមួយ Auto ដើម្បីបង្កើតបីជួរឈរដែលប្រើការកំណត់ទំហំ Auto។",
+    "screen": "Show code: grid-template-columns: repeat(3, auto);",
+    "keywords": ["repeat(3, auto)", "Auto Sizing"]
+  },
+  {
+    "id": "26",
+    "scene": "grid-column-start-end-intro",
+    "chunk": 26,
+    "vo": "បន្ទាប់មកទៀត យើងមាន Grid-Column-Start និង Grid-Column-End ដែលប្រើសម្រាប់កំណត់ថា Grid Item មួយត្រូវចាប់ផ្តើម និងបញ្ចប់នៅ Column Line លេខណា។",
+    "screen": "Show a grid with vertical grid lines numbered 1, 2, 3, and 4. Highlight column start and end lines.",
+    "keywords": ["grid-column-start", "grid-column-end", "Column Lines"]
+  },
+  {
+    "id": "27",
+    "scene": "grid-column-child",
+    "chunk": 27,
+    "vo": "Property ទាំងពីរនេះ យើងត្រូវកំណត់នៅលើ Child Element ឬ Grid Item ដែលយើងចង់ផ្លាស់ប្តូរទំហំ មិនមែនកំណត់នៅលើ Parent Container នោះទេ។",
+    "screen": "Highlight Box 1 child selector in CSS and show its grid-column properties.",
+    "keywords": ["Grid Item", "Child Element"]
+  },
+  {
+    "id": "28",
+    "scene": "grid-column-example",
+    "chunk": 28,
+    "vo": "ឧទាហរណ៍ យើងចង់ឱ្យ Box 1 លាតសន្ធឹងកាត់ពីរជួរឈរ។ ដូច្នេះ យើងកំណត់ Grid-Column-Start ឱ្យស្មើនឹងមួយ និង Grid-Column-End ឱ្យស្មើនឹងបី។",
+    "screen": "Show code: .box1 { grid-column-start: 1; grid-column-end: 3; } Highlight Box 1 spanning two columns.",
+    "keywords": ["grid-column-start: 1", "grid-column-end: 3"]
+  },
+  {
+    "id": "29",
+    "scene": "grid-column-line-explanation",
+    "chunk": 29,
+    "vo": "Grid-Column-Start ស្មើនឹងមួយ មានន័យថា Box 1 ចាប់ផ្តើមនៅ Column Line ទីមួយ។ ចំណែក Grid-Column-End ស្មើនឹងបី មានន័យថាវាបញ្ចប់នៅ Column Line ទីបី ដូច្នេះវាគ្របដណ្តប់លើពីរជួរឈរ។",
+    "screen": "Animate vertical grid lines 1, 2, and 3. Highlight the two column tracks occupied by Box 1.",
+    "keywords": ["Column Lines", "Grid Span"]
+  },
+  {
+    "id": "30",
+    "scene": "grid-row-start-end-intro",
+    "chunk": 30,
+    "vo": "បន្ទាប់មកទៀត យើងមាន Grid-Row-Start និង Grid-Row-End ដែលប្រើសម្រាប់កំណត់ទីតាំងចាប់ផ្តើម និងបញ្ចប់របស់ Item តាមជួរដេក។",
+    "screen": "Show horizontal grid lines numbered 1, 2, and 3. Highlight the row start and end lines.",
+    "keywords": ["grid-row-start", "grid-row-end", "Row Lines"]
+  },
+  {
+    "id": "31",
+    "scene": "grid-row-example",
+    "chunk": 31,
+    "vo": "ឧទាហរណ៍ យើងចង់ឱ្យ Box 1 លាតសន្ធឹងកាត់ពីរជួរដេក។ ដូច្នេះ យើងកំណត់ Grid-Row-Start ឱ្យស្មើនឹងមួយ និង Grid-Row-End ឱ្យស្មើនឹងបី។",
+    "screen": "Show code: .box1 { grid-row-start: 1; grid-row-end: 3; } Highlight Box 1 spanning two rows.",
+    "keywords": ["grid-row-start: 1", "grid-row-end: 3"]
+  },
+  {
+    "id": "32",
+    "scene": "grid-row-line-explanation",
+    "chunk": 32,
+    "vo": "មានន័យថា Box 1 ចាប់ផ្តើមពី Row Line ទីមួយ ហើយបញ្ចប់នៅ Row Line ទីបី ដូច្នេះវានឹងលាតសន្ធឹងកាត់ពីរជួរដេក។",
+    "screen": "Animate horizontal grid lines 1, 2, and 3. Highlight the two row tracks occupied by Box 1.",
+    "keywords": ["Row Lines", "Grid Span"]
+  },
+  {
+    "id": "33",
+    "scene": "grid-span-intro",
+    "chunk": 33,
+    "vo": "យើងក៏អាចប្រើពាក្យ Span ដើម្បីកំណត់ចំនួន Track ដែល Item ត្រូវលាតសន្ធឹងកាត់ ដោយមិនចាំបាច់កំណត់ Start និង End ដាច់ដោយឡែកនោះទេ។",
+    "screen": "Show a grid item spanning two columns and two rows using span.",
+    "keywords": ["span", "Grid Track"]
+  },
+  {
+    "id": "34",
+    "scene": "grid-column-span",
+    "chunk": 34,
+    "vo": "ឧទាហរណ៍ យើងអាចកំណត់ Grid-Column ឱ្យមានតម្លៃ Span ពីរ ដើម្បីឱ្យ Item លាតសន្ធឹងកាត់ពីរជួរឈរ។",
+    "screen": "Show code: .box1 { grid-column: span 2; } Highlight the item occupying two columns.",
+    "keywords": ["grid-column", "span 2"]
+  },
+  {
+    "id": "35",
+    "scene": "grid-row-span",
+    "chunk": 35,
+    "vo": "ចំណែក Grid-Row ក៏អាចប្រើ Span ពីរដូចគ្នា ដើម្បីឱ្យ Item លាតសន្ធឹងកាត់ពីរជួរដេក។",
+    "screen": "Show code: .box1 { grid-row: span 2; } Highlight the item occupying two rows.",
+    "keywords": ["grid-row", "span 2"]
+  },
+  {
+    "id": "36",
+    "scene": "grid-column-shorthand",
+    "chunk": 36,
+    "vo": "យើងក៏អាចសរសេរកាត់បានដែរ ដោយប្រើ Grid-Column ស្មើនឹងមួយ Slash បី។ វាមានន័យដូចគ្នានឹងការកំណត់ Grid-Column-Start ស្មើនឹងមួយ និង Grid-Column-End ស្មើនឹងបី។",
+    "screen": "Show code: grid-column: 1 / 3; Compare it with grid-column-start and grid-column-end.",
+    "keywords": ["grid-column: 1 / 3", "Shorthand"]
+  },
+  {
+    "id": "37",
+    "scene": "grid-row-shorthand",
+    "chunk": 37,
+    "vo": "ដូចគ្នានេះដែរ Grid-Row ស្មើនឹងមួយ Slash បី គឺជាការសរសេរកាត់របស់ Grid-Row-Start ស្មើនឹងមួយ និង Grid-Row-End ស្មើនឹងបី។",
+    "screen": "Show code: grid-row: 1 / 3; Compare it with grid-row-start and grid-row-end.",
+    "keywords": ["grid-row: 1 / 3", "Shorthand"]
+  },
+  {
+    "id": "38",
+    "scene": "grid-auto-rows-intro",
+    "chunk": 38,
+    "vo": "បន្ទាប់មក យើងមាន Grid-Auto-Rows ដែលប្រើសម្រាប់កំណត់ទំហំ ឬកម្ពស់របស់ Rows ដែលត្រូវបានបង្កើតដោយស្វ័យប្រវត្តិនៅក្នុង Grid។",
+    "screen": "Show a grid with automatically created rows and highlight their heights.",
+    "keywords": ["grid-auto-rows", "Row Height"]
+  },
+  {
+    "id": "39",
+    "scene": "grid-auto-rows-example",
+    "chunk": 39,
+    "vo": "ឧទាហរណ៍ នៅពេលយើងកំណត់ Grid-Auto-Rows ឱ្យស្មើនឹង 150 Pixel នោះ Rows ដែលត្រូវបានបង្កើតដោយស្វ័យប្រវត្តិនឹងមានកម្ពស់ 150 Pixel។",
+    "screen": "Show code: grid-auto-rows: 150px; Display grid rows with equal 150px height.",
+    "keywords": ["grid-auto-rows: 150px", "150px"]
+  },
+  {
+    "id": "40",
+    "scene": "grid-auto-rows-change",
+    "chunk": 40,
+    "vo": "យើងក៏អាចប្តូរតម្លៃទៅជា 200 Pixel បានដែរ ដើម្បីបង្កើនកម្ពស់របស់ Rows ដែលត្រូវបានបង្កើតដោយស្វ័យប្រវត្តិ។",
+    "screen": "Change grid-auto-rows from 150px to 200px and show the rows becoming taller.",
+    "keywords": ["grid-auto-rows: 200px", "Row Height"]
+  },
+  {
+    "id": "41",
+    "scene": "grid-area-intro",
+    "chunk": 41,
+    "vo": "ចុងក្រោយ យើងមាន Grid-Area ដែលជាវិធីសាស្ត្រមួយសម្រាប់ដាក់ឈ្មោះ និងរៀបចំទីតាំងរបស់ Grid Items ដោយប្រើឈ្មោះជំនួសឱ្យការកំណត់ Start និង End ជាលេខ។",
+    "screen": "Show a grid layout with named areas such as header, sidebar, content, and footer.",
+    "keywords": ["grid-area", "Named Grid Areas"]
+  },
+  {
+    "id": "42",
+    "scene": "grid-area-properties",
+    "chunk": 42,
+    "vo": "ការប្រើប្រាស់ Grid-Area ត្រូវការជាមួយ Property សំខាន់ពីរ គឺ Grid-Area និង Grid-Template-Areas។ Grid-Template-Areas ប្រើនៅលើ Parent Container ចំណែក Grid-Area ប្រើនៅលើ Child Elements។",
+    "screen": "Show parent selector with grid-template-areas and child selectors with grid-area.",
+    "keywords": ["grid-area", "grid-template-areas", "Parent", "Child"]
+  },
+  {
+    "id": "43",
+    "scene": "grid-area-child-names",
+    "chunk": 43,
+    "vo": "ដំបូង យើងមាន Child Elements ចំនួនប្រាំមួយ គឺ Box 1 រហូតដល់ Box 6។ នៅក្នុង Box នីមួយៗ យើងកំណត់ Grid-Area ដើម្បីដាក់ឈ្មោះឱ្យវា។",
+    "screen": "Show CSS selectors for box1 through box6, each assigned a named grid-area.",
+    "keywords": ["grid-area", "box1", "box2", "box3", "box4", "box5", "box6"]
+  },
+  {
+    "id": "44",
+    "scene": "grid-area-name-example",
+    "chunk": 44,
+    "vo": "ឧទាហរណ៍ នៅក្នុង Box 1 យើងកំណត់ Grid-Area ឱ្យមានឈ្មោះថា Box1។ បន្ទាប់មក យើងធ្វើដូចគ្នានេះសម្រាប់ Box ផ្សេងៗទៀត ដោយប្រើឈ្មោះខុសៗគ្នា។",
+    "screen": "Show code: .box1 { grid-area: box1; } and repeat the pattern for box2 through box6.",
+    "keywords": ["grid-area: box1", "Named Areas"]
+  },
+  {
+    "id": "45",
+    "scene": "grid-template-areas-example",
+    "chunk": 45,
+    "vo": "បន្ទាប់ពីកំណត់ឈ្មោះឱ្យ Child Elements រួចហើយ យើងត្រូវត្រឡប់មក Parent Container ដើម្បីកំណត់ Grid-Template-Areas ដោយសរសេរឈ្មោះ Areas ទាំងនោះនៅក្នុង Double Quotes។",
+    "screen": "Show code: grid-template-areas: \"box1 box2 box3\" \"box4 box5 box6\";",
+    "keywords": ["grid-template-areas", "Double Quotes"]
+  },
+  {
+    "id": "46",
+    "scene": "grid-template-areas-result",
+    "chunk": 46,
+    "vo": "នៅពេលយើងកំណត់ឈ្មោះ Box តាមលំដាប់ដូចនេះ នោះ Grid Items នឹងបង្ហាញតាមទីតាំងដែលបានកំណត់នៅក្នុង Grid-Template-Areas។",
+    "screen": "Display a two-row, three-column grid with boxes arranged from box1 to box6.",
+    "keywords": ["Grid Areas", "Grid Layout"]
+  },
+  {
+    "id": "47",
+    "scene": "grid-area-span-columns",
+    "chunk": 47,
+    "vo": "ចំណុចពិសេសមួយទៀត គឺយើងអាចកំណត់ឱ្យ Area មួយលាតសន្ធឹងកាត់ច្រើន Columns បាន។ ឧទាហរណ៍ យើងចង់ឱ្យ Box 1 យកទំហំកាត់ពីរជួរឈរ។",
+    "screen": "Show grid-template-areas with box1 occupying two adjacent column cells.",
+    "keywords": ["grid-template-areas", "Column Span"]
+  },
+  {
+    "id": "48",
+    "scene": "grid-area-columns-code",
+    "chunk": 48,
+    "vo": "ដូច្នេះ នៅក្នុង Grid-Template-Areas យើងអាចសរសេរឈ្មោះ Box1 ជាប់គ្នាពីរដង ដើម្បីឱ្យវាកាន់កាប់ទំហំចំនួនពីរជួរឈរ។",
+    "screen": "Show code: grid-template-areas: \"box1 box1 box2\" \"box3 box4 box5\" \"box6 box6 box6\";",
+    "keywords": ["box1 box1", "Grid Area Columns"]
+  },
+  {
+    "id": "49",
+    "scene": "grid-area-columns-result",
+    "chunk": 49,
+    "vo": "លទ្ធផលគឺ Box 1 នឹងមានទំហំកាត់ពីរជួរឈរ ចំណែក Box ផ្សេងៗទៀតនឹងបង្ហាញនៅតាមទីតាំងដែលយើងបានកំណត់។",
+    "screen": "Display Box 1 spanning two columns in the finished grid layout.",
+    "keywords": ["Box 1", "Two Columns"]
+  },
+  {
+    "id": "50",
+    "scene": "grid-area-span-rows",
+    "chunk": 50,
+    "vo": "យើងក៏អាចកំណត់ឱ្យ Box មួយលាតសន្ធឹងកាត់ច្រើនជួរដេកបានដែរ។ ឧទាហរណ៍ យើងចង់ឱ្យ Box 3 និង Box 4 លាតសន្ធឹងចុះទៅខាងក្រោមពីរជួរដេក។",
+    "screen": "Show a grid with Box 3 and Box 4 extending vertically across two rows.",
+    "keywords": ["Grid Area", "Row Span"]
+  },
+  {
+    "id": "51",
+    "scene": "grid-area-rows-code",
+    "chunk": 51,
+    "vo": "ដើម្បីធ្វើដូចនេះ យើងអាចសរសេរឈ្មោះ Box3 ឱ្យនៅទីតាំងដដែលក្នុងពីរជួរដេកជាប់គ្នា ហើយធ្វើដូចគ្នានេះសម្រាប់ Box4 ផងដែរ។",
+    "screen": "Show code: grid-template-areas: \"box1 box1 box2\" \"box3 box4 box5\" \"box3 box4 box6\";",
+    "keywords": ["box3", "box4", "Grid Template Areas"]
+  },
+  {
+    "id": "52",
+    "scene": "grid-area-rows-result",
+    "chunk": 52,
+    "vo": "លទ្ធផលគឺ Box 3 និង Box 4 នឹងលាតសន្ធឹងកាត់ពីរជួរដេករៀងៗខ្លួន ដោយសារយើងបានដាក់ឈ្មោះ Area របស់វានៅក្នុងទីតាំងពីរជួរដេកជាប់គ្នា។",
+    "screen": "Show the final grid with Box 3 and Box 4 each spanning two rows.",
+    "keywords": ["Grid Area", "Two Rows"]
+  },
+  {
+    "id": "53",
+    "scene": "grid-area-layout-summary",
+    "chunk": 53,
+    "vo": "ដូច្នេះ Grid-Template-Areas ជួយឱ្យយើងរៀបចំទីតាំងរបស់ Grid Items បានងាយស្រួល ដោយគ្រាន់តែកំណត់ឈ្មោះ Area តាម Row និង Column ដែលយើងចង់បាន។",
+    "screen": "Show a complete named grid layout with header, sidebar, main content, and footer areas.",
+    "keywords": ["Named Grid Areas", "Grid Layout"]
+  },
+  {
+    "id": "54",
+    "scene": "grid-properties-summary",
+    "chunk": 54,
+    "vo": "សរុបមកវិញ នៅក្នុងមេរៀននេះ យើងបានសិក្សាអំពី Display Grid, Grid-Template-Columns, Gap, Repeat, Fraction, Auto, Grid-Column, Grid-Row, Grid-Auto-Rows និង Grid-Area។",
+    "screen": "Display a clean overview of the CSS Grid properties learned in this lesson.",
+    "keywords": ["CSS Grid Properties", "Lesson Summary"]
+  },
+  {
+    "id": "55",
+    "scene": "grid-benefits",
+    "chunk": 55,
+    "vo": "ការយល់ដឹងអំពី CSS Grid នឹងជួយឱ្យយើងអាចរៀបចំ Website Layout ជាជួរដេក និងជួរឈរបានយ៉ាងងាយស្រួល ព្រមទាំងអាចបង្កើត Layout ដែលសមស្របទៅតាមទំហំអេក្រង់ផ្សេងៗបានផងដែរ។",
+    "screen": "Show a responsive website layout changing between desktop, tablet, and mobile screen sizes.",
+    "keywords": ["Responsive Design", "CSS Grid", "Website Layout"]
+  },
+  {
+    "id": "56",
+    "scene": "outro",
+    "chunk": 56,
+    "vo": "សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀន CSS Grid នេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់! សូមអរគុណ! 👋",
+    "screen": "Show a beautiful CSS Grid website layout with 'Thank You' and 'See You Next Lesson'.",
+    "keywords": ["Thank You", "Next Lesson", "CSS Grid"]
+  }
+]

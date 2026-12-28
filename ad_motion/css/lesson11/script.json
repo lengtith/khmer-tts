@@ -1,0 +1,202 @@
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី CSS Grid ដែលជាប្រព័ន្ធសម្រាប់រៀបចំ ឡេអៅ នៅលើ Website។",
+    "screen": "Show a modern website layout with multiple boxes arranged in rows and columns. Display title 'CSS Grid'.",
+    "keywords": [["CSS Grid", "CSS Grid"], ["Web Design", "Web Design"], ["Layout", "Layout"], ["Website", "Website"]]
+  },
+  {
+    "id": "01",
+    "scene": "what-is-grid",
+    "chunk": 1,
+    "vo": "CSS Grid ជួយឱ្យយើងរៀបចំ Elements ជាជួរដេក ឬ Row និងជួរឈរ ឬ Column បានយ៉ាងងាយស្រួល។",
+    "screen": "Show a grid layout with clearly labeled rows and columns.",
+    "keywords": [["CSS Grid", "CSS Grid"], ["Rows", "Rows"], ["Columns", "Columns"], ["Elements", "Elements"], ["Row", "Row"], ["Column", "Column"]]
+  },
+  {
+    "id": "02",
+    "scene": "grid-vs-flexbox",
+    "chunk": 2,
+    "vo": "CSS Grid ស្រដៀងនឹង Flexbox ដែរ ប៉ុន្តែ Grid អាចរៀបចំ ឡេអៅ ទាំង Row និង Column ក្នុងពេលតែមួយ។",
+    "screen": "Compare Flexbox one-dimensional layout with CSS Grid two-dimensional layout.",
+    "keywords": [["Flexbox", "Flexbox"], ["CSS Grid", "CSS Grid"], ["One Dimension", "One Dimension"], ["Two Dimensions", "Two Dimensions"], ["Row", "Row"], ["Column", "Column"]]
+  },
+  {
+    "id": "03",
+    "scene": "parent-child-structure",
+    "chunk": 3,
+    "vo": "នៅក្នុង អេច ធី អឹម អិល Code នេះ យើងមាន ឌី អៃ វី ធំមួយដែលមាន Class ឈ្មោះថា Parent ហើយនៅខាងក្នុងវា មាន Box ចំនួនប្រាំមួយ។",
+    "screen": "Show a parent div containing six child div elements labeled Box 1 through Box 6, stacked vertically in the browser preview.",
+    "keywords": [["Parent", "Parent"], ["Child Elements", "Child Elements"], ["HTML Div", "HTML Div"], ["Code", "Code"], ["Class", "Class"], ["Box", "Box"]]
+  },
+  {
+    "id": "04",
+    "scene": "display-grid-code",
+    "chunk": 4,
+    "vo": "ដំបូង យើងកំណត់ Class Parent ឱ្យមាន Display ស្មើនឹង Grid ដើម្បីឱ្យវាក្លាយជា Grid Container។",
+    "screen": "Show code: .parent { display: grid; }",
+    "keywords": [["display: grid", "display: grid"], ["CSS Code", "CSS Code"], ["Grid Container", "Grid Container"], ["Class Parent", "Class Parent"], ["Display", "Display"]]
+  },
+  {
+    "id": "05",
+    "scene": "grid-template-columns-intro",
+    "chunk": 5,
+    "vo": "បន្ទាប់មក យើងប្រើ Grid-Template-Columns ដើម្បីកំណត់ចំនួនជួរឈរ និងទំហំរបស់ Column នីមួយៗ។",
+    "screen": "Show a grid with three vertical columns and highlight each column width.",
+    "keywords": [["grid-template-columns", "grid-template-columns"], ["Columns", "Columns"], ["Grid-Template-Columns", "Grid-Template-Columns"], ["Column", "Column"]]
+  },
+  {
+    "id": "06",
+    "scene": "grid-template-columns-example",
+    "chunk": 6,
+    "vo": "ឧទាហរណ៍ យើងកំណត់តម្លៃ 150 Pixel ចំនួនបី។ យើងនឹងទទួលបានបីជួរឈរ ដែលមួយៗមានទំហំ 150 Pixel។",
+    "screen": "Show code: grid-template-columns: 150px 150px 150px; Display three columns of equal width.",
+    "keywords": [["150px", "150px"], ["Three Columns", "Three Columns"], ["Pixel", "Pixel"]]
+  },
+  {
+    "id": "07",
+    "scene": "grid-gap-intro",
+    "chunk": 7,
+    "vo": "បន្ទាប់មកទៀត យើងមាន Gap ដែលប្រើសម្រាប់បង្កើតចន្លោះរវាង Grid Items នីមួយៗ។",
+    "screen": "Show code: gap: 15px; Boxes touching each other move apart with equal spacing.",
+    "keywords": [["gap", "gap"], ["Grid Items", "Grid Items"], ["Spacing", "Spacing"], ["Gap", "Gap"]]
+  },
+  {
+    "id": "08",
+    "scene": "grid-row-column-gap",
+    "chunk": 8,
+    "vo": "យើងក៏អាចប្រើ Row-Gap សម្រាប់ចន្លោះរវាងជួរដេក និង Column-Gap សម្រាប់ចន្លោះរវាងជួរឈរបានដែរ។",
+    "screen": "Show a grid and highlight row gaps vertically and column gaps horizontally with measurement guides.",
+    "keywords": [["row-gap", "row-gap"], ["column-gap", "column-gap"], ["Row-Gap", "Row-Gap"], ["Column-Gap", "Column-Gap"]]
+  },
+  {
+    "id": "09",
+    "scene": "repeat-function-example",
+    "chunk": 9,
+    "vo": "បើ Columns មានទំហំដូចគ្នា យើងអាចប្រើ Repeat Function ដើម្បីសរសេរឱ្យខ្លី។ តម្លៃទីមួយគឺចំនួនជួរឈរ ហើយតម្លៃទីពីរគឺទំហំរបស់ Column នីមួយៗ។",
+    "screen": "Show code: grid-template-columns: repeat(3, 150px); Display three equal columns.",
+    "keywords": [["repeat(3, 150px)", "repeat(3, 150px)"], ["Three Columns", "Three Columns"], ["Repeat Function", "Repeat Function"], ["Column", "Column"]]
+  },
+  {
+    "id": "10",
+    "scene": "fraction-intro",
+    "chunk": 10,
+    "vo": "បន្ទាប់មកទៀត យើងមាន Fraction ដែលសរសេរកាត់ថា FR។ វាជា Unit ដែលប្រើសម្រាប់ចែកចន្លោះទំនេរនៅក្នុង Grid Container។",
+    "screen": "Show a grid container divided into three equal fractional sections.",
+    "keywords": [["fr", "fr"], ["Fraction", "Fraction"], ["Grid Sizing", "Grid Sizing"], ["FR", "FR"], ["Unit", "Unit"], ["Grid Container", "Grid Container"]]
+  },
+  {
+    "id": "11",
+    "scene": "fraction-repeat",
+    "chunk": 11,
+    "vo": "ឧទាហរណ៍ យើងប្រើ Repeat បីដង ជាមួយនឹង 1FR។ Columns ទាំងបីនឹងមានទំហំស្មើគ្នា ហើយអាចពង្រីក ឬបង្រួមទៅតាមទំហំរបស់ Container។",
+    "screen": "Show code: grid-template-columns: repeat(3, 1fr); Resize the browser container and show the three columns adjusting their widths.",
+    "keywords": [["repeat(3, 1fr)", "repeat(3, 1fr)"], ["Responsive Grid", "Responsive Grid"], ["Repeat", "Repeat"], ["1FR", "1FR"], ["Columns", "Columns"], ["Container", "Container"]]
+  },
+  {
+    "id": "12",
+    "scene": "auto-sizing-intro",
+    "chunk": 12,
+    "vo": "យើងក៏មានតម្លៃ Auto ដែលឱ្យ Browser កំណត់ទំហំដោយផ្អែកលើ Content និងចន្លោះទំនេរ។",
+    "screen": "Show code: grid-template-columns: auto auto auto; Demonstrate column widths adjusting to content.",
+    "keywords": [["auto", "auto"], ["Grid Sizing", "Grid Sizing"], ["Auto", "Auto"], ["Browser", "Browser"], ["Content", "Content"]]
+  },
+  {
+    "id": "13",
+    "scene": "grid-auto-rows-intro",
+    "chunk": 13,
+    "vo": "ចំណែក Grid-Auto-Rows ប្រើសម្រាប់កំណត់កម្ពស់របស់ Rows ដែលត្រូវបានបង្កើតដោយស្វ័យប្រវត្តិ។ ឧទាហរណ៍ យើងកំណត់ឱ្យ Rows មានកម្ពស់ 150 Pixel។",
+    "screen": "Show code: grid-auto-rows: 150px; Display grid rows with equal 150px height.",
+    "keywords": [["grid-auto-rows", "grid-auto-rows"], ["Row Height", "Row Height"], ["150px", "150px"], ["Grid-Auto-Rows", "Grid-Auto-Rows"], ["Pixel", "Pixel"]]
+  },
+  {
+    "id": "14",
+    "scene": "grid-column-start-end-intro",
+    "chunk": 14,
+    "vo": "ឥឡូវនេះ យើងមកសិក្សាអំពីការកំណត់ទីតាំងរបស់ Box។ យើងប្រើ Grid-Column-Start និង Grid-Column-End ដើម្បីកំណត់ថា Box ចាប់ផ្តើម និងបញ្ចប់នៅ Column Line លេខណា។",
+    "screen": "Show a grid with vertical grid lines numbered 1, 2, 3, and 4. Highlight column start and end lines.",
+    "keywords": [["grid-column-start", "grid-column-start"], ["grid-column-end", "grid-column-end"], ["Column Lines", "Column Lines"], ["Box", "Box"], ["Grid-Column-Start", "Grid-Column-Start"], ["Grid-Column-End", "Grid-Column-End"], ["Column Line", "Column Line"]]
+  },
+  {
+    "id": "15",
+    "scene": "grid-column-example",
+    "chunk": 15,
+    "vo": "ឧទាហរណ៍ Box 1 មាន Grid-Column-Start ស្មើនឹងមួយ និង Grid-Column-End ស្មើនឹងបី។ ដូច្នេះ វាលាតសន្ធឹងកាត់ពីរជួរឈរ។",
+    "screen": "Show code: .box1 { grid-column-start: 1; grid-column-end: 3; } Highlight Box 1 spanning two columns.",
+    "keywords": [["grid-column-start: 1", "grid-column-start: 1"], ["grid-column-end: 3", "grid-column-end: 3"], ["Box", "Box"], ["Grid-Column-Start", "Grid-Column-Start"], ["Grid-Column-End", "Grid-Column-End"]]
+  },
+  {
+    "id": "16",
+    "scene": "grid-row-start-end-intro",
+    "chunk": 16,
+    "vo": "ដូចគ្នានេះដែរ Grid-Row-Start និង Grid-Row-End ប្រើសម្រាប់កំណត់ទីតាំងរបស់ Box តាមជួរដេក។",
+    "screen": "Show code: .box1 { grid-row-start: 1; grid-row-end: 3; } Highlight horizontal grid lines and Box 1 spanning two rows.",
+    "keywords": [["grid-row-start", "grid-row-start"], ["grid-row-end", "grid-row-end"], ["Row Lines", "Row Lines"], ["Grid-Row-Start", "Grid-Row-Start"], ["Grid-Row-End", "Grid-Row-End"], ["Box", "Box"]]
+  },
+  {
+    "id": "17",
+    "scene": "grid-column-shorthand",
+    "chunk": 17,
+    "vo": "យើងអាចសរសេរកាត់ ដោយប្រើ Grid-Column ស្មើនឹងមួយ Slash បី ឬ Grid-Row ស្មើនឹងមួយ Slash បី។",
+    "screen": "Show code: grid-column: 1 / 3; and grid-row: 1 / 3; Compare them with the start and end properties.",
+    "keywords": [["grid-column: 1 / 3", "grid-column: 1 / 3"], ["Shorthand", "Shorthand"], ["grid-row: 1 / 3", "grid-row: 1 / 3"], ["Grid-Column", "Grid-Column"], ["Slash", "Slash"], ["Grid-Row", "Grid-Row"]]
+  },
+  {
+    "id": "18",
+    "scene": "grid-span-intro",
+    "chunk": 18,
+    "vo": "យើងក៏អាចប្រើ Span ពីរ ដើម្បីឱ្យ Box លាតសន្ធឹងកាត់ពីរជួរ ដោយមិនចាំបាច់កំណត់ Start និង End។",
+    "screen": "Show code: .box1 { grid-column: span 2; } then grid-row: span 2; Highlight the item occupying two columns, then two rows.",
+    "keywords": [["span", "span"], ["Grid Track", "Grid Track"], ["Start", "Start"], ["End", "End"], ["span 2", "span 2"], ["Span", "Span"], ["Box", "Box"], ["Line", "Line"]]
+  },
+  {
+    "id": "19",
+    "scene": "grid-area-intro",
+    "chunk": 19,
+    "vo": "ចុងក្រោយ យើងមាន Grid-Area ដែលប្រើសម្រាប់ដាក់ឈ្មោះឱ្យ Box នីមួយៗ ដើម្បីរៀបចំទីតាំងដោយប្រើឈ្មោះជំនួសឱ្យលេខ។",
+    "screen": "Show code: .box1 { grid-area: box1; } and repeat the pattern for box2 through box6.",
+    "keywords": [["grid-area", "grid-area"], ["Named Grid Areas", "Named Grid Areas"], ["grid-area: box1", "grid-area: box1"], ["Grid-Area", "Grid-Area"], ["Box", "Box"]]
+  },
+  {
+    "id": "20",
+    "scene": "grid-template-areas-example",
+    "chunk": 20,
+    "vo": "បន្ទាប់ពីដាក់ឈ្មោះរួចហើយ យើងកំណត់ Grid-Template-Areas នៅលើ Parent ដោយសរសេរឈ្មោះទាំងនោះនៅក្នុង Double Quotes។",
+    "screen": "Show code: grid-template-areas: \"box1 box2 box3\" \"box4 box5 box6\";",
+    "keywords": [["grid-template-areas", "grid-template-areas"], ["Double Quotes", "Double Quotes"], ["Grid-Template-Areas", "Grid-Template-Areas"], ["Parent", "Parent"]]
+  },
+  {
+    "id": "21",
+    "scene": "grid-area-columns-code",
+    "chunk": 21,
+    "vo": "បើយើងសរសេរឈ្មោះ Box 1 ជាប់គ្នាពីរដងក្នុងជួរដេកតែមួយ នោះ Box 1 នឹងកាន់កាប់ពីរជួរឈរ។",
+    "screen": "Show code: grid-template-areas: \"box1 box1 box2\" \"box3 box4 box5\" \"box6 box6 box6\";",
+    "keywords": [["box1 box1", "box1 box1"], ["Grid Area Columns", "Grid Area Columns"], ["Box", "Box"]]
+  },
+  {
+    "id": "22",
+    "scene": "grid-area-rows-code",
+    "chunk": 22,
+    "vo": "ហើយបើយើងសរសេរឈ្មោះ Box 3 និង Box 4 នៅទីតាំងដដែលក្នុងពីរជួរដេកជាប់គ្នា នោះ Box ទាំងពីរនឹងលាតសន្ធឹងកាត់ពីរជួរដេក។",
+    "screen": "Show code: grid-template-areas: \"box1 box1 box2\" \"box3 box4 box5\" \"box3 box4 box6\"; Box 3 and Box 4 each span two rows.",
+    "keywords": [["box3", "box3"], ["box4", "box4"], ["Grid Template Areas", "Grid Template Areas"], ["Box", "Box"]]
+  },
+  {
+    "id": "23",
+    "scene": "grid-properties-summary",
+    "chunk": 23,
+    "vo": "សរុបមកវិញ យើងបានសិក្សាអំពី Display Grid, Grid-Template-Columns, Gap, Repeat, Fraction, Auto, Grid-Auto-Rows, Grid-Column, Grid-Row, Span និង Grid-Area។",
+    "screen": "Display a clean overview of the CSS Grid properties learned in this lesson.",
+    "keywords": [["CSS Grid Properties", "CSS Grid Properties"], ["Lesson Summary", "Lesson Summary"], ["Display Grid", "Display Grid"], ["Grid-Template-Columns", "Grid-Template-Columns"], ["Gap", "Gap"], ["Repeat", "Repeat"], ["Fraction", "Fraction"], ["Auto", "Auto"], ["Grid-Auto-Rows", "Grid-Auto-Rows"], ["Grid-Column", "Grid-Column"], ["Grid-Row", "Grid-Row"], ["Span", "Span"], ["Grid-Area", "Grid-Area"]]
+  },
+  {
+    "id": "24",
+    "scene": "outro",
+    "chunk": 24,
+    "vo": "សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀន CSS Grid នេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់។",
+    "screen": "Show a beautiful CSS Grid website layout with 'Thank You' and 'See You Next Lesson'.",
+    "keywords": [["Thank You", "Thank You"], ["Next Lesson", "Next Lesson"], ["CSS Grid", "CSS Grid"]]
+  }
+]

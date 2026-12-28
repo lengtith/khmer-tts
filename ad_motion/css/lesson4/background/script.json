@@ -59,7 +59,7 @@
     "id": "07",
     "scene": "background-size-position",
     "chunk": 7,
-    "vo": "បន្ទាប់ទៀត យើងមកសិក្សាអំពី Background Size និង Background Position។ Property ទាំងពីរនេះប្រើសម្រាប់កំណត់ទំហំ និងទីតាំងរបស់រូបភាព Background ឱ្យសមស្របទៅនឹងផ្ទៃដែលយើងចង់បង្ហាញ។",
+    "vo": "បន្ទាប់មក យើងសិក្សាអំពី Background Size និង Background Position។ Property ទាំងពីរនេះប្រើសម្រាប់កំណត់ទំហំ និងទីតាំងរបស់រូបភាព Background ឱ្យសមស្របទៅនឹងផ្ទៃដែលយើងចង់បង្ហាញ។",
     "screen": "Show a background image in different sizes and positions · Highlight size and position controls",
     "keywords": [["Background Size", "Background Size"], ["Background Position", "Background Position"], ["Property", "Property"]]
   },
