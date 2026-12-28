@@ -15,11 +15,11 @@
     "id": "01",
     "scene": "css_syntax_intro",
     "chunk": 1,
-    "vo": "ជាដំបូង យើងមកនិយាយអំពី ស៊ីអេសអេស សុីនតាក់។ ស៊ីអេសអេស ប្រើ រូល Structure ដើម្បីកំណត់ Style ទៅលើ អេចធីអឹមអិល អេលឺមិន។ ចឹងនៅក្នុង ស៊ីអេសអេស រូល មួយ គឺយើងមានបីផ្នែកសំខាន់ៗ គឺ សេឡិចទ័រ ។ ប្រូភើធី ហើយនិង វ៉ាល្យូ ។",
+    "vo": "ជាដំបូង យើងមកនិយាយអំពី ស៊ីអេសអេស សុីនតាក់។ ស៊ីអេសអេស ប្រើ Rule Structure ដើម្បីកំណត់ Style ទៅលើ អេចធីអឹមអិល អេលឺមិន។ ចឹងនៅក្នុង ស៊ីអេសអេស Rule មួយ គឺយើងមានបីផ្នែកសំខាន់ៗ គឺ សេឡិចទ័រ ។ ប្រូភើធី ហើយនិង វ៉ាល្យូ ។",
     "screen": "Show a CSS code editor. Display three animated labels: Selector, Property and Value. Connect each label to the CSS rule structure.",
     "keywords": [
       ["ស៊ីអេសអេស សុីនតាក់", "CSS Syntax"],
-      ["រូល Structure", "Rule Structure"],
+      ["Rule Structure", "Rule Structure"],
       ["សេឡិចទ័រ", "Selector"],
       ["ប្រូភើធី", "Property"],
       ["វ៉ាល្យូ", "Value"]
@@ -144,7 +144,7 @@
     "id": "11",
     "scene": "id_selector_example",
     "chunk": 11,
-    "vo": "ឧទាហរណ៍ នៅទីនេះ យើងមាន Paragraph អេលឺមិន មួយ ហើយយើងបង្កើត អាត្រ៊ីប៊្យូត មួយឈ្មោះថា អាយឌី នៅក្នុង អេលឺមិន នេះ។ ចឹងដើម្បីដាក់ Style ទៅឱ្យ អាយឌី នេះបាន គឺយើងសរសេរសញ្ញា ទ្រង់ជ្រូក ហើយបន្តដោយឈ្មោះ អាយឌី បែបនេះ។",
+    "vo": "ឧទាហរណ៍ នៅទីនេះ យើងមាន Paragraph អេលឺមិន មួយ ហើយយើងហៅ អាត្រ៊ីប៊្យូត មួយឈ្មោះថា អាយឌី មកប្រើនៅក្នុង អេលឺមិន នេះ។ ចឹងដើម្បីដាក់ Style ទៅឱ្យ អាយឌី នេះបាន គឺយើងសរសេរសញ្ញា ទ្រង់ជ្រូក ហើយបន្តដោយឈ្មោះ អាយឌី បែបនេះ។",
     "screen": "Show HTML code: <p id=\"message\">Hello World</p>. Highlight id=\"message\". Then show CSS: #message { color: green; }. Highlight the hash and ID name.",
     "keywords": [
       ["អាយឌី", "id"],

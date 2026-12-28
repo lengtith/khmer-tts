@@ -21,11 +21,11 @@ VO = {l["scene"]: l for l in json.loads((D / "script.json").read_text(encoding="
 CUES = set()
 RED_, BLUE_, GREEN_, PURPLE_ = (225, 20, 20), (0, 40, 255), (0, 128, 0), (128, 0, 128)     # CSS colours on the web page
 HELLO = "Hello World"
-# Khmer name, English name, symbol, what to write, example, colour on the page
-SELS = [("អេលឺមិន សេឡិចទ័រ", "Element Selector", "p", ("ប្រើឈ្មោះ ថេក", "Use the tag name"), "p", RED_),
-        ("ខ្លាស សេឡិចទ័រ", "Class Selector", ".", ("សញ្ញា ដត", "Dot + class name"), ".title", BLUE_),
+# voice name (cue only: the screen shows English terms in English), English name, symbol, what to write, example, colour on the page
+SELS = [("អេលឺមិន សេឡិចទ័រ", "Element Selector", "p", ("ប្រើឈ្មោះ Tag", "Use the tag name"), "p", RED_),
+        ("ខ្លាស សេឡិចទ័រ", "Class Selector", ".", ("សញ្ញាចុច ( . )", "Dot + class name"), ".title", BLUE_),
         ("អាយឌី សេឡិចទ័រ", "ID Selector", "#", ("សញ្ញា #", "Hash + id name"), "#message", GREEN_),
-        ("ហ្គ្រូភីង សេឡិចទ័រ", "Grouping Selector", ",", ("សញ្ញា ខមម៉ា", "Comma between selectors"), "h1, h2, p", PURPLE_)]
+        ("ហ្គ្រូភីង សេឡិចទ័រ", "Grouping Selector", ",", ("សញ្ញា Comma", "Comma between selectors"), "h1, h2, p", PURPLE_)]
 
 
 def at(scene, phrase, dur, nth=0):
@@ -112,7 +112,7 @@ def rows_of(i):
 
 
 def sel_card(img, b, i, k, g):
-    """Number, symbol and both names of one selector."""
+    """Number, symbol and name of one selector."""
     if k <= 0:
         return
     card(img, b, k, GOLD if g > 0 else WHITE, glow=g)
@@ -121,20 +121,14 @@ def sel_card(img, b, i, k, g):
     r = 30
     shape(img, k, lambda d: d.ellipse((x0 + 22, y0 + 20, x0 + 22 + 2 * r, y0 + 20 + 2 * r), fill=GOLD + (255,)))
     txt(img, (x0 + 22 + r, y0 + 20 + r), str(i + 1), 36, NAVY, k)
-    kh, en, _, _, ex, _ = SELS[i]
-    if w > 700:                                          # wide: code left, names right
-        code(img, x0 + 265, (y0 + y1) / 2, [(ex, GREEN)], 62, k, 300)
-        txt(img, (x0 + 450, (y0 + y1) / 2 - 34), kh, 50, WHITE, k, "lm")
-        txt(img, (x0 + 450, (y0 + y1) / 2 + 40), en, 40, GOLD_HI, k, "lm", "Medium")
-    else:
-        cx = (x0 + x1) / 2
-        code(img, cx + 25, y0 + h * 0.27, [(ex, GREEN)], 52, k, w - 170)
-        txt(img, (cx, y0 + h * 0.57), kh, 42, WHITE, k)
-        txt(img, (cx, y0 + h * 0.82), en, 34, GOLD_HI, k, weight="Medium")
+    _, en, _, _, ex, _ = SELS[i]
+    cx, big = (x0 + x1) / 2, w > 700
+    code(img, cx + (0 if big else 25), y0 + h * 0.36, [(ex, GREEN)], 84 if big else 52, k, w - 170)
+    txt(img, (cx, y0 + h * 0.74), en, 58 if big else 42, WHITE, k)
 
 
 RULE = [("selector", SKY), (" { ", SOFT), ("property", GOLD), (": ", SOFT), ("value", GREEN), ("; }", SOFT)]
-PARTS = [(0, "សេឡិចទ័រ", "Selector", "ជ្រើសរើស អេលឺមិន", SKY), (2, "ប្រូភើធី", "Property", "អ្វីដែលចង់កែប្រែ", GOLD), (4, "វ៉ាល្យូ", "Value", "តម្លៃរបស់ ប្រូភើធី", GREEN)]
+PARTS = [(0, "សេឡិចទ័រ", "Selector", "ជ្រើសរើស Element", SKY), (2, "ប្រូភើធី", "Property", "អ្វីដែលចង់កែប្រែ", GOLD), (4, "វ៉ាល្យូ", "Value", "តម្លៃរបស់ Property", GREEN)]
 
 
 # ================================================================ 00 introduction
@@ -169,7 +163,7 @@ def s_introduction(img, lt, dur):
 def s_css_syntax_intro(img, lt, dur):
     v, W, n = vert(), S.W, "css_syntax_intro"
     heading(img, "1. CSS Syntax", "", come(lt, 0.0, 0.4))
-    t_r, t_s, t_3 = at(n, "រូល Structure", dur), at(n, "Style", dur), at(n, "បីផ្នែក", dur)
+    t_r, t_s, t_3 = at(n, "Rule Structure", dur), at(n, "Style", dur), at(n, "បីផ្នែក", dur)
     ts = [at(n, p[1], dur) for p in PARTS]
     cy = 340 if not v else 570
     b = code(img, W / 2, cy, RULE, 92, come(lt, t_r), W - (300 if not v else 110), 0.3)
@@ -178,7 +172,7 @@ def s_css_syntax_intro(img, lt, dur):
     site(img, (520, 470, 1400, 960) if not v else (90, 760, 990, 1330), come(lt, 0.2) * out, ("", FULL), 1.0 * seg(lt, t_s, t_s + 1.2))
     if out > 0.5 and lt < t_r and lt > 0.3:
         code(img, W / 2, cy, [("{ CSS }", GOLD)], 110, come(lt, 0.3) * (1 - come(lt, t_r - 0.4, 0.3)))
-    for i, (j, kh, en, what, col) in enumerate(PARTS):
+    for i, (j, _, en, what, col) in enumerate(PARTS):
         k = max(0.3 * come(lt, t_3 + 0.1 + i * 0.12), come(lt, ts[i] - 0.1))
         on = come(lt, ts[i] - 0.1)
         ring(img, b[j], col, on, 6, 4)
@@ -186,17 +180,15 @@ def s_css_syntax_intro(img, lt, dur):
             c = (90 + i * 590, 500, 650 + i * 590, 900)
             cx = (c[0] + c[2]) / 2
             card(img, c, k, col, glow=on)
-            txt(img, (cx, c[1] + 90), en, 72, col, k)
-            txt(img, (cx, c[1] + 205), kh, 56, WHITE, k)
-            txt(img, (cx, c[1] + 310), what, 40, SOFT, k, weight="Medium")
+            txt(img, (cx, c[1] + 140), en, 84, col, k)
+            txt(img, (cx, c[1] + 275), what, 48, WHITE, k, weight="Medium")
         else:
             c = (60, 730 + i * 285, 1020, 990 + i * 285)
             card(img, c, k, col, glow=on)
             shape(img, k, lambda d: d.ellipse((100, c[1] + 82, 196, c[1] + 178), fill=tuple(col) + (255,)))
             txt(img, (148, c[1] + 130), str(i + 1), 56, NAVY, k)
-            txt(img, (250, c[1] + 62), en, 62, col, k, "lm")
-            txt(img, (250, c[1] + 138), kh, 50, WHITE, k, "lm")
-            txt(img, (250, c[1] + 206), what, 40, SOFT, k, "lm", "Medium")
+            txt(img, (250, c[1] + 88), en, 68, col, k, "lm")
+            txt(img, (250, c[1] + 180), what, 44, WHITE, k, "lm", "Medium")
     finish(img)
 
 
@@ -221,12 +213,12 @@ def s_css_syntax_example(img, lt, dur):
     kq = k[2] * (1 - come(lt, ts[0] - 0.3, 0.3))                # the sign between them is a colon
     ring(img, b[3], WHITE, kq, 2, 4)
     stem(img, b[3], ly - 42, WHITE, kq)
-    pair(img, (b[3][0] + b[3][2]) / 2, ly, "សញ្ញា ខូឡុន", "colon ( : )", 52, kq)
-    for (j, kh, en, _, col), t, t0, dx in zip(PARTS, ts, foc, (-30, 0, 20)):
+    pair(img, (b[3][0] + b[3][2]) / 2, ly, "សញ្ញា Colon", "colon ( : )", 52, kq)
+    for (j, _, en, _, col), t, t0, dx in zip(PARTS, ts, foc, (-30, 0, 20)):
         a = come(lt, t - 0.1)
         ring(img, b[j], col, max(a, come(lt, t0)), 8)
         stem(img, b[j], ly - 42, col, a)
-        pair(img, (b[j][0] + b[j][2]) / 2 + (dx if v else 0), ly, kh, en, 52, a)
+        pair(img, (b[j][0] + b[j][2]) / 2 + (dx if v else 0), ly, en, parts[j][0].strip(), 52, a)
     page(img, (560, 690, 1360, 1000) if not v else (100, 1080, 980, 1500), 1, [HELLO], (0, 0, 0), k[3])
     finish(img)
 
@@ -253,7 +245,7 @@ def s_css_selectors_intro(img, lt, dur):
             write(img, (pg[2] - 60, y), tag, mono(38), (120, 134, 160), k, "rm")
             if hit:
                 frame(img, (pg[0] + 50, y - 38, pg[2] - 40, y + 38), GOLD, kp, 4, 6)
-        pair(img, W / 2, 950 if not v else 1480, "ជ្រើសរើស អេលឺមិន" if lt < t_s else "ដាក់ Style", "Pick the element" if lt < t_s else "Apply the style",
+        pair(img, W / 2, 950 if not v else 1480, "ជ្រើសរើស Element" if lt < t_s else "ដាក់ Style", "Pick the element" if lt < t_s else "Apply the style",
              50, ks if lt >= t_s else kp, GOLD_HI)
     for i in range(4):
         k = come(lt, t_4 + 0.3 + i * 0.45)
@@ -271,9 +263,9 @@ PAGES = [[("<h1>", "Heading", 0), ("<p>", "Paragraph 1", 1), ("<p>", "Paragraph 
 
 
 def intro(img, lt, dur, i, n, sym, pick, tail):
-    """sym = phrase for the symbol, pick = phrase when the elements light up, tail = [(phrase, kh, en)] labels under the page."""
+    """sym = phrase for the symbol, pick = phrase when the elements light up, tail = [(phrase, big, small)] labels under the page."""
     v = vert()
-    kh, en, s, (lk, le), ex, col = SELS[i]
+    _, en, s, (lk, le), ex, col = SELS[i]
     sel_head(img, i, come(lt, 0.0, 0.4))
     A, B, (nx, ny) = (((90, 280, 800, 900), (880, 280, 1830, 800), (1355, 880)) if not v else
                       ((60, 480, 1020, 840), (60, 890, 1020, 1430), (S.W / 2, 1510)))
@@ -281,7 +273,7 @@ def intro(img, lt, dur, i, n, sym, pick, tail):
     k, ks, kp = come(lt, 0.2), come(lt, t0), come(lt, tp)
     card(img, A, k, GOLD, glow=ks)
     cx, h = (A[0] + A[2]) / 2, A[3] - A[1]
-    txt(img, (cx, A[1] + h * 0.42), kh, 74, WHITE, k * (1 - come(lt, t0 - 0.3, 0.3)))
+    txt(img, (cx, A[1] + h * 0.42), en, 70, WHITE, k * (1 - come(lt, t0 - 0.3, 0.3)))
     if s == "p":
         code(img, cx, A[1] + h * 0.36, [("p", SKY), (" { }", SOFT)], 150, ks, glow=0.5)
     elif s == ",":
@@ -305,22 +297,22 @@ def intro(img, lt, dur, i, n, sym, pick, tail):
 
 def s_element_selector_intro(img, lt, dur):
     intro(img, lt, dur, 0, "element_selector_intro", "ប្រើឈ្មោះ", "កំណត់ Style",
-          [("អេចធីអឹមអិល ថេក", "ឈ្មោះ ថេក HTML", "HTML tag name"), ("កំណត់ Style", "គ្រប់ <p> ទាំងអស់", "Every <p> on the page")])
+          [("អេចធីអឹមអិល ថេក", "ឈ្មោះ HTML Tag", "HTML tag name"), ("កំណត់ Style", "គ្រប់ <p> ទាំងអស់", "Every <p> on the page")])
 
 
 def s_class_selector_intro(img, lt, dur):
     intro(img, lt, dur, 1, "class_selector_intro", "ប្រើសញ្ញា ដត", "ដូចគ្នានេះ",
-          [("ដូចគ្នានេះ", "ខ្លាស ដូចគ្នា", "Same class"), ("អេលឺមិន ច្រើន", "អេលឺមិន ច្រើន", "Many elements")])
+          [("ដូចគ្នានេះ", "class ដូចគ្នា", "Same class"), ("អេលឺមិន ច្រើន", "Element ច្រើន", "Many elements")])
 
 
 def s_id_selector_intro(img, lt, dur):
     intro(img, lt, dur, 2, "id_selector_intro", "ប្រើសញ្ញា", "អេលឺមិន មួយ",
-          [("អេលឺមិន មួយ", "អេលឺមិន មួយ", "One element"), ("តែមួយគត់", "អាយឌី តែមួយគត់", "Unique in the page")])
+          [("អេលឺមិន មួយ", "Element មួយ", "One element"), ("តែមួយគត់", "id តែមួយគត់", "Unique in the page")])
 
 
 def s_grouping_selector_intro(img, lt, dur):
     intro(img, lt, dur, 3, "grouping_selector_intro", "អនុញ្ញាត", "អេលឺមិន ច្រើន",
-          [("អេលឺមិន ច្រើន", "អេលឺមិន ច្រើន", "Many elements"), ("Style ដូចគ្នា", "Style ដូចគ្នា", "Same style")])
+          [("អេលឺមិន ច្រើន", "Element ច្រើន", "Many elements"), ("Style ដូចគ្នា", "Style ដូចគ្នា", "Same style")])
 
 
 # ================================================================ one selector: example + result
@@ -341,7 +333,7 @@ def s_element_selector_example(img, lt, dur):
         ring(img, b, GOLD, ks, 4, 4)
     ring(img, c[0], GOLD, ks, 8, 4)
     page(img, B, come(lt, 0.0, 0.4), [HELLO], RED_, 0)
-    notes(img, lt, nx, ny, [(tp, "អេលឺមិន Paragraph", "<p> element", SKY), (ts, "សេឡិចទ័រ ភី", "p = Selector", GOLD_HI), (tc + 0.8, "ពណ៌ក្រហម", "color: red;", GREEN)])
+    notes(img, lt, nx, ny, [(tp, "Paragraph Element", "<p>", SKY), (ts, "Selector", "p", GOLD_HI), (tc + 0.8, "ពណ៌ក្រហម", "color: red;", GREEN)])
     finish(img)
 
 
@@ -350,7 +342,7 @@ def named_example(img, lt, dur, i, n, word, sym, sign):
     sel_head(img, i)
     attr, nm, val = (("class", "title", "blue"), ("id", "message", "green"))[i - 1]
     sy = SELS[i][2]
-    tp, ta, tn = at(n, "Paragraph", dur), at(n, "អាត្រ៊ីប៊្យូត", dur), at(n, word + " នៅក្នុង", dur)
+    tp, ta, tn = at(n, "Paragraph", dur), at(n, "អាត្រ៊ីប៊្យូត", dur), at(n, word, dur)
     ty, tm = at(n, sym, dur), at(n, "បន្តដោយឈ្មោះ", dur)
     ka, kn, ky, km = come(lt, ta, 0.7), come(lt, tn, 0.7), come(lt, ty), come(lt, tm, 0.7)
     h, c, B, (nx, ny) = draw_code(img, i, dict(attr=ka, name=kn, sym=ky, sel=km, rule=come(lt, tm + 1.3, 0.7)), come(lt, 0.0, 0.4))
@@ -360,14 +352,14 @@ def named_example(img, lt, dur, i, n, word, sym, sign):
     ring(img, h[0][2], GREEN, km, 4, 4)
     ring(img, union(c[:2]) if km > 0.5 else c[0], GOLD, ky, 8, 4)
     page(img, B, come(lt, 0.0, 0.4), [HELLO], SELS[i][5], 0)
-    notes(img, lt, nx, ny, [(tp, "អេលឺមិន Paragraph", "<p> element", SKY), (ta, "អាត្រ៊ីប៊្យូត " + word, f"{attr} attribute", GOLD_HI),
-                            (tn + 0.2, "ឈ្មោះ " + word, f'{attr}="{nm}"', GREEN), (ty, sign, f"{sy} = {'dot' if i == 1 else 'hash'}", GOLD_HI),
+    notes(img, lt, nx, ny, [(tp, "Paragraph Element", "<p>", SKY), (ta, "Attribute", attr, GOLD_HI),
+                            (tn + 0.2, f"ឈ្មោះ {attr}", f'{attr}="{nm}"', GREEN), (ty, sign, f"{sy} = {'dot' if i == 1 else 'hash'}", GOLD_HI),
                             (tm + 0.2, "ឈ្មោះដូចគ្នា", f"{sy}{nm}", GREEN)])
     finish(img)
 
 
 def s_class_selector_example(img, lt, dur):
-    named_example(img, lt, dur, 1, "class_selector_example", "ខ្លាស", "ដត", "សញ្ញា ដត")
+    named_example(img, lt, dur, 1, "class_selector_example", "ខ្លាស", "ដត", "សញ្ញាចុច ( . )")
 
 
 def s_id_selector_example(img, lt, dur):
@@ -390,8 +382,8 @@ def s_grouping_selector_example(img, lt, dur):
     for q in (1, 3):
         ring(img, c[q], GOLD, a["c0" if q == 1 else "c1"], 7, 4)
     page(img, B, come(lt, 0.0, 0.4), rows_of(3), PURPLE_, 0)
-    notes(img, lt, nx, ny, [(ts[0], "អេចមួយ", "h1", SKY), (ts[1], "អេចពីរ", "h2", SKY), (ts[2], "ភី", "p", SKY), (t_a, "Style ដូចគ្នា", "Same style for all three", GOLD_HI),
-                            (t_w, "ឈ្មោះ អេលឺមិន នីមួយៗ", "Each element name", SKY), (t_c, "សញ្ញា ខមម៉ា", "comma ( , )", GOLD_HI)])
+    notes(img, lt, nx, ny, [(ts[0], "h1", "Heading 1", SKY), (ts[1], "h2", "Heading 2", SKY), (ts[2], "p", "Paragraph", SKY), (t_a, "Style ដូចគ្នា", "Same style for all three", GOLD_HI),
+                            (t_w, "ឈ្មោះ Element នីមួយៗ", "Each element name", SKY), (t_c, "សញ្ញា Comma", "comma ( , )", GOLD_HI)])
     finish(img)
 
 
@@ -405,7 +397,7 @@ def result(img, lt, dur, i, n, cue, kh, en):
     q = {0: 1, 1: 2, 2: 2, 3: 5}[i]                          # parts of the selector in the CSS line
     ring(img, union(c[q + 1:q + 4]), GREEN, come(lt, tc) * (1 - come(lt, te, 0.3)), 6, 4)
     ring(img, union(c[:q]), GOLD, come(lt, te), 8 + 3 * math.sin(lt * 4), 5)
-    notes(img, lt, nx, ny, [(tr, "លទ្ធផល", "Result", GOLD_HI), (tc, kh, en, GREEN), (te, SELS[i][0], SELS[i][1], GOLD_HI)])
+    notes(img, lt, nx, ny, [(tr, "លទ្ធផល", "Result", GOLD_HI), (tc, kh, en, GREEN), (te, SELS[i][1], SELS[i][4], GOLD_HI)])
     finish(img)
 
 
@@ -437,7 +429,7 @@ def s_summary(img, lt, dur):
         heading(img, "សង្ខេបមេរៀន", "CSS Syntax & Selectors", k)
         cy = 330 if not v else 560
         b = code(img, W / 2, cy, RULE, 84, k, W - (400 if not v else 130))
-        for (j, kh, en, _, col), t in zip(PARTS, ts):
+        for (j, _, _, _, col), t in zip(PARTS, ts):
             ring(img, b[j], col, come(lt, t) * out, 7, 4)
         now = sum(lt >= t for t in tk) - 1 if lt < t_u else -1
         for i in range(4):

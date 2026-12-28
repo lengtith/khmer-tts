@@ -60,7 +60,7 @@
     "id": "07",
     "scene": "display-block-width-height",
     "chunk": 7,
-    "vo": "ដោយសារតែ Span គឺជា Inline Element ដូច្នេះយើងមិនអាចកំណត់ Width និង Height ឱ្យវាដំណើរការតាមដែលយើងចង់បាននោះទេ។",
+    "vo": "ដោយសារតែ Span គឺជា Inline Element ដូច្នេះយើងមិនអាចកំណត់ វីត និង ហៃ ឱ្យវាដំណើរការតាមដែលយើងចង់បាននោះទេ។",
     "screen": "Add width: 150px and height: 100px to span. Show that the inline elements do not respond to these dimensions as expected.",
     "keywords": ["Width", "Height", "Inline"]
   },
@@ -68,7 +68,7 @@
     "id": "08",
     "scene": "display-block-result",
     "chunk": 8,
-    "vo": "ឥឡូវនេះ យើងកំណត់ Display ឱ្យទៅជា Block វិញ។ បន្ទាប់ពីកំណត់រួច យើងឃើញថា Span Element នីមួយៗចាប់ផ្តើមនៅបន្ទាត់ថ្មី ហើយយើងក៏អាចកំណត់ Width និង Height ឱ្យវាបានដែរ។",
+    "vo": "ឥឡូវនេះ យើងកំណត់ Display ឱ្យទៅជា Block វិញ។ បន្ទាប់ពីកំណត់រួច យើងឃើញថា Span Element នីមួយៗចាប់ផ្តើមនៅបន្ទាត់ថ្មី ហើយយើងក៏អាចកំណត់ វីត និង ហៃ ឱ្យវាបានដែរ។",
     "screen": "Apply display: block. Animate spans moving into separate rows. Show width and height taking effect.",
     "keywords": ["display: block", "Width", "Height", "New Line"]
   },
@@ -116,7 +116,7 @@
     "id": "14",
     "scene": "display-inline-width-height",
     "chunk": 14,
-    "vo": "បន្ទាប់ពីបម្លែងវាទៅជា Inline Element រួច យើងនឹងឃើញថា Width និង Height មិនអាចកំណត់ទំហំរបស់វាបានតាមធម្មតានោះទេ។",
+    "vo": "បន្ទាប់ពីបម្លែងវាទៅជា Inline Element រួច យើងនឹងឃើញថា វីត និង ហៃ មិនអាចកំណត់ទំហំរបស់វាបានតាមធម្មតានោះទេ។",
     "screen": "Apply width: 150px and height: 100px to inline div elements. Show that these dimensions do not take effect as expected.",
     "keywords": ["Width", "Height", "Inline"]
   },
@@ -132,7 +132,7 @@
     "id": "16",
     "scene": "display-inline-block-explanation",
     "chunk": 16,
-    "vo": "មិញនេះ យើងបានឃើញហើយថា នៅពេលប្រើ Display Inline យើងមិនអាចកំណត់ Width និង Height ឱ្យដំណើរការតាមធម្មតាបានទេ។ ដូច្នេះ ប្រសិនបើយើងចង់ឱ្យ Element ស្ថិតនៅក្នុងបន្ទាត់តែមួយ ហើយអាចកំណត់ទំហំរបស់វាបាន យើងត្រូវប្រើ Display Inline Block។",
+    "vo": "មិញនេះ យើងបានឃើញហើយថា នៅពេលប្រើ Display Inline យើងមិនអាចកំណត់ វីត និង ហៃ ឱ្យដំណើរការតាមធម្មតាបានទេ។ ដូច្នេះ ប្រសិនបើយើងចង់ឱ្យ Element ស្ថិតនៅក្នុងបន្ទាត់តែមួយ ហើយអាចកំណត់ទំហំរបស់វាបាន យើងត្រូវប្រើ Display Inline Block។",
     "screen": "Compare display: inline with display: inline-block. Highlight same-line layout and dimensions.",
     "keywords": ["Inline Block", "Width", "Height"]
   },
@@ -140,7 +140,7 @@
     "id": "17",
     "scene": "display-inline-block-code",
     "chunk": 17,
-    "vo": "នៅទីនេះ យើងកំណត់ Display ឱ្យទៅជា Inline Block បន្ទាប់មកកំណត់ Width មួយរយភីកសែល និង Height មួយរយភីកសែល។",
+    "vo": "នៅទីនេះ យើងកំណត់ Display ឱ្យទៅជា Inline Block បន្ទាប់មកកំណត់ វីត មួយរយភីកសែល និង ហៃ មួយរយភីកសែល។",
     "screen": "Show CSS code: div { display: inline-block; width: 100px; height: 100px; }",
     "keywords": ["display: inline-block", "width: 100px", "height: 100px"]
   },
@@ -148,7 +148,7 @@
     "id": "18",
     "scene": "display-inline-block-result",
     "chunk": 18,
-    "vo": "លទ្ធផលដែលយើងទទួលបាន គឺ Element ទាំងអស់នៅតែស្ថិតក្នុងបន្ទាត់តែមួយ ហើយយើងក៏អាចកំណត់ Width និង Height បានតាមតម្រូវការផងដែរ។",
+    "vo": "លទ្ធផលដែលយើងទទួលបាន គឺ Element ទាំងអស់នៅតែស្ថិតក្នុងបន្ទាត់តែមួយ ហើយយើងក៏អាចកំណត់ វីត និង ហៃ បានតាមតម្រូវការផងដែរ។",
     "screen": "Render three square boxes side by side, each with 100px width and height.",
     "keywords": ["Inline Block", "Same Line", "Dimensions"]
   },
@@ -164,7 +164,7 @@
     "id": "20",
     "scene": "display-none-demo",
     "chunk": 20,
-    "vo": "នៅទីនេះ យើងបន្ថែម Element មួយទៀត ដូចជា Heading ដែលមានអត្ថបទ CSS Lesson ដើម្បីឱ្យងាយស្រួលមើលលទ្ធផល។",
+    "vo": "នៅទីនេះ យើងបន្ថែម Element មួយទៀត ដូចជា Heading ដែលមានអត្ថបទ CSS Lesson ដើម្បីឱ្យងាយស្រួលមើល លទ្ធផល។",
     "screen": "Show HTML code with a div and an h1 containing 'CSS Lesson'. Render both elements.",
     "keywords": ["HTML", "Heading", "CSS Lesson"]
   },
@@ -188,7 +188,7 @@
     "id": "23",
     "scene": "visibility-intro",
     "chunk": 23,
-    "vo": "បន្ទាប់មក យើងមកសិក្សាអំពី Visibility Property ដែលប្រើសម្រាប់គ្រប់គ្រងការបង្ហាញ ឬការលាក់ HTML Elements។",
+    "vo": "បន្ទាប់មក យើងមកសិក្សាអំពី Visibility Property ដែលប្រើសម្រាប់គ្រប់គ្រងការបង្ហាញ ឬការលាក់ HTML អេលឺមិន។",
     "screen": "Show title '5. Visibility Property'. Display three colored boxes.",
     "keywords": ["Visibility", "CSS Property"]
   },
@@ -268,7 +268,7 @@
     "id": "33",
     "scene": "summary-display",
     "chunk": 33,
-    "vo": "ទីមួយ Display Block សម្រាប់បម្លែង Element ទៅជា Block។ ទីពីរ Display Inline សម្រាប់បម្លែង Element ទៅជា Inline។ ទីបី Display Inline Block សម្រាប់ឱ្យ Element ស្ថិតក្នុងបន្ទាត់តែមួយ ហើយអាចកំណត់ Width និង Height បាន។",
+    "vo": "ទីមួយ Display Block សម្រាប់បម្លែង Element ទៅជា Block។ ទីពីរ Display Inline សម្រាប់បម្លែង Element ទៅជា Inline។ ទីបី Display Inline Block សម្រាប់ឱ្យ Element ស្ថិតក្នុងបន្ទាត់តែមួយ ហើយអាចកំណត់ វីត និង ហៃ បាន។",
     "screen": "Show three animated cards: display: block, display: inline, display: inline-block. Include a small visual example for each.",
     "keywords": ["display: block", "display: inline", "display: inline-block"]
   },
@@ -276,7 +276,7 @@
     "id": "34",
     "scene": "summary-none-visibility",
     "chunk": 34,
-    "vo": "ទីបួន Display None សម្រាប់លាក់ Element ហើយមិនរក្សាទុកទីតាំងរបស់វានោះទេ។ ចំណែកឯ Visibility Visible សម្រាប់បង្ហាញ Element និង Visibility Hidden សម្រាប់លាក់ Element ប៉ុន្តែនៅតែរក្សាទុកចន្លោះរបស់វាដដែល។",
+    "vo": "ទីបួន Display None សម្រាប់លាក់ Element ហើយមិនរក្សាទុកទីតាំងរបស់វានោះទេ។ ចំណែកឯ Visibility Visible សម្រាប់បង្ហាញ Element និង Visibility Hidden សម្រាប់លាក់ Element ប៉ុន្តែនៅតែរក្សាទុកចន្លោះរបស់វាដដែល ។",
     "screen": "Show comparison between display: none, visibility: visible, and visibility: hidden.",
     "keywords": ["display: none", "visibility: visible", "visibility: hidden"]
   },
