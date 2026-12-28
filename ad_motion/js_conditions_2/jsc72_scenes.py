@@ -23,11 +23,34 @@ LOGIN = ['if (username === "Dara" && password === "1234") {', f'  console.log("{
          "} else {", f'  console.log("{MSG[2]}");', "}"]
 
 
+# Real times (s) of phrases in the recording, read from its pauses: scene -> (length of that wav, ((phrase, second), ...)).
+# Used only while the voice has that length; a new take falls back to the letter count until it is measured again.
+SYNC = {"many": (10.45, (("ឧទាហរណ៍", 2.31), ("អេ។", 4.96), ("ប៊ី។", 5.60), ("ស៊ី។", 6.36), ("ឌី។", 6.91), ("ឬធ្លាក់", 7.36), ("ក្នុងករណី", 8.02))),
+        "syntax": (9.87, (("បន្ទាប់មក", 3.03), ("ចុងក្រោយ", 6.83))),
+        "grades": (11.32, (("អេ។", 3.35), ("ចាប់ពីប៉ែតសិប", 3.94), ("ប៊ី។", 5.27), ("ចាប់ពីចិតសិប", 5.82), ("ស៊ី។", 7.19), ("ចាប់ពីហាសិប", 7.53), ("ឌី។", 8.75), ("ហើយបើ", 9.37))),
+        "check": (9.76, (("ចិតសិបប្រាំ ធំ", 4.54), ("ធំជាងឬស្មើប៉ែតសិប", 7.66))),
+        "stop": (11.52, (("ដូច្នេះ", 3.14), ("ហើយ ចាវ៉ា", 6.52), ("លក្ខខណ្ឌនៅ", 9.28))),
+        "fail": (5.60, (("លក្ខខណ្ឌទាំងអស់", 1.79),)),
+        "order": (9.81, (("លំដាប់", .82), ("បើយើងដាក់", 2.71))),
+        "and": (10.24, (("ឧទាហរណ៍", 2.16), ("លក្ខខណ្ឌទាំងពីរ", 8.54))),
+        "andcode": (10.88, (("លទ្ធផលគឺ true", 2.42), ("ប៉ុន្តែ", 5.33))),
+        "or": (8.45, (("ត្រូវការ", 1.38), ("ឧទាហរណ៍", 4.20))),
+        "orcode": (6.63, (("លទ្ធផល", 3.12),)),
+        "login": (10.80, (("ឧទាហរណ៍", 6.54),)),
+        "success": (8.46, (("បើលទ្ធផល", 4.81),)),
+        "safe": (7.35, (("នេះគ្រាន់", 1.03), ("ក្នុងគេហទំព័រ", 3.63))),
+        "recap": (9.28, (("សញ្ញា និង", 3.78), ("ត្រូវការ true ទាំងពីរ", 5.04), ("ហើយ សញ្ញា", 6.71), ("ត្រូវការ true យ៉ាង", 7.77))),
+        "outro": (8.32, (("នៅវីដេអូ", 4.54), ("ជួបគ្នា", 7.12)))}
+
+
 def at(scene, phrase, dur):
-    """Seconds into the scene when the voice says `phrase` (share of the letters before it)."""
+    """Seconds into the scene when the voice says `phrase`: letters before it, between the measured times of SYNC."""
     CUES.add((scene, phrase))
     vo, lead = VO[scene]["vo"], LEAD if VO[scene]["id"] == "00" else 0.0
-    return lead + vo.index(phrase) / len(vo) * max(.5, dur - lead - PAD - HOLD.get(scene, 0.0))
+    n, voice = vo.index(phrase), max(.5, dur - lead - PAD - HOLD.get(scene, 0.0)); length, marks = SYNC.get(scene, (0, ()))
+    pts = [(0, 0.0)] + ([(vo.index(p), s) for p, s in marks] if abs(voice - length) < .03 else []) + [(len(vo), voice)]
+    a, b = next((a, b) for a, b in zip(pts, pts[1:]) if a[0] <= n <= b[0])
+    return lead + a[1] + (n - a[0]) / (b[0] - a[0]) * (b[1] - a[1])
 
 
 def parts(s, com):
@@ -118,7 +141,7 @@ def s_today(img, lt, dur):
 
 def s_many(img, lt, dur):
     t0, t1 = at("many", "ច្រើនជាងពីរ", dur), at("many", "អែលស៍អ៊ីហ្វ", dur); num_head(img, 1, "else if", MINT); code(img, "score", W / 2, 275, 480, 150, 96)
-    for i, (g, c, cue) in enumerate((("A", MINT, "អេ"), ("B", SKY, " ប៊ី"), ("C", GOLD, " ស៊ី"), ("D", ORANGE, " ឌី"), ("Fail", RED, "ឬធ្លាក់"))):
+    for i, (g, c, cue) in enumerate((("A", MINT, "អេ។"), ("B", SKY, "ប៊ី។"), ("C", GOLD, "ស៊ី។"), ("D", ORANGE, "ឌី។"), ("Fail", RED, "ឬធ្លាក់"))):
         x, t = 260 + i * 350, at("many", cue, dur); arrow(img, W / 2 + (i - 2) * 85, 365, W / 2 + (i - 2) * 315, 470, ease_out(seg(lt, t0 + i * .08, t0 + i * .08 + .35)), INK, 14); k = pop(lt, t)
         if not slot(img, x, 620, 310, 270, lt, k): continue
         panel(img, x, 620, 310, 270, k, tint(c, .35), 44)
@@ -140,12 +163,13 @@ def s_syntax(img, lt, dur):
 
 
 def s_grades(img, lt, dur):
+    """The card lands with the score, its letter when the voice says the grade."""
     heading(img, "Grade Scale", 1)
-    for i, (g, s, c, cue) in enumerate((("A", ">= 90", MINT, "ពិន្ទុចាប់ពី"), ("B", ">= 80", SKY, "ចាប់ពីប៉ែតសិប"), ("C", ">= 70", GOLD, "ចាប់ពីចិតសិប"), ("D", ">= 50", ORANGE, "ចាប់ពីហាសិប"), ("Fail", "< 50", RED, "តិចជាង"))):
+    for i, (g, s, c, cue, say) in enumerate((("A", ">= 90", MINT, "កៅសិប", "អេ។"), ("B", ">= 80", SKY, "ប៉ែតសិប", "ប៊ី។"), ("C", ">= 70", GOLD, "ចិតសិប", "ស៊ី។"), ("D", ">= 50", ORANGE, "ហាសិប បាន", "ឌី។"), ("Fail", "< 50", RED, "តិចជាង", "ប្រឡងធ្លាក់"))):
         x, h, k = 260 + i * 350, 800 - i * 115, pop(lt, at("grades", cue, dur)); y = 1010 - h / 2
         if not slot(img, x, y, 320, h, lt, k): continue
         panel(img, x, y, 320, h, k, tint(c, .3), 44)
-        if k > .9: txt(img, g, x, 1010 - h + 120, 170 if i < 4 else 104, INK); rect(img, x, 920, 270, 120, SKYBG, 28, 6); C.ccs(img, s, x, 918, 74)
+        if k > .9: txt(img, g, x, 1010 - h + 120, 170 if i < 4 else 104, INK, pop(lt, at("grades", say, dur))); rect(img, x, 920, 270, 120, SKYBG, 28, 6); C.ccs(img, s, x, 918, 74)
 
 
 def s_check(img, lt, dur):
@@ -253,7 +277,7 @@ def s_orcode(img, lt, dur):
 
 
 def s_login(img, lt, dur):
-    v = "login"; t1, t2 = at(v, "ដារ៉ា", dur), at(v, "មួយ។ ពីរ", dur); num_head(img, 3, "Login Checker", LILAC); panel(img, 560, 610, 1000, 800, 1, tint(LILAC, .5), 50)
+    v = "login"; t1, t2 = at(v, "ដារ៉ា", dur), at(v, "មួយ ពីរ", dur); num_head(img, 3, "Login Checker", LILAC); panel(img, 560, 610, 1000, 800, 1, tint(LILAC, .5), 50)
     form(img, 560, 610, 880, 680, "Dara" if lt > t1 else "", "1234" if lt > t2 else "")
     for y, n, s, t, c in ((400, "Username", '"Dara"', t1, SKY), (820, "Password", '"1234"', t2, GOLD)):
         k = pop(lt, t)
@@ -323,10 +347,10 @@ SCENES = {n: globals()["s_" + n] for n in VO}
 OWN_KEYWORDS = set(SCENES)
 CHAPTERS = {"many": MINT, "logic": GOLD, "login": LILAC, "recap": NAVY, "outro": GOLD}   # circle wipe
 # soft pop when the voice reaches these phrases
-POPS = {"today": ["ពិនិត្យលក្ខខណ្ឌច្រើន", "ធ្វើការជាមួយគ្នា", "បង្កើត"], "many": ["អេ", " ប៊ី", " ស៊ី", " ឌី", "ឬធ្លាក់", "អែលស៍អ៊ីហ្វ"], "syntax": ["អ៊ីហ្វ", "អែលស៍អ៊ីហ្វ", "ចុងក្រោយ"],
-        "grades": ["ពិន្ទុចាប់ពី", "ចាប់ពីប៉ែតសិប", "ចាប់ពីចិតសិប", "ចាប់ពីហាសិប", "តិចជាង"], "check": ["គឺ false", "ក៏ false"], "stop": ["គឺ true", "ហើយបង្ហាញ"], "fail": ["ដំណើរការ"],
+POPS = {"today": ["ពិនិត្យលក្ខខណ្ឌច្រើន", "ធ្វើការជាមួយគ្នា", "បង្កើត"], "many": ["អេ។", "ប៊ី។", "ស៊ី។", "ឌី។", "ឬធ្លាក់", "អែលស៍អ៊ីហ្វ"], "syntax": ["អ៊ីហ្វ", "អែលស៍អ៊ីហ្វ", "ចុងក្រោយ"],
+        "grades": ["អេ។", "ប៊ី។", "ស៊ី។", "ឌី។", "ប្រឡងធ្លាក់"], "check": ["គឺ false", "ក៏ false"], "stop": ["គឺ true", "ហើយបង្ហាញ"], "fail": ["ដំណើរការ"],
         "order": ["បើយើងដាក់", "ត្រឹមតែ"], "logic": ["សញ្ញាតក្កវិជ្ជា", "ពិនិត្យ"], "and": ["ចូលមើល", "អាយុចាប់ពី", "ហើយត្រូវមាន", "លក្ខខណ្ឌទាំងពីរ"], "andcode": ["true", "false"],
-        "or": ["យ៉ាងហោច", "ចុងសប្ដាហ៍", "ឬជាថ្ងៃ", "យើងនឹងបាន"], "orcode": ["true", "វាបង្ហាញ"], "login": ["ដារ៉ា", "មួយ។ ពីរ"], "success": ["កូដនឹងបង្ហាញ"], "wrong": ["ខុស", "ហើយបង្ហាញ"],
+        "or": ["យ៉ាងហោច", "ចុងសប្ដាហ៍", "ឬជាថ្ងៃ", "យើងនឹងបាន"], "orcode": ["true", "វាបង្ហាញ"], "login": ["ដារ៉ា", "មួយ ពីរ"], "success": ["កូដនឹងបង្ហាញ"], "wrong": ["ខុស", "ហើយបង្ហាញ"],
         "nouser": ["មិនមែន", "ហើយបង្ហាញ"], "safe": ["សម្រាប់រៀន", "មិនត្រូវ"], "recap": ["អែលស៍អ៊ីហ្វ", "សញ្ញា និង", "ហើយ សញ្ញា ឬ"], "outro": ["នៅវីដេអូ"]}
 
 
