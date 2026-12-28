@@ -11,7 +11,7 @@
   {
     "id": "01",
     "scene": "block-inline-review",
-    "chunk": 0,
+    "chunk": 1,
     "vo": "មុននឹងចូលទៅកាន់ការសិក្សា យើងសូមរំលឹកបន្តិចអំពី Block Element និង Inline Element ជាមុនសិន។",
     "screen": "Show two sections side by side: Block Element and Inline Element.",
     "keywords": ["Block Element", "Inline Element"]
@@ -19,7 +19,7 @@
   {
     "id": "02",
     "scene": "block-element",
-    "chunk": 0,
+    "chunk": 2,
     "vo": "Block Element គឺជា Element ដែលចាប់ផ្តើមនៅបន្ទាត់ថ្មីជានិច្ច ហើយតាមលំនាំដើម វានឹងពង្រីកយកទទឹងពេញមួយជួរដេករបស់ Parent Element។",
     "screen": "Show two div blocks stacked vertically. Highlight the full width of each block.",
     "keywords": ["Block Element", "New Line", "Full Width"]
@@ -27,7 +27,7 @@
   {
     "id": "03",
     "scene": "inline-element",
-    "chunk": 0,
+    "chunk": 3,
     "vo": "ចំណែកឯ Inline Element គឺជា Element ដែលមិនចាប់ផ្តើមនៅបន្ទាត់ថ្មីនោះទេ។ វាអាចស្ថិតនៅជាមួយអត្ថបទ ឬ Element ផ្សេងទៀតនៅក្នុងបន្ទាត់តែមួយ។",
     "screen": "Show several span elements appearing side by side in one line.",
     "keywords": ["Inline Element", "Same Line"]
@@ -35,7 +35,7 @@
   {
     "id": "04",
     "scene": "display-block-intro",
-    "chunk": 0,
+    "chunk": 4,
     "vo": "ឥឡូវនេះ យើងមកសិក្សាអំពី Display Property ដំបូងគឺ Display Block។",
     "screen": "Show title '1. display: block' with CSS code animation.",
     "keywords": ["display: block"]
@@ -43,7 +43,7 @@
   {
     "id": "05",
     "scene": "display-block-demo",
-    "chunk": 0,
+    "chunk": 5,
     "vo": "Display Block ប្រើសម្រាប់បម្លែង Element ឱ្យមានលក្ខណៈជា Block Element។ នៅទីនេះ យើងមាន Simple Code មួយដែលប្រើ Span Element ចំនួនបី ហើយលទ្ធផលរបស់វាបង្ហាញនៅក្នុងបន្ទាត់តែមួយ។",
     "screen": "Show HTML code with three span elements. Render three inline spans on the same line.",
     "keywords": ["HTML", "Span", "Inline"]
@@ -51,7 +51,7 @@
   {
     "id": "06",
     "scene": "display-block-background",
-    "chunk": 0,
+    "chunk": 6,
     "vo": "ដើម្បីងាយស្រួលក្នុងការមើល យើងនឹងកំណត់ Background Color របស់វាឱ្យទៅជាពណ៌បៃតង។",
     "screen": "Add background-color: green to all span elements. Highlight the green background.",
     "keywords": ["background-color", "green"]
@@ -59,7 +59,7 @@
   {
     "id": "07",
     "scene": "display-block-width-height",
-    "chunk": 0,
+    "chunk": 7,
     "vo": "ដោយសារតែ Span គឺជា Inline Element ដូច្នេះយើងមិនអាចកំណត់ Width និង Height ឱ្យវាដំណើរការតាមដែលយើងចង់បាននោះទេ។",
     "screen": "Add width: 150px and height: 100px to span. Show that the inline elements do not respond to these dimensions as expected.",
     "keywords": ["Width", "Height", "Inline"]
@@ -67,7 +67,7 @@
   {
     "id": "08",
     "scene": "display-block-result",
-    "chunk": 0,
+    "chunk": 8,
     "vo": "ឥឡូវនេះ យើងកំណត់ Display ឱ្យទៅជា Block វិញ។ បន្ទាប់ពីកំណត់រួច យើងឃើញថា Span Element នីមួយៗចាប់ផ្តើមនៅបន្ទាត់ថ្មី ហើយយើងក៏អាចកំណត់ Width និង Height ឱ្យវាបានដែរ។",
     "screen": "Apply display: block. Animate spans moving into separate rows. Show width and height taking effect.",
     "keywords": ["display: block", "Width", "Height", "New Line"]
@@ -75,7 +75,7 @@
   {
     "id": "09",
     "scene": "display-block-border",
-    "chunk": 0,
+    "chunk": 9,
     "vo": "ដើម្បីឱ្យយើងអាចមើលឃើញ Element នីមួយៗដាច់ពីគ្នាកាន់តែច្បាស់ យើងនឹងបន្ថែម Border ឱ្យវាបន្តិច។ នេះគឺជាការប្រើប្រាស់ Display Block។",
     "screen": "Add border: 1px solid black to each span. Show three separate green boxes.",
     "keywords": ["Border", "display: block"]
@@ -83,7 +83,7 @@
   {
     "id": "10",
     "scene": "display-inline-intro",
-    "chunk": 0,
+    "chunk": 10,
     "vo": "បន្ទាប់មក គឺ Display Inline ដែលប្រើសម្រាប់បម្លែង Block Element ឱ្យទៅជាលក្ខណៈ Inline Element វិញ។",
     "screen": "Show title '2. display: inline'. Display two div blocks stacked vertically.",
     "keywords": ["display: inline"]
@@ -91,7 +91,7 @@
   {
     "id": "11",
     "scene": "display-inline-demo",
-    "chunk": 0,
+    "chunk": 11,
     "vo": "នៅទីនេះ យើងមាន Div Element ចំនួនបី ដែលតាមលំនាំដើម វានឹងបង្ហាញនៅបន្ទាត់ដាច់ដោយឡែកពីគ្នា ពីព្រោះ Div គឺជា Block Element។",
     "screen": "Show three div elements stacked vertically. Highlight each block.",
     "keywords": ["Div", "Block Element"]
@@ -99,7 +99,7 @@
   {
     "id": "12",
     "scene": "display-inline-background",
-    "chunk": 0,
+    "chunk": 12,
     "vo": "ដើម្បីងាយស្រួលក្នុងការមើល យើងនឹងកំណត់ Background Color របស់វាឱ្យទៅជាពណ៌ក្រហម។",
     "screen": "Apply background-color: red to the three div elements.",
     "keywords": ["background-color", "red"]
@@ -107,7 +107,7 @@
   {
     "id": "13",
     "scene": "display-inline-result",
-    "chunk": 0,
+    "chunk": 13,
     "vo": "ប៉ុន្តែ ប្រសិនបើយើងចង់ឱ្យ Div Element ទាំងនេះស្ថិតនៅក្នុងបន្ទាត់តែមួយ យើងអាចប្រើ Display Inline បាន។",
     "screen": "Add display: inline to all div elements. Animate all three blocks moving onto the same line.",
     "keywords": ["display: inline", "Same Line"]
@@ -115,7 +115,7 @@
   {
     "id": "14",
     "scene": "display-inline-width-height",
-    "chunk": 0,
+    "chunk": 14,
     "vo": "បន្ទាប់ពីបម្លែងវាទៅជា Inline Element រួច យើងនឹងឃើញថា Width និង Height មិនអាចកំណត់ទំហំរបស់វាបានតាមធម្មតានោះទេ។",
     "screen": "Apply width: 150px and height: 100px to inline div elements. Show that these dimensions do not take effect as expected.",
     "keywords": ["Width", "Height", "Inline"]
@@ -123,7 +123,7 @@
   {
     "id": "15",
     "scene": "display-inline-block-intro",
-    "chunk": 0,
+    "chunk": 15,
     "vo": "បន្ទាប់មក គឺ Display Inline Block ដែលជាការរួមបញ្ចូលគ្នារវាង Inline និង Block។",
     "screen": "Show title '3. display: inline-block'. Visualize Inline and Block merging into Inline Block.",
     "keywords": ["display: inline-block", "Inline", "Block"]
@@ -131,7 +131,7 @@
   {
     "id": "16",
     "scene": "display-inline-block-explanation",
-    "chunk": 0,
+    "chunk": 16,
     "vo": "មិញនេះ យើងបានឃើញហើយថា នៅពេលប្រើ Display Inline យើងមិនអាចកំណត់ Width និង Height ឱ្យដំណើរការតាមធម្មតាបានទេ។ ដូច្នេះ ប្រសិនបើយើងចង់ឱ្យ Element ស្ថិតនៅក្នុងបន្ទាត់តែមួយ ហើយអាចកំណត់ទំហំរបស់វាបាន យើងត្រូវប្រើ Display Inline Block។",
     "screen": "Compare display: inline with display: inline-block. Highlight same-line layout and dimensions.",
     "keywords": ["Inline Block", "Width", "Height"]
@@ -139,7 +139,7 @@
   {
     "id": "17",
     "scene": "display-inline-block-code",
-    "chunk": 0,
+    "chunk": 17,
     "vo": "នៅទីនេះ យើងកំណត់ Display ឱ្យទៅជា Inline Block បន្ទាប់មកកំណត់ Width មួយរយភីកសែល និង Height មួយរយភីកសែល។",
     "screen": "Show CSS code: div { display: inline-block; width: 100px; height: 100px; }",
     "keywords": ["display: inline-block", "width: 100px", "height: 100px"]
@@ -147,7 +147,7 @@
   {
     "id": "18",
     "scene": "display-inline-block-result",
-    "chunk": 0,
+    "chunk": 18,
     "vo": "លទ្ធផលដែលយើងទទួលបាន គឺ Element ទាំងអស់នៅតែស្ថិតក្នុងបន្ទាត់តែមួយ ហើយយើងក៏អាចកំណត់ Width និង Height បានតាមតម្រូវការផងដែរ។",
     "screen": "Render three square boxes side by side, each with 100px width and height.",
     "keywords": ["Inline Block", "Same Line", "Dimensions"]
@@ -155,7 +155,7 @@
   {
     "id": "19",
     "scene": "display-none-intro",
-    "chunk": 0,
+    "chunk": 19,
     "vo": "បន្ទាប់មក គឺ Display None ដែលប្រើសម្រាប់លាក់ Element ចេញពីការបង្ហាញនៅលើ Web Page។",
     "screen": "Show title '4. display: none'. Display a visible div element.",
     "keywords": ["display: none", "Hide Element"]
@@ -163,7 +163,7 @@
   {
     "id": "20",
     "scene": "display-none-demo",
-    "chunk": 0,
+    "chunk": 20,
     "vo": "នៅទីនេះ យើងបន្ថែម Element មួយទៀត ដូចជា Heading ដែលមានអត្ថបទ CSS Lesson ដើម្បីឱ្យងាយស្រួលមើលលទ្ធផល។",
     "screen": "Show HTML code with a div and an h1 containing 'CSS Lesson'. Render both elements.",
     "keywords": ["HTML", "Heading", "CSS Lesson"]
@@ -171,7 +171,7 @@
   {
     "id": "21",
     "scene": "display-none-result",
-    "chunk": 0,
+    "chunk": 21,
     "vo": "ប្រសិនបើយើងចង់លាក់ Div Element នោះ យើងគ្រាន់តែកំណត់ Display ឱ្យទៅជា None ជាការស្រេច។",
     "screen": "Show CSS code: div { display: none; }. Animate the div disappearing completely.",
     "keywords": ["display: none"]
@@ -179,7 +179,7 @@
   {
     "id": "22",
     "scene": "display-none-explanation",
-    "chunk": 0,
+    "chunk": 22,
     "vo": "ក្រោយពីកំណត់រួច យើងឃើញថា Div Element បានបាត់ពី Web Page ទាំងស្រុង ហើយទីតាំងដែលវាធ្លាប់កាន់កាប់ ក៏មិនត្រូវបានរក្សាទុកដែរ។",
     "screen": "Show the div disappearing. Highlight the remaining elements moving up to fill the empty space.",
     "keywords": ["Hidden Element", "Remove Layout Space"]
@@ -187,7 +187,7 @@
   {
     "id": "23",
     "scene": "visibility-intro",
-    "chunk": 0,
+    "chunk": 23,
     "vo": "បន្ទាប់មក យើងមកសិក្សាអំពី Visibility Property ដែលប្រើសម្រាប់គ្រប់គ្រងការបង្ហាញ ឬការលាក់ HTML Elements។",
     "screen": "Show title '5. Visibility Property'. Display three colored boxes.",
     "keywords": ["Visibility", "CSS Property"]
@@ -195,7 +195,7 @@
   {
     "id": "24",
     "scene": "visibility-demo",
-    "chunk": 0,
+    "chunk": 24,
     "vo": "នៅទីនេះ យើងមាន Div Element ចំនួនបី ដែលមាន Class ឈ្មោះ Box One, Box Two និង Box Three។ ហើយយើងបានកំណត់ Style មួយចំនួនឱ្យវា ដូច្នេះលទ្ធផលបង្ហាញជា Box ចំនួនបីនៅជាប់គ្នា។",
     "screen": "Show HTML and CSS for three boxes with classes box1, box2, box3. Render the boxes side by side.",
     "keywords": ["Div", "Class", "Box 1", "Box 2", "Box 3"]
@@ -203,7 +203,7 @@
   {
     "id": "25",
     "scene": "visibility-visible",
-    "chunk": 0,
+    "chunk": 25,
     "vo": "ដំបូង គឺ Visibility Visible ដែលប្រើសម្រាប់បង្ហាញ Element ឱ្យមើលឃើញធម្មតា។ នៅទីនេះ យើងកំណត់ Visibility ទៅជា Visible នៅលើ Box Two។",
     "screen": "Show CSS code: .box2 { visibility: visible; }. Highlight the second box.",
     "keywords": ["visibility: visible"]
@@ -211,7 +211,7 @@
   {
     "id": "26",
     "scene": "visibility-hidden",
-    "chunk": 0,
+    "chunk": 26,
     "vo": "បន្ទាប់មក ប្រសិនបើយើងចង់លាក់ Box Two យើងអាចកំណត់ Visibility ទៅជា Hidden បាន។",
     "screen": "Change CSS code to .box2 { visibility: hidden; }. Make the second box invisible.",
     "keywords": ["visibility: hidden"]
@@ -219,7 +219,7 @@
   {
     "id": "27",
     "scene": "visibility-hidden-space",
-    "chunk": 0,
+    "chunk": 27,
     "vo": "ចំណុចសំខាន់នោះគឺ Visibility Hidden លាក់តែការបង្ហាញរបស់ Element ប៉ុណ្ណោះ ប៉ុន្តែវានៅតែរក្សាទុកទីតាំង និងចន្លោះរបស់វាដដែល។",
     "screen": "Show box1, invisible space for box2, and box3. Highlight the empty space between box1 and box3.",
     "keywords": ["visibility: hidden", "Preserve Space"]
@@ -227,7 +227,7 @@
   {
     "id": "28",
     "scene": "visibility-collapse",
-    "chunk": 0,
+    "chunk": 28,
     "vo": "ចុងក្រោយ គឺ Visibility Collapse ដែលត្រូវបានប្រើជាពិសេសជាមួយ Table Element ដើម្បីលាក់ Table Row ឬ Table Column ដោយមិនទុកចន្លោះរបស់វាដូច Visibility Hidden នោះទេ។",
     "screen": "Show title 'visibility: collapse'. Display a table with three rows and highlight the second row.",
     "keywords": ["visibility: collapse", "Table", "Row", "Column"]
@@ -235,7 +235,7 @@
   {
     "id": "29",
     "scene": "visibility-collapse-demo",
-    "chunk": 0,
+    "chunk": 29,
     "vo": "នៅទីនេះ យើងមាន Table មួយដែលមានទិន្នន័យចំនួនបីជួរដេក។ ប្រសិនបើយើងចង់លាក់ជួរដេកណាមួយ យើងត្រូវបន្ថែម Class ឱ្យជួរដេកនោះជាមុនសិន។",
     "screen": "Show an HTML table with three rows. Add class='hide-row' to the second tr element.",
     "keywords": ["HTML Table", "tr", "class"]
@@ -243,7 +243,7 @@
   {
     "id": "30",
     "scene": "visibility-collapse-code",
-    "chunk": 0,
+    "chunk": 30,
     "vo": "បន្ទាប់មក យើងចូលទៅកាន់ CSS ហើយហៅ Class ដែលយើងបានបង្កើត រួចកំណត់ Visibility ទៅជា Collapse។",
     "screen": "Show CSS code: .hide-row { visibility: collapse; }. Highlight the CSS property.",
     "keywords": ["visibility: collapse", "CSS"]
@@ -251,7 +251,7 @@
   {
     "id": "31",
     "scene": "visibility-collapse-result",
-    "chunk": 0,
+    "chunk": 31,
     "vo": "ក្រោយពីកំណត់រួច យើងឃើញថា ជួរដេកទីពីរត្រូវបានលាក់ ហើយជួរដេកដែលនៅសល់នឹងរៀបចំទីតាំងឡើងវិញដោយមិនទុកចន្លោះនោះទេ។",
     "screen": "Animate the second table row disappearing. Show the remaining rows moving together with no empty gap.",
     "keywords": ["Table Row", "Collapse", "No Empty Space"]
@@ -259,7 +259,7 @@
   {
     "id": "32",
     "scene": "summary-introduction",
-    "chunk": 0,
+    "chunk": 32,
     "vo": "ជាចុងក្រោយ យើងមកសង្ខេបឡើងវិញអំពីអ្វីដែលយើងបានសិក្សានៅក្នុងមេរៀននេះ។",
     "screen": "Show summary title 'CSS Display & Visibility'.",
     "keywords": ["Summary", "CSS"]
@@ -267,7 +267,7 @@
   {
     "id": "33",
     "scene": "summary-display",
-    "chunk": 0,
+    "chunk": 33,
     "vo": "ទីមួយ Display Block សម្រាប់បម្លែង Element ទៅជា Block។ ទីពីរ Display Inline សម្រាប់បម្លែង Element ទៅជា Inline។ ទីបី Display Inline Block សម្រាប់ឱ្យ Element ស្ថិតក្នុងបន្ទាត់តែមួយ ហើយអាចកំណត់ Width និង Height បាន។",
     "screen": "Show three animated cards: display: block, display: inline, display: inline-block. Include a small visual example for each.",
     "keywords": ["display: block", "display: inline", "display: inline-block"]
@@ -275,7 +275,7 @@
   {
     "id": "34",
     "scene": "summary-none-visibility",
-    "chunk": 0,
+    "chunk": 34,
     "vo": "ទីបួន Display None សម្រាប់លាក់ Element ហើយមិនរក្សាទុកទីតាំងរបស់វានោះទេ។ ចំណែកឯ Visibility Visible សម្រាប់បង្ហាញ Element និង Visibility Hidden សម្រាប់លាក់ Element ប៉ុន្តែនៅតែរក្សាទុកចន្លោះរបស់វាដដែល។",
     "screen": "Show comparison between display: none, visibility: visible, and visibility: hidden.",
     "keywords": ["display: none", "visibility: visible", "visibility: hidden"]
@@ -283,7 +283,7 @@
   {
     "id": "35",
     "scene": "summary-collapse",
-    "chunk": 0,
+    "chunk": 35,
     "vo": "ហើយចុងក្រោយ Visibility Collapse ដែលប្រើសម្រាប់លាក់ Row ឬ Column នៅក្នុង Table ដោយមិនទុកចន្លោះរបស់វា។",
     "screen": "Show table with one collapsed row and highlight the removed row.",
     "keywords": ["visibility: collapse", "Table"]
@@ -291,7 +291,7 @@
   {
     "id": "36",
     "scene": "conclusion",
-    "chunk": 0,
+    "chunk": 36,
     "vo": "ការយល់ដឹងអំពី Display និង Visibility នឹងជួយឱ្យយើងអាចរៀបចំ Layout គ្រប់គ្រងទំហំ និងការបង្ហាញ HTML Elements នៅលើ Website បានកាន់តែងាយស្រួល និងមានប្រសិទ្ធភាព។ សូមអរគុណសម្រាប់ការតាមដាន ហើយជួបគ្នានៅមេរៀនបន្ទាប់!",
     "screen": "Show a polished website layout with elements animating into place. End with 'Thank You' and 'See You in the Next Lesson'.",
     "keywords": ["CSS", "Web Design", "Thank You"]
