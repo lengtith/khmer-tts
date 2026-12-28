@@ -132,7 +132,7 @@ def s_syntax(img, lt, dur):
     v = "syntax"; t1, t2, t3, t4 = at(v, "អ៊ីហ្វ", dur), at(v, "អែលស៍អ៊ីហ្វ", dur), at(v, "ចុងក្រោយ", dur), at(v, "គ្មាន", dur); heading(img, "How to Write else if", 1); z = 68
     ls = ["if (condition1) {", "  // Code A", "} else if (condition2) {", "  // Code B", "} else {", "  // Code C", "}"]; x0, ys = ed(img, 680, 605, 1200, 890, ls, z, 112, hot=4 if lt > t3 else 2 if lt > t2 else 0 if lt > t1 else None)
     boxed(img, x0, ys[0], z, ls[0], 0, 2, t1, lt, MINT); boxed(img, x0, ys[2], z, ls[2], 2, 7, t2, lt, GOLD); boxed(img, x0, ys[4], z, ls[4], 2, 4, t3, lt, RED)
-    for y, n, a, b, t, tb, c in ((290, "First", "if", "Condition 1", t1, at(v, "លក្ខខណ្ឌទីមួយ", dur), MINT), (605, "Next", "else if", "Condition 2", t2, at(v, "លក្ខខណ្ឌបន្ដ", dur), GOLD), (920, "Last", "else", "All false", t3, t4, RED)):
+    for y, n, a, b, t, tb, c in ((290, "First", "if", "Condition 1", t1, at(v, "លក្ខខណ្ឌទីមួយ", dur), MINT), (605, "Next", "else if", "Condition 2", t2, at(v, "លក្ខខណ្ឌបន្ត", dur), GOLD), (920, "Last", "else", "All false", t3, t4, RED)):
         k = pop(lt, t)
         if not slot(img, 1590, y, 540, 270, lt, k): continue
         panel(img, 1590, y, 540, 270, k, tint(c, .5), 44)
