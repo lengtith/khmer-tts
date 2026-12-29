@@ -187,7 +187,7 @@
     "id": "23",
     "scene": "grid-properties-summary",
     "chunk": 23,
-    "vo": "សរុបមកវិញ យើងបានសិក្សាអំពី Display Grid, Grid-Template-Columns, Gap, Repeat, Fraction, Auto, Grid-Auto-Rows, Grid-Column, Grid-Row, Span និង Grid-Area។",
+    "vo": "សរុបមកវិញ យើងបានសិក្សាអំពី Display Grid, Grid-Template-Columns, Gap, Repeat, Fraction, Auto, Grid-Auto-Rows, Grid-Column, Grid-Row, Span និង Grid អេរៀ។",
     "screen": "Display a clean overview of the CSS Grid properties learned in this lesson.",
     "keywords": [["CSS Grid Properties", "CSS Grid Properties"], ["Lesson Summary", "Lesson Summary"], ["Display Grid", "Display Grid"], ["Grid-Template-Columns", "Grid-Template-Columns"], ["Gap", "Gap"], ["Repeat", "Repeat"], ["Fraction", "Fraction"], ["Auto", "Auto"], ["Grid-Auto-Rows", "Grid-Auto-Rows"], ["Grid-Column", "Grid-Column"], ["Grid-Row", "Grid-Row"], ["Span", "Span"], ["Grid-Area", "Grid-Area"]]
   },

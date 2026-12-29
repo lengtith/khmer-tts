@@ -1,0 +1,235 @@
+
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា! ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី CSS Pseudo-Elements ដែលជាគន្លឹះសំខាន់មួយក្នុង CSS ដើម្បីបន្ថែម Style ឱ្យ UI ឬ User Interface មើលទៅស្អាត និងទាក់ទាញ។",
+    "screen": "Show a modern website UI with styled text, headings, icons, and lists. Display title 'CSS Pseudo-Elements'.",
+    "keywords": [["CSS Pseudo-Elements", "CSS Pseudo-Elements"], ["User Interface", "User Interface"], ["CSS", "CSS"], ["Web Design", "Web Design"]]
+  },
+  {
+    "id": "01",
+    "scene": "what-is-pseudo-elements",
+    "chunk": 1,
+    "vo": "Pseudo-Element គឺជា Keyword មួយក្នុង CSS ដែលអនុញ្ញាតឱ្យយើងកំណត់ Style ទៅលើផ្នែកមួយនៃ Element មិនមែន Element ទាំងមូលនោះទេ។",
+    "screen": "Show a paragraph element and highlight only a specific part of its text to demonstrate how Pseudo-Elements work.",
+    "keywords": [["Pseudo-Element", "Pseudo-Element"], ["CSS Keyword", "CSS Keyword"], ["Element", "Element"], ["Style", "Style"]]
+  },
+  {
+    "id": "02",
+    "scene": "pseudo-elements-benefits",
+    "chunk": 2,
+    "vo": "វាងាយស្រួលក្នុងការបន្ថែម Style ដោយមិនចាំបាច់បង្កើត Element ថ្មី ដែលអាចកែផ្នែកតូចៗដូចជា អក្សរដំបូង ឬបន្ទាត់ដំបូង និងផ្នែកផ្សេងៗទៀត។",
+    "screen": "Show a paragraph with its first line and first letter highlighted separately without adding extra HTML elements.",
+    "keywords": [["HTML Elements", "HTML Elements"], ["First Line", "First Line"], ["First Letter", "First Letter"], ["CSS Styling", "CSS Styling"]]
+  },
+  {
+    "id": "03",
+    "scene": "pseudo-elements-list",
+    "chunk": 3,
+    "vo": "នៅក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី Pseudo-Elements សំខាន់ៗចំនួនប្រាំមួយ ដូចជា First-Line, First-Letter, Before, After, Selection និង Marker។",
+    "screen": "Display six CSS Pseudo-Elements in a clean overview: ::first-line, ::first-letter, ::before, ::after, ::selection, and ::marker.",
+    "keywords": [["::first-line", "::first-line"], ["::first-letter", "::first-letter"], ["::before", "::before"], ["::after", "::after"], ["::selection", "::selection"], ["::marker", "::marker"]]
+  },
+  {
+    "id": "04",
+    "scene": "html-paragraph-introduction",
+    "chunk": 4,
+    "vo": "នៅក្នុង HTML Code នេះ យើងមាន P Element មួយដែលមានអត្ថបទចំនួនប្រាំបន្ទាត់ ហើយយើងបានភ្ជាប់វាជាមួយ CSS រួចហើយ។",
+    "screen": "Show HTML code containing one paragraph element with five lines of text and an external CSS file connected.",
+    "keywords": [["HTML Code", "HTML Code"], ["Paragraph", "Paragraph"], ["P Element", "P Element"], ["CSS File", "CSS File"]]
+  },
+  {
+    "id": "05",
+    "scene": "first-line-introduction",
+    "chunk": 5,
+    "vo": "ទីមួយ យើងនិយាយពី First-Line ដែលគេប្រើសម្រាប់កំណត់ Style ឱ្យបន្ទាត់ដំបូងរបស់ Element។",
+    "screen": "Show a five-line paragraph and highlight only the first line. Display the selector ::first-line.",
+    "keywords": [["::first-line", "::first-line"], ["First Line", "First Line"], ["Paragraph", "Paragraph"], ["CSS Selector", "CSS Selector"]]
+  },
+  {
+    "id": "06",
+    "scene": "first-line-code-example",
+    "chunk": 6,
+    "vo": "Element របស់យើងមានប្រាំបន្ទាត់ ប៉ុន្តែយើងចង់កំណត់ Style ឱ្យតែបន្ទាត់ទីមួយប៉ុណ្ណោះ។ ដូច្នេះ យើងត្រូវសរសេរ P First-Line ហើយកំណត់ Color ទៅជាពណ៌ខៀវ។",
+    "screen": "Show code: p::first-line { color: blue; } Highlight the first line of the paragraph in blue while the remaining lines stay unchanged.",
+    "keywords": [["p::first-line", "p::first-line"], ["color: blue", "color: blue"], ["Blue Text", "Blue Text"], ["CSS Code", "CSS Code"]]
+  },
+  {
+    "id": "07",
+    "scene": "first-line-result",
+    "chunk": 7,
+    "vo": "នេះជាលទ្ធផលរបស់វា ដែលយើងឃើញថា វាប្ដូរពណ៌តែបន្ទាត់ទីមួយរបស់ Element នេះទៅជាពណ៌ខៀវប៉ុណ្ណោះ។",
+    "screen": "Show the final paragraph with only its first line in blue and the other lines in their original color.",
+    "keywords": [["First Line Result", "First Line Result"], ["Blue", "Blue"], ["Text Styling", "Text Styling"]]
+  },
+  {
+    "id": "08",
+    "scene": "first-letter-introduction",
+    "chunk": 8,
+    "vo": "ទីពីរ First-Letter ប្រើសម្រាប់កំណត់ Style ឱ្យអក្សរដំបូងរបស់ Element។",
+    "screen": "Show a paragraph and zoom in on its first character. Highlight the ::first-letter selector.",
+    "keywords": [["::first-letter", "::first-letter"], ["First Letter", "First Letter"], ["Typography", "Typography"]]
+  },
+  {
+    "id": "09",
+    "scene": "first-letter-code-example",
+    "chunk": 9,
+    "vo": "យើងមាន P First-Letter ហើយកំណត់ Color ទៅជាពណ៌ក្រហម និង Font-Size ទៅជា 50 Pixel។",
+    "screen": "Show code: p::first-letter { color: red; font-size: 50px; } Highlight the first letter in red and enlarge it to 50px.",
+    "keywords": [["p::first-letter", "p::first-letter"], ["color: red", "color: red"], ["font-size: 50px", "font-size: 50px"], ["Typography", "Typography"]]
+  },
+  {
+    "id": "10",
+    "scene": "first-letter-result",
+    "chunk": 10,
+    "vo": "យើងឃើញថា អក្សរដំបូងរបស់ Element មានពណ៌ក្រហម ហើយមានទំហំ 50 Pixel ដូច្នេះ។",
+    "screen": "Show the paragraph result with the first letter enlarged to 50px and colored red.",
+    "keywords": [["First Letter Result", "First Letter Result"], ["Red Text", "Red Text"], ["Font Size", "Font Size"]]
+  },
+  {
+    "id": "11",
+    "scene": "before-introduction",
+    "chunk": 11,
+    "vo": "ទីបី Before ប្រើសម្រាប់បន្ថែម Content នៅពីមុខ Element។",
+    "screen": "Show a paragraph with a new text appearing before its original content. Highlight ::before.",
+    "keywords": [["::before", "::before"], ["Content", "Content"], ["Before Element", "Before Element"]]
+  },
+  {
+    "id": "12",
+    "scene": "before-code-example",
+    "chunk": 12,
+    "vo": "ឥឡូវយើងបិទ Style Code ចាស់នេះសិន។ បន្ទាប់មក យើងបន្ថែម Content ដែលមានតម្លៃ HELLO! ហើយកំណត់ពណ៌របស់វាទៅជាពណ៌ក្រហម។",
+    "screen": "Show code: p::before { content: \"HELLO!\"; color: red; } Display HELLO! in red before the paragraph text.",
+    "keywords": [["p::before", "p::before"], ["content", "content"], ["HELLO!", "HELLO!"], ["color: red", "color: red"]]
+  },
+  {
+    "id": "13",
+    "scene": "before-image-icon",
+    "chunk": 13,
+    "vo": "យើងក៏អាចបង្ហាញជា រូបភាព ឬ Icon បានដូចគ្នា។",
+    "screen": "Show examples of ::before adding a decorative icon and a small image before paragraph content.",
+    "keywords": [["Pseudo-Element Icon", "Pseudo-Element Icon"], ["Image", "Image"], ["CSS Icon", "CSS Icon"], ["Before Content", "Before Content"]]
+  },
+  {
+    "id": "14",
+    "scene": "before-multiple-elements",
+    "chunk": 14,
+    "vo": "ពេលយើងកំណត់វាដូចនេះ គ្រប់ Element របស់ P ទាំងអស់នឹងមាន Style ដូចគ្នា។ ឧទាហរណ៍ យើងបន្ថែម P Element មួយទៀត ហើយយើងឃើញថា វាមាន Style ដូចគ្នាដែរ។",
+    "screen": "Show two paragraph elements. Both paragraphs display HELLO! in red before their original text using the same ::before CSS rule.",
+    "keywords": [["Multiple Paragraphs", "Multiple Paragraphs"], ["CSS Styling", "CSS Styling"], ["Before Content", "Before Content"]]
+  },
+  {
+    "id": "15",
+    "scene": "after-introduction",
+    "chunk": 15,
+    "vo": "ទីបួន After ប្រើសម្រាប់បន្ថែម Content នៅពីក្រោយ Element។",
+    "screen": "Show a paragraph with additional text appearing after its original content. Highlight ::after.",
+    "keywords": [["::after", "::after"], ["After Element", "After Element"], ["Content", "Content"]]
+  },
+  {
+    "id": "16",
+    "scene": "after-code-example",
+    "chunk": 16,
+    "vo": "ការប្រើប្រាស់វាគឺដូចនឹង Before ដែរ គ្រាន់តែ Before បន្ថែមនៅពីមុខ ឯ After បន្ថែមនៅពីក្រោយ។ ដូច្នេះ យើងអាចបន្ថែមអក្សរ END! ឬក៏ប្ដូរជា Icon បាន។",
+    "screen": "Show code: p::after { content: \"END!\"; color: red; } Demonstrate END! appearing after the paragraph text. Also show an icon example.",
+    "keywords": [["p::after", "p::after"], ["END!", "END!"], ["Before vs After", "Before vs After"], ["Icon", "Icon"]]
+  },
+  {
+    "id": "17",
+    "scene": "selection-introduction",
+    "chunk": 17,
+    "vo": "ទីប្រាំ Selection ប្រើសម្រាប់កំណត់ Style នៅពេលយើង Select ឬ Highlight លើអត្ថបទ។",
+    "screen": "Show a user selecting text in a paragraph with a mouse cursor and highlight the ::selection selector.",
+    "keywords": [["::selection", "::selection"], ["Text Selection", "Text Selection"], ["Highlight", "Highlight"], ["Mouse Cursor", "Mouse Cursor"]]
+  },
+  {
+    "id": "18",
+    "scene": "selection-code-example",
+    "chunk": 18,
+    "vo": "យើងត្រូវសរសេរ Selection ហើយកំណត់ Background ទៅជាពណ៌លឿង និង Color របស់អក្សរទៅជាពណ៌ក្រហម។",
+    "screen": "Show code: ::selection { background: yellow; color: red; } Display selected text with a yellow background and red letters.",
+    "keywords": [["::selection", "::selection"], ["background: yellow", "background: yellow"], ["color: red", "color: red"], ["CSS Code", "CSS Code"]]
+  },
+  {
+    "id": "19",
+    "scene": "selection-result",
+    "chunk": 19,
+    "vo": "ដូច្នេះ នៅពេលយើង Select លើអត្ថបទ យើងឃើញថា វាបង្ហាញពណ៌ផ្ទៃខាងក្រោយពណ៌លឿង និងអក្សរពណ៌ក្រហមដូចនេះ។",
+    "screen": "Show selected paragraph text with yellow highlight and red text.",
+    "keywords": [["Selected Text", "Selected Text"], ["Yellow Background", "Yellow Background"], ["Red Text", "Red Text"]]
+  },
+  {
+    "id": "20",
+    "scene": "selection-specific-element",
+    "chunk": 20,
+    "vo": "យើងក៏អាចកំណត់ Style លើ Element ជាក់លាក់បានផងដែរ។ ឧទាហរណ៍ យើងបន្ថែម H2 Element មួយទៀតដែលមានតម្លៃថា Seksaa Tech Academy។",
+    "screen": "Show an H2 heading displaying 'Seksaa Tech Academy' and demonstrate selecting only the heading text.",
+    "keywords": [["H2 Element", "H2 Element"], ["Seksaa Tech Academy", "Seksaa Tech Academy"], ["Specific Element", "Specific Element"]]
+  },
+  {
+    "id": "21",
+    "scene": "selection-specific-code",
+    "chunk": 21,
+    "vo": "បន្ទាប់មក យើងកំណត់ Style ដោយសរសេរ H2 Selection ហើយកំណត់ Background ទៅជាពណ៌បៃតង និងអក្សរទៅជាពណ៌ស។",
+    "screen": "Show code: h2::selection { background: green; color: white; } Demonstrate selecting the H2 heading.",
+    "keywords": [["h2::selection", "h2::selection"], ["background: green", "background: green"], ["color: white", "color: white"], ["CSS Selector", "CSS Selector"]]
+  },
+  {
+    "id": "22",
+    "scene": "selection-specific-result",
+    "chunk": 22,
+    "vo": "ពេលយើង Select លើ H2 Element គឺវាបង្ហាញ Style ដោយមានផ្ទៃខាងក្រោយពណ៌បៃតង និងអក្សរពណ៌សដូច្នេះ។",
+    "screen": "Show the selected 'Seksaa Tech Academy' heading with a green background and white text.",
+    "keywords": [["Selection Result", "Selection Result"], ["Green Background", "Green Background"], ["White Text", "White Text"]]
+  },
+  {
+    "id": "23",
+    "scene": "marker-introduction",
+    "chunk": 23,
+    "vo": "ហើយចុងក្រោយ គឺ Marker ដែលប្រើសម្រាប់ដាក់ Style ឱ្យសញ្ញា ឬលេខដែលនៅក្នុង List។",
+    "screen": "Show an unordered list with bullet markers and an ordered list with numbered markers. Highlight ::marker.",
+    "keywords": [["::marker", "::marker"], ["List Marker", "List Marker"], ["Bullet List", "Bullet List"], ["Numbered List", "Numbered List"]]
+  },
+  {
+    "id": "24",
+    "scene": "marker-list-example",
+    "chunk": 24,
+    "vo": "ឥឡូវយើងបន្ថែម List ពីរនៅក្រោម P Element។ List ទីមួយ យើងប្រើ UL ដែលបង្ហាញជា Bullet List ហើយ List ទីពីរ យើងប្រើ OL ដែលបង្ហាញជាលេខរៀង។",
+    "screen": "Show HTML code with a UL unordered list and an OL ordered list. Display both lists in the browser.",
+    "keywords": [["UL", "UL"], ["OL", "OL"], ["Unordered List", "Unordered List"], ["Ordered List", "Ordered List"], ["HTML List", "HTML List"]]
+  },
+  {
+    "id": "25",
+    "scene": "marker-code-example",
+    "chunk": 25,
+    "vo": "បន្ទាប់មក យើងមកកំណត់ Style ដោយប្រើ Marker ហើយកំណត់ពណ៌ទៅជាពណ៌ក្រហម និងទំហំទៅជា 20 Pixel។",
+    "screen": "Show code: li::marker { color: red; font-size: 20px; } Display red bullet markers and red numbers at 20px.",
+    "keywords": [["li::marker", "li::marker"], ["color: red", "color: red"], ["font-size: 20px", "font-size: 20px"], ["List Styling", "List Styling"]]
+  },
+  {
+    "id": "26",
+    "scene": "marker-result",
+    "chunk": 26,
+    "vo": "ដូច្នេះ យើងឃើញថា សញ្ញា និងលេខរបស់ List ត្រូវបានប្ដូរពណ៌ ហើយនិងទំហំ។ យើងក៏អាចកំណត់ Style ផ្សេងៗទៀតបាន តាមតម្រូវការរបស់យើង។",
+    "screen": "Show the final unordered and ordered lists with red markers and numbers enlarged to 20px.",
+    "keywords": [["Marker Result", "Marker Result"], ["Red Markers", "Red Markers"], ["List Design", "List Design"], ["CSS Styling", "CSS Styling"]]
+  },
+  {
+    "id": "27",
+    "scene": "pseudo-elements-summary",
+    "chunk": 27,
+    "vo": "សរុបមកវិញ យើងបានយល់ហើយពីការប្រើប្រាស់ Pseudo-Elements។ Before និង After សម្រាប់បន្ថែម Content នៅមុន និងក្រោយ Element។ First-Line និង First-Letter សម្រាប់កែ Style លើផ្នែកខ្លះៗនៃអត្ថបទ ដូចជាបន្ទាត់ទីមួយ ឬអក្សរដំបូង។ Selection សម្រាប់កំណត់ Style ពេល Select ឬ Highlight លើអត្ថបទ។ ហើយ Marker សម្រាប់កែ Style សញ្ញា ឬលេខនៅក្នុង List។",
+    "screen": "Display a clean summary infographic showing all six CSS Pseudo-Elements with their respective functions and small visual examples.",
+    "keywords": [["CSS Pseudo-Elements", "CSS Pseudo-Elements"], ["Before and After", "Before and After"], ["First-Line", "First-Line"], ["First-Letter", "First-Letter"], ["Selection", "Selection"], ["Marker", "Marker"], ["Lesson Summary", "Lesson Summary"]]
+  },
+  {
+    "id": "28",
+    "scene": "outro",
+    "chunk": 28,
+    "vo": "ការប្រើប្រាស់ Pseudo-Elements ជួយឱ្យយើង Design Website បានស្អាត និងទាក់ទាញ ដោយមិនចាំបាច់សរសេរ HTML Code បន្ថែម។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់!",
+    "screen": "Show a beautiful website UI with styled headings, paragraphs, icons, and lists. Display 'Thank You' and 'See You Next Lesson'.",
+    "keywords": [["Thank You", "Thank You"], ["Next Lesson", "Next Lesson"], ["CSS Pseudo-Elements", "CSS Pseudo-Elements"], ["Web Design", "Web Design"]]
+  }
+]
