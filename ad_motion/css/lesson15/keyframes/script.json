@@ -1,0 +1,234 @@
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី Keyframes និង Animation នៅក្នុង CSS។ វាជួយឱ្យយើងបង្កើតចលនាបានច្រើនជំហាន ធ្វើឱ្យ Website របស់យើងមើលទៅរស់រវើក និងទាក់ទាញជាងមុន។",
+    "screen": "Show beautiful website UI with moving parts · Title 'CSS Keyframes & Animation'",
+    "keywords": [["Keyframes", "Keyframes"], ["Animation", "Animation"], ["CSS", "CSS"], ["Website", "Website"]]
+  },
+  {
+    "id": "01",
+    "scene": "lesson-overview",
+    "chunk": 1,
+    "vo": "នៅក្នុងមេរៀនមុន យើងបានសិក្សាអំពី Transition និង Transform រួចហើយ។ Transition ដំណើរការនៅពេល Style ផ្លាស់ប្ដូរ ដូចជា ពេលយើង Hover ជាដើម។ ចំណែក Animation អាចដំណើរការដោយខ្លួនឯង ដោយមិនចាំបាច់ Hover ទេ។",
+    "screen": "Left: box with transition moves only on hover · Right: box with animation moves by itself",
+    "keywords": [["Transition", "Transition"], ["Transform", "Transform"], ["Style", "Style"], ["Hover", "Hover"], ["Animation", "Animation"]]
+  },
+  {
+    "id": "02",
+    "scene": "keyframes-intro",
+    "chunk": 2,
+    "vo": "ដំបូង យើងមកស្គាល់ Keyframes ជាមុនសិន។ វាប្រើសម្រាប់កំណត់ជំហាននីមួយៗរបស់ Animation។ យើងអាចកំណត់ Style នៅពេលចាប់ផ្ដើម នៅពាក់កណ្ដាល និងនៅពេលបញ្ចប់ ដើម្បីបង្កើតចលនាតាមដែលយើងចង់បាន។",
+    "screen": "Show moving colorful box · Display @keyframes title · Timeline with multiple stages",
+    "keywords": [["Keyframes", "Keyframes"], ["Animation", "Animation"], ["Style", "Style"]]
+  },
+  {
+    "id": "03",
+    "scene": "animation-properties",
+    "chunk": 3,
+    "vo": "មុនពេលប្រើ Keyframes យើងមកស្គាល់ Animation Properties សំខាន់ៗចំនួនប្រាំមួយជាមុនសិន។",
+    "screen": "Display animation property list",
+    "keywords": [["Keyframes", "Keyframes"], ["Animation Properties", "Animation Properties"]]
+  },
+  {
+    "id": "04",
+    "scene": "animation-name",
+    "chunk": 4,
+    "vo": "ទីមួយ គឺ Animation-name ដែលប្រើសម្រាប់ភ្ជាប់ Element ជាមួយ Keyframes តាមឈ្មោះដែលយើងបានដាក់។",
+    "screen": "Show animation-name: moveBox; · Connect element to keyframes name",
+    "keywords": [["Animation-name", "Animation-name"], ["Element", "Element"], ["Keyframes", "Keyframes"]]
+  },
+  {
+    "id": "05",
+    "scene": "animation-duration",
+    "chunk": 5,
+    "vo": "ទីពីរ គឺ Animation-duration ដែលប្រើសម្រាប់កំណត់រយៈពេលដែល Animation ដំណើរការមួយជុំ។ ឧទាហរណ៍ យើងកំណត់ ប្រាំវិនាទី។",
+    "screen": "Show animation-duration: 5s; · Display five-second timeline",
+    "keywords": [["Animation-duration", "Animation-duration"], ["Animation", "Animation"]]
+  },
+  {
+    "id": "06",
+    "scene": "animation-timing-function",
+    "chunk": 6,
+    "vo": "ទីបី គឺ Animation-timing-function ដែលប្រើសម្រាប់កំណត់ល្បឿនរបស់ Animation។ វាមានតម្លៃដូច Transition ដែរ គឺ Linear, Ease, Ease-in, Ease-out និង Ease-in-out។",
+    "screen": "Show timing function curves · Linear · Ease · Ease-in · Ease-out · Ease-in-out",
+    "keywords": [["Animation-timing-function", "Animation-timing-function"], ["Animation", "Animation"], ["Transition", "Transition"], ["Linear", "Linear"], ["Ease", "Ease"], ["Ease-in", "Ease-in"], ["Ease-out", "Ease-out"], ["Ease-in-out", "Ease-in-out"]]
+  },
+  {
+    "id": "07",
+    "scene": "animation-delay",
+    "chunk": 7,
+    "vo": "ទីបួន គឺ Animation-delay ដែលប្រើសម្រាប់កំណត់រយៈពេលរង់ចាំ មុនពេល Animation ចាប់ផ្ដើម។ ឧទាហរណ៍ បើយើងកំណត់ បួនវិនាទី វានឹងរង់ចាំ បួនវិនាទីសិន ទើបចាប់ផ្ដើម។",
+    "screen": "Show animation-delay: 4s; · Countdown 4 seconds · Animation starts",
+    "keywords": [["Animation-delay", "Animation-delay"], ["Animation", "Animation"]]
+  },
+  {
+    "id": "08",
+    "scene": "animation-iteration-count",
+    "chunk": 8,
+    "vo": "ទីប្រាំ គឺ Animation-iteration-count ដែលប្រើសម្រាប់កំណត់ចំនួនដងដែល Animation ដំណើរការ។ តម្លៃ Default របស់វាគឺ មួយ។ មានន័យថា វាដំណើរការតែម្ដង។ បើយើងកំណត់ Infinite វានឹងដំណើរការជាបន្តបន្ទាប់ ដោយមិនឈប់។",
+    "screen": "Show animation-iteration-count: 1; versus infinite; · Play once and repeat in loop",
+    "keywords": [["Animation-iteration-count", "Animation-iteration-count"], ["Animation", "Animation"], ["Default", "Default"], ["Infinite", "Infinite"]]
+  },
+  {
+    "id": "09",
+    "scene": "animation-direction",
+    "chunk": 9,
+    "vo": "ទីប្រាំមួយ គឺ Animation-direction ដែលប្រើសម្រាប់កំណត់ទិសដៅរបស់ Animation។ វាមានតម្លៃបួន គឺ Normal, Reverse, Alternate និង Alternate-reverse។ បន្តិចទៀត យើងនឹងសាកល្បងប្រើវា។",
+    "screen": "Show four direction labels · Normal · Reverse · Alternate · Alternate-reverse",
+    "keywords": [["Animation-direction", "Animation-direction"], ["Animation", "Animation"], ["Normal", "Normal"], ["Reverse", "Reverse"], ["Alternate", "Alternate"], ["Alternate-reverse", "Alternate-reverse"]]
+  },
+  {
+    "id": "10",
+    "scene": "keyframes-syntax",
+    "chunk": 10,
+    "vo": "ឥឡូវនេះ យើងមកមើលរបៀបសរសេរ Keyframes។ យើងអាចសរសេរបានពីរបែប។ បែបទីមួយ ប្រើភាគរយ គឺ សូន្យភាគរយ ជាចំណុចចាប់ផ្ដើម និង មួយរយភាគរយ ជាចំណុចបញ្ចប់។ បែបទីពីរ ប្រើ From ជាចំណុចចាប់ផ្ដើម និង To ជាចំណុចបញ្ចប់។",
+    "screen": "Show syntax: @keyframes animationName { 0% { } 100% { } } · Then from { } to { }",
+    "keywords": [["Keyframes", "Keyframes"], ["From", "From"], ["To", "To"]]
+  },
+  {
+    "id": "11",
+    "scene": "keyframes-example-setup",
+    "chunk": 11,
+    "vo": "ឥឡូវនេះ យើងមកបង្កើត Animation មួយ ដែលឱ្យ Box ផ្លាស់ទីជារាងការ៉េ។ ដំបូង យើងកំណត់ Position របស់ Box ជា Absolute ដើម្បីឱ្យយើងអាចប្ដូរទីតាំងរបស់វា ដោយប្រើ Left និង Top។",
+    "screen": "Show a square container and an orange box · CSS position: relative on container · position: absolute on box",
+    "keywords": [["Animation", "Animation"], ["Box", "Box"], ["Position", "Position"], ["Absolute", "Absolute"], ["Left", "Left"], ["Top", "Top"]]
+  },
+  {
+    "id": "12",
+    "scene": "keyframes-start",
+    "chunk": 12,
+    "vo": "បន្ទាប់មក យើងបង្កើត Keyframes មួយ ដែលមានឈ្មោះថា Move Box។ នៅ សូន្យភាគរយ យើងកំណត់ Background ពណ៌ទឹកក្រូច ហើយ Left និង Top ស្មើសូន្យ។ នេះជាចំណុចចាប់ផ្ដើមរបស់ Animation។",
+    "screen": "Show CSS: @keyframes moveBox { 0% { background: orange; left: 0; top: 0; } } · Highlight starting position",
+    "keywords": [["Keyframes", "Keyframes"], ["Move Box", "Move Box"], ["Background", "Background"], ["Left", "Left"], ["Top", "Top"], ["Animation", "Animation"]]
+  },
+  {
+    "id": "13",
+    "scene": "keyframes-25",
+    "chunk": 13,
+    "vo": "នៅ ម្ភៃប្រាំភាគរយ យើងប្ដូរ Background ទៅជាពណ៌លឿង ហើយកំណត់ Left បួនរយ ភីកសែល និង Top ស្មើសូន្យ។ ដូច្នេះ Box ផ្លាស់ទីទៅខាងស្ដាំ។",
+    "screen": "Show 25% keyframe · Yellow box · Move to right 400px",
+    "keywords": [["Background", "Background"], ["Left", "Left"], ["Top", "Top"], ["Box", "Box"]]
+  },
+  {
+    "id": "14",
+    "scene": "keyframes-50",
+    "chunk": 14,
+    "vo": "នៅ ហាសិបភាគរយ យើងប្ដូរ Background ទៅជាពណ៌ខៀវ។ យើងទុក Left បួនរយ ភីកសែល ដដែល ហើយប្ដូរ Top ទៅជា បួនរយ ភីកសែល។ ដូច្នេះ Box ផ្លាស់ទីចុះក្រោម។",
+    "screen": "Show 50% keyframe · Blue box · Move to bottom-right",
+    "keywords": [["Background", "Background"], ["Left", "Left"], ["Top", "Top"], ["Box", "Box"]]
+  },
+  {
+    "id": "15",
+    "scene": "keyframes-75",
+    "chunk": 15,
+    "vo": "នៅ ចិតសិបប្រាំភាគរយ យើងប្ដូរ Background ទៅជាពណ៌បៃតង។ យើងកំណត់ Left ស្មើសូន្យ ហើយទុក Top បួនរយ ភីកសែល ដដែល។ ដូច្នេះ Box ផ្លាស់ទីទៅខាងឆ្វេង។",
+    "screen": "Show 75% keyframe · Green box · Move to bottom-left",
+    "keywords": [["Background", "Background"], ["Left", "Left"], ["Top", "Top"], ["Box", "Box"]]
+  },
+  {
+    "id": "16",
+    "scene": "keyframes-100",
+    "chunk": 16,
+    "vo": "ចុងក្រោយ នៅ មួយរយភាគរយ យើងប្ដូរ Background ទៅជាពណ៌ទឹកក្រូចវិញ ហើយកំណត់ Left និង Top ស្មើសូន្យ ដើម្បីឱ្យ Box ត្រឡប់ទៅកន្លែងដើម។",
+    "screen": "Show 100% keyframe · Orange box · Return to top-left starting position",
+    "keywords": [["Background", "Background"], ["Left", "Left"], ["Top", "Top"], ["Box", "Box"]]
+  },
+  {
+    "id": "17",
+    "scene": "keyframes-complete-code",
+    "chunk": 17,
+    "vo": "នេះជា Keyframes Code ពេញលេញរបស់យើង។ វាមានប្រាំជំហាន គឺ សូន្យ, ម្ភៃប្រាំ, ហាសិប, ចិតសិបប្រាំ និង មួយរយភាគរយ។ ជំហាននីមួយៗកំណត់ពណ៌ និងទីតាំងរបស់ Box។",
+    "screen": "Show complete @keyframes moveBox code with five keyframe stages · Highlight each stage",
+    "keywords": [["Keyframes Code", "Keyframes Code"], ["Box", "Box"]]
+  },
+  {
+    "id": "18",
+    "scene": "animation-apply",
+    "chunk": 18,
+    "vo": "ប៉ុន្តែ យើងឃើញថា Animation មិនទាន់ដំណើរការនៅឡើយទេ ព្រោះយើងមិនទាន់បានភ្ជាប់ Keyframes នេះជាមួយ Box។ ដូច្នេះ យើងត្រូវប្រើ Animation-name ដើម្បីភ្ជាប់វា និង Animation-duration ដើម្បីកំណត់រយៈពេល។",
+    "screen": "Show static box · Highlight animation-name and animation-duration",
+    "keywords": [["Animation", "Animation"], ["Keyframes", "Keyframes"], ["Box", "Box"], ["Animation-name", "Animation-name"], ["Animation-duration", "Animation-duration"]]
+  },
+  {
+    "id": "19",
+    "scene": "animation-duration-result",
+    "chunk": 19,
+    "vo": "យើងកំណត់ Animation-name ជា Move Box និង Animation-duration ប្រាំវិនាទី។ ឥឡូវនេះ Box ចាប់ផ្ដើមផ្លាស់ទីតាមជំហាននីមួយៗនៅក្នុង Keyframes ប៉ុន្តែវាដំណើរការតែមួយជុំប៉ុណ្ណោះ។",
+    "screen": "Show CSS animation-name: moveBox; animation-duration: 5s; · Play one complete animation cycle",
+    "keywords": [["Animation-name", "Animation-name"], ["Move Box", "Move Box"], ["Animation-duration", "Animation-duration"], ["Box", "Box"], ["Keyframes", "Keyframes"]]
+  },
+  {
+    "id": "20",
+    "scene": "animation-loop",
+    "chunk": 20,
+    "vo": "ដើម្បីឱ្យ Animation ដំណើរការជាបន្តបន្ទាប់ ឬ Loop យើងប្រើ Animation-iteration-count ហើយប្ដូរតម្លៃពី មួយ ទៅជា Infinite។",
+    "screen": "Show CSS: animation-iteration-count: infinite; · Box repeats the animation continuously",
+    "keywords": [["Animation", "Animation"], ["Loop", "Loop"], ["Animation-iteration-count", "Animation-iteration-count"], ["Infinite", "Infinite"]]
+  },
+  {
+    "id": "21",
+    "scene": "animation-delay-example",
+    "chunk": 21,
+    "vo": "បើយើងចង់ឱ្យវារង់ចាំមុនពេលចាប់ផ្ដើម យើងប្រើ Animation-delay។ ឧទាហរណ៍ យើងកំណត់ បួនវិនាទី។ ដូច្នេះ Animation នឹងរង់ចាំ បួនវិនាទីសិន ទើបចាប់ផ្ដើម។",
+    "screen": "Show CSS: animation-delay: 4s; · Display countdown · Animation starts after delay",
+    "keywords": [["Animation-delay", "Animation-delay"], ["Animation", "Animation"]]
+  },
+  {
+    "id": "22",
+    "scene": "animation-normal",
+    "chunk": 22,
+    "vo": "បន្ទាប់មក គឺ Animation-direction ដែលមានតម្លៃ Default ជា Normal។ វាដំណើរការពី សូន្យភាគរយ ទៅ មួយរយភាគរយ។ បើយើងប្រើ Infinite ជាមួយវា ជុំបន្ទាប់នឹងចាប់ផ្ដើមពីដើមម្ដងទៀត។",
+    "screen": "Show CSS: animation-direction: normal; · Animate from 0% to 100% · Restart",
+    "keywords": [["Animation-direction", "Animation-direction"], ["Default", "Default"], ["Normal", "Normal"], ["Infinite", "Infinite"]]
+  },
+  {
+    "id": "23",
+    "scene": "animation-reverse",
+    "chunk": 23,
+    "vo": "បើយើងប្ដូរទៅជា Reverse វានឹងដំណើរការបញ្ច្រាស ពី មួយរយភាគរយ មក សូន្យភាគរយវិញ។",
+    "screen": "Show CSS: animation-direction: reverse; · Animate backward from 100% to 0%",
+    "keywords": [["Reverse", "Reverse"]]
+  },
+  {
+    "id": "24",
+    "scene": "animation-alternate",
+    "chunk": 24,
+    "vo": "បើយើងប្រើ Alternate វិញ Animation នឹងដំណើរការទៅមុខរហូតដល់ចប់ រួចថយក្រោយមកវិញ ដោយឆ្លាស់គ្នាបែបនេះជាបន្តបន្ទាប់។",
+    "screen": "Show CSS: animation-direction: alternate; · Animate forward then backward continuously",
+    "keywords": [["Alternate", "Alternate"], ["Animation", "Animation"]]
+  },
+  {
+    "id": "25",
+    "scene": "animation-timing",
+    "chunk": 25,
+    "vo": "យើងក៏អាចប្រើ Animation-timing-function ដើម្បីកំណត់ល្បឿន ដូច Transition ដែរ។ នៅទីនេះ យើងប្រើ Ease-in-out។ ដូច្នេះ នៅក្នុងជំហាននីមួយៗ Box ចាប់ផ្ដើមយឺត លឿននៅពាក់កណ្ដាល ហើយយឺតវិញនៅពេលជិតចប់។",
+    "screen": "Show CSS: animation-timing-function: ease-in-out; · Display speed graph · Smooth moving box",
+    "keywords": [["Animation-timing-function", "Animation-timing-function"], ["Transition", "Transition"], ["Ease-in-out", "Ease-in-out"], ["Box", "Box"]]
+  },
+  {
+    "id": "26",
+    "scene": "animation-complete",
+    "chunk": 26,
+    "vo": "ដូច្នេះ យើងអាចប្រើ Animation Properties ទាំងប្រាំមួយនេះរួមគ្នា ដើម្បីបង្កើតចលនាតាមដែលយើងចង់បាន។",
+    "screen": "Show complete CSS animation example · Play colorful moving box with looping and alternate direction",
+    "keywords": [["Animation Properties", "Animation Properties"]]
+  },
+  {
+    "id": "27",
+    "scene": "summary",
+    "chunk": 27,
+    "vo": "សរុបមកវិញ Keyframes ប្រើសម្រាប់កំណត់ជំហាននីមួយៗរបស់ Animation។ ចំណែក Animation Properties ប្រើសម្រាប់ភ្ជាប់ Keyframes ជាមួយ Element ហើយកំណត់រយៈពេល ល្បឿន ពេលរង់ចាំ ចំនួនដង និងទិសដៅរបស់ចលនា។",
+    "screen": "Show summary cards: @keyframes (steps) · Animation Properties (name, duration, timing-function, delay, iteration-count, direction)",
+    "keywords": [["Keyframes", "Keyframes"], ["Animation", "Animation"], ["Animation Properties", "Animation Properties"], ["Element", "Element"]]
+  },
+  {
+    "id": "28",
+    "scene": "outro",
+    "chunk": 28,
+    "vo": "ការប្រើ Keyframes និង Animation ជួយឱ្យ Website របស់យើងមើលទៅរស់រវើក និងទាក់ទាញជាងមុន។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់។",
+    "screen": "Show finished animated website · Display 'Thank You' · See You Next Lesson",
+    "keywords": [["Keyframes", "Keyframes"], ["Animation", "Animation"], ["Website", "Website"]]
+  }
+]
