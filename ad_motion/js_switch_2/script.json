@@ -1,0 +1,332 @@
+[
+  {
+    "id": "00",
+    "scene": "title",
+    "chunk": 0,
+    "vo": "សួស្ដីម្ដងទៀតអ្នកទាំងអស់គ្នា! ស្វាគមន៍មកកាន់មេរៀនទីប្រាំបី ភាគទីពីរ។",
+    "screen": "LESSON 08 - PART 2 | switch Statement | No break, Shared case, switch or if | ការជ្រើសរើសជម្រើសច្រើន ក្នុង JavaScript",
+    "keywords": []
+  },
+  {
+    "id": "01",
+    "scene": "review",
+    "chunk": 1,
+    "vo": "នៅភាគទីមួយ យើងបានរៀនពីការប្រើ ស្វីច ជាមួយនឹងពាក្យគន្លឹះបី គឺ ខេស។ ប្រេក។ និង ឌីហ្វលត៍។",
+    "screen": "Part 1: switch | case = Compare | break = Stop | default = No Match",
+    "keywords": [
+      [
+        "ស្វីច",
+        "switch"
+      ],
+      [
+        "ខេស",
+        "case"
+      ],
+      [
+        "ប្រេក",
+        "break"
+      ],
+      [
+        "ឌីហ្វលត៍",
+        "default"
+      ]
+    ]
+  },
+  {
+    "id": "02",
+    "scene": "today",
+    "chunk": 2,
+    "vo": "ថ្ងៃនេះ យើងនឹងរៀនពីអ្វីដែលកើតឡើង ពេលភ្លេចដាក់ ប្រេក។ របៀបប្រើកូដតែមួយសម្រាប់ ខេស ច្រើន។ ហើយពេលណាគួរប្រើ ស្វីច ឬ អ៊ីហ្វ។",
+    "screen": "Today's Lesson | 1 No break? | 2 Many case, One Code | 3 switch or if?",
+    "keywords": [
+      [
+        "អ៊ីហ្វ",
+        "if"
+      ],
+      [
+        "ស្វីច",
+        "switch"
+      ],
+      [
+        "ខេស",
+        "case"
+      ],
+      [
+        "ប្រេក",
+        "break"
+      ]
+    ]
+  },
+  {
+    "id": "03",
+    "scene": "forget",
+    "chunk": 3,
+    "vo": "ឧទាហរណ៍ ថ្ងៃនេះជាថ្ងៃចន្ទ។ ប៉ុន្តែយើងភ្លេចដាក់ ប្រេក នៅក្នុង ខេស ថ្ងៃចន្ទ និង ខេស ថ្ងៃអង្គារ។ តើកូដនេះនឹងបង្ហាញអ្វីខ្លះ?",
+    "screen": "let day = \"Monday\"; switch (day) { case \"Monday\": console.log(\"ថ្ងៃចន្ទ\"); case \"Tuesday\": console.log(\"ថ្ងៃអង្គារ\"); case \"Wednesday\": console.log(\"ថ្ងៃពុធ\"); break; } | No break (2 places) | Output: ?",
+    "keywords": [
+      [
+        "ខេស",
+        "case"
+      ],
+      [
+        "ប្រេក",
+        "break"
+      ]
+    ]
+  },
+  {
+    "id": "04",
+    "scene": "fall",
+    "chunk": 4,
+    "vo": "ថ្ងៃចន្ទ ដូចគ្នា ដូច្នេះវាបង្ហាញ ថ្ងៃចន្ទ។ ប៉ុន្តែដោយសារគ្មាន ប្រេក កូដនឹងបន្តដំណើរការចុះក្រោម ដូចទឹកហូរ។ វាបង្ហាញ ថ្ងៃអង្គារ និងបន្តដល់ថ្ងៃពុធ ទៀត។",
+    "screen": "Output: ថ្ងៃចន្ទ (Correct) | ថ្ងៃអង្គារ (Not Wanted) | ថ្ងៃពុធ (Not Wanted) | Fall-through",
+    "keywords": [
+      [
+        "ប្រេក",
+        "break"
+      ]
+    ]
+  },
+  {
+    "id": "05",
+    "scene": "nocheck",
+    "chunk": 5,
+    "vo": "ចំណាំ! ពេលកូដហូរចុះក្រោម ចាវ៉ាស្គ្រីប មិនពិនិត្យ ខេស បន្ទាប់ទៀតទេ។ វាដំណើរការកូដទាំងអស់ រហូតដល់ជួប ប្រេក ឬចប់ ស្វីច។",
+    "screen": "Fall-through | No More Checking | Runs until break or the End of switch",
+    "keywords": [
+      [
+        "ស្វីច",
+        "switch"
+      ],
+      [
+        "ខេស",
+        "case"
+      ],
+      [
+        "ប្រេក",
+        "break"
+      ],
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ]
+    ]
+  },
+  {
+    "id": "06",
+    "scene": "fix",
+    "chunk": 6,
+    "vo": "ដើម្បីដោះស្រាយបញ្ហានេះ យើងដាក់ ប្រេក នៅចុងបញ្ចប់នៃ ខេស នីមួយៗ។ ឥឡូវនេះ កូដបង្ហាញតែ ថ្ងៃចន្ទ ប៉ុណ្ណោះ។",
+    "screen": "Add break; at the end of each case | Output: ថ្ងៃចន្ទ",
+    "keywords": [
+      [
+        "ខេស",
+        "case"
+      ],
+      [
+        "ប្រេក",
+        "break"
+      ]
+    ]
+  },
+  {
+    "id": "07",
+    "scene": "share",
+    "chunk": 7,
+    "vo": "ប៉ុន្តែពេលខ្លះ យើងចង់ឱ្យ ខេស ច្រើន ប្រើកូដតែមួយ។ ឧទាហរណ៍ ពីថ្ងៃចន្ទដល់ថ្ងៃសុក្រ គឺជាថ្ងៃធ្វើការ។ ចំណែក ថ្ងៃសៅរ៍ និងថ្ងៃអាទិត្យ គឺជាថ្ងៃឈប់សម្រាក។",
+    "screen": "2 Many case, One Code | Monday - Friday -> ថ្ងៃធ្វើការ | Saturday, Sunday -> ថ្ងៃឈប់សម្រាក",
+    "keywords": [
+      [
+        "ខេស",
+        "case"
+      ]
+    ]
+  },
+  {
+    "id": "08",
+    "scene": "stack",
+    "chunk": 8,
+    "vo": "យើងអាចសរសេរ ខេស ទាំងនោះ តម្រៀបគ្នាពីលើចុះក្រោម ហើយដាក់កូដ និង ប្រេក តែម្ដង នៅ ខេស ដែលស្ថិតនៅចុងក្រោយគេនៅក្នុងក្រុម។ ដូច្នេះ យើងមិនបាច់សរសេរកូដដដែលៗទេ។",
+    "screen": "switch (day) { case \"Monday\": case \"Tuesday\": case \"Wednesday\": case \"Thursday\": case \"Friday\": console.log(\"ថ្ងៃធ្វើការ!\"); break; case \"Saturday\": case \"Sunday\": console.log(\"ថ្ងៃឈប់សម្រាក!\"); break; default: console.log(\"រកមិនឃើញថ្ងៃនេះទេ។\"); } | Group 1 | Group 2",
+    "keywords": [
+      [
+        "ខេស",
+        "case"
+      ],
+      [
+        "ប្រេក",
+        "break"
+      ]
+    ]
+  },
+  {
+    "id": "09",
+    "scene": "saturday",
+    "chunk": 9,
+    "vo": "បើថ្ងៃនេះជាថ្ងៃសៅរ៍ វាត្រូវនឹង ខេស ថ្ងៃសៅរ៍ ហើយបន្តចុះទៅកូដរបស់ក្រុមនោះ។ វាបង្ហាញថា ថ្ងៃឈប់សម្រាក។",
+    "screen": "let day = \"Saturday\"; | case \"Saturday\" -> Match | Output: ថ្ងៃឈប់សម្រាក!",
+    "keywords": [
+      [
+        "ខេស",
+        "case"
+      ]
+    ]
+  },
+  {
+    "id": "10",
+    "scene": "which",
+    "chunk": 10,
+    "vo": "ឥឡូវនេះ យើងមានទាំង ស្វីច និង អ៊ីហ្វ។ តើពេលណាយើងគួរប្រើមួយណា?",
+    "screen": "3 switch or if? | When to Use Which?",
+    "keywords": [
+      [
+        "អ៊ីហ្វ",
+        "if"
+      ],
+      [
+        "ស្វីច",
+        "switch"
+      ]
+    ]
+  },
+  {
+    "id": "11",
+    "scene": "useswitch",
+    "chunk": 11,
+    "vo": "យើងគួរប្រើ ស្វីច ពេលយើងយកតម្លៃតែមួយ ទៅប្រៀបធៀបជាមួយជម្រើសច្រើន ដូចជា ឈ្មោះថ្ងៃ ឬលេខក្នុង ម៉ឺនុយ។",
+    "screen": "Use switch | 1 Value, Many Choices | Exact Match | Days, Menu Numbers",
+    "keywords": [
+      [
+        "ស្វីច",
+        "switch"
+      ],
+      [
+        "ម៉ឺនុយ",
+        "Menu"
+      ]
+    ]
+  },
+  {
+    "id": "12",
+    "scene": "useif",
+    "chunk": 12,
+    "vo": "ចំណែក អ៊ីហ្វ យើងគួរប្រើនៅពេលមានជម្រើសតិច ឬពេលលក្ខខណ្ឌស្មុគស្មាញ ដូចជា ធំជាង តូចជាង ឬការប្រើ សញ្ញា និង។ ឧទាហរណ៍ អាយុចាប់ពីដប់ប្រាំបីឆ្នាំ ហើយមានអត្តសញ្ញាណប័ណ្ណ។",
+    "screen": "Use if / else | Few Choices | > < && || | if (age >= 18 && hasID) { ... }",
+    "keywords": [
+      [
+        "អ៊ីហ្វ",
+        "if"
+      ],
+      [
+        "សញ្ញា និង",
+        "AND &&"
+      ]
+    ]
+  },
+  {
+    "id": "13",
+    "scene": "menu",
+    "chunk": 13,
+    "vo": "ឥឡូវយើងមកមើលឧទាហរណ៍មួយ ដែលយើងតែងតែឃើញក្នុងកម្មវិធីប្រើប្រាស់មែនទែន គឺ ម៉ឺនុយ។ លេខមួយ គឺទំព័រដើម។ លេខពីរ គឺព័ត៌មានគណនី។ លេខបី គឺការកំណត់។ លេខបួន គឺការចាកចេញពីកម្មវិធី។",
+    "screen": "Real Example: Menu | 1 ទំព័រដើម | 2 ព័ត៌មានគណនី | 3 ការកំណត់ | 4 ចាកចេញ",
+    "keywords": [
+      [
+        "ម៉ឺនុយ",
+        "Menu"
+      ]
+    ]
+  },
+  {
+    "id": "14",
+    "scene": "menurun",
+    "chunk": 14,
+    "vo": "បើអ្នកប្រើជ្រើសរើសលេខពីរ ស្វីច នឹងរកឃើញ ខេស លេខពីរ ហើយបង្ហាញ ព័ត៌មានគណនី។",
+    "screen": "let menuChoice = 2; switch (menuChoice) { case 1: console.log(\"ទំព័រដើម\"); break; case 2: console.log(\"ព័ត៌មានគណនី\"); break; case 3: console.log(\"ការកំណត់\"); break; case 4: console.log(\"ចាកចេញ\"); break; default: console.log(\"ជម្រើសមិនត្រឹមត្រូវ\"); } | Output: ព័ត៌មានគណនី",
+    "keywords": [
+      [
+        "ស្វីច",
+        "switch"
+      ],
+      [
+        "ខេស",
+        "case"
+      ]
+    ]
+  },
+  {
+    "id": "15",
+    "scene": "menubad",
+    "chunk": 15,
+    "vo": "ចុះបើអ្នកប្រើជ្រើសរើសលេខប្រាំបួនវិញ? ដោយសារគ្មាន ខេស លេខប្រាំបួន ឌីហ្វលត៍ នឹងដំណើរការ ហើយបង្ហាញថា ជម្រើសមិនត្រឹមត្រូវ។",
+    "screen": "let menuChoice = 9; | No match -> default | Output: ជម្រើសមិនត្រឹមត្រូវ",
+    "keywords": [
+      [
+        "ខេស",
+        "case"
+      ],
+      [
+        "ឌីហ្វលត៍",
+        "default"
+      ]
+    ]
+  },
+  {
+    "id": "16",
+    "scene": "season",
+    "chunk": 16,
+    "vo": "ឥឡូវនេះ យើងសាកល្បងគិតម្ដង! បើយើងមាន អថេរ រដូវ ដែលមានតម្លៃជា រដូវវស្សា។ តើកូដនេះនឹងបង្ហាញអ្វី? ចម្លើយគឺ រដូវវស្សា ដូចគ្នានឹង ខេស ទីពីរ ដូច្នេះកូដនឹងបង្ហាញសារថា ភ្លៀង យកឆ័ត្រ។ មានន័យថា ពេលមេឃភ្លៀង យើងត្រូវយកឆ័ត្រតាមខ្លួន។",
+    "screen": "Your Turn! | let season = \"រដូវវស្សា\"; switch (season) { case \"រដូវក្ដៅ\": console.log(\"ក្ដៅ! ផឹកទឹកច្រើន\"); break; case \"រដូវវស្សា\": console.log(\"ភ្លៀង! យកឆ័ត្រ\"); break; case \"រដូវរងា\": console.log(\"ត្រជាក់! ពាក់អាវវែង\"); break; default: console.log(\"រកមិនឃើញរដូវនេះទេ។\"); } | Output: ភ្លៀង! យកឆ័ត្រ",
+    "keywords": [
+      [
+        "អថេរ",
+        "Variable"
+      ],
+      [
+        "ខេស",
+        "case"
+      ]
+    ]
+  },
+  {
+    "id": "17",
+    "scene": "recap",
+    "chunk": 17,
+    "vo": "សរុបមក កុំភ្លេចដាក់ ប្រេក នៅចុង ខេស។ ខេស ច្រើន អាចប្រើកូដតែមួយ។ យើងប្រើ ស្វីច សម្រាប់ប្រៀបធៀបតម្លៃមួយជាមួយជម្រើសច្រើន ហើយយើងប្រើ អ៊ីហ្វ សម្រាប់លក្ខខណ្ឌដែលមានភាពស្មុគស្មាញ។",
+    "screen": "What We Learned Today: break = Do Not Forget | Many case = One Code | switch = 1 Value, Many Choices | if = Complex Conditions",
+    "keywords": [
+      [
+        "អ៊ីហ្វ",
+        "if"
+      ],
+      [
+        "ស្វីច",
+        "switch"
+      ],
+      [
+        "ខេស",
+        "case"
+      ],
+      [
+        "ប្រេក",
+        "break"
+      ]
+    ]
+  },
+  {
+    "id": "18",
+    "scene": "outro",
+    "chunk": 18,
+    "vo": "នៅវីដេអូបន្ទាប់ យើងនឹងរៀនពី លូប ដើម្បីឱ្យ ចាវ៉ាស្គ្រីប ធ្វើការងារដដែលៗ ដោយស្វ័យប្រវត្តិ។ ជួបគ្នាវីដេអូក្រោយ!",
+    "screen": "NEXT LESSON: Loops | Seksaa Tech logo | ជួបគ្នាវីដេអូក្រោយ!",
+    "keywords": [
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ],
+      [
+        "លូប",
+        "Loops"
+      ]
+    ]
+  }
+]
