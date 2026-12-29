@@ -1,0 +1,221 @@
+
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី Responsive Design។ វាជាបច្ចេកទេសរចនា Website ឱ្យចេះសម្របខ្លួនទៅតាមទំហំអេក្រង់ ទាំងនៅលើទូរស័ព្ទដៃ Tablet និង Computer។ ដូច្នេះ Website របស់យើងនឹងមើលទៅស្អាត និងងាយស្រួលប្រើនៅលើគ្រប់ឧបករណ៍។",
+    "screen": "បង្ហាញ Website នៅលើ Desktop · Tablet · ទូរស័ព្ទដៃ · Layout ប្ដូរតាមអេក្រង់នីមួយៗដោយរលូន"
+  },
+  {
+    "id": "01",
+    "scene": "viewport-introduction",
+    "chunk": 1,
+    "vo": "ដំបូង យើងមកស្គាល់ Viewport ជាមុនសិន។ Viewport គឺជាផ្ទៃនៃ Website ដែលយើងមើលឃើញនៅក្នុង Browser។ ទំហំរបស់វាខុសៗគ្នា ទៅតាមឧបករណ៍នីមួយៗ។",
+    "screen": "បង្ហាញផ្ទាំង Browser · រំលេចផ្ទៃ Website ដែលមើលឃើញ · ប្រៀបធៀប Viewport របស់ Desktop និង Mobile"
+  },
+  {
+    "id": "02",
+    "scene": "viewport-meta",
+    "chunk": 2,
+    "vo": "ដើម្បីឱ្យ Website បង្ហាញបានត្រឹមត្រូវតាមទំហំអេក្រង់របស់ឧបករណ៍នីមួយៗ យើងត្រូវបន្ថែម Viewport Meta Tag នៅក្នុង Head Tag របស់ អេច ធី អឹម អិល ដូច Code ដែលយើងឃើញនៅលើអេក្រង់នេះ។",
+    "screen": "បង្ហាញ Code ក្នុង head របស់ HTML: <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> · រំលេច width និង initial-scale"
+  },
+  {
+    "id": "03",
+    "scene": "media-query-introduction",
+    "chunk": 3,
+    "vo": "បន្ទាប់មក យើងមកស្គាល់ Media Queries។ វាជាមុខងារមួយរបស់ CSS ដែលអាចឱ្យយើងកំណត់ Style ខុសៗគ្នា ទៅតាមលក្ខខណ្ឌណាមួយ ដូចជា ទំហំអេក្រង់ជាដើម។ ដូច្នេះ Website របស់យើងអាចបង្ហាញបានសមស្របនៅលើគ្រប់ឧបករណ៍។",
+    "screen": "បង្ហាញ Syntax @media របស់ CSS · ធ្វើចលនា Breakpoint របស់ Desktop, Tablet និង Mobile"
+  },
+  {
+    "id": "04",
+    "scene": "html-structure",
+    "chunk": 4,
+    "vo": "នៅក្នុង អេច ធី អឹម អិល Code របស់យើង មាន Element សំខាន់ៗបួន គឺ Nav, Aside, Main និង Footer។ នៅខាងក្នុង Main មាន Div ចំនួនបួន ដែលជា Child Elements របស់វា។",
+    "screen": "បង្ហាញរចនាសម្ព័ន្ធ HTML ដែលមាន nav, aside, main និង footer · រំលេច div ទាំងបួននៅខាងក្នុង main"
+  },
+  {
+    "id": "05",
+    "scene": "initial-css",
+    "chunk": 5,
+    "vo": "ចំណែក CSS Code វិញ យើងបានភ្ជាប់ និងកំណត់ Style ឱ្យ Element ទាំងនេះរួចហើយ ដូចជា Background Color, Layout, Position និងទំហំរបស់ Element នីមួយៗ។ នេះជាលទ្ធផលដំបូងរបស់យើង។",
+    "screen": "បង្ហាញ Layout ដំបូងរបស់ Website · បង្ហាញ nav, aside, ប្រអប់ក្នុង main និង footer ដែលមានពណ៌"
+  },
+  {
+    "id": "06",
+    "scene": "responsive-testing",
+    "chunk": 6,
+    "vo": "ឥឡូវនេះ យើងមកសាកល្បងមើល Website នៅលើទំហំអេក្រង់ផ្សេងៗ ដោយបើក Inspect ឬ Developer Tools នៅក្នុង Browser។ នៅទីនេះ យើងអាចប្ដូរទំហំអេក្រង់ទៅជា Desktop, Tablet ឬ Mobile បាន។",
+    "screen": "បើក Chrome DevTools · ចុច Toggle device toolbar · ប្ដូរទំហំ Viewport ទៅ Desktop, Tablet និង Mobile"
+  },
+  {
+    "id": "07",
+    "scene": "responsive-problem",
+    "chunk": 7,
+    "vo": "យើងឃើញថា ទោះបីជាយើងពង្រីក ឬបង្រួមអេក្រង់ក៏ដោយ Layout និង Style របស់ Website នៅតែដដែល។ មានន័យថា Website របស់យើងមិនទាន់ចេះសម្របខ្លួនទៅតាមទំហំអេក្រង់នៅឡើយទេ។",
+    "screen": "បង្ហាញ Layout ដដែលនៅលើ Desktop, Tablet និង Mobile · រំលេចផ្នែកដែលហៀរចេញ និងប្រអប់ដែលចង្អៀត"
+  },
+  {
+    "id": "08",
+    "scene": "tablet-media-query",
+    "chunk": 8,
+    "vo": "ឥឡូវនេះ យើងចង់ប្ដូរ Style សម្រាប់អេក្រង់ទំហំ Tablet។ ដូច្នេះ យើងប្រើ Media Query ដោយកំណត់ Min-width ត្រឹម 601 Pixel និង Max-width ត្រឹម 1024 Pixel។",
+    "screen": "បង្ហាញចន្លោះ Breakpoint របស់ Tablet · 601px ដល់ 1024px · រំលេច @media"
+  },
+  {
+    "id": "09",
+    "scene": "tablet-code",
+    "chunk": 9,
+    "vo": "នៅក្នុង CSS យើងសរសេរ Media Query ដូចនេះ គឺ Min-width 601 Pixel និង Max-width 1024 Pixel។ នៅខាងក្នុងវា យើងប្ដូរ Background របស់ Box ទៅជាពណ៌ក្រហម ហើយកំណត់ឱ្យ Box បង្ហាញជាពីរជួរឈរ។",
+    "screen": "បង្ហាញ Code CSS: @media (min-width: 601px) and (max-width: 1024px) { main div { flex: 0 0 calc(50% - 10px); background-color: red; } }"
+  },
+  {
+    "id": "10",
+    "scene": "tablet-result",
+    "chunk": 10,
+    "vo": "មានន័យថា នៅពេល Viewport មានទំហំចាប់ពី 601 Pixel រហូតដល់ 1024 Pixel ទើប Style នៅក្នុង Media Query នេះដំណើរការ។ ដូច្នេះ Box របស់យើងបង្ហាញជាពីរជួរឈរ ហើយមាន Background ពណ៌ក្រហម។",
+    "screen": "ប្ដូរទំហំ Viewport មកចន្លោះ Tablet · បង្ហាញប្រអប់ពណ៌ក្រហមជាពីរជួរឈរ"
+  },
+  {
+    "id": "11",
+    "scene": "mobile-media-query",
+    "chunk": 11,
+    "vo": "បន្ទាប់មក យើងកំណត់ Style សម្រាប់ Mobile ឬទូរស័ព្ទដៃម្ដង។ នៅទីនេះ យើងប្រើតែ Max-width 600 Pixel។ មានន័យថា Style នេះដំណើរការតែនៅពេល Viewport មានទំហំ 600 Pixel ឬតូចជាងនេះ។",
+    "screen": "បង្ហាញ Breakpoint របស់ Mobile · 600px ចុះក្រោម · បង្ហាញ Viewport របស់ទូរស័ព្ទ"
+  },
+  {
+    "id": "12",
+    "scene": "mobile-code",
+    "chunk": 12,
+    "vo": "ដំបូង យើងលាក់ Aside ឬ Sidebar ដោយប្រើ Display None។ បន្ទាប់មក នៅក្នុង Body យើងកំណត់ Grid Template Columns ត្រឹម 1FR ដើម្បីឱ្យមាន Column តែមួយ ហើយកំណត់ Grid Template Areas ឱ្យមានតែ Nav, Main និង Footer។",
+    "screen": "បង្ហាញ Code CSS: @media (max-width: 600px) { aside { display: none; } body { grid-template-columns: 1fr; grid-template-areas: \"nav\" \"main\" \"footer\"; } }"
+  },
+  {
+    "id": "13",
+    "scene": "mobile-box-style",
+    "chunk": 13,
+    "vo": "ចុងក្រោយ សម្រាប់ Box នៅខាងក្នុង Main យើងប្ដូរ Background ទៅជាពណ៌ទឹកក្រូច ហើយកំណត់ Flex ត្រឹម 100% ដើម្បីឱ្យ Box នីមួយៗលាតពេញមួយជួរដេក។",
+    "screen": "បង្ហាញ Code CSS: main div { flex: 0 0 100%; background-color: orange; } · រំលេច Layout ជួរឈរតែមួយ"
+  },
+  {
+    "id": "14",
+    "scene": "responsive-result",
+    "chunk": 14,
+    "vo": "ឥឡូវនេះ យើងឃើញថា នៅលើ Mobile Box បង្ហាញជាជួរឈរតែមួយ ហើយ Sidebar ត្រូវបានលាក់។ នៅលើ Tablet Box បង្ហាញជាពីរជួរឈរ។ ចំណែក Desktop នៅរក្សា Layout ដើមដដែល។ នេះហើយជារបៀបប្រើ Media Queries ដើម្បីប្ដូរ Style ទៅតាមទំហំអេក្រង់។",
+    "screen": "ប្រៀបធៀបទន្ទឹមគ្នា: Mobile ពណ៌ទឹកក្រូច ជួរឈរតែមួយ · Tablet ពណ៌ក្រហម ពីរជួរឈរ · Desktop Layout ដើម"
+  },
+  {
+    "id": "15",
+    "scene": "mobile-first-introduction",
+    "chunk": 15,
+    "vo": "បន្ទាប់មក យើងមកស្គាល់ Mobile-First Design។ វាជាវិធីរចនា Website ដោយចាប់ផ្ដើមពីអេក្រង់ Mobile មុនគេ រួចទើបបន្ថែម Style សម្រាប់ Tablet និង Desktop តាមក្រោយ។",
+    "screen": "បង្ហាញចលនា Mobile → Tablet → Desktop · រំលេច Mobile First"
+  },
+  {
+    "id": "16",
+    "scene": "mobile-first-difference",
+    "chunk": 16,
+    "vo": "វិធីនេះផ្ទុយពីឧទាហរណ៍ដែលយើងបានធ្វើអម្បាញ់មិញ។ ពេលនោះ យើងចាប់ផ្ដើមពី Desktop មុន រួចទើបកំណត់ Style សម្រាប់ Tablet និង Mobile។ ចំណែក Mobile-First វិញ គឺចាប់ផ្ដើមពីអេក្រង់តូច ហើយបន្តទៅអេក្រង់ធំ។",
+    "screen": "ប្រៀបធៀប Desktop-first: Desktop → Tablet → Mobile ជាមួយ Mobile-first: Mobile → Tablet → Desktop"
+  },
+  {
+    "id": "17",
+    "scene": "mobile-first-reset",
+    "chunk": 17,
+    "vo": "ឥឡូវនេះ យើងលុប Media Query ចាស់ចោលសិន ហើយចាប់ផ្ដើមសរសេរ Style ជាថ្មី តាមវិធី Mobile-First។",
+    "screen": "លុប Media Query ចាស់ៗ · សម្អាត CSS Editor · បង្ហាញ Stylesheet ទទេស្អាត"
+  },
+  {
+    "id": "18",
+    "scene": "mobile-first-base",
+    "chunk": 18,
+    "vo": "ដំបូង យើងលាក់ Aside ឬ Sidebar ដោយប្រើ Display None។ បន្ទាប់មក នៅក្នុង Body យើងកំណត់ Grid Template Columns ឱ្យមាន Column តែមួយ ហើយកំណត់ Grid Template Areas ឱ្យ Nav, Main និង Footer តម្រៀបពីលើចុះក្រោម។",
+    "screen": "បង្ហាញ CSS គោលរបស់ Mobile-First · aside display none · body grid-template-columns: 1fr · nav, main, footer"
+  },
+  {
+    "id": "19",
+    "scene": "mobile-first-box",
+    "chunk": 19,
+    "vo": "ចំណែក Box នៅខាងក្នុង Main យើងកំណត់ Flex ត្រឹម 100% ដើម្បីឱ្យ Box នីមួយៗលាតពេញមួយជួរដេក។ នេះជា Base Style ឬ Style គោល ដែលយើងកំណត់សម្រាប់ Mobile មុនគេ។",
+    "screen": "បង្ហាញ Code CSS: main div { flex: 0 0 100%; } · ប្រអប់បួនតម្រៀបពីលើចុះក្រោម"
+  },
+  {
+    "id": "20",
+    "scene": "mobile-first-base-result",
+    "chunk": 20,
+    "vo": "ឥឡូវនេះ Website របស់យើងបង្ហាញបានត្រឹមត្រូវនៅលើ Mobile ហើយ។ ប៉ុន្តែ ពេលយើងពង្រីកអេក្រង់ទៅជា Tablet ឬ Desktop វានៅតែបង្ហាញជាជួរឈរតែមួយដដែល ព្រោះយើងមិនទាន់បានកំណត់ Style សម្រាប់អេក្រង់ធំនៅឡើយទេ។",
+    "screen": "ពង្រីក Layout Mobile-First ពីទូរស័ព្ទទៅ Tablet និង Desktop · Layout នៅជាជួរឈរតែមួយដដែល"
+  },
+  {
+    "id": "21",
+    "scene": "tablet-first-intro",
+    "chunk": 21,
+    "vo": "ដូច្នេះ ដើម្បីប្ដូរ Style ចាប់ពីទំហំ Tablet ឡើងទៅ យើងបន្ថែម Media Query ដោយប្រើ Min-width 768 Pixel។ មានន័យថា Style នេះដំណើរការនៅពេល Viewport មានទំហំចាប់ពី 768 Pixel ឡើងទៅ។",
+    "screen": "បង្ហាញបន្ទាត់វាស់ Breakpoint · Mobile តូចជាង 768px · Breakpoint របស់ Tablet នៅ 768px"
+  },
+  {
+    "id": "22",
+    "scene": "tablet-first-code",
+    "chunk": 22,
+    "vo": "នៅក្នុង Body យើងកំណត់ Grid Template Columns ជា 300 Pixel និង 1FR។ បន្ទាប់មក យើងប្រើ Grid Template Areas ដើម្បីដាក់ Nav នៅខាងលើ Aside និង Main នៅជួរកណ្ដាល ហើយ Footer នៅខាងក្រោម។",
+    "screen": "បង្ហាញ Code CSS: @media (min-width: 768px) { body { grid-template-columns: 300px 1fr; grid-template-areas: \"nav nav\" \"aside main\" \"footer footer\"; } }"
+  },
+  {
+    "id": "23",
+    "scene": "tablet-first-aside",
+    "chunk": 23,
+    "vo": "បន្ទាប់មក យើងបង្ហាញ Aside ឡើងវិញ ដោយប្រើ Display Block។ សម្រាប់ Box នៅខាងក្នុង Main យើងកំណត់ Flex ប្រហែល 50% ដើម្បីឱ្យវាបង្ហាញជាពីរជួរឈរ ហើយប្ដូរ Background ទៅជាពណ៌លឿង។",
+    "screen": "បង្ហាញ Code CSS: aside { display: block; } · main div { flex: 0 0 calc(50% - 10px); background-color: yellow; }"
+  },
+  {
+    "id": "24",
+    "scene": "tablet-first-result",
+    "chunk": 24,
+    "vo": "នេះជាលទ្ធផលរបស់វា។ នៅពេលអេក្រង់មានទំហំចាប់ពី 768 Pixel ឡើងទៅ Sidebar បង្ហាញឡើងវិញ ហើយ Box បង្ហាញជាពីរជួរឈរ ដែលមាន Background ពណ៌លឿង។",
+    "screen": "ពង្រីក Viewport ដល់ 768px ឡើងទៅ · បង្ហាញ Sidebar និងប្រអប់ពណ៌លឿងជាពីរជួរឈរ"
+  },
+  {
+    "id": "25",
+    "scene": "desktop-first-intro",
+    "chunk": 25,
+    "vo": "បន្ទាប់មក យើងកំណត់ Style សម្រាប់ Desktop ម្ដង។ យើងបន្ថែម Media Query មួយទៀត ដោយប្រើ Min-width 1025 Pixel។ មានន័យថា Style នេះដំណើរការនៅពេល Viewport មានទំហំចាប់ពី 1025 Pixel ឡើងទៅ។",
+    "screen": "បង្ហាញ Breakpoint របស់ Desktop នៅ 1025px · រំលេចអេក្រង់ Desktop"
+  },
+  {
+    "id": "26",
+    "scene": "desktop-first-code",
+    "chunk": 26,
+    "vo": "សម្រាប់ Body និង Aside យើងរក្សាទុកដូច Tablet ដដែល។ ប៉ុន្តែ សម្រាប់ Box យើងកំណត់ Flex ប្រហែល 25% ដើម្បីឱ្យវាបង្ហាញជាបួនជួរឈរ ហើយប្ដូរ Background ទៅជាពណ៌បៃតង។",
+    "screen": "បង្ហាញ Code CSS: @media (min-width: 1025px) { main div { flex: 0 0 calc(25% - 10px); background-color: green; } }"
+  },
+  {
+    "id": "27",
+    "scene": "desktop-first-result",
+    "chunk": 27,
+    "vo": "នេះជាលទ្ធផលនៅលើ Desktop។ Sidebar នៅតែបង្ហាញដដែល ហើយ Box ទាំងបួនស្ថិតនៅក្នុងជួរដេកតែមួយ ដែលមាន Background ពណ៌បៃតង។",
+    "screen": "បង្ហាញ Layout របស់ Desktop · មាន Sidebar · ប្រអប់ពណ៌បៃតងបួនក្នុងជួរដេកតែមួយ"
+  },
+  {
+    "id": "28",
+    "scene": "breakpoint-comparison",
+    "chunk": 28,
+    "vo": "ឥឡូវនេះ យើងមាន Layout បី សម្រាប់អេក្រង់បីទំហំ។ Mobile ចាប់ពី 767 Pixel ចុះក្រោម បង្ហាញជាជួរឈរតែមួយ។ Tablet ចាប់ពី 768 រហូតដល់ 1024 Pixel បង្ហាញជាពីរជួរឈរ។ ហើយ Desktop ចាប់ពី 1025 Pixel ឡើងទៅ បង្ហាញជាបួនជួរឈរ។",
+    "screen": "បង្ហាញតារាង Breakpoint: Mobile ≤767px · Tablet 768–1024px · Desktop ≥1025px"
+  },
+  {
+    "id": "29",
+    "scene": "summary",
+    "chunk": 29,
+    "vo": "សរុបមកវិញ Responsive Design ជួយឱ្យ Website ចេះសម្របខ្លួនទៅតាមទំហំអេក្រង់ ទាំង Mobile, Tablet និង Desktop។ ក្នុងមេរៀននេះ យើងបានស្គាល់ Viewport, Media Queries និង Mobile-First Design ដែលជាគន្លឹះសំខាន់ៗ ក្នុងការបង្កើត Website ឱ្យស្អាត និងងាយស្រួលប្រើនៅលើគ្រប់ឧបករណ៍។",
+    "screen": "បង្ហាញ Website នៅលើឧបករណ៍បី · រំលេច Viewport, Media Queries និង Mobile-First"
+  },
+  {
+    "id": "30",
+    "scene": "outro",
+    "chunk": 30,
+    "vo": "មេរៀនអំពី Responsive Design សូមបញ្ចប់ត្រឹមនេះ។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់។",
+    "screen": "បង្ហាញចំណងជើង CSS Responsive Design · Thank You · Next Lesson"
+  }
+]
+    
