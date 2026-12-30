@@ -30,7 +30,7 @@ def at(scene, phrase, dur):
 
 # ---------------------------------------------------------------- website parts
 def rect(img, x, y, w, h, fill, r=14, ow=5, k=1.0, out=INK):
-    if k > .01: put(img, B.box(int(w), int(h), r, fill, out, ow, 0), x, y, k)
+    if k > .01 and w >= 1 and h >= 1: put(img, B.box(int(w), int(h), r, fill, out, ow, 0), x, y, k)
 
 
 def reload_icon(img, x, y, r=17, col=NAVY, rot=0.0):
