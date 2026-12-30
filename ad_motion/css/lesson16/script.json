@@ -1,0 +1,162 @@
+[
+  {
+    "id": "00",
+    "scene": "hook",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា តើអ្នកធ្លាប់សរសេរ CSS ដែលមាន Code ច្រើន ហើយពិបាកអាន ឬពិបាកកែប្រែដែរឬទេ? ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី CSS Best Practices ឬវិធីល្អៗក្នុងការសរសេរ CSS ឱ្យមានរបៀបរៀបរយ ស្អាត និងងាយស្រួលថែទាំ។",
+    "screen": "Show a messy CSS code editor with crowded code · Transition to a clean and organized CSS editor · Display title 'CSS Best Practices'",
+    "keywords": [["CSS", "CSS"], ["Code", "Code"], ["CSS Best Practices", "CSS Best Practices"]]
+  },
+  {
+    "id": "01",
+    "scene": "introduction",
+    "chunk": 1,
+    "vo": "CSS Best Practices គឺជាវិធីល្អៗក្នុងការសរសេរ និងរៀបចំ CSS Code។ ប្រសិនបើយើងមិនរៀបចំ Code ឱ្យបានល្អទេ វានឹងរញ៉េរញ៉ៃ ពិបាកអាន និងពិបាកកែប្រែនៅពេលក្រោយ។ ដូច្នេះ យើងគួរអនុវត្តតាមវិធីទាំងនេះ ដើម្បីឱ្យ Code របស់យើងមានគុណភាពល្អ។",
+    "screen": "Show messy CSS code with warning icons · Show developer struggling to find code · Transition to organized CSS code with check marks",
+    "keywords": [["CSS Best Practices", "CSS Best Practices"], ["CSS Code", "CSS Code"], ["Code", "Code"]]
+  },
+  {
+    "id": "02",
+    "scene": "clean-organized-css",
+    "chunk": 2,
+    "vo": "ចំណុចទីមួយ គឺ Clean and Organized CSS។ មានន័យថា យើងត្រូវសរសេរ CSS ឱ្យស្អាត និងមានរបៀបរៀបរយ ដើម្បីឱ្យខ្លួនយើង និងអ្នកដទៃ អាចអាន និងយល់ Code បានយ៉ាងងាយស្រួល។",
+    "screen": "Display section title '1. Clean and Organized CSS' · Highlight spacing, indentation and line breaks in a CSS code editor",
+    "keywords": [["Clean and Organized CSS", "Clean and Organized CSS"], ["CSS", "CSS"], ["Code", "Code"]]
+  },
+  {
+    "id": "03",
+    "scene": "messy-css-example",
+    "chunk": 3,
+    "vo": "ឧទាហរណ៍ ប្រសិនបើយើងសរសេរ Property ទាំងអស់នៅលើបន្ទាត់តែមួយ ដូច Code ដែលយើងឃើញនៅលើអេក្រង់នេះ វានឹងមើលទៅរញ៉េរញ៉ៃ និងពិបាកអាន។",
+    "screen": "Show messy CSS code: .box{color:red;background:blue;width:100px;height:100px} · Highlight the entire line in red · Display label 'Hard to Read'",
+    "keywords": [["Property", "Property"], ["Code", "Code"]]
+  },
+  {
+    "id": "04",
+    "scene": "organized-css-example",
+    "chunk": 4,
+    "vo": "ដូច្នេះ យើងគួរសរសេរ Property មួយ នៅលើបន្ទាត់មួយ។ យើងត្រូវដកឃ្លាបន្ទាប់ពីសញ្ញា Colon ចុះបន្ទាត់ និងរៀបចំ Indentation ឱ្យបានត្រឹមត្រូវ។ ធ្វើបែបនេះ Code របស់យើងនឹងមើលទៅស្អាត និងងាយស្រួលអាន។",
+    "screen": "Transform messy CSS into formatted CSS · Show each property on a separate line · Highlight spaces, line breaks and indentation · Display label 'Clean and Organized'",
+    "keywords": [["Property", "Property"], ["Colon", "Colon"], ["Indentation", "Indentation"], ["Code", "Code"]]
+  },
+  {
+    "id": "05",
+    "scene": "naming-conventions",
+    "chunk": 5,
+    "vo": "ចំណុចទីពីរ គឺ Naming Conventions។ មានន័យថា យើងត្រូវដាក់ឈ្មោះ Class និង ID ឱ្យមានអត្ថន័យច្បាស់លាស់ និងងាយយល់។ ឈ្មោះល្អជួយឱ្យយើងដឹងភ្លាមថា Element នីមួយៗមានតួនាទីអ្វី។",
+    "screen": "Display section title '2. Naming Conventions' · Show HTML elements with class and ID names · Highlight meaningful names",
+    "keywords": [["Naming Conventions", "Naming Conventions"], ["Class", "Class"], ["ID", "ID"], ["Element", "Element"]]
+  },
+  {
+    "id": "06",
+    "scene": "bad-naming-example",
+    "chunk": 6,
+    "vo": "ឧទាហរណ៍ ប្រសិនបើយើងដាក់ឈ្មោះ Class ថា អេ មួយ ឬ អេ ពីរ យើងនឹងមិនដឹងទេថា Class ទាំងនេះប្រើសម្រាប់អ្វី។ ដូច្នេះ ការដាក់ឈ្មោះបែបនេះមិនសូវល្អទេ។",
+    "screen": "Show CSS selectors .a1 and .a2 · Display red cross icons · Show question marks beside the class names",
+    "keywords": [["Class", "Class"]]
+  },
+  {
+    "id": "07",
+    "scene": "good-naming-example",
+    "chunk": 7,
+    "vo": "យើងគួរប្រើឈ្មោះដែលមានអត្ថន័យច្បាស់លាស់ ដូចជា Header Title ដែលមានន័យថា ចំណងជើងនៅក្នុង Header។ ពេលឃើញឈ្មោះនេះ យើងដឹងភ្លាមថាវាប្រើសម្រាប់អ្វី។ ដូច្នេះ យើងគួរជ្រើសរើសឈ្មោះ Class ដែលងាយយល់ និងប្រាប់ពីតួនាទីរបស់ Element។",
+    "screen": "Show .a1 (red cross) and .header-title (green check) side by side · Highlight .header-title in green · Display a simple Header containing a Title · Show CSS example .header-title { color: red; }",
+    "keywords": [["Header Title", "Header Title"], ["Header", "Header"], ["Class", "Class"], ["Element", "Element"]]
+  },
+  {
+    "id": "08",
+    "scene": "avoid-common-mistakes",
+    "chunk": 8,
+    "vo": "ចំណុចទីបី គឺ Avoiding Common Mistakes ឬការជៀសវាងកំហុសដែលជួបញឹកញាប់។ អ្នកដែលទើបចាប់ផ្ដើមរៀន CSS គួរយកចិត្តទុកដាក់លើការសរសេរ Property និង Value ឱ្យបានត្រឹមត្រូវ។",
+    "screen": "Display section title '3. Avoiding Common Mistakes' · Show common CSS errors with warning icons",
+    "keywords": [["Avoiding Common Mistakes", "Avoiding Common Mistakes"], ["CSS", "CSS"], ["Property", "Property"], ["Value", "Value"]]
+  },
+  {
+    "id": "09",
+    "scene": "missing-unit",
+    "chunk": 9,
+    "vo": "កំហុសដែលជួបញឹកញាប់ គឺការភ្លេចដាក់ Unit ឬឯកតា ដូចជា Pixel, Percent ឬ REM។ ឧទាហរណ៍ បើយើងកំណត់ Width មួយរយ ដោយមិនដាក់ Unit នោះ Width នឹងមិនដំណើរការទេ ព្រោះ CSS មិនដឹងថាយើងចង់ប្រើឯកតាអ្វី។",
+    "screen": "Show .card { width: 100; } · Highlight missing unit after 100 · Display red cross and warning text 'Missing Unit'",
+    "keywords": [["Unit", "Unit"], ["Pixel", "Pixel"], ["Percent", "Percent"], ["REM", "REM"], ["Width", "Width"], ["CSS", "CSS"]]
+  },
+  {
+    "id": "10",
+    "scene": "correct-unit",
+    "chunk": 10,
+    "vo": "ដូច្នេះ យើងត្រូវដាក់ Unit ឱ្យបានត្រឹមត្រូវ គឺ មួយរយ ភីកសែល ដើម្បីឱ្យ Card មានទទឹង មួយរយ ភីកសែល។ ក្រៅពី Unit យើងក៏ត្រូវពិនិត្យមើលឈ្មោះ Property និងតម្លៃរបស់វា ឱ្យបានត្រឹមត្រូវផងដែរ។",
+    "screen": "Change width: 100 into width: 100px · Highlight px in green · Show a card with a width of 100 pixels",
+    "keywords": [["Unit", "Unit"], ["Card", "Card"], ["Property", "Property"]]
+  },
+  {
+    "id": "11",
+    "scene": "shorthand-introduction",
+    "chunk": 11,
+    "vo": "ចំណុចមួយទៀតដែលយើងគួរយកចិត្តទុកដាក់ គឺការប្រើ Shorthand។ វាជាការសរសេរ CSS Property ក្នុងទម្រង់ខ្លី ដើម្បីឱ្យ Code ខ្លីជាងមុន និងងាយស្រួលកែប្រែ។",
+    "screen": "Display title 'CSS Shorthand' · Show long CSS code changing into shorter CSS code · Highlight reduced lines",
+    "keywords": [["Shorthand", "Shorthand"], ["CSS Property", "CSS Property"], ["Code", "Code"]]
+  },
+  {
+    "id": "12",
+    "scene": "longhand-margin-example",
+    "chunk": 12,
+    "vo": "ឧទាហរណ៍ ប្រសិនបើយើងចង់កំណត់ Margin ទាំងបួនទិស ឱ្យស្មើ ដប់ ភីកសែល ដូចគ្នា យើងអាចសរសេរ Margin Top, Margin Right, Margin Bottom និង Margin Left ដាច់ពីគ្នា។ ការសរសេរបែបនេះមិនខុសទេ ប៉ុន្តែវាត្រូវការ Code ច្រើនបន្ទាត់។",
+    "screen": "Show four margin properties: margin-top: 10px; margin-right: 10px; margin-bottom: 10px; margin-left: 10px; · Highlight each direction around a box",
+    "keywords": [["Margin", "Margin"], ["Margin Top", "Margin Top"], ["Margin Right", "Margin Right"], ["Margin Bottom", "Margin Bottom"], ["Margin Left", "Margin Left"], ["Code", "Code"]]
+  },
+  {
+    "id": "13",
+    "scene": "shorthand-margin-example",
+    "chunk": 13,
+    "vo": "ដូច្នេះ យើងអាចប្រើ Shorthand ដោយសរសេរតែ Margin ដប់ ភីកសែល ប៉ុណ្ណោះ។ វានឹងកំណត់ Margin ទាំងបួនទិស ឱ្យស្មើ ដប់ ភីកសែល ដូចគ្នា។ Code របស់យើងក៏ខ្លីជាង និងងាយស្រួលកែប្រែជាងមុន។",
+    "screen": "Replace four margin properties with .box { margin: 10px; } · Show 10px spacing on all four sides of the box",
+    "keywords": [["Shorthand", "Shorthand"], ["Margin", "Margin"], ["Code", "Code"]]
+  },
+  {
+    "id": "14",
+    "scene": "shorthand-values",
+    "chunk": 14,
+    "vo": "សូមចងចាំថា Margin Shorthand អាចមានតម្លៃពីមួយ រហូតដល់បួន។ បើយើងដាក់តម្លៃបួន វារៀងតាមលំដាប់ គឺ លើ ស្ដាំ ក្រោម និងឆ្វេង ដូចដែលយើងបានសិក្សារួចហើយនៅក្នុងមេរៀន Box Model។",
+    "screen": "Display four CSS shorthand patterns: margin: 10px; · margin: 10px 20px; · margin: 10px 20px 30px; · margin: 10px 20px 30px 40px; · Animate arrows showing top, right, bottom and left",
+    "keywords": [["Margin Shorthand", "Margin Shorthand"], ["Box Model", "Box Model"]]
+  },
+  {
+    "id": "15",
+    "scene": "structuring-large-css-files",
+    "chunk": 15,
+    "vo": "ចំណុចទីបួន គឺ Structuring Large CSS Files។ នៅពេល Project របស់យើងកាន់តែធំ CSS Code ក៏កាន់តែច្រើនដែរ។ ប្រសិនបើយើងមិនរៀបចំវាឱ្យបានល្អទេ យើងនឹងពិបាកស្វែងរក Code និងពិបាកកែប្រែនៅពេលក្រោយ។",
+    "screen": "Display section title '4. Structuring Large CSS Files' · Show a large CSS file with many lines · Highlight difficulty finding code",
+    "keywords": [["Structuring Large CSS Files", "Structuring Large CSS Files"], ["Project", "Project"], ["CSS Code", "CSS Code"], ["Code", "Code"]]
+  },
+  {
+    "id": "16",
+    "scene": "css-section-organization",
+    "chunk": 16,
+    "vo": "ដូច្នេះ យើងគួរបែងចែក CSS Code ជា Section ដូចជា Navbar, Homepage, About, Skills និង Contact ដោយប្រើ Comment ដើម្បីដាក់ឈ្មោះឱ្យ Section នីមួយៗ។ ធ្វើបែបនេះ យើងនឹងដឹងថា Code មួយណាសម្រាប់ផ្នែកណានៃ Website។",
+    "screen": "Show CSS file separated with comments: /* Navbar Section */, /* Homepage Section */, /* About Section */, /* Skills Section */, /* Contact Section */ · Show matching website sections",
+    "keywords": [["CSS Code", "CSS Code"], ["Section", "Section"], ["Navbar", "Navbar"], ["Homepage", "Homepage"], ["About", "About"], ["Skills", "Skills"], ["Contact", "Contact"], ["Comment", "Comment"], ["Code", "Code"], ["Website", "Website"]]
+  },
+  {
+    "id": "17",
+    "scene": "benefits",
+    "chunk": 17,
+    "vo": "ការរៀបចំ CSS ជា Section បែបនេះ មានអត្ថប្រយោជន៍ច្រើន។ វាជួយឱ្យយើងងាយស្រួលស្វែងរក Code ងាយស្រួលកែប្រែ មានរចនាសម្ព័ន្ធច្បាស់លាស់ និងងាយស្រួលធ្វើការជាក្រុមជាមួយ Developer ផ្សេងទៀត។",
+    "screen": "Show four benefit cards with check icons: Easy to Find Code · Easy to Maintain · Clear Structure · Better Teamwork",
+    "keywords": [["CSS", "CSS"], ["Section", "Section"], ["Code", "Code"], ["Developer", "Developer"]]
+  },
+  {
+    "id": "18",
+    "scene": "summary",
+    "chunk": 18,
+    "vo": "សរុបមកវិញ CSS Best Practices ជួយឱ្យយើងសរសេរ CSS បានកាន់តែល្អ។ យើងត្រូវរៀបចំ Code ឱ្យស្អាត ដាក់ឈ្មោះ Class និង ID ឱ្យមានអត្ថន័យ ជៀសវាងកំហុសដែលជួបញឹកញាប់ ប្រើ Shorthand ឱ្យបានត្រឹមត្រូវ និងបែងចែក CSS File ធំៗជា Section ឱ្យបានច្បាស់លាស់។",
+    "screen": "Display a checklist of the four main topics: Clean and Organized CSS · Naming Conventions · Avoiding Common Mistakes · Structuring Large CSS Files",
+    "keywords": [["CSS Best Practices", "CSS Best Practices"], ["CSS", "CSS"], ["Code", "Code"], ["Class", "Class"], ["ID", "ID"], ["Shorthand", "Shorthand"], ["CSS File", "CSS File"], ["Section", "Section"]]
+  },
+  {
+    "id": "19",
+    "scene": "outro",
+    "chunk": 19,
+    "vo": "បើយើងអនុវត្តតាមវិធីទាំងនេះ CSS Code របស់យើងនឹងស្អាត ងាយអាន និងងាយកែប្រែ ទាំងសម្រាប់ខ្លួនយើង និងក្រុមការងារ។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ ជួបគ្នានៅមេរៀនបន្ទាប់។",
+    "screen": "Show clean website code and polished website preview · Display 'Thank You for Watching' · Fade out",
+    "keywords": [["CSS Code", "CSS Code"]]
+  }
+]
