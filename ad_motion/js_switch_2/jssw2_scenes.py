@@ -176,7 +176,7 @@ def s_review(img, lt, dur):
 
 def s_today(img, lt, dur):
     heading(img, "Today's Lesson", 1)
-    for i, (s, cue, c) in enumerate((("No break?", "ពេលភ្លេច", RED), ("Many case, One Code", "របៀបប្រើកូដ", SKY), ("switch or if?", "ពេលណា", GOLD))):
+    for i, (s, cue, c) in enumerate((("No break?", "ពេលយើងភ្លេច", RED), ("Many case, One Code", "របៀបប្រើកូដ", SKY), ("switch or if?", "ពេលណា", GOLD))):
         y, k = 325 + i * 280, pop(lt, at("today", cue, dur) - .1)
         if not slot(img, W / 2, y, 1640, 245, lt, k, 46): continue
         panel(img, W / 2, y, 1640, 245, k, tint(c, .45), 46)
@@ -372,7 +372,7 @@ SCENES = {n: globals()["s_" + n] for n in VO}
 OWN_KEYWORDS = set(SCENES)
 CHAPTERS = {"forget": RED, "share": SKY, "which": GOLD, "menu": MINT, "recap": NAVY, "outro": GOLD}   # circle wipe
 # soft pop when the voice reaches these phrases
-POPS = {"review": ["ខេស", "ប្រេក", "ឌីហ្វលត៍"], "today": ["ពេលភ្លេច", "របៀបប្រើកូដ", "ពេលណា"], "forget": ["ខេស ថ្ងៃចន្ទ", "ខេស ថ្ងៃអង្គារ", "តើកូដ"], "fall": ["វាបង្ហាញ ថ្ងៃចន្ទ", "ថ្ងៃអង្គារ", "ថ្ងៃពុធ"],
+POPS = {"review": ["ខេស", "ប្រេក", "ឌីហ្វលត៍"], "today": ["ពេលយើងភ្លេច", "របៀបប្រើកូដ", "ពេលណា"], "forget": ["ខេស ថ្ងៃចន្ទ", "ខេស ថ្ងៃអង្គារ", "តើកូដ"], "fall": ["វាបង្ហាញ ថ្ងៃចន្ទ", "ថ្ងៃអង្គារ", "ថ្ងៃពុធ"],
         "nocheck": ["មិនពិនិត្យ", "វាដំណើរការ", "ជួប ប្រេក", "ឬចប់"], "fix": ["យើងដាក់", "កូដបង្ហាញ"], "share": ["ពីថ្ងៃចន្ទ", "គឺជាថ្ងៃធ្វើការ", "ថ្ងៃសៅរ៍", "គឺជាថ្ងៃឈប់"], "stack": ["តម្រៀបគ្នា", "ដាក់កូដ", "ដូច្នេះ"],
         "saturday": ["វាត្រូវ", "វាបង្ហាញ"], "which": ["ស្វីច", "អ៊ីហ្វ", "តើ"], "useswitch": ["តម្លៃតែមួយ", "ជម្រើសច្រើន", "ឈ្មោះថ្ងៃ", "ម៉ឺនុយ"], "useif": ["ជម្រើសតិច", "លក្ខខណ្ឌស្មុគ", "ធំជាង", "តូចជាង", "សញ្ញា និង"],
         "menu": ["លេខមួយ", "លេខពីរ", "លេខបី", "លេខបួន"], "menurun": ["នឹងរកឃើញ", "ហើយបង្ហាញ"], "menubad": ["ឌីហ្វលត៍", "ហើយបង្ហាញ"], "season": ["តើកូដ", "ភ្លៀង"], "recap": ["ប្រេក", "ខេស ច្រើន", "ប្រើ ស្វីច", "ប្រើ អ៊ីហ្វ"], "outro": ["លូប", "ដដែលៗ"]}
