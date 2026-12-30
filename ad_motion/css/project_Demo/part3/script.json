@@ -1,0 +1,122 @@
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា។ នៅក្នុងវីដេអូនេះ យើងនឹងបន្តពីវីដេអូមុន ដែលយើងបានសរសេរ Hero Section រួចមកហើយ ដោយបង្ហាញ Content នៅផ្នែកខាងឆ្វេង និងរូបភាព Profile នៅផ្នែកខាងស្ដាំ។ សម្រាប់មេរៀននេះ យើងនឹងធ្វើ Responsive Design ដើម្បីឱ្យ Hero Section របស់យើងបង្ហាញបានស្អាតនៅលើ Tablet និង Mobile Phone។",
+    "screen": "Open index.html in VS Code · Switch to browser showing desktop Hero Section · Display title 'Responsive Hero Section'",
+    "keywords": [["Hero Section", "Hero Section"], ["Content", "Content"], ["Profile", "Profile"], ["Responsive Design", "Responsive Design"], ["Tablet", "Tablet"], ["Mobile Phone", "Mobile Phone"]]
+  },
+  {
+    "id": "01",
+    "scene": "mobile-design-preview",
+    "chunk": 1,
+    "vo": "ជាដំបូង យើងមកមើលគំរូ Design សម្រាប់ទម្រង់ Tablet និង Mobile Phone ជាមុនសិន។ នៅលើអេក្រង់ទំហំតូច យើងចង់ឱ្យរូបភាព Profile បង្ហាញនៅផ្នែកខាងលើ ហើយ Content និង Button បង្ហាញនៅផ្នែកខាងក្រោមវិញ ដោយតម្រឹមនៅចំកណ្ដាល។",
+    "screen": "Show target mobile design preview · Highlight profile image at the top and centered content below · Display labels 'Profile Image' and 'Content'",
+    "keywords": [["Design", "Design"], ["Tablet", "Tablet"], ["Mobile Phone", "Mobile Phone"], ["Profile", "Profile"], ["Content", "Content"], ["Button", "Button"]]
+  },
+  {
+    "id": "02",
+    "scene": "responsive-problem-demo",
+    "chunk": 2,
+    "vo": "ឥឡូវនេះ យើងសាកល្បងទាញ Browser របស់យើងឱ្យតូច ដើម្បីមើលទម្រង់ Tablet ឬ Mobile Phone។ យើងឃើញថា Layout របស់យើងមិនទាន់ដំណើរការត្រឹមត្រូវនៅឡើយទេ ដោយវានៅតែបង្ហាញ Content នៅខាងឆ្វេង និងរូបភាពនៅខាងស្ដាំដដែល។ ដូច្នេះ យើងត្រូវសរសេរ CSS ដើម្បីធ្វើ Responsive ឱ្យវា។",
+    "screen": "Resize browser window to tablet and mobile width · Show layout staying side-by-side and getting cramped · Highlight layout issue",
+    "keywords": [["Browser", "Browser"], ["Tablet", "Tablet"], ["Mobile Phone", "Mobile Phone"], ["Layout", "Layout"], ["Content", "Content"], ["CSS", "CSS"], ["Responsive", "Responsive"]]
+  },
+  {
+    "id": "03",
+    "scene": "responsive-breakpoints-overview",
+    "chunk": 3,
+    "vo": "ដើម្បីធ្វើ Responsive ឱ្យបានត្រឹមត្រូវ យើងត្រូវគោរពតាមស្តង់ដារទំហំអេក្រង់ ដែលរួមមាន Desktop, Tablet និង Smartphone។ នៅក្នុងវីដេអូនេះ យើងនឹងកំណត់ Style សម្រាប់ទម្រង់ Tablet និង Smartphone រួមគ្នា ដោយប្រើ Max Width ត្រឹម 1023 Pixel។",
+    "screen": "Show responsive breakpoints diagram (Desktop, Tablet, Smartphone) · Highlight Tablet and Smartphone ranges · Display target rule '@media (max-width: 1023px)'",
+    "keywords": [["Responsive", "Responsive"], ["Desktop", "Desktop"], ["Tablet", "Tablet"], ["Smartphone", "Smartphone"], ["Style", "Style"], ["Max Width", "Max Width"], ["Pixel", "Pixel"]]
+  },
+  {
+    "id": "04",
+    "scene": "add-media-query",
+    "chunk": 4,
+    "vo": "អញ្ចឹង ឥឡូវនេះ យើងចូលមកកាន់ ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស ហើយចុះមកផ្នែកខាងក្រោមគេ។ ដើម្បីធ្វើ Responsive យើងត្រូវប្រើ Media Query ដោយសរសេរ អែត Media ហើយកំណត់លក្ខខណ្ឌ Max Width ស្មើនឹង 1023 Pixel។ នេះមានន័យថា រាល់អេក្រង់ណាដែលមានទទឹងតូចជាង ឬស្មើ 1023 Pixel នឹងប្រើប្រាស់ Style ដែលស្ថិតនៅខាងក្នុង Block នេះ។",
+    "screen": "Open styles.css · Add comment /* tablet and mobile phone */ · Write @media (max-width: 1023px) { } · Highlight media query condition",
+    "keywords": [["ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស", "File styles.css"], ["Responsive", "Responsive"], ["Media Query", "Media Query"], ["អែត Media", "@media"], ["Max Width", "Max Width"], ["Pixel", "Pixel"], ["Style", "Style"], ["Block", "Block"]]
+  },
+  {
+    "id": "05",
+    "scene": "hero-section-flex-direction",
+    "chunk": 5,
+    "vo": "នៅខាងក្នុង អែត Media នេះ ដំបូងយើងជ្រើសរើស Class hero-section ហើយកំណត់ Flex Direction ឱ្យជា Column Reverse ដើម្បីត្រឡប់ទិសដៅឱ្យរូបភាពឡើងទៅខាងលើ និង Content ចុះមកខាងក្រោម។ បន្ទាប់មក យើងកំណត់ Justify Content ជា Center និង Text Align ជា Center ដើម្បីឱ្យធាតុទាំងអស់ និងអក្សរស្ថិតនៅចំកណ្ដាល។",
+    "screen": "Inside @media add .hero-section · Set flex-direction: column-reverse; justify-content: center; text-align: center; · Highlight layout direction change",
+    "keywords": [["អែត Media", "@media"], ["Class", "Class"], ["hero-section", "hero-section"], ["Flex Direction", "Flex Direction"], ["Column Reverse", "Column Reverse"], ["Content", "Content"], ["Justify Content", "Justify Content"], ["Center", "Center"], ["Text Align", "Text Align"]]
+  },
+  {
+    "id": "06",
+    "scene": "hero-section-spacing-height",
+    "chunk": 6,
+    "vo": "បន្ទាប់មកទៀត យើងបន្ថែម Padding 50 Pixel សម្រាប់លើ និងក្រោម ហើយ 5% សម្រាប់ឆ្វេង និងស្ដាំ ដើម្បីកុំឱ្យ Content ជាប់គែមអេក្រង់ពេក។ ចុងក្រោយ យើងកំណត់ Height ឱ្យជា Auto និង Min Height ឱ្យស្មើនឹង 100vh ដើម្បីឱ្យផ្ទៃខាងក្រោយរីកតាមទំហំ Content បានល្អ។",
+    "screen": "Add padding: 50px 5%; height: auto; min-height: 100vh; to .hero-section · Show complete .hero-section media query rule",
+    "keywords": [["Padding", "Padding"], ["Pixel", "Pixel"], ["Content", "Content"], ["Height", "Height"], ["Auto", "Auto"], ["Min Height", "Min Height"], ["vh", "vh"]]
+  },
+  {
+    "id": "07",
+    "scene": "first-responsive-preview",
+    "chunk": 7,
+    "vo": "អូខេ ឥឡូវនេះ យើងទៅមើលលទ្ធផលនៅលើ Browser សិន។ យើងឃើញថា រូបភាពបានឡើងទៅខាងលើ ហើយ Content បានចុះមកខាងក្រោមរួចរាល់ហើយ។ ប៉ុន្តែ នៅពេលយើងប្រៀបធៀបជាមួយគំរូ Design យើងត្រូវកែសម្រួលគម្លាត ទំហំអក្សរ និងទំហំរូបភាពបន្ថែមទៀត ដើម្បីឱ្យវាមើលទៅកាន់តែស្អាត។",
+    "screen": "Switch to browser in mobile width · Show image stacked on top and content below · Compare with target mobile design mockup",
+    "keywords": [["Browser", "Browser"], ["Content", "Content"], ["Design", "Design"]]
+  },
+  {
+    "id": "08",
+    "scene": "hero-content-margin",
+    "chunk": 8,
+    "vo": "ដូច្នេះ យើងត្រឡប់មកកាន់ ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស វិញ ហើយនៅក្នុង អែត Media យើងបន្ថែម Selector hero-content។ នៅទីនេះ យើងកំណត់ Margin Top ស្មើនឹង 40 Pixel ដើម្បីបង្កើតគម្លាតពីរូបភាព Profile នៅផ្នែកខាងលើ។",
+    "screen": "Open styles.css · Inside @media add .hero-content · Set margin-top: 40px; · Highlight spacing rule",
+    "keywords": [["ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស", "File styles.css"], ["អែត Media", "@media"], ["Selector", "Selector"], ["hero-content", "hero-content"], ["Margin Top", "Margin Top"], ["Pixel", "Pixel"], ["Profile", "Profile"]]
+  },
+  {
+    "id": "09",
+    "scene": "hero-heading-responsive",
+    "chunk": 9,
+    "vo": "បន្ទាប់មក យើងកំណត់ទំហំអក្សរសម្រាប់ Heading H4។ យើងប្រើ Selector hero-content H4 ហើយកំណត់ Font Size ឱ្យមកនៅត្រឹម 2.2 អរអ៊ី អឹម ដើម្បីឱ្យចំណងជើងមានទំហំសមល្មមសម្រាប់អេក្រង់ទូរស័ព្ទ និង Tablet។",
+    "screen": "Inside @media add .hero-content h4 · Set font-size: 2.2rem;",
+    "keywords": [["Heading", "Heading"], ["H4", "H4"], ["Selector", "Selector"], ["hero-content", "hero-content"], ["Font Size", "Font Size"], ["អរអ៊ី អឹម", "rem"], ["Tablet", "Tablet"]]
+  },
+  {
+    "id": "10",
+    "scene": "hero-paragraph-responsive",
+    "chunk": 10,
+    "vo": "ចំណែកឯ Paragraph វិញ យើងប្រើ Selector hero-content P ហើយកំណត់ Font Size ឱ្យស្មើនឹង 1 អរអ៊ី អឹម ដើម្បីឱ្យអត្ថបទណែនាំខ្លួនមានទំហំសមស្រប និងងាយស្រួលអាននៅលើអេក្រង់តូច។",
+    "screen": "Inside @media add .hero-content p · Set font-size: 1rem;",
+    "keywords": [["P", "P"], ["Paragraph", "Paragraph"], ["Selector", "Selector"], ["hero-content", "hero-content"], ["Font Size", "Font Size"], ["អរអ៊ី អឹម", "rem"]]
+  },
+  {
+    "id": "11",
+    "scene": "profile-image-responsive",
+    "chunk": 11,
+    "vo": "ចុងក្រោយ យើងមកបង្រួមទំហំរូបភាព Profile វិញម្ដង។ យើងប្រើ Selector img-profile ហើយកំណត់ Width និង Height ឱ្យស្មើនឹង 260 Pixel ដូចគ្នា ដើម្បីឱ្យរូបភាពរាងមូលរបស់យើងមិនធំពេកនៅលើអេក្រង់ Mobile។",
+    "screen": "Inside @media add .img-profile · Set width: 260px; height: 260px; · Show all rules inside @media (max-width: 1023px)",
+    "keywords": [["Profile", "Profile"], ["Selector", "Selector"], ["img-profile", "img-profile"], ["Width", "Width"], ["Height", "Height"], ["Pixel", "Pixel"], ["Mobile", "Mobile"]]
+  },
+  {
+    "id": "12",
+    "scene": "final-responsive-preview",
+    "chunk": 12,
+    "vo": "អូខេ ឥឡូវនេះ យើងត្រឡប់ទៅមើលលទ្ធផលចុងក្រោយនៅលើ Browser វិញម្ដង។ យើងឃើញថា នៅពេលស្ថិតក្នុងទម្រង់ Tablet ឬ Mobile Phone រូបភាពបង្ហាញនៅខាងលើ ហើយ Content បង្ហាញនៅខាងក្រោមយ៉ាងស្អាត។ ហើយនៅពេលយើងពង្រីក Browser ទៅជាទម្រង់ Desktop វិញ វាក៏នៅតែបង្ហាញរូបភាពនៅខាងស្ដាំ និង Content នៅខាងឆ្វេងបានធម្មតា។",
+    "screen": "Switch to browser in mobile width · Showcase polished responsive layout · Maximize browser to desktop width to verify desktop view still works · Resize back to mobile width",
+    "keywords": [["Browser", "Browser"], ["Tablet", "Tablet"], ["Mobile Phone", "Mobile Phone"], ["Content", "Content"], ["Desktop", "Desktop"]]
+  },
+  {
+    "id": "13",
+    "scene": "summary",
+    "chunk": 13,
+    "vo": "សរុបមកវិញ នៅក្នុងមេរៀននេះ យើងបានរៀនពីការប្រើប្រាស់ Media Query ដោយកំណត់ Max Width 1023 Pixel សម្រាប់ធ្វើ Responsive។ យើងបានប្រើ Flex Direction Column Reverse ដើម្បីប្ដូរទីតាំងរូបភាព និង Content ព្រមទាំងបានកែសម្រួលគម្លាត ទំហំអក្សរ និងទំហំរូបភាពឱ្យសមស្របនឹងអេក្រង់ Tablet និង Mobile។",
+    "screen": "Show checklist: Media Query (max-width: 1023px) · Flex Direction Column-Reverse · Center Alignment & Padding · Responsive Font Sizes · Resized Profile Image",
+    "keywords": [["Media Query", "Media Query"], ["Max Width", "Max Width"], ["Pixel", "Pixel"], ["Responsive", "Responsive"], ["Flex Direction", "Flex Direction"], ["Column Reverse", "Column Reverse"], ["Content", "Content"], ["Tablet", "Tablet"], ["Mobile", "Mobile"]]
+  },
+  {
+    "id": "14",
+    "scene": "outro",
+    "chunk": 14,
+    "vo": "អញ្ចឹង នៅក្នុងវីដេអូនេះ យើងមានតែប៉ុណ្ណឹងទេ។ យើងនឹងជួបគ្នានៅវីដេអូបន្ទាប់ ដែលយើងនឹងបន្តធ្វើ About Section។ សូមអរគុណសម្រាប់ការទស្សនា។",
+    "screen": "Show completed responsive Hero Section · Display 'Next Lesson: About Section' · Fade out",
+    "keywords": [["About Section", "About Section"]]
+  }
+]
