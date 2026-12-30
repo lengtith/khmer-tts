@@ -1,0 +1,266 @@
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី Transition និង Transform នៅក្នុង CSS។ វាជួយបន្ថែមចលនាទៅលើ Website ធ្វើឱ្យ Website របស់យើងមើលទៅរស់រវើក ស្អាត និងទាក់ទាញជាងមុន។",
+    "screen": "Show beautiful website UI · Buttons hover animation · Moving cards · Title 'CSS Transition & Transform'",
+    "keywords": [["Transition", "Transition"], ["Transform", "Transform"], ["CSS", "CSS"], ["Website", "Website"]]
+  },
+  {
+    "id": "01",
+    "scene": "lesson-overview",
+    "chunk": 1,
+    "vo": "មេរៀននេះមានចំណុចសំខាន់ៗចំនួនពីរ គឺ Transition សម្រាប់ធ្វើឱ្យការផ្លាស់ប្ដូរមានចលនារលូន និង Transform សម្រាប់ប្ដូរទំហំ បង្វិល និងផ្លាស់ទី Element។",
+    "screen": "Display two topics: 1. Transition 2. Transform · Animate each title",
+    "keywords": [["Transition", "Transition"], ["Transform", "Transform"], ["Element", "Element"]]
+  },
+  {
+    "id": "02",
+    "scene": "transition-intro",
+    "chunk": 2,
+    "vo": "ទីមួយ គឺ Transition។ វាជា CSS Property ដែលធ្វើឱ្យ Style របស់ Element ផ្លាស់ប្ដូរដោយរលូន ឬ Smooth ដូចជា នៅពេលយើង Hover ឬដាក់ Mouse លើ Element ជាដើម។",
+    "screen": "Show a red box instantly changing to blue · Replay with smooth color transition · Highlight Transition",
+    "keywords": [["Transition", "Transition"], ["CSS Property", "CSS Property"], ["Style", "Style"], ["Element", "Element"], ["Smooth", "Smooth"], ["Hover", "Hover"], ["Mouse", "Mouse"]]
+  },
+  {
+    "id": "03",
+    "scene": "transition-html",
+    "chunk": 3,
+    "vo": "នៅក្នុង អេច ធី អឹម អិល Code របស់យើង មាន Div មួយ ដែលមាន Class ឈ្មោះថា Box។ នៅក្នុង CSS យើងបានកំណត់ឱ្យវាមានទទឹង ពីររយ ភីកសែល កម្ពស់ ពីររយ ភីកសែល និងមាន Background ពណ៌ក្រហម។",
+    "screen": "Show HTML: <div class=\"box\"></div> · Show CSS width: 200px; height: 200px; background: red;",
+    "keywords": [["Code", "Code"], ["Div", "Div"], ["Class", "Class"], ["Box", "Box"], ["CSS", "CSS"], ["Background", "Background"]]
+  },
+  {
+    "id": "04",
+    "scene": "transition-initial-style",
+    "chunk": 4,
+    "vo": "យើងបានប្រើ Flexbox នៅក្នុង Body ដើម្បីដាក់ Box នៅចំកណ្ដាលអេក្រង់។ នៅពេលយើង Hover លើ Box យើងចង់ឱ្យទទឹង និងកម្ពស់របស់វាប្ដូរទៅជា បីរយ ភីកសែល ហើយ Background ប្ដូរទៅជាពណ៌ខៀវ។",
+    "screen": "Show centered red 200px box · Hover state shows blue 300px box",
+    "keywords": [["Flexbox", "Flexbox"], ["Body", "Body"], ["Box", "Box"], ["Hover", "Hover"], ["Background", "Background"]]
+  },
+  {
+    "id": "05",
+    "scene": "transition-problem",
+    "chunk": 5,
+    "vo": "ឥឡូវនេះ យើងសាកល្បង Hover លើ Box។ យើងឃើញថា ទំហំ និងពណ៌របស់វាប្ដូរភ្លាមៗ មិនមានចលនារលូនទេ។ ដូច្នេះ យើងចង់ឱ្យវាប្ដូរបន្តិចម្ដងៗ ដើម្បីឱ្យមើលទៅ Smooth ជាងមុន។",
+    "screen": "Repeat hover interaction · Show instant jump · Add question: How to make it smooth?",
+    "keywords": [["Hover", "Hover"], ["Box", "Box"], ["Smooth", "Smooth"]]
+  },
+  {
+    "id": "06",
+    "scene": "transition-solution",
+    "chunk": 6,
+    "vo": "ដើម្បីដោះស្រាយបញ្ហានេះ យើងប្រើ Transition សម្រាប់កំណត់រយៈពេល និងរបៀបផ្លាស់ប្ដូរ Style។",
+    "screen": "Add transition to CSS · Show before and after comparison",
+    "keywords": [["Transition", "Transition"], ["Style", "Style"]]
+  },
+  {
+    "id": "07",
+    "scene": "transition-properties",
+    "chunk": 7,
+    "vo": "Transition មាន Property សំខាន់ៗចំនួនបួន គឺ Transition-property, Transition-duration, Transition-delay និង Transition-timing-function។ ឥឡូវនេះ យើងមកសិក្សាវាម្ដងមួយៗ។",
+    "screen": "Show four CSS properties in separate cards · Highlight each property",
+    "keywords": [["Transition", "Transition"], ["Property", "Property"], ["Transition-property", "Transition-property"], ["Transition-duration", "Transition-duration"], ["Transition-delay", "Transition-delay"], ["Transition-timing-function", "Transition-timing-function"]]
+  },
+  {
+    "id": "08",
+    "scene": "transition-property",
+    "chunk": 8,
+    "vo": "ទីមួយ គឺ Transition-property ដែលប្រើសម្រាប់កំណត់ថា Property ណាខ្លះត្រូវមានចលនា។ ឧទាហរណ៍ យើងកំណត់យក Background-color, Width និង Height។ តម្លៃ Default របស់វាគឺ All។ មានន័យថា គ្រប់ Property ដែលអាចធ្វើ Transition បាន នឹងមានចលនាទាំងអស់។",
+    "screen": "Show CSS: transition-property: background-color, width, height; · Highlight each property · Show all keyword",
+    "keywords": [["Transition-property", "Transition-property"], ["Property", "Property"], ["Background-color", "Background-color"], ["Width", "Width"], ["Height", "Height"], ["Default", "Default"], ["All", "All"], ["Transition", "Transition"]]
+  },
+  {
+    "id": "09",
+    "scene": "transition-duration",
+    "chunk": 9,
+    "vo": "ទីពីរ គឺ Transition-duration ដែលប្រើសម្រាប់កំណត់រយៈពេលនៃ Transition។ ឧទាហរណ៍ បើយើងកំណត់ សូន្យក្បៀសប្រាំ វិនាទី ការផ្លាស់ប្ដូរ Style នឹងប្រើពេល សូន្យក្បៀសប្រាំ វិនាទី។ យើងអាចប្រើឯកតាពីរ គឺ Seconds ដែលសរសេរថា អេស និង Milliseconds ដែលសរសេរថា អឹម អេស។ មួយវិនាទី ស្មើនឹង មួយពាន់ មីលីវិនាទី។",
+    "screen": "Show CSS: transition-duration: 0.5s; · Timeline 0ms → 500ms · Show 1s = 1000ms",
+    "keywords": [["Transition-duration", "Transition-duration"], ["Transition", "Transition"], ["Style", "Style"], ["Seconds", "Seconds"], ["Milliseconds", "Milliseconds"]]
+  },
+  {
+    "id": "10",
+    "scene": "transition-delay",
+    "chunk": 10,
+    "vo": "ទីបី គឺ Transition-delay ដែលប្រើសម្រាប់កំណត់រយៈពេលរង់ចាំ មុនពេល Transition ចាប់ផ្ដើម។ ឧទាហរណ៍ បើយើងកំណត់ សូន្យក្បៀសបី វិនាទី វានឹងរង់ចាំ សូន្យក្បៀសបី វិនាទីសិន ទើបចាប់ផ្ដើម។",
+    "screen": "Show CSS: transition-delay: 0.3s; · Hover box · Wait 300ms before animation begins",
+    "keywords": [["Transition-delay", "Transition-delay"], ["Transition", "Transition"]]
+  },
+  {
+    "id": "11",
+    "scene": "transition-timing-function",
+    "chunk": 11,
+    "vo": "ទីបួន គឺ Transition-timing-function ដែលប្រើសម្រាប់កំណត់ល្បឿនរបស់ Transition តាំងពីដើមរហូតដល់ចប់។ វាមានតម្លៃសំខាន់ៗចំនួនប្រាំ ដែលយើងនឹងសិក្សាម្ដងមួយៗ។",
+    "screen": "Show timing function graph · Display linear, ease, ease-in, ease-out and ease-in-out",
+    "keywords": [["Transition-timing-function", "Transition-timing-function"], ["Transition", "Transition"]]
+  },
+  {
+    "id": "12",
+    "scene": "timing-linear",
+    "chunk": 12,
+    "vo": "តម្លៃទីមួយ គឺ Linear ដែលមានល្បឿនស្មើគ្នា តាំងពីដើមរហូតដល់ចប់។",
+    "screen": "Show linear speed graph · Moving box with constant speed",
+    "keywords": [["Linear", "Linear"]]
+  },
+  {
+    "id": "13",
+    "scene": "timing-ease",
+    "chunk": 13,
+    "vo": "តម្លៃទីពីរ គឺ Ease ដែលចាប់ផ្ដើមយឺត បន្ទាប់មកលឿននៅពាក់កណ្ដាល ហើយយឺតវិញនៅពេលជិតចប់។",
+    "screen": "Show ease speed curve · Slow → Fast → Slow",
+    "keywords": [["Ease", "Ease"]]
+  },
+  {
+    "id": "14",
+    "scene": "timing-ease-in",
+    "chunk": 14,
+    "vo": "តម្លៃទីបី គឺ Ease-in ដែលចាប់ផ្ដើមយឺត ហើយលឿនឡើងបន្តិចម្ដងៗរហូតដល់ចប់។",
+    "screen": "Show ease-in graph · Slow → Fast",
+    "keywords": [["Ease-in", "Ease-in"]]
+  },
+  {
+    "id": "15",
+    "scene": "timing-ease-out",
+    "chunk": 15,
+    "vo": "តម្លៃទីបួន គឺ Ease-out ដែលចាប់ផ្ដើមលឿន ហើយថយល្បឿនបន្តិចម្ដងៗរហូតដល់ចប់។",
+    "screen": "Show ease-out graph · Fast → Slow",
+    "keywords": [["Ease-out", "Ease-out"]]
+  },
+  {
+    "id": "16",
+    "scene": "timing-ease-in-out",
+    "chunk": 16,
+    "vo": "តម្លៃចុងក្រោយ គឺ Ease-in-out ដែលចាប់ផ្ដើមយឺត លឿននៅពាក់កណ្ដាល ហើយយឺតវិញនៅចុងបញ្ចប់។ ក្នុងឧទាហរណ៍នេះ យើងប្រើ Ease-in-out ដើម្បីឱ្យ Box ប្ដូរទំហំ និងពណ៌បានយ៉ាងរលូន។",
+    "screen": "Show ease-in-out graph · Slow → Fast → Slow · Highlight selected timing function",
+    "keywords": [["Ease-in-out", "Ease-in-out"], ["Box", "Box"]]
+  },
+  {
+    "id": "17",
+    "scene": "transition-complete-code",
+    "chunk": 17,
+    "vo": "ឥឡូវនេះ យើងប្រើ Property ទាំងបួនរួមគ្នា។ យើងកំណត់ Transition-property ជា Background-color, Width និង Height។ បន្ទាប់មក យើងកំណត់ Transition-duration សូន្យក្បៀសប្រាំ វិនាទី និង Transition-delay សូន្យក្បៀសបី វិនាទី។ ចុងក្រោយ យើងកំណត់ Transition-timing-function ជា Ease-in-out។",
+    "screen": "Show complete CSS code: transition-property: background-color, width, height; transition-duration: 0.5s; transition-delay: 0.3s; transition-timing-function: ease-in-out;",
+    "keywords": [["Property", "Property"], ["Transition-property", "Transition-property"], ["Background-color", "Background-color"], ["Width", "Width"], ["Height", "Height"], ["Transition-duration", "Transition-duration"], ["Transition-delay", "Transition-delay"], ["Transition-timing-function", "Transition-timing-function"], ["Ease-in-out", "Ease-in-out"]]
+  },
+  {
+    "id": "18",
+    "scene": "transition-shorthand",
+    "chunk": 18,
+    "vo": "យើងក៏អាចសរសេរ Transition ជាទម្រង់ខ្លី ឬ Shorthand បានដែរ។ យើងសរសេរ Transition រួចដាក់តម្លៃតាមលំដាប់ គឺ Property, Duration, Timing-function និង Delay។",
+    "screen": "Show shorthand syntax: transition: property duration timing-function delay;",
+    "keywords": [["Transition", "Transition"], ["Shorthand", "Shorthand"], ["Property", "Property"], ["Duration", "Duration"], ["Timing-function", "Timing-function"], ["Delay", "Delay"]]
+  },
+  {
+    "id": "19",
+    "scene": "transition-shorthand-code",
+    "chunk": 19,
+    "vo": "ឥឡូវនេះ យើងលុប Property ទាំងបួនចោលសិន ហើយសរសេរជា Shorthand វិញ គឺ Transition All សូន្យក្បៀសប្រាំ វិនាទី Ease-in-out សូន្យក្បៀសបី វិនាទី។",
+    "screen": "Show CSS: transition: all 0.5s ease-in-out 0.3s; · Replace four declarations with one line",
+    "keywords": [["Property", "Property"], ["Shorthand", "Shorthand"], ["Transition All", "Transition All"], ["Ease-in-out", "Ease-in-out"]]
+  },
+  {
+    "id": "20",
+    "scene": "transition-result",
+    "chunk": 20,
+    "vo": "នេះជាលទ្ធផលរបស់វា។ យើងឃើញថា លទ្ធផលដូចគ្នានឹងការសរសេរ Property ទាំងបួនដាច់ពីគ្នា ប៉ុន្តែ Code របស់យើងខ្លីជាង និងងាយស្រួលអានជាង។",
+    "screen": "Hover box · Smooth red-to-blue and 200px-to-300px transition · Compare long and shorthand CSS",
+    "keywords": [["Property", "Property"], ["Code", "Code"]]
+  },
+  {
+    "id": "21",
+    "scene": "transform-intro",
+    "chunk": 21,
+    "vo": "ចំណុចទីពីរ គឺ Transform។ វាជា CSS Property ដែលប្រើសម្រាប់ប្ដូរទំហំ បង្វិល និងផ្លាស់ទី Element ដោយមិនប៉ះពាល់ដល់ Layout នៅជុំវិញវា។ វាមាន Function សំខាន់ៗចំនួនបី គឺ Scale, Rotate និង Translate។",
+    "screen": "Show transform animation · Scale zoom · Rotate spin · Translate move",
+    "keywords": [["Transform", "Transform"], ["CSS Property", "CSS Property"], ["Element", "Element"], ["Layout", "Layout"], ["Function", "Function"], ["Scale", "Scale"], ["Rotate", "Rotate"], ["Translate", "Translate"]]
+  },
+  {
+    "id": "22",
+    "scene": "transform-scale",
+    "chunk": 22,
+    "vo": "ដំបូង គឺ Scale ដែលប្រើសម្រាប់ពង្រីក ឬបង្រួម Element។ យើងលុប Width និង Height នៅក្នុង Hover ចោល ហើយប្រើ Transform Scale វិញ។ តម្លៃ Default របស់ Scale គឺ មួយ។ បើតម្លៃតូចជាង មួយ Element នឹងរួមតូច។ បើតម្លៃធំជាង មួយ Element នឹងរីកធំ។ ឧទាហរណ៍ យើងកំណត់ Scale មួយក្បៀសប្រាំ។",
+    "screen": "Show CSS: .box:hover { transform: scale(1.5); } · Compare scale(0.5), scale(1), scale(1.5)",
+    "keywords": [["Scale", "Scale"], ["Element", "Element"], ["Width", "Width"], ["Height", "Height"], ["Hover", "Hover"], ["Transform Scale", "Transform Scale"], ["Default", "Default"]]
+  },
+  {
+    "id": "23",
+    "scene": "transform-scale-result",
+    "chunk": 23,
+    "vo": "នេះជាលទ្ធផលរបស់វា។ នៅពេលយើង Hover លើ Box វារីកធំឡើង មួយក្បៀសប្រាំ ដងនៃទំហំដើម។",
+    "screen": "Hover red box · Smoothly enlarge to 1.5 times original size",
+    "keywords": [["Hover", "Hover"], ["Box", "Box"]]
+  },
+  {
+    "id": "24",
+    "scene": "transform-rotate",
+    "chunk": 24,
+    "vo": "បន្ទាប់មក យើងចង់បង្វិល Box នៅពេលយើង Hover លើវា។ ដូច្នេះ យើងប្រើ Rotate ហើយកំណត់មុំដែលយើងចង់បង្វិល។ ឧទាហរណ៍ យើងកំណត់ Rotate សែសិបប្រាំ ដឺក្រេ។",
+    "screen": "Show CSS: transform: rotate(45deg); · Box rotates 45 degrees on hover",
+    "keywords": [["Box", "Box"], ["Hover", "Hover"], ["Rotate", "Rotate"]]
+  },
+  {
+    "id": "25",
+    "scene": "transform-overwrite",
+    "chunk": 25,
+    "vo": "យើងឃើញថា Box វិលមែន ប៉ុន្តែវាមិនរីកធំទៀតទេ។ មូលហេតុគឺ យើងបានសរសេរ Transform ពីរដង ដូច្នេះ តម្លៃក្រោយជំនួសតម្លៃមុន។ ដើម្បីឱ្យវាដំណើរការទាំងពីរ យើងត្រូវដាក់ Scale និង Rotate នៅក្នុង Transform តែមួយ។",
+    "screen": "Show incorrect CSS with two transform declarations · Highlight overwritten first declaration · Show transform: scale(1.5) rotate(45deg);",
+    "keywords": [["Box", "Box"], ["Transform", "Transform"], ["Scale", "Scale"], ["Rotate", "Rotate"]]
+  },
+  {
+    "id": "26",
+    "scene": "transform-translate",
+    "chunk": 26,
+    "vo": "បន្ទាប់មកទៀត គឺ Translate ដែលប្រើសម្រាប់ផ្លាស់ទី Element។ វាមានតម្លៃពីរ គឺ X និង Y។ តម្លៃ X ប្រើសម្រាប់ផ្លាស់ទីទៅឆ្វេង ឬស្ដាំ ចំណែកតម្លៃ Y ប្រើសម្រាប់ផ្លាស់ទីឡើងលើ ឬចុះក្រោម។",
+    "screen": "Show X and Y coordinate axes · Animate box moving horizontally and vertically",
+    "keywords": [["Translate", "Translate"], ["Element", "Element"], ["X", "X"], ["Y", "Y"]]
+  },
+  {
+    "id": "27",
+    "scene": "translate-example",
+    "chunk": 27,
+    "vo": "ឧទាហរណ៍ បើយើងកំណត់ Translate សាមសិប ភីកសែល និង ហាសិប ភីកសែល នោះ Box នឹងផ្លាស់ទីទៅស្ដាំ សាមសិប ភីកសែល និងចុះក្រោម ហាសិប ភីកសែល។ បើយើងចង់ឱ្យវាទៅឆ្វេងវិញ យើងប្រើតម្លៃអវិជ្ជមាន គឺ ដកសាមសិប ភីកសែល។",
+    "screen": "Show CSS: transform: translate(30px, 50px); · Then translate(-30px, 50px) · Show movement arrows",
+    "keywords": [["Translate", "Translate"], ["Box", "Box"]]
+  },
+  {
+    "id": "28",
+    "scene": "translate-x-y",
+    "chunk": 28,
+    "vo": "បើយើងដាក់តម្លៃតែមួយ ដូចជា Translate សាមសិប ភីកសែល វានឹងផ្លាស់ទីតាមអ័ក្ស X តែប៉ុណ្ណោះ។ យើងក៏អាចប្រើ Translate X សម្រាប់អ័ក្ស X និង Translate Y សម្រាប់អ័ក្ស Y ដាច់ពីគ្នាបានដែរ។",
+    "screen": "Show translate(30px) · translateX(30px) · translateY(50px) with axis visualization",
+    "keywords": [["Translate", "Translate"], ["X", "X"], ["Translate X", "Translate X"], ["Translate Y", "Translate Y"], ["Y", "Y"]]
+  },
+  {
+    "id": "29",
+    "scene": "transform-combine",
+    "chunk": 29,
+    "vo": "ឥឡូវនេះ យើងចង់ឱ្យ Scale, Rotate និង Translate ដំណើរការរួមគ្នា។ ដូច្នេះ យើងដាក់ Function ទាំងបីនៅក្នុង Transform តែមួយ គឺ Scale មួយក្បៀសប្រាំ Rotate សែសិបប្រាំ ដឺក្រេ និង Translate សាមសិប ភីកសែល ហាសិប ភីកសែល។",
+    "screen": "Show CSS: transform: scale(1.5) rotate(45deg) translate(30px, 50px); · Highlight three functions",
+    "keywords": [["Scale", "Scale"], ["Rotate", "Rotate"], ["Translate", "Translate"], ["Function", "Function"], ["Transform", "Transform"]]
+  },
+  {
+    "id": "30",
+    "scene": "transform-result",
+    "chunk": 30,
+    "vo": "នេះជាលទ្ធផលរបស់វា។ យើងឃើញថា Box រីកធំ វិល និងផ្លាស់ទីក្នុងពេលតែមួយ។",
+    "screen": "Show combined scale, rotate and translate animation · Smooth hover effect",
+    "keywords": [["Box", "Box"]]
+  },
+  {
+    "id": "31",
+    "scene": "summary",
+    "chunk": 31,
+    "vo": "សរុបមកវិញ យើងបានសិក្សាអំពីចំណុចសំខាន់ៗចំនួនពីរ។ ទីមួយ Transition ធ្វើឱ្យ Style ផ្លាស់ប្ដូរដោយរលូន។ ទីពីរ Transform ប្រើសម្រាប់ប្ដូរទំហំ បង្វិល និងផ្លាស់ទី Element ដោយប្រើ Scale, Rotate និង Translate។",
+    "screen": "Show two summary cards: Transition · Transform · Show examples",
+    "keywords": [["Transition", "Transition"], ["Style", "Style"], ["Transform", "Transform"], ["Element", "Element"], ["Scale", "Scale"], ["Rotate", "Rotate"], ["Translate", "Translate"]]
+  },
+  {
+    "id": "32",
+    "scene": "outro",
+    "chunk": 32,
+    "vo": "ការប្រើ Transition និង Transform ជួយឱ្យ Website របស់យើងមានចលនារលូន និងទាក់ទាញជាងមុន។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនាមេរៀននេះ។ នៅមេរៀនបន្ទាប់ យើងនឹងសិក្សាអំពី Keyframes និង Animation។",
+    "screen": "Show finished website with hover effects · Display 'Thank You' · Next lesson: CSS Keyframes & Animation",
+    "keywords": [["Transition", "Transition"], ["Transform", "Transform"], ["Website", "Website"], ["Keyframes", "Keyframes"], ["Animation", "Animation"]]
+  }
+]

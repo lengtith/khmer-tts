@@ -3,7 +3,7 @@
     "id": "00",
     "scene": "introduction",
     "chunk": 0,
-    "vo": "សួស្តីអ្នកទាំងអស់គ្នា ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី Transition និង Transform នៅក្នុង CSS។ វាជួយបន្ថែមចលនាទៅលើ Website ធ្វើឱ្យ Website របស់យើងមើលទៅរស់រវើក ស្អាត និងទាក់ទាញជាងមុន។",
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី Transition និង Transform នៅក្នុង CSS។ វាជួយបន្ថែមចលនា ធ្វើឱ្យ Website របស់យើងមើលទៅរស់រវើក ស្អាត និងទាក់ទាញជាងមុន។",
     "screen": "Show beautiful website UI · Buttons hover animation · Moving cards · Title 'CSS Transition & Transform'",
     "keywords": [["Transition", "Transition"], ["Transform", "Transform"], ["CSS", "CSS"], ["Website", "Website"]]
   },
@@ -27,7 +27,7 @@
     "id": "03",
     "scene": "transition-html",
     "chunk": 3,
-    "vo": "នៅក្នុង អេច ធី អឹម អិល Code របស់យើង មាន Div មួយ ដែលមាន Class ឈ្មោះថា Box។ នៅក្នុង CSS យើងបានកំណត់ឱ្យវាមានទទឹង ពីររយ ភីកសែល កម្ពស់ ពីររយ ភីកសែល និងមាន Background ពណ៌ក្រហម។",
+    "vo": "នៅក្នុង Code អេច ធី អឹម អិល របស់យើង មាន Div មួយ ដែលមាន Class ឈ្មោះថា Box។ នៅក្នុង CSS យើងបានកំណត់ឱ្យវាមានទទឹង ពីររយ ភីកសែល កម្ពស់ ពីររយ ភីកសែល និងមាន Background ពណ៌ក្រហម។",
     "screen": "Show HTML: <div class=\"box\"></div> · Show CSS width: 200px; height: 200px; background: red;",
     "keywords": [["Code", "Code"], ["Div", "Div"], ["Class", "Class"], ["Box", "Box"], ["CSS", "CSS"], ["Background", "Background"]]
   },
@@ -67,7 +67,7 @@
     "id": "08",
     "scene": "transition-property",
     "chunk": 8,
-    "vo": "ទីមួយ គឺ Transition-property ដែលប្រើសម្រាប់កំណត់ថា Property ណាខ្លះត្រូវមានចលនា។ ឧទាហរណ៍ យើងកំណត់យក Background-color, Width និង Height។ តម្លៃ Default របស់វាគឺ All។ មានន័យថា គ្រប់ Property ដែលអាចធ្វើ Transition បាន នឹងមានចលនាទាំងអស់។",
+    "vo": "ទីមួយ គឺ Transition-property ដែលប្រើសម្រាប់កំណត់ថា Property ណាខ្លះត្រូវមានចលនា។ ឧទាហរណ៍ យើងកំណត់ Background-color, Width និង Height។ តម្លៃ Default របស់វាគឺ All។ មានន័យថា គ្រប់ Property ដែលអាចធ្វើ Transition បាន នឹងមានចលនាទាំងអស់។",
     "screen": "Show CSS: transition-property: background-color, width, height; · Highlight each property · Show all keyword",
     "keywords": [["Transition-property", "Transition-property"], ["Property", "Property"], ["Background-color", "Background-color"], ["Width", "Width"], ["Height", "Height"], ["Default", "Default"], ["All", "All"], ["Transition", "Transition"]]
   },
@@ -107,7 +107,7 @@
     "id": "13",
     "scene": "timing-ease",
     "chunk": 13,
-    "vo": "តម្លៃទីពីរ គឺ Ease ដែលចាប់ផ្ដើមយឺត បន្ទាប់មកលឿននៅពាក់កណ្ដាល ហើយយឺតវិញនៅពេលជិតចប់។",
+    "vo": "តម្លៃទីពីរ គឺ Ease ដែលចាប់ផ្ដើមយឺតបន្តិច បន្ទាប់មកលឿនឡើងយ៉ាងរហ័ស ហើយថយល្បឿនបន្តិចម្ដងៗរហូតដល់ចប់។",
     "screen": "Show ease speed curve · Slow → Fast → Slow",
     "keywords": [["Ease", "Ease"]]
   },
@@ -155,7 +155,7 @@
     "id": "19",
     "scene": "transition-shorthand-code",
     "chunk": 19,
-    "vo": "ឥឡូវនេះ យើងលុប Property ទាំងបួនចោលសិន ហើយសរសេរជា Shorthand វិញ គឺ Transition All សូន្យក្បៀសប្រាំ វិនាទី Ease-in-out សូន្យក្បៀសបី វិនាទី។",
+    "vo": "ឥឡូវនេះ យើងលុប Property ទាំងបួនចោល ហើយសរសេរជា Shorthand វិញ គឺ Transition All សូន្យក្បៀសប្រាំ វិនាទី Ease-in-out សូន្យក្បៀសបី វិនាទី។",
     "screen": "Show CSS: transition: all 0.5s ease-in-out 0.3s; · Replace four declarations with one line",
     "keywords": [["Property", "Property"], ["Shorthand", "Shorthand"], ["Transition All", "Transition All"], ["Ease-in-out", "Ease-in-out"]]
   },
@@ -179,7 +179,7 @@
     "id": "22",
     "scene": "transform-scale",
     "chunk": 22,
-    "vo": "ដំបូង គឺ Scale ដែលប្រើសម្រាប់ពង្រីក ឬបង្រួម Element។ យើងលុប Width និង Height នៅក្នុង Hover ចោល ហើយប្រើ Transform Scale វិញ។ តម្លៃ Default របស់ Scale គឺ មួយ។ បើតម្លៃតូចជាង មួយ Element នឹងរួមតូច។ បើតម្លៃធំជាង មួយ Element នឹងរីកធំ។ ឧទាហរណ៍ យើងកំណត់ Scale មួយក្បៀសប្រាំ។",
+    "vo": "ដំបូង គឺ Scale ដែលប្រើសម្រាប់ពង្រីក ឬបង្រួម Element។ យើងលុប Width និង Height នៅក្នុង Hover ចោល ហើយប្រើ Transform Scale វិញ។ តម្លៃ Default របស់ Scale គឺ មួយ។ បើតម្លៃតូចជាងមួយ នោះ Element នឹងរួមតូច។ បើតម្លៃធំជាងមួយ នោះ Element នឹងរីកធំ។ ឧទាហរណ៍ យើងកំណត់ Scale មួយក្បៀសប្រាំ។",
     "screen": "Show CSS: .box:hover { transform: scale(1.5); } · Compare scale(0.5), scale(1), scale(1.5)",
     "keywords": [["Scale", "Scale"], ["Element", "Element"], ["Width", "Width"], ["Height", "Height"], ["Hover", "Hover"], ["Transform Scale", "Transform Scale"], ["Default", "Default"]]
   },
@@ -187,7 +187,7 @@
     "id": "23",
     "scene": "transform-scale-result",
     "chunk": 23,
-    "vo": "នេះជាលទ្ធផលរបស់វា។ នៅពេលយើង Hover លើ Box វារីកធំឡើង មួយក្បៀសប្រាំ ដងនៃទំហំដើម។",
+    "vo": "នេះជាលទ្ធផលរបស់វា។ នៅពេលយើង Hover លើ Box វារីកធំដល់ មួយក្បៀសប្រាំដង នៃទំហំដើម។",
     "screen": "Hover red box · Smoothly enlarge to 1.5 times original size",
     "keywords": [["Hover", "Hover"], ["Box", "Box"]]
   },
@@ -211,7 +211,7 @@
     "id": "26",
     "scene": "transform-translate",
     "chunk": 26,
-    "vo": "បន្ទាប់មកទៀត គឺ Translate ដែលប្រើសម្រាប់ផ្លាស់ទី Element។ វាមានតម្លៃពីរ គឺ X និង Y។ តម្លៃ X ប្រើសម្រាប់ផ្លាស់ទីទៅឆ្វេង ឬស្ដាំ ចំណែកតម្លៃ Y ប្រើសម្រាប់ផ្លាស់ទីឡើងលើ ឬចុះក្រោម។",
+    "vo": "បន្ទាប់ទៀត គឺ Translate ដែលប្រើសម្រាប់ផ្លាស់ទី Element។ វាមានតម្លៃពីរ គឺ X និង Y។ តម្លៃ X ប្រើសម្រាប់ផ្លាស់ទីទៅឆ្វេង ឬស្ដាំ ចំណែកតម្លៃ Y ប្រើសម្រាប់ផ្លាស់ទីឡើងលើ ឬចុះក្រោម។",
     "screen": "Show X and Y coordinate axes · Animate box moving horizontally and vertically",
     "keywords": [["Translate", "Translate"], ["Element", "Element"], ["X", "X"], ["Y", "Y"]]
   },
@@ -235,8 +235,8 @@
     "id": "29",
     "scene": "transform-combine",
     "chunk": 29,
-    "vo": "ឥឡូវនេះ យើងចង់ឱ្យ Scale, Rotate និង Translate ដំណើរការរួមគ្នា។ ដូច្នេះ យើងដាក់ Function ទាំងបីនៅក្នុង Transform តែមួយ គឺ Scale មួយក្បៀសប្រាំ Rotate សែសិបប្រាំ ដឺក្រេ និង Translate សាមសិប ភីកសែល ហាសិប ភីកសែល។",
-    "screen": "Show CSS: transform: scale(1.5) rotate(45deg) translate(30px, 50px); · Highlight three functions",
+    "vo": "ឥឡូវនេះ យើងចង់ឱ្យ Scale, Rotate និង Translate ដំណើរការរួមគ្នា។ ដូច្នេះ យើងដាក់ Function ទាំងបីនៅក្នុង Transform តែមួយ គឺ Translate សាមសិប ភីកសែល ហាសិប ភីកសែល Scale មួយក្បៀសប្រាំ និង Rotate សែសិបប្រាំ ដឺក្រេ។",
+    "screen": "Show CSS: transform: translate(30px, 50px) scale(1.5) rotate(45deg); · Highlight three functions",
     "keywords": [["Scale", "Scale"], ["Rotate", "Rotate"], ["Translate", "Translate"], ["Function", "Function"], ["Transform", "Transform"]]
   },
   {
@@ -251,7 +251,7 @@
     "id": "31",
     "scene": "summary",
     "chunk": 31,
-    "vo": "សរុបមកវិញ យើងបានសិក្សាអំពីចំណុចសំខាន់ៗចំនួនពីរ។ ទីមួយ Transition ធ្វើឱ្យ Style ផ្លាស់ប្ដូរដោយរលូន។ ទីពីរ Transform ប្រើសម្រាប់ប្ដូរទំហំ បង្វិល និងផ្លាស់ទី Element ដោយប្រើ Scale, Rotate និង Translate។",
+    "vo": "សរុបមកវិញ យើងបានសិក្សាអំពីចំណុចសំខាន់ៗចំនួនពីរ។ ទីមួយ គឺ Transition ដែលធ្វើឱ្យ Style ផ្លាស់ប្ដូរដោយរលូន។ ទីពីរ គឺ Transform ដែលប្រើសម្រាប់ប្ដូរទំហំ បង្វិល និងផ្លាស់ទី Element ដោយប្រើ Scale, Rotate និង Translate។",
     "screen": "Show two summary cards: Transition · Transform · Show examples",
     "keywords": [["Transition", "Transition"], ["Style", "Style"], ["Transform", "Transform"], ["Element", "Element"], ["Scale", "Scale"], ["Rotate", "Rotate"], ["Translate", "Translate"]]
   },

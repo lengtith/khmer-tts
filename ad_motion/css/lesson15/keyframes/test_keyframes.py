@@ -1,0 +1,109 @@
+"""Plain-assert tests for the CSS lesson.   cd ad_motion && ../.venv/bin/python css/lesson15/keyframes/test_keyframes.py"""
+import json, os, pathlib, sys
+from concurrent.futures import ProcessPoolExecutor
+
+D = pathlib.Path(__file__).resolve().parent
+sys.path[:0] = [str(D), str(D.parents[2])]
+import numpy as np  # noqa: E402
+import render_keyframes as R  # noqa: E402
+import keyframes_scenes as sc, style as S  # noqa: E402
+
+LINES = json.loads((D / "script.json").read_text(encoding="utf-8"))
+DURS = R.durations(LINES, [R.vo_secs(l) for l in LINES])
+
+
+TIMES = (0.0, 0.2, 0.45, 0.7, 0.97)
+
+
+def _scene(i):
+    """One scene at every time, run in a worker: (time, size, lowest alpha, notes)."""
+    out = []
+    for f in TIMES:
+        sc.NOTES.clear()
+        img = S.background(0)
+        sc.SCENES[LINES[i]["scene"]](img, np.float64(DURS[i] * f), np.float64(DURS[i]))    # the engine passes numpy floats
+        out.append((f, img.size, int(np.asarray(img)[..., 3].min()), list(sc.NOTES)))
+    return LINES[i]["scene"], out, set(sc.CUES)
+
+
+def test_khmer_shaping():
+    """Without Raqm + FriBiDi, Pillow draws Khmer vowels and subscripts in the wrong place."""
+    from PIL import features
+    assert features.check("raqm") and features.check("fribidi"), "Pillow has no Khmer text shaping (FriBiDi missing)"
+
+
+def test_script():
+    assert [l["id"] for l in LINES] == [f"{i:02d}" for i in range(29)]
+    by = {}
+    for l in LINES:
+        by[l["chunk"]] = by.get(l["chunk"], 0) + len(l["vo"]) + 1
+        assert l["scene"] in sc.SCENES, l["scene"]
+    assert max(by.values()) <= 400, by
+    assert len({l["scene"] for l in LINES}) == len(LINES)      # cues are looked up by scene
+
+
+def test_layout():
+    """Every scene, 16:9: opaque frame, text inside the canvas, no text on other text,
+    every character in its font."""
+    probs, cues = [], set()
+    with ProcessPoolExecutor(int(os.environ.get("JOBS", 4))) as ex:
+        res = list(ex.map(_scene, range(len(LINES))))
+    for name, shots, _ in res:
+        cues |= _
+    for name, f, size, alpha, notes in ((n, *s) for n, shots, _ in res for s in shots):
+        assert size == (1920, 1080)
+        where = f"{name} {f}"
+        if alpha != 255:
+            probs.append(f"{where}: see-through pixels")
+        top, bottom = 40, 1040
+        seen = [(s, b) for s, b, k in notes if k > 0.6]
+        for s, b in seen:
+            if b[0] < 30 or b[2] > S.W - 30 or b[1] < top or b[3] > bottom:
+                probs.append(f"{where}: '{s}' outside {[round(x) for x in b]}")
+            if S.missing_glyphs(s):
+                probs.append(f"{where}: '{s}' missing glyphs {S.missing_glyphs(s)}")
+        for i, (s, a) in enumerate(seen):
+            for s2, b in seen[i + 1:]:
+                if min(a[2], b[2]) - max(a[0], b[0]) > 4 and min(a[3], b[3]) - max(a[1], b[1]) > 4:
+                    probs.append(f"{where}: '{s}' overlaps '{s2}'")
+    assert not probs, "\n" + "\n".join(probs)
+    for scene, phrase in cues:
+        assert phrase in sc.VO[scene]["vo"], (scene, phrase)
+
+
+def test_first_frame_is_visible():
+    """No fade-in from black: the title is complete on frame 0."""
+    sc.NOTES.clear()
+    sc.s00(S.background(0), 0.0, 14.0)
+    assert {"CSS Keyframes & Animation", "មេរៀនទី ១៥ · Lesson 15"} <= {s for s, _, k in sc.NOTES if k >= 1}
+
+
+def test_animation_follows_css():
+    """The box is where the browser would put it."""
+    for p, x, y, c in sc.STEPS:
+        assert sc.state(p)[:2] == (x, y) and sc.state(p)[2] == c, p
+    assert abs(sc.ease("ease", 0.5) - 0.8024) < 0.001 and abs(sc.ease("ease-in-out", 0.5) - 0.5) < 0.001 and abs(sc.ease("linear", 0.3) - 0.3) < 0.001
+    assert sc.play(3.9, delay=4)[2] is False and sc.play(4.1, delay=4)[2] is True
+    assert sc.play(5.1, count=1) == (1.0, 1, False)
+    assert sc.play(6.25)[:2] == (0.25, 2) and sc.play(1.25, direction="reverse")[0] == 0.75
+    assert sc.play(6.25, direction="alternate")[0] == 0.75 and sc.play(1.25, direction="alternate-reverse")[0] == 0.75
+
+
+def test_outputs():
+    import clean_theme as T
+    assert R.R.VO_DIR.parts[-5:] == ("maly1", "css", "lesson15", "keyframes", "vo") and R.R.XF == T.XF
+    assert R.out_path(False).name == "Lesson15_Keyframes_KH.mp4"
+    assert 300 < sum(DURS) < 390
+
+
+TESTS = [n for n in dir() if n.startswith("test_")]
+if __name__ == "__main__":
+    bad = 0
+    for n in sys.argv[1:] or TESTS:
+        try:
+            globals()[n]()
+        except Exception as e:
+            bad += 1
+            print("FAIL", n, repr(e) if not isinstance(e, AssertionError) else e, flush=True)
+    print(f"passed {len(sys.argv[1:] or TESTS) - bad}, failed {bad}")
+    sys.exit(1 if bad else 0)
