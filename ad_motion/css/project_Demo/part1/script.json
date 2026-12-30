@@ -5,7 +5,7 @@
     "chunk": 0,
     "vo": "សួស្តីអ្នកទាំងអស់គ្នា នៅក្នុងវីដេអូនេះ យើងនឹងបង្កើត Website មួយដែលមានឈ្មោះថា Portfolio ដោយប្រើប្រាស់ អេចធីអឹមអិល និង CSS។ យើងនឹងចាប់ផ្ដើមពីការរៀបចំ Project រហូតដល់ការកំណត់ Style ដំបូងសម្រាប់ Website របស់យើង។",
     "screen": "Show the final Portfolio Website preview · Display title 'Build a Portfolio Website with HTML & CSS' · Show HTML and CSS icons",
-    "keywords": [["Website", "Website"], ["Portfolio", "Portfolio"], ["អេច ធីអឹមអិល", "HTML"], ["CSS", "CSS"], ["Project", "Project"], ["Style", "Style"]]
+    "keywords": [["Website", "Website"], ["Portfolio", "Portfolio"], ["អេចធីអឹមអិល", "HTML"], ["CSS", "CSS"], ["Project", "Project"], ["Style", "Style"]]
   },
   {
     "id": "01",
@@ -75,9 +75,9 @@
     "id": "09",
     "scene": "html-structure",
     "chunk": 9,
-    "vo": "ឥឡូវនេះ យើងចូលមកកាន់ ហ្វាល់ Index ដត អេច ធីអឹមអិល។ ជាដំបូង យើងត្រូវបង្កើត Document Structure ដោយប្រើ Boilerplate ដែលរួមមាន DOCTYPE, អេច ធីអឹមអិល, Head និង Body។",
-    "screen": "Open index.html · Type ! and press Enter to generate HTML Boilerplate · Highlight DOCTYPE, html, head and body",
-    "keywords": [["ហ្វាល់", "File"], ["Index ដត អេច ធីអឹមអិល", "index.html"], ["អេច ធីអឹមអិល", "HTML"], ["Document Structure", "Document Structure"], ["Boilerplate", "Boilerplate"], ["DOCTYPE", "DOCTYPE"], ["Head", "Head"], ["Body", "Body"]]
+    "vo": "ឥឡូវនេះ យើងចូលមកកាន់ ហ្វាល់ Index ដត អេច ធីអឹមអិល។ ជាដំបូង យើងត្រូវបង្កើត Document Structure ដោយវាយសញ្ញាឧទាន រួចចុច Enter។ វានឹងបង្កើត Boilerplate ដែលរួមមាន ដុកថាយ, អេច ធីអឹមអិល, Head និង Body។",
+    "screen": "Open index.html · Type ! (សញ្ញាឧទាន) and press Enter to generate HTML Boilerplate · Highlight DOCTYPE, html, head and body",
+    "keywords": [["ហ្វាល់", "File"], ["Index ដត អេច ធីអឹមអិល", "index.html"], ["អេច ធីអឹមអិល", "HTML"], ["Document Structure", "Document Structure"], ["សញ្ញាឧទាន", "!"], ["Enter", "Enter"], ["Boilerplate", "Boilerplate"], ["ដុកថាយ", "DOCTYPE"], ["Head", "Head"], ["Body", "Body"]]
   },
   {
     "id": "10",
@@ -115,9 +115,9 @@
     "id": "14",
     "scene": "link-css",
     "chunk": 14,
-    "vo": "ដូច្នេះ ដើម្បីអាចកែប្រែ Style របស់ អេច ធីអឹមអិល បាន យើងត្រូវភ្ជាប់ ហ្វាល់ CSS របស់យើងទៅកាន់ អេច ធីអឹមអិល ជាមុនសិន។ នៅក្នុងផ្នែក Head យើងប្រើ Tag Link ហើយកំណត់ Attribute Rel ជា Stylesheet និង Href ទៅកាន់ ហ្វាល់ Style ដត CSS ដែលយើងបានបង្កើតពីមុន។",
+    "vo": "ដូច្នេះ ដើម្បីអាចកែប្រែ Style របស់ អេច ធីអឹមអិល បាន យើងត្រូវភ្ជាប់ ហ្វាល់ CSS របស់យើងទៅកាន់ អេច ធីអឹមអិល ជាមុនសិន។ នៅក្នុងផ្នែក Head យើងប្រើ Tag Link ហើយកំណត់ Attribute Rel ជា Stylesheet និង អេច រ៉េហ្វ ទៅកាន់ ហ្វាល់ Style ដត CSS ដែលយើងបានបង្កើតពីមុន។",
     "screen": "Return to index.html · Inside head add <link rel=\"stylesheet\" href=\"style.css\"> · Highlight href and style.css",
-    "keywords": [["Style", "Style"], ["អេច ធីអឹមអិល", "HTML"], ["ហ្វាល់", "File"], ["CSS", "CSS"], ["Head", "Head"], ["Tag Link", "Tag Link"], ["Attribute Rel", "Attribute Rel"], ["Stylesheet", "Stylesheet"], ["Href", "Href"], ["Style ដត CSS", "style.css"]]
+    "keywords": [["Style", "Style"], ["អេច ធីអឹមអិល", "HTML"], ["ហ្វាល់", "File"], ["CSS", "CSS"], ["Head", "Head"], ["Tag Link", "Tag Link"], ["Attribute Rel", "Attribute Rel"], ["Stylesheet", "Stylesheet"], ["អេច រ៉េហ្វ", "href"], ["Style ដត CSS", "style.css"]]
   },
   {
     "id": "15",

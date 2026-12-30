@@ -1,0 +1,67 @@
+---
+name: css-portfolio
+description: The "Build a Portfolio Website with HTML & CSS" video series in css/project_Demo/partN, one video per website section, all building towards the finished site in css/simple_project. Use whenever the user talks about the portfolio project, project_Demo, simple_project, part1 / part2 / part N, or a video on the Hero, About, Skills or Footer section, or asks to check, build, continue or render one of these parts.
+---
+
+# Portfolio website series (CSS project videos)
+
+CLAUDE.md holds the rules and wins over this file. The `khmer-video` skill holds the order of work (script, scenes, review,
+voice, render). This skill holds only what is special about this series.
+
+## Where things are
+- `css/simple_project/` = the FINISHED website, made by the user: `index.html`, `styles.css`, `images/`. Never change it
+  without the user's OK.
+- `css/project_Demo/partN/script.json` = the script of each video, written by the user.
+
+## Start every part like this
+1. Read `simple_project/index.html` and `styles.css` again: the user may have changed them.
+2. Take fresh pictures and look at them (from `ad_motion/`, saved in the folder you name, outside `simple_project`):
+   `../.venv/Scripts/python css/.claude/skills/css-portfolio/scripts/shots.py <out folder>`
+   -> full page + each section at desktop, tablet and mobile size. It also prints the page title and section sizes.
+   The Footer icons come from the internet (Font Awesome); offline they are missing.
+3. Read that part's `script.json`, compare it with the real code, and tell the user what differs. Do not fix it silently.
+
+## The parts
+| Part | Video | State of the website at the end |
+|---|---|---|
+| 1 | Project setup (video done 2026-12-30, 5:11) | White "Welcome to My Portfolio" at the top left of a midnightblue page |
+| 2 | Hero section (script checked 2026-12-30, waiting for the user's OK) | Name, text, button, round photo, blue tech background |
+| then | About section | Photo, "About Me", 3 cards: Experience, Projects, Client |
+| then | Skills section | "Technical Excellence", 3 cards: HTML, CSS, Javascript |
+| then | Footer section | Name, 3 social icons, copyright |
+
+The user said "one video per section" (2026-12-30). Parts 1 and 2 have scripts.
+The part 2 script ends with "next video: Responsive Design" (tablet + mobile), so a responsive video comes before About; check with the user.
+
+## Rules for the scenes
+- Show only what has been built up to that moment. The finished website appears only as a preview (opening, next lesson).
+- Finished-site previews use real pictures from `shots.py`, not a drawing of the site.
+- Code on screen is the user's real code for that section, in the same order as the voice explains it. After new code,
+  show its result in the browser.
+- Same look as CSS lessons 11-16: motion style 1 `clean`, Maly `tutorial`, 16:9. Package to copy: `css/project_Demo/part1/`
+  (`portfolio1_scenes.py`: `vscode`, `editor`, `browser` with a tab, `part` = the real site scrolled, `result` = page states, `files`, `key`).
+  Its helpers come from lessons 1-16, so keep those.
+- `partN/make_assets.py` takes the real browser pictures (finished site + the page after each step) into `assets/site/` (not in git).
+- Voice files: `voices/maly1/css/project_demo/partN/vo`. The user's own screen recordings of the parts (`~/Downloads/part1.mp4`,
+  `part2.mp4`) show the real order of the steps: look at them first.
+- Screen text is English with only a few small Khmer lines; no emoji or "!" in the voice text.
+- Edit `script.json` directly, no `_v1` copies. "Check the script" means the script only, no scenes.
+- Output: `CSS/Portfolio/PartN/Portfolio_PartN_KH.mp4` (chosen by Claude for part 1; the user may rename it).
+
+## Differences seen on 2026-12-30 (check again, they may be fixed)
+- CSS file: project `styles.css`, part 1 script `style.css`.
+- Image folder: project `images`, part 1 script `Image`.
+- Page title: none in the project, `My Portfolio` in part 1.
+- Skill cards all say 95%, but the bars are 95%, 90% and 85%. `make_assets.py` writes the bar's number in the picture only
+  (the user's own recording also shows 95 / 90 / 85); the project file is not changed.
+- Part 1 on screen follows the script: `style.css`, `Image`, `My Portfolio`.
+
+- Part 2 script `screen` against the project: overlay 0.6 (project 0.5), name shadow 0.7 (project 0.4), photo border
+  `rgb(0, 191, 255)` (project `rgba(56, 189, 248, 0.3)`). The voice says no numbers for these, so either works. User asked, no answer yet.
+
+## Spoken forms (part 2, new ones marked *)
+`.btn` = ប៊ី ធី អិន*, `src` = អេស អរ ស៊ី*, `100vh` = មួយរយ វី អេច*, `h4` = អេចបួន, `img-profile` = Image-profile*,
+`max-width` = ម៉ាក់ វីត, px = ភីកសែល, 1.6 = មួយក្បៀសប្រាំមួយ. The name on the site is Heng Rotha.
+
+## After each part
+Update the table and the "not decided" / "differences" notes here, so the next part starts from the right place.
