@@ -1,0 +1,178 @@
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា នៅក្នុងវីដេអូនេះ យើងនឹងបង្កើត Website មួយដែលមានឈ្មោះថា Portfolio ដោយប្រើប្រាស់ អេចធីអឹមអិល និង CSS។ យើងនឹងចាប់ផ្ដើមពីការរៀបចំ Project រហូតដល់ការកំណត់ Style ដំបូងសម្រាប់ Website របស់យើង។",
+    "screen": "Show the final Portfolio Website preview · Display title 'Build a Portfolio Website with HTML & CSS' · Show HTML and CSS icons",
+    "keywords": [["Website", "Website"], ["Portfolio", "Portfolio"], ["អេច ធីអឹមអិល", "HTML"], ["CSS", "CSS"], ["Project", "Project"], ["Style", "Style"]]
+  },
+  {
+    "id": "01",
+    "scene": "website-overview",
+    "chunk": 1,
+    "vo": "ជាដំបូង យើងមកមើលរូបរាង Website ដែលយើងនឹងបង្កើតទាំងអស់គ្នា។ នៅក្នុង Website នេះ យើងបានបែងចែកជា បួន Section ផ្សេងៗគ្នា។",
+    "screen": "Show the full Portfolio Website preview · Highlight each section from top to bottom",
+    "keywords": [["Website", "Website"], ["Section", "Section"]]
+  },
+  {
+    "id": "02",
+    "scene": "website-sections",
+    "chunk": 2,
+    "vo": "Section ទីមួយ គឺ Hero Section សម្រាប់បង្ហាញព័ត៌មានណែនាំខ្លួនដំបូង។ Section ទីពីរ គឺ About Section សម្រាប់បង្ហាញព័ត៌មានអំពីខ្លួនយើង។ Section ទីបី គឺ Skills Section សម្រាប់បង្ហាញជំនាញផ្សេងៗ ហើយ Section ទីបួន គឺ Footer Section ដែលស្ថិតនៅផ្នែកខាងក្រោមនៃ Website។",
+    "screen": "Highlight Hero Section · Highlight About Section · Highlight Skills Section · Highlight Footer Section · Show each section label",
+    "keywords": [["Section", "Section"], ["Hero Section", "Hero Section"], ["About Section", "About Section"], ["Skills Section", "Skills Section"], ["Footer Section", "Footer Section"], ["Website", "Website"]]
+  },
+  {
+    "id": "03",
+    "scene": "responsive-preview",
+    "chunk": 3,
+    "vo": "ក្រៅពីនេះ យើងក៏នឹងធ្វើ Responsive Design ផងដែរ ដើម្បីឱ្យ Website របស់យើងអាចបង្ហាញបានស្អាតនៅលើ Screen ទំហំផ្សេងៗ ដូចជា Desktop, Tablet និង Mobile។ នៅពេលប្ដូរទៅជា Tablet ឬ Mobile នោះ Layout របស់ Section នីមួយៗក៏នឹងផ្លាស់ប្ដូរទៅតាមទំហំ Screen ផងដែរ។",
+    "screen": "Show Desktop Portfolio preview · Resize browser to Tablet · Resize to Mobile · Highlight how each section layout changes",
+    "keywords": [["Responsive Design", "Responsive Design"], ["Website", "Website"], ["Screen", "Screen"], ["Desktop", "Desktop"], ["Tablet", "Tablet"], ["Mobile", "Mobile"], ["Layout", "Layout"], ["Section", "Section"]]
+  },
+  {
+    "id": "04",
+    "scene": "open-vscode",
+    "chunk": 4,
+    "vo": "អញ្ចឹង ឥឡូវនេះ យើងចូលមកកាន់កម្មវិធី Visual Studio Code ឬ VS Code ដើម្បីចាប់ផ្ដើមរៀបចំ និង Build Project Portfolio របស់យើង។",
+    "screen": "Transition to VS Code · Show empty editor window · Display title 'Project Setup'",
+    "keywords": [["Visual Studio Code", "Visual Studio Code"], ["VS Code", "VS Code"], ["Build Project Portfolio", "Build Project Portfolio"]]
+  },
+  {
+    "id": "05",
+    "scene": "project-folder",
+    "chunk": 5,
+    "vo": "នៅពេលដែលយើងបើក VS Code មកដំបូង យើងនឹងឃើញថា មិនទាន់មាន Project ណាមួយនៅក្នុងនេះទេ។ ដូច្នេះ យើងត្រូវរៀបចំ Folder Project របស់យើងជាមុនសិន។ នៅទីនេះ យើងមាន Folder មួយឈ្មោះថា Portfolio ហើយនៅខាងក្នុងមាន Folder មួយទៀតឈ្មោះថា Image។",
+    "screen": "Show the Portfolio project folder · Expand the Image folder in File Explorer",
+    "keywords": [["VS Code", "VS Code"], ["Project", "Project"], ["Folder Project", "Folder Project"], ["Folder", "Folder"], ["Portfolio", "Portfolio"], ["Image", "Image"]]
+  },
+  {
+    "id": "06",
+    "scene": "project-images",
+    "chunk": 6,
+    "vo": "នៅក្នុង Folder Image នេះ យើងបានដាក់រូបភាពចំនួនពីរ ដែលយើងនឹងយកទៅប្រើប្រាស់នៅក្នុង Website របស់យើងនៅពេលក្រោយ។",
+    "screen": "Open the Image folder · Show two image files · Preview both images",
+    "keywords": [["Folder Image", "Folder Image"], ["Website", "Website"]]
+  },
+  {
+    "id": "07",
+    "scene": "import-project",
+    "chunk": 7,
+    "vo": "ឥឡូវនេះ យើងយក Folder Portfolio នេះ មកបើកនៅក្នុង VS Code ដោយជ្រើសរើស Open Folder រួចជ្រើសរើស Folder Portfolio របស់យើង។ បន្ទាប់ពីបើករួច យើងនឹងឃើញ Folder Image និងរូបភាពទាំងពីរដែលបានរៀបចំទុកពីមុន។",
+    "screen": "VS Code · Click File → Open Folder · Select Portfolio folder · Show Explorer sidebar with Image folder and two images",
+    "keywords": [["Folder Portfolio", "Folder Portfolio"], ["VS Code", "VS Code"], ["Open Folder", "Open Folder"], ["Folder Image", "Folder Image"]]
+  },
+  {
+    "id": "08",
+    "scene": "create-files",
+    "chunk": 8,
+    "vo": "បន្ទាប់មក ដើម្បីចាប់ផ្ដើមសរសេរ Code យើងត្រូវបង្កើត ហ្វាល់ ចំនួនពីរ។ ទីមួយ គឺ Index ដត អេច ធីអឹមអិល សម្រាប់សរសេរ Structure របស់ Website។ ទីពីរ គឺ Style ដត CSS សម្រាប់សរសេរ CSS ដើម្បីកំណត់ Style ឱ្យ Website របស់យើង។",
+    "screen": "Create index.html · Create style.css · Show project structure: Portfolio / Image / index.html / style.css",
+    "keywords": [["Code", "Code"], ["ហ្វាល់", "File"], ["Index ដត អេច ធីអឹមអិល", "index.html"], ["Structure", "Structure"], ["Website", "Website"], ["Style ដត CSS", "style.css"], ["Style", "Style"], ["CSS", "CSS"]]
+  },
+  {
+    "id": "09",
+    "scene": "html-structure",
+    "chunk": 9,
+    "vo": "ឥឡូវនេះ យើងចូលមកកាន់ ហ្វាល់ Index ដត អេច ធីអឹមអិល។ ជាដំបូង យើងត្រូវបង្កើត Document Structure ដោយប្រើ Boilerplate ដែលរួមមាន DOCTYPE, អេច ធីអឹមអិល, Head និង Body។",
+    "screen": "Open index.html · Type ! and press Enter to generate HTML Boilerplate · Highlight DOCTYPE, html, head and body",
+    "keywords": [["ហ្វាល់", "File"], ["Index ដត អេច ធីអឹមអិល", "index.html"], ["អេច ធីអឹមអិល", "HTML"], ["Document Structure", "Document Structure"], ["Boilerplate", "Boilerplate"], ["DOCTYPE", "DOCTYPE"], ["Head", "Head"], ["Body", "Body"]]
+  },
+  {
+    "id": "10",
+    "scene": "html-title",
+    "chunk": 10,
+    "vo": "នៅក្នុងផ្នែក Head យើងនឹងឃើញ Tag Title។ នៅត្រង់នេះ យើងប្ដូរឈ្មោះ Title ទៅជា My Portfolio ដើម្បីឱ្យឈ្មោះ Website របស់យើងបង្ហាញនៅលើ Browser Tab។",
+    "screen": "Highlight <title>Document</title> · Change it to <title>My Portfolio</title> · Show browser tab title",
+    "keywords": [["Head", "Head"], ["Tag Title", "Tag Title"], ["Title", "Title"], ["My Portfolio", "My Portfolio"], ["Website", "Website"], ["Browser Tab", "Browser Tab"]]
+  },
+  {
+    "id": "11",
+    "scene": "first-html-element",
+    "chunk": 11,
+    "vo": "បន្ទាប់មក នៅក្នុងផ្នែក Body យើងសាកល្បងបង្កើត Paragraph មួយ ដោយប្រើ Tag P ហើយសរសេរអក្សរថា Welcome to My Portfolio។ នេះគឺជា Content ដំបូងដែលយើងនឹងបង្ហាញនៅលើ Website របស់យើង។",
+    "screen": "Inside body · Type <p>Welcome to My Portfolio</p> · Highlight paragraph element",
+    "keywords": [["Body", "Body"], ["Paragraph", "Paragraph"], ["Tag P", "Tag P"], ["Welcome to My Portfolio", "Welcome to My Portfolio"], ["Content", "Content"], ["Website", "Website"]]
+  },
+  {
+    "id": "12",
+    "scene": "run-html",
+    "chunk": 12,
+    "vo": "ឥឡូវនេះ យើង Run Website របស់យើង ដោយប្រើ Extension ឈ្មោះ Live Server ដើម្បីសាកល្បងមើល។ យើងឃើញថា អក្សរ Welcome to My Portfolio បានបង្ហាញនៅលើ Browser រួចហើយ។",
+    "screen": "Open index.html in browser using Live Server · Show 'Welcome to My Portfolio' on the page",
+    "keywords": [["Run Website", "Run Website"], ["Extension", "Extension"], ["Live Server", "Live Server"], ["Welcome to My Portfolio", "Welcome to My Portfolio"], ["Browser", "Browser"]]
+  },
+  {
+    "id": "13",
+    "scene": "browser-default-spacing",
+    "chunk": 13,
+    "vo": "ប៉ុន្តែ យើងសង្កេតឃើញថា Website របស់យើងមានចន្លោះនៅជុំវិញ Content ដូចជា ខាងលើ ខាងក្រោម ខាងឆ្វេង និងខាងស្ដាំ។ ចន្លោះទាំងនេះ គឺមកពី Default Margin និង Padding ដែល Browser កំណត់ឱ្យ Elements មួយចំនួនដោយស្វ័យប្រវត្តិ។",
+    "screen": "Show browser page with default paragraph spacing · Highlight the whitespace around the content · Display label 'Default Margin'",
+    "keywords": [["Website", "Website"], ["Content", "Content"], ["Default Margin", "Default Margin"], ["Padding", "Padding"], ["Browser", "Browser"], ["Elements", "Elements"]]
+  },
+  {
+    "id": "14",
+    "scene": "link-css",
+    "chunk": 14,
+    "vo": "ដូច្នេះ ដើម្បីអាចកែប្រែ Style របស់ អេច ធីអឹមអិល បាន យើងត្រូវភ្ជាប់ ហ្វាល់ CSS របស់យើងទៅកាន់ អេច ធីអឹមអិល ជាមុនសិន។ នៅក្នុងផ្នែក Head យើងប្រើ Tag Link ហើយកំណត់ Attribute Rel ជា Stylesheet និង Href ទៅកាន់ ហ្វាល់ Style ដត CSS ដែលយើងបានបង្កើតពីមុន។",
+    "screen": "Return to index.html · Inside head add <link rel=\"stylesheet\" href=\"style.css\"> · Highlight href and style.css",
+    "keywords": [["Style", "Style"], ["អេច ធីអឹមអិល", "HTML"], ["ហ្វាល់", "File"], ["CSS", "CSS"], ["Head", "Head"], ["Tag Link", "Tag Link"], ["Attribute Rel", "Attribute Rel"], ["Stylesheet", "Stylesheet"], ["Href", "Href"], ["Style ដត CSS", "style.css"]]
+  },
+  {
+    "id": "15",
+    "scene": "css-reset",
+    "chunk": 15,
+    "vo": "បន្ទាប់មក យើងចូលទៅកាន់ ហ្វាល់ Style ដត CSS ដើម្បីចាប់ផ្ដើមកំណត់ Style។ ជាដំបូង យើងប្រើ Universal Selector ដែលសរសេរដោយសញ្ញាផ្កាយ ដើម្បីជ្រើសរើស Elements ទាំងអស់នៅក្នុង Page។ បន្ទាប់មក យើងកំណត់ Margin និង Padding ឱ្យស្មើនឹងសូន្យ ដើម្បីដកចន្លោះលំនាំដើមចេញ។",
+    "screen": "Open style.css · Type * { margin: 0; padding: 0; } · Highlight the universal selector and both properties",
+    "keywords": [["ហ្វាល់", "File"], ["Style ដត CSS", "style.css"], ["Style", "Style"], ["Universal Selector", "Universal Selector"], ["Elements", "Elements"], ["Page", "Page"], ["Margin", "Margin"], ["Padding", "Padding"]]
+  },
+  {
+    "id": "16",
+    "scene": "box-sizing",
+    "chunk": 16,
+    "vo": "នៅក្នុង Universal Selector ដដែល យើងក៏កំណត់ Box Sizing ឱ្យស្មើនឹង Border Box ផងដែរ។ វាជួយឱ្យការគណនាទំហំរបស់ Element កាន់តែងាយស្រួល ព្រោះ Padding និង Border ត្រូវបានរាប់បញ្ចូលនៅក្នុង វីត និង ហៃ ដែលយើងបានកំណត់។",
+    "screen": "Add box-sizing: border-box; · Show a simple box model diagram · Highlight content, padding and border",
+    "keywords": [["Universal Selector", "Universal Selector"], ["Box Sizing", "Box Sizing"], ["Border Box", "Border Box"], ["Border", "Border"], ["Element", "Element"], ["Padding", "Padding"], ["វីត", "Width"], ["ហៃ", "Height"]]
+  },
+  {
+    "id": "17",
+    "scene": "body-styling",
+    "chunk": 17,
+    "vo": "បន្ទាប់មក យើងកំណត់ Style ទៅលើ Body របស់ Website។ ដំបូង យើងកំណត់ Font Family ដោយប្រើ Sans-serif ដើម្បីកំណត់ប្រភេទអក្សរ។ បន្ទាប់មក យើងកំណត់ Background Color ឱ្យជា Midnight Blue ដើម្បីប្ដូរពណ៌ផ្ទៃខាងក្រោយ។",
+    "screen": "Add body selector · Type font-family: sans-serif; · Type background-color: midnightblue; · Highlight each CSS property",
+    "keywords": [["Style", "Style"], ["Body", "Body"], ["Website", "Website"], ["Font Family", "Font Family"], ["Sans-serif", "Sans-serif"], ["Background Color", "Background Color"], ["Midnight Blue", "Midnight Blue"]]
+  },
+  {
+    "id": "18",
+    "scene": "text-color",
+    "chunk": 18,
+    "vo": "ចុងក្រោយ យើងកំណត់ Color ឱ្យជា White ដើម្បីប្ដូរពណ៌អក្សរទាំងអស់នៅក្នុង Body ទៅជាពណ៌ស។",
+    "screen": "Add color: white; inside body selector · Highlight the color property · Show white text on midnight blue background",
+    "keywords": [["Color", "Color"], ["White", "White"], ["Body", "Body"]]
+  },
+  {
+    "id": "19",
+    "scene": "final-preview",
+    "chunk": 19,
+    "vo": "ឥឡូវនេះ យើងត្រឡប់មកមើលលទ្ធផលនៅលើ Browser វិញ។ យើងឃើញថា អក្សររបស់យើងបានប្ដូរទៅជាពណ៌ស ហើយ Background ក៏បានប្ដូរទៅជាពណ៌ Midnight Blue ផងដែរ។ ចំណែកឯចន្លោះជុំវិញ Page ក៏ត្រូវបានដកចេញ ដោយសារយើងបានកំណត់ Margin និង Padding ឱ្យស្មើនឹងសូន្យ។",
+    "screen": "Refresh browser · Show final result with white text on midnight blue background · Highlight that the page starts at the top-left corner",
+    "keywords": [["Browser", "Browser"], ["Background", "Background"], ["Midnight Blue", "Midnight Blue"], ["Page", "Page"], ["Margin", "Margin"], ["Padding", "Padding"]]
+  },
+  {
+    "id": "20",
+    "scene": "lesson-summary",
+    "chunk": 20,
+    "vo": "អញ្ចឹង សម្រាប់វីដេអូនេះ យើងបានបញ្ចប់ការរៀបចំ Project Portfolio របស់យើងហើយ។ យើងបានបង្កើត ហ្វាល់ អេច ធីអឹមអិល និង ហ្វាល់ CSS ភ្ជាប់ CSS ទៅកាន់ អេច ធីអឹមអិល ហើយក៏បានកំណត់ Style ដំបូងៗសម្រាប់ Website របស់យើងផងដែរ។",
+    "screen": "Show final project folder structure · Show index.html and style.css side by side · Display 'Project Setup Completed'",
+    "keywords": [["Project Portfolio", "Project Portfolio"], ["ហ្វាល់", "File"], ["អេច ធីអឹមអិល", "HTML"], ["CSS", "CSS"], ["Style", "Style"], ["Website", "Website"]]
+  },
+  {
+    "id": "21",
+    "scene": "outro",
+    "chunk": 21,
+    "vo": "វីដេអូនេះ មានត្រឹមការរៀបចំ Project ប៉ុណ្ណឹងសិន។ នៅក្នុងវីដេអូបន្ទាប់ យើងនឹងចាប់ផ្ដើមបង្កើត Hero Section ដើម្បីធ្វើឱ្យ Portfolio Website របស់យើងកាន់តែស្អាត និងទាក់ទាញ។ សូមអរគុណសម្រាប់ការទស្សនា ហើយជួបគ្នានៅវីដេអូបន្ទាប់។",
+    "screen": "Show upcoming Hero Section preview · Display 'Next Lesson: Build Hero Section' · Fade out",
+    "keywords": [["Project", "Project"], ["Hero Section", "Hero Section"], ["Portfolio Website", "Portfolio Website"]]
+  }
+]

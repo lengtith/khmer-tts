@@ -3,17 +3,17 @@
     "id": "00",
     "scene": "hook",
     "chunk": 0,
-    "vo": "សួស្តីអ្នកទាំងអស់គ្នា តើអ្នកធ្លាប់សរសេរ CSS ដែលមាន Code ច្រើន ហើយពិបាកអាន ឬពិបាកកែប្រែដែរឬទេ? ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី CSS Best Practices ឬវិធីល្អៗក្នុងការសរសេរ CSS ឱ្យមានរបៀបរៀបរយ ស្អាត និងងាយស្រួលថែទាំ។",
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា តើអ្នកធ្លាប់សរសេរ CSS ដែលមាន Code ច្រើន ហើយពិបាកអាន ឬពិបាកកែប្រែដែរឬទេ? ក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី CSS Best ព្រែកធីស ឬវិធីល្អៗក្នុងការសរសេរ CSS ឱ្យមានរបៀបរៀបរយ ស្អាត និងងាយស្រួលថែទាំ។",
     "screen": "Show a messy CSS code editor with crowded code · Transition to a clean and organized CSS editor · Display title 'CSS Best Practices'",
-    "keywords": [["CSS", "CSS"], ["Code", "Code"], ["CSS Best Practices", "CSS Best Practices"]]
+    "keywords": [["CSS", "CSS"], ["Code", "Code"], ["CSS Best ព្រែកធីស", "CSS Best Practices"]]
   },
   {
     "id": "01",
     "scene": "introduction",
     "chunk": 1,
-    "vo": "CSS Best Practices គឺជាវិធីល្អៗក្នុងការសរសេរ និងរៀបចំ CSS Code។ ប្រសិនបើយើងមិនរៀបចំ Code ឱ្យបានល្អទេ វានឹងរញ៉េរញ៉ៃ ពិបាកអាន និងពិបាកកែប្រែនៅពេលក្រោយ។ ដូច្នេះ យើងគួរអនុវត្តតាមវិធីទាំងនេះ ដើម្បីឱ្យ Code របស់យើងមានគុណភាពល្អ។",
+    "vo": "CSS Best ព្រែកធីស គឺជាវិធីល្អៗក្នុងការសរសេរ និងរៀបចំ CSS Code។ ប្រសិនបើយើងមិនរៀបចំ Code ឱ្យបានល្អទេ វានឹងរញ៉េរញ៉ៃ ពិបាកអាន និងពិបាកកែប្រែនៅពេលក្រោយ។ ដូច្នេះ យើងគួរអនុវត្តតាមវិធីទាំងនេះ ដើម្បីឱ្យ Code របស់យើងមានគុណភាពល្អ។",
     "screen": "Show messy CSS code with warning icons · Show developer struggling to find code · Transition to organized CSS code with check marks",
-    "keywords": [["CSS Best Practices", "CSS Best Practices"], ["CSS Code", "CSS Code"], ["Code", "Code"]]
+    "keywords": [["CSS Best ព្រែកធីស", "CSS Best Practices"], ["CSS Code", "CSS Code"], ["Code", "Code"]]
   },
   {
     "id": "02",
@@ -59,9 +59,9 @@
     "id": "07",
     "scene": "good-naming-example",
     "chunk": 7,
-    "vo": "យើងគួរប្រើឈ្មោះដែលមានអត្ថន័យច្បាស់លាស់ ដូចជា Header Title ដែលមានន័យថា ចំណងជើងនៅក្នុង Header។ ពេលឃើញឈ្មោះនេះ យើងដឹងភ្លាមថាវាប្រើសម្រាប់អ្វី។ ដូច្នេះ យើងគួរជ្រើសរើសឈ្មោះ Class ដែលងាយយល់ និងប្រាប់ពីតួនាទីរបស់ Element។",
+    "vo": "យើងគួរប្រើឈ្មោះដែលមានអត្ថន័យច្បាស់លាស់ ដូចជា Header។ Title ដែលមានន័យថា ចំណងជើងនៅក្នុង Header។ ពេលឃើញឈ្មោះនេះ យើងដឹងភ្លាមថាវាប្រើសម្រាប់អ្វី។ ដូច្នេះ យើងគួរជ្រើសរើសឈ្មោះ Class ដែលងាយយល់ និងប្រាប់ពីតួនាទីរបស់ Element។",
     "screen": "Show .a1 (red cross) and .header-title (green check) side by side · Highlight .header-title in green · Display a simple Header containing a Title · Show CSS example .header-title { color: red; }",
-    "keywords": [["Header Title", "Header Title"], ["Header", "Header"], ["Class", "Class"], ["Element", "Element"]]
+    "keywords": [["Title", "Title"], ["Header", "Header"], ["Class", "Class"], ["Element", "Element"]]
   },
   {
     "id": "08",
@@ -115,7 +115,7 @@
     "id": "14",
     "scene": "shorthand-values",
     "chunk": 14,
-    "vo": "សូមចងចាំថា Margin Shorthand អាចមានតម្លៃពីមួយ រហូតដល់បួន។ បើយើងដាក់តម្លៃបួន វារៀងតាមលំដាប់ គឺ លើ ស្ដាំ ក្រោម និងឆ្វេង ដូចដែលយើងបានសិក្សារួចហើយនៅក្នុងមេរៀន Box Model។",
+    "vo": "សូមចងចាំថា Margin Shorthand អាចមានតម្លៃពីមួយ រហូតដល់បួន។ បើយើងដាក់តម្លៃបួន វារៀងតាមលំដាប់ គឺ លើ។ ស្ដាំ។ ក្រោម។ និងឆ្វេង ដូចដែលយើងបានសិក្សារួចហើយនៅក្នុងមេរៀន Box Model។",
     "screen": "Display four CSS shorthand patterns: margin: 10px; · margin: 10px 20px; · margin: 10px 20px 30px; · margin: 10px 20px 30px 40px; · Animate arrows showing top, right, bottom and left",
     "keywords": [["Margin Shorthand", "Margin Shorthand"], ["Box Model", "Box Model"]]
   },
@@ -147,9 +147,9 @@
     "id": "18",
     "scene": "summary",
     "chunk": 18,
-    "vo": "សរុបមកវិញ CSS Best Practices ជួយឱ្យយើងសរសេរ CSS បានកាន់តែល្អ។ យើងត្រូវរៀបចំ Code ឱ្យស្អាត ដាក់ឈ្មោះ Class និង ID ឱ្យមានអត្ថន័យ ជៀសវាងកំហុសដែលជួបញឹកញាប់ ប្រើ Shorthand ឱ្យបានត្រឹមត្រូវ និងបែងចែក CSS File ធំៗជា Section ឱ្យបានច្បាស់លាស់។",
+    "vo": "សរុបមកវិញ CSS Best ព្រែកធីស ជួយឱ្យយើងសរសេរ CSS បានកាន់តែល្អ។ យើងត្រូវរៀបចំ Code ឱ្យស្អាត ដាក់ឈ្មោះ Class និង ID ឱ្យមានអត្ថន័យ ជៀសវាងកំហុសដែលជួបញឹកញាប់ ប្រើ Shorthand ឱ្យបានត្រឹមត្រូវ និងបែងចែក CSS ហ្វាល់ ធំៗជា Section ឱ្យបានច្បាស់លាស់។",
     "screen": "Display a checklist of the four main topics: Clean and Organized CSS · Naming Conventions · Avoiding Common Mistakes · Structuring Large CSS Files",
-    "keywords": [["CSS Best Practices", "CSS Best Practices"], ["CSS", "CSS"], ["Code", "Code"], ["Class", "Class"], ["ID", "ID"], ["Shorthand", "Shorthand"], ["CSS File", "CSS File"], ["Section", "Section"]]
+    "keywords": [["CSS Best ព្រែកធីស", "CSS Best Practices"], ["CSS", "CSS"], ["Code", "Code"], ["Class", "Class"], ["ID", "ID"], ["Shorthand", "Shorthand"], ["CSS ហ្វាល់", "CSS File"], ["Section", "Section"]]
   },
   {
     "id": "19",

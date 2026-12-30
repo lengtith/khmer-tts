@@ -27,7 +27,7 @@
     "id": "03",
     "scene": "transition-html",
     "chunk": 3,
-    "vo": "នៅក្នុង Code អេច ធី អឹម អិល របស់យើង មាន Div មួយ ដែលមាន Class ឈ្មោះថា Box។ នៅក្នុង CSS យើងបានកំណត់ឱ្យវាមានទទឹង ពីររយ ភីកសែល កម្ពស់ ពីររយ ភីកសែល និងមាន Background ពណ៌ក្រហម។",
+    "vo": "នៅក្នុង Code អេច ធីអឹមអិល របស់យើង មាន Div មួយ ដែលមាន Class ឈ្មោះថា Box។ នៅក្នុង CSS យើងបានកំណត់ឱ្យវាមានទទឹង ពីររយ ភីកសែល កម្ពស់ ពីររយ ភីកសែល និងមាន Background ពណ៌ក្រហម។",
     "screen": "Show HTML: <div class=\"box\"></div> · Show CSS width: 200px; height: 200px; background: red;",
     "keywords": [["Code", "Code"], ["Div", "Div"], ["Class", "Class"], ["Box", "Box"], ["CSS", "CSS"], ["Background", "Background"]]
   },
@@ -43,9 +43,9 @@
     "id": "05",
     "scene": "transition-problem",
     "chunk": 5,
-    "vo": "ឥឡូវនេះ យើងសាកល្បង Hover លើ Box។ យើងឃើញថា ទំហំ និងពណ៌របស់វាប្ដូរភ្លាមៗ មិនមានចលនារលូនទេ។ ដូច្នេះ យើងចង់ឱ្យវាប្ដូរបន្តិចម្ដងៗ ដើម្បីឱ្យមើលទៅ Smooth ជាងមុន។",
+    "vo": "ឥឡូវនេះ យើងសាកល្បង Hover លើ Box។ យើងឃើញថា ទំហំ និងពណ៌របស់វាប្ដូរភ្លាមៗ មិនប្ដូរដោយរលូនទេ។ ដូច្នេះ យើងចង់ឱ្យវាប្ដូរបន្តិចម្ដងៗ ដោយរលូនជាងមុន។",
     "screen": "Repeat hover interaction · Show instant jump · Add question: How to make it smooth?",
-    "keywords": [["Hover", "Hover"], ["Box", "Box"], ["Smooth", "Smooth"]]
+    "keywords": [["Hover", "Hover"], ["Box", "Box"]]
   },
   {
     "id": "06",
@@ -67,9 +67,9 @@
     "id": "08",
     "scene": "transition-property",
     "chunk": 8,
-    "vo": "ទីមួយ គឺ Transition-property ដែលប្រើសម្រាប់កំណត់ថា Property ណាខ្លះត្រូវមានចលនា។ ឧទាហរណ៍ យើងកំណត់ Background-color, Width និង Height។ តម្លៃ Default របស់វាគឺ All។ មានន័យថា គ្រប់ Property ដែលអាចធ្វើ Transition បាន នឹងមានចលនាទាំងអស់។",
+    "vo": "ទីមួយ គឺ Transition-property ដែលប្រើសម្រាប់កំណត់ថា Property ណាខ្លះត្រូវមានចលនា។ ឧទាហរណ៍ យើងកំណត់ Background-color, វីត និង ហៃ។ តម្លៃ Default របស់វាគឺ All។ មានន័យថា គ្រប់ Property ដែលអាចធ្វើ Transition បាន នឹងមានចលនាទាំងអស់។",
     "screen": "Show CSS: transition-property: background-color, width, height; · Highlight each property · Show all keyword",
-    "keywords": [["Transition-property", "Transition-property"], ["Property", "Property"], ["Background-color", "Background-color"], ["Width", "Width"], ["Height", "Height"], ["Default", "Default"], ["All", "All"], ["Transition", "Transition"]]
+    "keywords": [["Transition-property", "Transition-property"], ["Property", "Property"], ["Background-color", "Background-color"], ["វីត", "Width"], ["ហៃ", "Height"], ["Default", "Default"], ["All", "All"], ["Transition", "Transition"]]
   },
   {
     "id": "09",
@@ -139,9 +139,9 @@
     "id": "17",
     "scene": "transition-complete-code",
     "chunk": 17,
-    "vo": "ឥឡូវនេះ យើងប្រើ Property ទាំងបួនរួមគ្នា។ យើងកំណត់ Transition-property ជា Background-color, Width និង Height។ បន្ទាប់មក យើងកំណត់ Transition-duration សូន្យក្បៀសប្រាំ វិនាទី និង Transition-delay សូន្យក្បៀសបី វិនាទី។ ចុងក្រោយ យើងកំណត់ Transition-timing-function ជា Ease-in-out។",
+    "vo": "ឥឡូវនេះ យើងប្រើ Property ទាំងបួនរួមគ្នា។ យើងកំណត់ Transition-property ជា Background-color, វីត និង ហៃ។ បន្ទាប់មក យើងកំណត់ Transition-duration សូន្យក្បៀសប្រាំ វិនាទី និង Transition-delay សូន្យក្បៀសបី វិនាទី។ ចុងក្រោយ យើងកំណត់ Transition-timing-function ជា Ease-in-out។",
     "screen": "Show complete CSS code: transition-property: background-color, width, height; transition-duration: 0.5s; transition-delay: 0.3s; transition-timing-function: ease-in-out;",
-    "keywords": [["Property", "Property"], ["Transition-property", "Transition-property"], ["Background-color", "Background-color"], ["Width", "Width"], ["Height", "Height"], ["Transition-duration", "Transition-duration"], ["Transition-delay", "Transition-delay"], ["Transition-timing-function", "Transition-timing-function"], ["Ease-in-out", "Ease-in-out"]]
+    "keywords": [["Property", "Property"], ["Transition-property", "Transition-property"], ["Background-color", "Background-color"], ["វីត", "Width"], ["ហៃ", "Height"], ["Transition-duration", "Transition-duration"], ["Transition-delay", "Transition-delay"], ["Transition-timing-function", "Transition-timing-function"], ["Ease-in-out", "Ease-in-out"]]
   },
   {
     "id": "18",
@@ -179,9 +179,9 @@
     "id": "22",
     "scene": "transform-scale",
     "chunk": 22,
-    "vo": "ដំបូង គឺ Scale ដែលប្រើសម្រាប់ពង្រីក ឬបង្រួម Element។ យើងលុប Width និង Height នៅក្នុង Hover ចោល ហើយប្រើ Transform Scale វិញ។ តម្លៃ Default របស់ Scale គឺ មួយ។ បើតម្លៃតូចជាងមួយ នោះ Element នឹងរួមតូច។ បើតម្លៃធំជាងមួយ នោះ Element នឹងរីកធំ។ ឧទាហរណ៍ យើងកំណត់ Scale មួយក្បៀសប្រាំ។",
+    "vo": "ដំបូង គឺ Scale ដែលប្រើសម្រាប់ពង្រីក ឬបង្រួម Element។ យើងលុប វីត និង ហៃ នៅក្នុង Hover ចោល ហើយប្រើ Transform Scale វិញ។ តម្លៃ Default របស់ Scale គឺ មួយ។ បើតម្លៃតូចជាងមួយ នោះ Element នឹងរួមតូច។ បើតម្លៃធំជាងមួយ នោះ Element នឹងរីកធំ។ ឧទាហរណ៍ យើងកំណត់ Scale មួយក្បៀសប្រាំ។",
     "screen": "Show CSS: .box:hover { transform: scale(1.5); } · Compare scale(0.5), scale(1), scale(1.5)",
-    "keywords": [["Scale", "Scale"], ["Element", "Element"], ["Width", "Width"], ["Height", "Height"], ["Hover", "Hover"], ["Transform Scale", "Transform Scale"], ["Default", "Default"]]
+    "keywords": [["Scale", "Scale"], ["Element", "Element"], ["វីត", "Width"], ["ហៃ", "Height"], ["Hover", "Hover"], ["Transform Scale", "Transform Scale"], ["Default", "Default"]]
   },
   {
     "id": "23",
@@ -235,7 +235,7 @@
     "id": "29",
     "scene": "transform-combine",
     "chunk": 29,
-    "vo": "ឥឡូវនេះ យើងចង់ឱ្យ Scale, Rotate និង Translate ដំណើរការរួមគ្នា។ ដូច្នេះ យើងដាក់ Function ទាំងបីនៅក្នុង Transform តែមួយ គឺ Translate សាមសិប ភីកសែល ហាសិប ភីកសែល Scale មួយក្បៀសប្រាំ និង Rotate សែសិបប្រាំ ដឺក្រេ។",
+    "vo": "ឥឡូវនេះ យើងចង់ឱ្យ Scale, Rotate និង Translate ដំណើរការរួមគ្នា។ ដូច្នេះ យើងដាក់ Function ទាំងបីនៅក្នុង Transform តែមួយ គឺ Translate សាមសិប ភីកសែល ហាសិប ភីកសែល Scale មួយ ក្បៀស ប្រាំ និង Rotate សែសិបប្រាំ ដឺក្រេ។",
     "screen": "Show CSS: transform: translate(30px, 50px) scale(1.5) rotate(45deg); · Highlight three functions",
     "keywords": [["Scale", "Scale"], ["Rotate", "Rotate"], ["Translate", "Translate"], ["Function", "Function"], ["Transform", "Transform"]]
   },
