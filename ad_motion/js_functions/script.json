@@ -1,0 +1,415 @@
+[
+  {
+    "id": "00",
+    "scene": "title",
+    "chunk": 0,
+    "vo": "សួស្ដីម្ដងទៀតអ្នកទាំងអស់គ្នា! ស្វាគមន៍មកកាន់មេរៀនទីដប់។",
+    "screen": "LESSON 10 | Functions | សរសេរម្ដង ប្រើបានច្រើនដង | JavaScript",
+    "keywords": []
+  },
+  {
+    "id": "01",
+    "scene": "what",
+    "chunk": 1,
+    "vo": "ថ្ងៃនេះ យើងនឹងរៀនពី ហ្វាំងសិន។ ហ្វាំងសិន គឺជាប្លុកកូដមួយ ដែលយើងសរសេរតែម្ដង ហើយហៅប្រើបានច្រើនដង។",
+    "screen": "What is a Function? | Write Once -> Use Many Times",
+    "keywords": [
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ]
+    ]
+  },
+  {
+    "id": "02",
+    "scene": "why",
+    "chunk": 2,
+    "vo": "វាជួយឱ្យយើងមិនបាច់សរសេរកូដដដែលៗ ហើយធ្វើឱ្យកូដរបស់យើងស្អាត និងងាយស្រួលគ្រប់គ្រង។",
+    "screen": "Why Use Functions? | No Repeated Code | Clean Code | Easy to Manage",
+    "keywords": []
+  },
+  {
+    "id": "03",
+    "scene": "create",
+    "chunk": 3,
+    "vo": "ដើម្បីបង្កើត ហ្វាំងសិន យើងត្រូវប្រើពាក្យ ហ្វាំងសិន បន្ទាប់មកដាក់ឈ្មោះ និងវង់ក្រចក ហើយសរសេរកូដនៅក្នុងសញ្ញាដង្កៀប។",
+    "screen": "Create a Function | function greeting() { console.log(\"Hello World\"); } | Keyword, Name, ( ), { }",
+    "keywords": [
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ]
+    ]
+  },
+  {
+    "id": "04",
+    "scene": "regular",
+    "chunk": 4,
+    "vo": "ហ្វាំងសិន ប្រភេទនេះ គេហៅថា ហ្វាំងសិន ធម្មតា។",
+    "screen": "Regular Function | function greeting() { ... }",
+    "keywords": [
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ]
+    ]
+  },
+  {
+    "id": "05",
+    "scene": "call",
+    "chunk": 5,
+    "vo": "ហ្វាំងសិន មិនដំណើរការដោយខ្លួនឯងទេ។ យើងត្រូវហៅវាមកប្រើ ដោយសរសេរឈ្មោះរបស់វា ហើយបន្ថែមវង់ក្រចកនៅពីក្រោយឈ្មោះ។",
+    "screen": "Call a Function | greeting(); | Name + ( ) | Output: empty before the call",
+    "keywords": [
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ]
+    ]
+  },
+  {
+    "id": "06",
+    "scene": "crun",
+    "chunk": 6,
+    "vo": "ពេលយើងហៅវា កូដនៅខាងក្នុង ហ្វាំងសិន ដំណើរការ ហើយបង្ហាញពាក្យ ហេឡូ វើល។",
+    "screen": "greeting(); -> function body | Output: Hello World",
+    "keywords": [
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ],
+      [
+        "ហេឡូ",
+        "Hello"
+      ],
+      [
+        "វើល",
+        "World"
+      ]
+    ]
+  },
+  {
+    "id": "07",
+    "scene": "many",
+    "chunk": 7,
+    "vo": "យើងអាចហៅវាប៉ុន្មានដងក៏បាន។ ឧទាហរណ៍ ហៅបីដង វាបង្ហាញបីដង។",
+    "screen": "greeting(); x 3 | Output: Hello World x 3",
+    "keywords": []
+  },
+  {
+    "id": "08",
+    "scene": "problem",
+    "chunk": 8,
+    "vo": "ប៉ុន្តែវាបង្ហាញពាក្យ ហេឡូ វើល ដដែលគ្រប់ពេល។ ចុះបើយើងចង់បង្ហាញពាក្យផ្សេងវិញ?",
+    "screen": "Always the Same | Hello World, Hello World, Hello World | Different Message?",
+    "keywords": [
+      [
+        "ហេឡូ",
+        "Hello"
+      ],
+      [
+        "វើល",
+        "World"
+      ]
+    ]
+  },
+  {
+    "id": "09",
+    "scene": "param",
+    "chunk": 9,
+    "vo": "ដើម្បីដោះស្រាយបញ្ហានេះ យើងត្រូវប្រើ ប៉ារ៉ាម៉ែត្រ។ ប៉ារ៉ាម៉ែត្រ គឺជាអថេរនៅក្នុងវង់ក្រចករបស់ ហ្វាំងសិន ដែលប្រើសម្រាប់ទទួលទិន្នន័យ។",
+    "screen": "Parameter | function greeting(name) { | name = Parameter | Receives Data",
+    "keywords": [
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ],
+      [
+        "ប៉ារ៉ាម៉ែត្រ",
+        "Parameter"
+      ],
+      [
+        "អថេរ",
+        "Variable"
+      ]
+    ]
+  },
+  {
+    "id": "10",
+    "scene": "arg",
+    "chunk": 10,
+    "vo": "ឥឡូវ យើងហៅ ហ្វាំងសិន ហើយដាក់ពាក្យ ដារ៉ា នៅក្នុងវង់ក្រចក។ ដារ៉ា គឺជាតម្លៃពិតប្រាកដ ដែលយើងផ្ដល់ទៅឱ្យ ប៉ារ៉ាម៉ែត្រ។ តម្លៃដែលយើងផ្ដល់ ពេលហៅ ហ្វាំងសិន បែបនេះ គេហៅថា អាគុយម៉ង់។",
+    "screen": "Argument | greeting(\"Dara\"); | \"Dara\" = Real Value -> name | \"Dara\" = Argument",
+    "keywords": [
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ],
+      [
+        "ប៉ារ៉ាម៉ែត្រ",
+        "Parameter"
+      ],
+      [
+        "អាគុយម៉ង់",
+        "Argument"
+      ],
+      [
+        "ដារ៉ា",
+        "Dara"
+      ]
+    ]
+  },
+  {
+    "id": "11",
+    "scene": "argrun",
+    "chunk": 11,
+    "vo": "ប៉ារ៉ាម៉ែត្រ ទទួលតម្លៃ ដារ៉ា ដូច្នេះលទ្ធផលគឺ ហេឡូ ដារ៉ា។",
+    "screen": "name = \"Dara\" | console.log(\"Hello \" + name); | Output: Hello Dara",
+    "keywords": [
+      [
+        "ហេឡូ",
+        "Hello"
+      ],
+      [
+        "ប៉ារ៉ាម៉ែត្រ",
+        "Parameter"
+      ],
+      [
+        "ដារ៉ា",
+        "Dara"
+      ]
+    ]
+  },
+  {
+    "id": "12",
+    "scene": "others",
+    "chunk": 12,
+    "vo": "យើងក៏អាចផ្ដល់តម្លៃផ្សេងទៀតបាន ដូចជា សុខា ឬ លីណាជាដើម។",
+    "screen": "greeting(\"Sokha\"); greeting(\"Lina\"); | Output: Hello Sokha, Hello Lina",
+    "keywords": [
+      [
+        "សុខា",
+        "Sokha"
+      ],
+      [
+        "លីណា",
+        "Lina"
+      ]
+    ]
+  },
+  {
+    "id": "13",
+    "scene": "two",
+    "chunk": 13,
+    "vo": "ហ្វាំងសិន មួយអាចមាន ប៉ារ៉ាម៉ែត្រ ច្រើន។ ឧទាហរណ៍ ហ្វាំងសិននេះ មាន ប៉ារ៉ាម៉ែត្រ ចំនួនពីរ គឺ ឈ្មោះ និងអាយុ ដែលខណ្ឌគ្នាដោយសញ្ញាក្បៀស។",
+    "screen": "Multiple Parameters | function introduce(name, age) { | 1 name | 2 age | ,",
+    "keywords": [
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ],
+      [
+        "ប៉ារ៉ាម៉ែត្រ",
+        "Parameter"
+      ]
+    ]
+  },
+  {
+    "id": "14",
+    "scene": "order",
+    "chunk": 14,
+    "vo": "ពេលហៅវា យើងផ្ដល់តម្លៃទៅតាមលំដាប់នៃប៉ារ៉ាម៉ែត្រ គឺ ឈ្មោះ ដារ៉ា និងអាយុ ម្ភៃ។",
+    "screen": "introduce(\"Dara\", 20); | \"Dara\" -> name | 20 -> age | Output: My name is Dara and I am 20 years old.",
+    "keywords": [
+      [
+        "ប៉ារ៉ាម៉ែត្រ",
+        "Parameter"
+      ],
+      [
+        "ដារ៉ា",
+        "Dara"
+      ]
+    ]
+  },
+  {
+    "id": "15",
+    "scene": "default",
+    "chunk": 15,
+    "vo": "ពេលខ្លះ យើងមិនចាំបាច់ផ្ដល់តម្លៃទាំងអស់នោះទេ។ យើងអាចកំណត់តម្លៃដើមទុកជាមុន ដែលយើងហៅថា ឌីហ្វល ប៉ារ៉ាម៉ែត្រ។",
+    "screen": "Default Parameter | function introduce(name, age = 18) {",
+    "keywords": [
+      [
+        "ប៉ារ៉ាម៉ែត្រ",
+        "Parameter"
+      ],
+      [
+        "ឌីហ្វល",
+        "Default"
+      ]
+    ]
+  },
+  {
+    "id": "16",
+    "scene": "defno",
+    "chunk": 16,
+    "vo": "ឧទាហរណ៍ យើងកំណត់ឲ្យប៉ារ៉ាម៉ែត្រ អាយុ ស្មើដប់ប្រាំបី។ ដូច្នេះ ពេលយើងហៅ ហ្វាំងសិន ទៅប្រើដោយមិនផ្ដល់តម្លៃអាយុទេ ហ្វាំងសិន នឹងប្រើលេខដប់ប្រាំបី។",
+    "screen": "introduce(\"Dara\"); | No age -> age = 18 | Output: My name is Dara and I am 18 years old.",
+    "keywords": [
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ],
+      [
+        "ប៉ារ៉ាម៉ែត្រ",
+        "Parameter"
+      ]
+    ]
+  },
+  {
+    "id": "17",
+    "scene": "defyes",
+    "chunk": 17,
+    "vo": "តែបើយើងផ្ដល់តម្លៃអាយុស្មើម្ភៃប្រាំ វានឹងប្រើលេខម្ភៃប្រាំវិញ។",
+    "screen": "introduce(\"Dara\", 25); | age = 25 | Output: My name is Dara and I am 25 years old.",
+    "keywords": []
+  },
+  {
+    "id": "18",
+    "scene": "return",
+    "chunk": 18,
+    "vo": "ក្រៅពីបង្ហាញលទ្ធផល ហ្វាំងសិន ក៏អាចផ្ដល់តម្លៃត្រឡប់មកវិញបានដែរ។ គឺយើងប្រើពាក្យ រីធើន។",
+    "screen": "return | function add(a, b) { return a + b; } | Gives a Value Back",
+    "keywords": [
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ],
+      [
+        "រីធើន",
+        "return"
+      ]
+    ]
+  },
+  {
+    "id": "19",
+    "scene": "add",
+    "chunk": 19,
+    "vo": "ឧទាហរណ៍ ហ្វាំងសិន នេះគណនា អេ បូក ប៊ី។ បើយើងផ្ដល់លេខប្រាំ និងលេខបី នោះហ្វាំងសិននឹងផ្ដល់លេខប្រាំបីត្រឡប់មកយើងវិញ។",
+    "screen": "add(5, 3) | 5 + 3 = 8 | return 8",
+    "keywords": [
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ],
+      [
+        "អេ បូក ប៊ី",
+        "a + b"
+      ]
+    ]
+  },
+  {
+    "id": "20",
+    "scene": "store",
+    "chunk": 20,
+    "vo": "យើងរក្សាទុកលេខប្រាំបី ដែលទទួលបានពី ហ្វាំងសិន នៅក្នុងអថេរមួយ ដើម្បីយកទៅប្រើពេលក្រោយ។ បន្ទាប់មក យើងប្រើ console log ដើម្បីបង្ហាញតម្លៃនៅក្នុងអថេរនោះ។ ដូច្នេះ លទ្ធផលដែលយើងឃើញ គឺលេខប្រាំបី។",
+    "screen": "let result = add(5, 3); | Variable: result = 8 | Use It Later | console.log(result); | Output: 8",
+    "keywords": [
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ],
+      [
+        "អថេរ",
+        "Variable"
+      ],
+      [
+        "console log",
+        "console.log"
+      ]
+    ]
+  },
+  {
+    "id": "21",
+    "scene": "stop",
+    "chunk": 21,
+    "vo": "ចំណាំ! ពេលកូដដំណើរការដល់ពាក្យ រីធើន នោះហ្វាំងសិន នឹងឈប់ធ្វើការភ្លាម។ កូដដែលនៅក្រោម រីធើន មិនដំណើរការទេ។",
+    "screen": "return = Stop | function add(a, b) { return a + b; console.log(\"Done\"); } | Not Run",
+    "keywords": [
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ],
+      [
+        "រីធើន",
+        "return"
+      ]
+    ]
+  },
+  {
+    "id": "22",
+    "scene": "arrow",
+    "chunk": 22,
+    "vo": "ចាវ៉ាស្គ្រីប មានវិធីសរសេរមួយទៀត ហៅថា អែរ៉ូ ហ្វាំងសិន។ វាប្រើសញ្ញាស្មើ និងសញ្ញាធំជាង ដែលមើលទៅដូចជាព្រួញ។",
+    "screen": "Arrow Function | const add = (a, b) => { return a + b; }; | =>",
+    "keywords": [
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ],
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ],
+      [
+        "អែរ៉ូ",
+        "Arrow"
+      ]
+    ]
+  },
+  {
+    "id": "23",
+    "scene": "compare",
+    "chunk": 23,
+    "vo": "យើងមើលទៅលើឧទាហរណ៍ទាំងពីរនេះ គឺផ្ដល់លទ្ធផលដូចគ្នា គ្រាន់តែរបៀបសរសេរខុសគ្នា។",
+    "screen": "Regular Function vs Arrow Function (two separate windows) | add(5, 3) -> 8 | Same Result",
+    "keywords": []
+  },
+  {
+    "id": "24",
+    "scene": "recap",
+    "chunk": 24,
+    "vo": "សរុបមក ហ្វាំងសិន សរសេរម្ដង ប្រើបានច្រើនដង។ ប៉ារ៉ាម៉ែត្រ ទទួលទិន្នន័យ។ អាគុយម៉ង់ គឺជាតម្លៃដែលយើងផ្ដល់ឱ្យហ្វាំងសិន។ ហើយ រីធើន ផ្ដល់តម្លៃពីហ្វាំងសិន ត្រលប់មកឲ្យយើងវិញ។",
+    "screen": "What We Learned Today | Function | Parameter | Argument | Default Parameter | return | Arrow Function",
+    "keywords": [
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ],
+      [
+        "ប៉ារ៉ាម៉ែត្រ",
+        "Parameter"
+      ],
+      [
+        "អាគុយម៉ង់",
+        "Argument"
+      ],
+      [
+        "រីធើន",
+        "return"
+      ]
+    ]
+  },
+  {
+    "id": "25",
+    "scene": "outro",
+    "chunk": 25,
+    "vo": "អនុវត្ដសាកល្បងសរសេរ ហ្វាំងសិន ដោយខ្លួនឯង។ ជួបគ្នាវីដេអូក្រោយ!",
+    "screen": "Your Turn! | Write Your Own Function | Seksaa Tech | ជួបគ្នាវីដេអូក្រោយ!",
+    "keywords": [
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ]
+    ]
+  }
+]

@@ -23,8 +23,27 @@ DOWN = ["for (let i = 5; i >= 1; i--) {", "  console.log(i);", "}"]
 SKIP = ["for (let i = 1; i <= 5; i++) {", "  if (i === 3) {", "    {};", "  }", "  console.log(i);", "}"]
 
 # Real times (s) of phrases in the recording, read from its pauses: scene -> (length of that wav, ((phrase, second), ...)).
-# Used only while the voice has that length. Empty until the voice is recorded.
-SYNC = {}
+# Used only while the voice has that length.
+SYNC = {"title": (4.210, (("ស្វាគមន៍", 2.14),)),
+        "what": (9.180, (("លូប គឺ", 2.04), ("ដោយយើង", 6.61),)),
+        "sorry": (8.480, (("សង្សារ", 1.11), ("ហើយឱ្យ", 2.66), ("បើយើង", 5.57),)),
+        "short": (7.070, (("យើងសរសេរ", 1.53), ("ហើយ", 3.66), ("នឹងបង្ហាញ", 4.63),)),
+        "types": (5.570, (("មាន", 1.31), ("គឺ", 4.06), ("និង ហ្វ័រ", 4.75), ("ហ្វ័រ", 5.10),)),
+        "while": (8.170, (("យើងសរសេរ", 1.24), ("ហើយដាក់", 4.32), ("ដាក់កូដ", 4.68),)),
+        "check": (9.820, (("បើលក្ខខណ្ឌ ធ្រូ", 3.88), ("លូប នឹងបន្ត", 5.27), ("បើលក្ខខណ្ឌ false", 7.41), ("លូប នឹងឈប់", 8.51),)),
+        "wcode": (8.160, (("ដំបូង", 1.98), ("យើងបង្កើត", 2.79), ("លក្ខខណ្ឌ", 5.85), ("តូចជាង", 7.03),)),
+        "wrun": (11.030, (("កូដ", 3.39), ("ហើយ", 4.53), ("មានន័យ", 5.70), ("បន្ទាប់មក", 8.28), ("ពិនិត្យ", 9.53),)),
+        "wstop": (9.280, (("រហូត", 1.23), ("ពេលនោះ", 3.27), ("false", 4.69), ("ហើយ", 5.14), ("ដូច្នេះ", 6.30), ("កូដនេះ", 6.87),)),
+        "infinite": (10.780, (("ហើយលក្ខខណ្ឌ", 4.17), ("លូប នឹង", 6.05), ("បញ្ហា", 8.54),)),
+        "change": (6.400, (("ដើម្បី", 4.81),)),
+        "for": (6.230, (("ហ្វ័រ", 0.60), ("យើងប្រើ", 1.22), ("វាមាន", 4.02),)),
+        "parts": (10.380, (("ផ្នែកទីពីរ", 3.17), ("ផ្នែកទីបី", 7.10),)),
+        "frun": (10.860, (("អាយ ចាប់", 0.95), ("រាល់ជុំ", 2.90), ("កូដ", 3.82), ("ពេល", 6.69),)),
+        "down": (7.180, (("យើងចាប់", 2.75), ("លទ្ធផល", 5.18),)),
+        "break": (10.450, (("មាន", 0.97), ("ទីមួយ", 2.68), ("ប្រេក", 3.24), ("ប្រើ", 3.64),)),
+        "continue": (9.170, (("ឧទាហរណ៍", 4.62), ("ពេល", 5.37), ("ហើយ លូប", 7.69),)),
+        "recap": (11.090, (("លូប ជួយ", 1.13), ("យើងប្រើ ហ្វ័រ", 3.78), ("ពេលដឹង", 4.82), ("ចំណែក", 6.48), ("ហើយត្រូវ", 9.12), ("false", 10.78),)),
+        "outro": (6.270, (("ជួបគ្នា", 4.95),))}
 
 
 def at(scene, phrase, dur):
@@ -180,7 +199,7 @@ def s_short(img, lt, dur):
 
 def s_types(img, lt, dur):
     heading(img, "Today's Lesson", 1, 84)
-    for x, n, s, cue, c in ((500, 1, "while", "វ៉ាយល៍", SKY), (1420, 2, "for", "ហ្វ័រ", GOLD)):
+    for x, n, s, cue, c in ((500, 1, "while", "វ៉ាល", SKY), (1420, 2, "for", "ហ្វ័រ", GOLD)):
         k = pop(lt, at("types", cue, dur) - .1)
         if k < .5: ghost(img, x, 610, 800, 800, lt, 56); put(img, ring(), x, 455, .78, 1, -lt * 80); txt(img, str(n), x, 450, 150, NAVY)
         if k <= .01: continue
@@ -190,7 +209,7 @@ def s_types(img, lt, dur):
 
 
 def s_while(img, lt, dur):
-    v = "while"; t0, t1, t2 = at(v, "សរសេរ វ៉ាយល៍", dur), at(v, "ដាក់លក្ខខណ្ឌ", dur), at(v, "ដាក់កូដ", dur); num_head(img, 1, "while Loop", SKY); z = 100; ls = ["while (condition) {", "  // code to run", "}"]
+    v = "while"; t0, t1, t2 = at(v, "សរសេរ វ៉ាល", dur), at(v, "ដាក់លក្ខខណ្ឌ", dur), at(v, "ដាក់កូដ", dur); num_head(img, 1, "while Loop", SKY); z = 100; ls = ["while (condition) {", "  // code to run", "}"]
     x0, ys = ed(img, W / 2, 455, 1500, 580, ls, z, 160, hot=1 if lt > t2 else None)
     boxed(img, x0, ys[0], z, ls[0], 0, 5, t0, lt, PINK); boxed(img, x0, ys[0], z, ls[0], 6, 11, t1, lt, SKY); boxed(img, x0, ys[0], z, ls[0], 18, 1, t2 + .3, lt); boxed(img, x0, ys[2], z, ls[2], 0, 1, t2 + .3, lt)
     for x, a, s, t, c in ((500, "( )", "Condition", t1, SKY), (1420, "{ }", "Code to Repeat", t2, GOLD)):
@@ -324,7 +343,7 @@ def s_continue(img, lt, dur):
 
 
 def s_recap(img, lt, dur):
-    v = "recap"; t0, t1, t2, t3, t4 = at(v, "ខ្លី", dur), at(v, "ងាយស្រួល", dur), at(v, "ហ្វ័រ", dur), at(v, "វ៉ាយល៍", dur), at(v, "ត្រូវបន្ត", dur); heading(img, "What We Learned Today", 1)
+    v = "recap"; t0, t1, t2, t3, t4 = at(v, "ខ្លី", dur), at(v, "ងាយស្រួល", dur), at(v, "ហ្វ័រ", dur), at(v, "វ៉ាល", dur), at(v, "ត្រូវបន្ត", dur); heading(img, "What We Learned Today", 1)
 
     def row(x, y, w, s, a, t, c, cw, z=70):
         k = pop(lt, t)
@@ -356,10 +375,10 @@ SCENES = {n: globals()["s_" + n] for n in VO}
 OWN_KEYWORDS = set(SCENES)
 CHAPTERS = {"while": SKY, "infinite": RED, "for": GOLD, "break": LILAC, "recap": NAVY, "outro": GOLD}   # circle wipe
 # soft pop when the voice reaches these phrases
-POPS = {"what": ["រង្វិលជុំ", "ធ្វើការងារ", "ស្វ័យប្រវត្តិ", "មិនបាច់"], "sorry": ["សុំទោស", "បើយើង", "យូរណាស់"], "short": ["សរសេរកូដ", "បង្ហាញសារ", "មួយរយដង"], "types": ["វ៉ាយល៍", "ហ្វ័រ"], "while": ["ដាក់លក្ខខណ្ឌ", "ដាក់កូដ"],
+POPS = {"what": ["រង្វិលជុំ", "ធ្វើការងារ", "ស្វ័យប្រវត្តិ", "មិនបាច់"], "sorry": ["សុំទោស", "បើយើង", "យូរណាស់"], "short": ["សរសេរកូដ", "បង្ហាញសារ", "មួយរយដង"], "types": ["វ៉ាល", "ហ្វ័រ"], "while": ["ដាក់លក្ខខណ្ឌ", "ដាក់កូដ"],
         "check": ["ធ្រូ", "false"], "wcode": ["ស្មើនឹងមួយ", "លក្ខខណ្ឌ", "ឬស្មើ"], "wrun": ["true", "កូដបង្ហាញ", "បូកបូក", "ត្រឡប់"], "wstop": ["ស្មើប្រាំមួយ", "false", "នឹងឈប់"], "infinite": ["បូកបូក", "true", "លូបគ្មាន"], "change": ["ត្រូវបានប្ដូរ", "អាចឈប់"],
         "for": ["ដឹងចំនួន", "សំខាន់បី"], "parts": ["ផ្នែកទីមួយ", "ផ្នែកទីពីរ", "ផ្នែកទីបី"], "frun": ["ចាប់ផ្ដើម", "ស្មើប្រាំមួយ", "false", "នឹងឈប់"], "down": ["ពីប្រាំ", "ដកដក", "ប្រាំ បួន"], "break": ["ប្រេក", "ស្មើបី", "ឈប់ត្រឹម"],
-        "continue": ["ខនធីញួ", "ស្មើបី", "ត្រូវបានរំលង"], "recap": ["ខ្លី", "ងាយស្រួល", "ហ្វ័រ", "វ៉ាយល៍", "ត្រូវបន្ត"], "outro": ["បង្ហាញលេខមួយ"]}
+        "continue": ["ខនធីញួ", "ស្មើបី", "ត្រូវបានរំលង"], "recap": ["ខ្លី", "ងាយស្រួល", "ហ្វ័រ", "វ៉ាល", "ត្រូវបន្ត"], "outro": ["បង្ហាញលេខមួយ"]}
 
 
 def clicks(scene, dur): return []
