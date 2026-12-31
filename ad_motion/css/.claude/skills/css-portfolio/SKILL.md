@@ -27,12 +27,13 @@ voice, render). This skill holds only what is special about this series.
 | 1 | Project setup (video done 2026-12-30, 5:11) | White "Welcome to My Portfolio" at the top left of a midnightblue page |
 | 2 | Hero section (script checked 2026-12-30, waiting for the user's OK) | Name, text, button, round photo, blue tech background |
 | 3 | Hero responsive, tablet + mobile (script checked 2026-12-30, waiting for the user's OK) | Below 1024px: photo on top, centred text below |
-| next | About section | Photo, "About Me", 3 cards: Experience, Projects, Client |
-| then | Skills section | "Technical Excellence", 3 cards: HTML, CSS, Javascript |
+| 4 | About section, desktop (script words checked 2026-12-30) | Photo, "About Me", 3 cards: Experience, Projects, Client |
+| 5 | About responsive, tablet + mobile (script corrected 2026-12-30) | Photo on top, centred text, 3 full-width cards stacked |
+| next | Skills section | "Technical Excellence", 3 cards: HTML, CSS, Javascript |
 | then | Footer section | Name, 3 social icons, copyright |
 
-The user said "one video per section" (2026-12-30). Parts 1, 2 and 3 have scripts.
-The part 2 script ends with "next video: Responsive Design" (tablet + mobile), and part 3 is that video; its outro promises the About Section. Ask whether About gets its own responsive video too.
+The user said "one video per section" (2026-12-30). Parts 1 to 5 have scripts.
+The part 2 script ends with "next video: Responsive Design" (tablet + mobile), and part 3 is that video; its outro promises the About Section. Part 4's outro says the video after it is Responsive About Section.
 
 ## Rules for the scenes
 - Show only what has been built up to that moment. The finished website appears only as a preview (opening, next lesson).
@@ -63,7 +64,15 @@ The part 2 script ends with "next video: Responsive Design" (tablet + mobile), a
 ## Spoken forms (part 2, new ones marked *)
 `.btn` = ប៊ី ធី អិន*, `src` = អេស អរ ស៊ី*, `100vh` = មួយរយ វី អេច*, `h4` = អេចបួន, `img-profile` = Image-profile*,
 `max-width` = ម៉ាក់ វីត, px = ភីកសែល, 1.6 = មួយក្បៀសប្រាំមួយ. The name on the site is Heng Rotha.
-Part 3: the user wanted only Khmer word corrections, own sentences kept (2026-12-30). `@` is spoken អែត (user's spelling): `@media` = អែត Media. rem = អរអ៊ី អឹម (user, part 3; part 2 still says REM). File styles.css = ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស (user, part 3; parts 1-2 say ហ្វាល់ Style ដត CSS). Numbers are still written as in the user's text; its CSS file is `styles.css` (parts 1-2: `style.css`).
+Part 3: the user wanted only Khmer word corrections, own sentences kept (2026-12-30). `@` is spoken អែត (user's spelling): `@media` = អែត Media. rem = អរអ៊ីអឹម (user, parts 2-4). File styles.css = ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស (user, part 3; parts 1-2 say ហ្វាល់ Style ដត CSS). Numbers, Width and Height were later changed to Khmer words too, like parts 4 and 5; its CSS file is `styles.css` (parts 1-2: `style.css`).
+
+Linear Gradient = លីនៀរ Gradient (part 2; Claude's spelling, user has not confirmed it yet).
+User's own spellings in part 2 (2026-12-30): Button = ប៊ូតុង, Profile = ប្រូហ្វាល់, HTML = អេចធីអឹមអិល (one word).
+Part 4: File index.html = ហ្វាល់ Index ដោត អេច ធីអឹមអិល; about-img = About-image; Width = វីត, Height = ហៃ, Max Width = ម៉ាក់ វីត (user; Line Height stays English); -10px = ដក ដប់ ភីកសែល; numbers in Khmer words (the user asked to correct them after the first check).
+
+Part 5: Min Width = មីន វីត.
+
+When the user says "check and correct" a script: keep their meaning, order and `screen`; fix wrong or unclear Khmer, use the spellings above, write numbers and symbols as Khmer words (as in parts 4 and 5).
 
 ## After each part
 Update the table and the "not decided" / "differences" notes here, so the next part starts from the right place.

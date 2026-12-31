@@ -1,0 +1,128 @@
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា! នៅក្នុងវីដេអូនេះ យើងនឹងបន្តពីមេរៀនមុន ដោយមកបង្កើត Skills Section សម្រាប់ Portfolio Website របស់យើងទាំងអស់គ្នា។",
+    "screen": "Show completed About Section in browser · Transition to Skills Section design · Display title 'Build Skills Section'"
+  },
+  {
+    "id": "01",
+    "scene": "skills-section-overview",
+    "chunk": 1,
+    "vo": "ជាដំបូង យើងមកមើលគំរូ Design របស់ Skills Section។ នៅផ្នែកខាងលើ យើងមាន Title នៅចំកណ្តាល ហើយនៅខាងក្រោមមាន Card ចំនួនបីតម្រៀបជាជួរដេកសម្រាប់ HTML, CSS និង JavaScript។ ហើយនៅពេលស្ថិតនៅលើអេក្រង់ Tablet ឬ Mobile Phone, Card ទាំងបីនឹងបង្ហាញជាជួរឈរម្តងមួយៗវិញ។",
+    "screen": "Show Skills Section desktop preview mockup · Highlight centered title and three horizontal cards · Show mobile mockup with vertically stacked cards"
+  },
+  {
+    "id": "02",
+    "scene": "skills-html-structure",
+    "chunk": 2,
+    "vo": "ឥឡូវនេះ យើងចូលមកកាន់ File index.html ដើម្បីបន្ថែម HTML សម្រាប់ Skills Section។ ដំបូង យើងបង្កើត Section Tag មួយ ហើយនៅខាងក្នុងយើងដាក់ Heading Tag H2 ដោយសរសេរថា Technical និងដាក់ពាក្យ Excellence ក្នុង Span Tag។ បន្ទាប់មក យើងបង្កើត Div ធំមួយ និង Div ចំនួនបីនៅខាងក្នុងសម្រាប់ដាក់ Card ទាំងបី។",
+    "screen": "Open index.html · Add comment <!-- skills section --> · Create <section> with <h2>Technical <span>Excellence</span></h2>, one parent div, and three child divs"
+  },
+  {
+    "id": "03",
+    "scene": "skills-html-classes",
+    "chunk": 3,
+    "vo": "បន្ទាប់មក យើងដាក់ឈ្មោះ Class ទៅលើ Element នីមួយៗ។ នៅលើ Section យើងដាក់ Class skills-section។ នៅលើ H2 យើងដាក់ Class section-title។ ចំណែកឯ Div Parent យើងដាក់ Class skills-container ហើយ Div ទាំងបីខាងក្នុងយើងដាក់ Class ឈ្មោះថា skill-card ដូចគ្នាទាំងអស់។",
+    "screen": "Add class=\"skills-section\" to section · Add class=\"section-title\" to h2 · Add class=\"skills-container\" to parent div · Add class=\"skill-card\" to all three child divs · Preview heading in browser"
+  },
+  {
+    "id": "04",
+    "scene": "skills-section-and-card-boxes",
+    "chunk": 4,
+    "vo": "ឥឡូវនេះ យើងចូលទៅកាន់ File styles.css ដើម្បីកំណត់ Style ឲ្យ Skills Section។ ដំបូង យើងហៅ Class skills-section មកកំណត់ Background Color #0f172a និង Padding 100 Pixel សម្រាប់លើក្រោម ហើយ 10% សម្រាប់ឆ្វេងស្តាំ។ បន្ទាប់មក យើងកំណត់ Style សាកល្បងឲ្យ Class skill-card ដោយដាក់ Background ពណ៌ rgba និងទំហំ Width Height 350 Pixel។",
+    "screen": "Open styles.css · Add .skills-section { background-color: #0f172a; padding: 100px 10%; } · Add .skill-card with rgba background, width: 350px; height: 350px; · Show vertical cards in browser"
+  },
+  {
+    "id": "05",
+    "scene": "skills-container-and-title-style",
+    "chunk": 5,
+    "vo": "ដើម្បីឲ្យ Card ទាំងបីតម្រៀបជាជួរដេក និងនៅចំកណ្តាល យើងហៅ Class skills-container មកកំណត់ Display ជា Flex, Gap 30 Pixel និង Justify Content ជា Center។ បន្ទាប់មក នៅក្នុង Class section-title យើងបន្ថែម Text Align ជា Center និង Margin Bottom 30 Pixel ដើម្បីឲ្យ Title រត់ចំកណ្តាល និងមានគម្លាតពី Card ខាងក្រោម។",
+    "screen": "Add .skills-container { display: flex; gap: 30px; justify-content: center; } · Add text-align: center; margin-bottom: 30px; to .section-title · Show centered title and horizontal cards in browser"
+  },
+  {
+    "id": "06",
+    "scene": "first-skill-card-html",
+    "chunk": 6,
+    "vo": "ឥឡូវនេះ យើងត្រឡប់មក index.html ដើម្បីសរសេរ Content នៅក្នុង Card ទីមួយសម្រាប់ HTML។ ដំបូង យើងបង្កើត Div មាន Class skill-icon សម្រាប់ដាក់ Icon បន្ទាប់មកមាន H3 និង Paragraph ពិពណ៌នា។ នៅខាងក្រោម យើងបង្កើត Progress Bar ដោយប្រើ Div Class skill-bar-mini ដែលមាន Div Class bar-fill html នៅខាងក្នុង និង Span ដាក់លេខ 95%។",
+    "screen": "Open index.html · Inside first .skill-card add .skill-icon, <h3>HTML</h3>, <p>, <div class=\"skill-bar-mini\"><div class=\"bar-fill html\"></div></div>, and <span>95%</span>"
+  },
+  {
+    "id": "07",
+    "scene": "duplicate-and-update-skill-cards",
+    "chunk": 7,
+    "vo": "បន្ទាប់មក យើង Copy កូដ Card ទីមួយនេះទៅដាក់ក្នុង Card ទីពីរ និង Card ទីបី ហើយធ្វើការកែប្រែ Icon, ចំណងជើង H3, អត្ថបទ Paragraph និង Class របស់ bar-fill ទៅជា css សម្រាប់ Card ទីពីរ និង js សម្រាប់ Card ទីបី។",
+    "screen": "Duplicate first card structure twice · Update second card to CSS with .bar-fill.css · Update third card to JavaScript with .bar-fill.js · Preview unstyled card contents in browser"
+  },
+  {
+    "id": "08",
+    "scene": "skill-card-glassmorphism-style",
+    "chunk": 8,
+    "vo": "ឥឡូវនេះ យើងចូលមក styles.css ដើម្បីតុបតែង Class skill-card។ យើងលុប Width និង Height 350 Pixel ចេញ ហើយបន្ថែម Backdrop Filter Blur 10 Pixel, Border 1 Pixel Solid rgba, Padding 40 Pixel 30 Pixel, Border Radius 20 Pixel, Text Align Center, Transition 0.4 Second, Overflow Hidden និងកំណត់ Max Width 380 Pixel។",
+    "screen": "Update .skill-card CSS · Remove fixed width/height · Add backdrop-filter, border, padding: 40px 30px; border-radius: 20px; text-align: center; transition: all 0.4s ease; overflow: hidden; max-width: 380px;"
+  },
+  {
+    "id": "09",
+    "scene": "skill-card-hover-effect",
+    "chunk": 9,
+    "vo": "បន្ទាប់មក យើងបន្ថែម Hover Effect ទៅលើ Card ដោយប្រើ Selector skill-card:hover។ យើងកំណត់ Transform ឲ្យ TranslateY -10 Pixel និង Scale 1.02 ដើម្បីឲ្យ Card អណ្តែតឡើងលើ និងរីកធំបន្តិច ព្រមទាំងដាក់ Border Color ពណ៌ Deep Sky Blue និង Box Shadow នៅពេលដាក់ Mouse ពីលើ។",
+    "screen": "Add .skill-card:hover CSS · Set transform: translateY(-10px) scale(1.02); border-color: deepskyblue; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3); · Hover cards in browser"
+  },
+  {
+    "id": "10",
+    "scene": "skill-card-inner-typography",
+    "chunk": 10,
+    "vo": "ឥឡូវនេះ យើងមកកំណត់ Style ឲ្យ Element ខាងក្នុង Card។ នៅក្នុង skill-icon យើងដាក់ Font Size 3 REM, Margin Bottom 20 Pixel, Display Inline Block និង Filter Drop Shadow។ បន្ទាប់មក ក្នុង skill-card h3 យើងដាក់ Font Size 1.5 REM, Margin Bottom 15 Pixel និង Color White។ ហើយក្នុង skill-card p យើងដាក់ Font Size 0.95 REM, Color White, Line Height 1.6 និង Margin Bottom 25 Pixel។",
+    "screen": "Add .skill-icon, .skill-card h3, and .skill-card p CSS rules · Show styled icons, white titles and descriptions in browser"
+  },
+  {
+    "id": "11",
+    "scene": "skill-progress-bar-container",
+    "chunk": 11,
+    "vo": "បន្ទាប់មក យើងកំណត់ Style ឲ្យ Progress Bar ខាងក្រោម ដោយហៅ Class skill-bar-mini។ យើងកំណត់ Width 100%, Height 6 Pixel, Background ពណ៌ rgba ស្រាល, Border Radius 10 Pixel និង Margin Bottom 10 Pixel។",
+    "screen": "Add .skill-bar-mini CSS · Set width: 100%; height: 6px; background: rgba(255, 255, 255, 0.1); border-radius: 10px; margin-bottom: 10px; · Show progress track in browser"
+  },
+  {
+    "id": "12",
+    "scene": "skill-progress-bar-fill",
+    "chunk": 12,
+    "vo": "ឥឡូវនេះ យើងកំណត់ពណ៌បំពេញនៅខាងក្នុង Progress Bar ដោយប្រើ Class bar-fill។ យើងកំណត់ Height 100%, Background ពណ៌ Deep Sky Blue, Border Radius 10 Pixel និង Transition 1 Second។ បន្ទាប់មក យើងកំណត់ Width តាមមុខវិជ្ជានីមួយៗ គឺ html 95%, css 90% និង js 85%។",
+    "screen": "Add .bar-fill CSS · Add .bar-fill.html (95%), .bar-fill.css (90%), and .bar-fill.js (85%) · Show filled blue progress bars in browser"
+  },
+  {
+    "id": "13",
+    "scene": "skill-percent-and-center-fix",
+    "chunk": 13,
+    "vo": "ចុងក្រោយ សម្រាប់លេខភាគរយខាងក្រោម យើងចូលទៅ index.html ដើម្បីដាក់ Class skill-percent ទៅលើ Span ទាំងបី។ បន្ទាប់មក ក្នុង styles.css យើងកំណត់ Font Size 1.1 REM, Font Weight 600 និង Color ពណ៌ Deep Sky Blue ព្រមទាំងពិនិត្យកែ Text Align Center នៅក្នុង skill-card ឲ្យត្រឹមត្រូវ ដើម្បីឲ្យ Content ទាំងអស់រត់ចំកណ្តាល។",
+    "screen": "Add class=\"skill-percent\" to spans in index.html · Style .skill-percent in styles.css · Fix text-align: center; on .skill-card · Show centered desktop Skills Section in browser"
+  },
+  {
+    "id": "14",
+    "scene": "skills-responsive-design",
+    "chunk": 14,
+    "vo": "អូខេ! ឥឡូវនេះ យើងមកធ្វើ Responsive ទៅលើ Skills Section នៅពេលស្ថិតក្នុងទម្រង់ Tablet ឬ Mobile Phone។ យើងចូលមកក្នុង @media (max-width: 1023px) ហើយបន្ថែម Comment skills section។ នៅក្នុង skills-container យើងកំណត់ Flex Wrap ជា Wrap, Gap 30 Pixel និង Justify Content ជា Center។ ចុងក្រោយ យើងកំណត់ Class skill-card ឲ្យមាន Min Width 100% ដើម្បីឲ្យ Card នីមួយៗបង្ហាញជាជួរឈរពេញទទឹងអេក្រង់។",
+    "screen": "Resize browser to preview mobile overflow · Open styles.css inside @media (max-width: 1023px) · Add .skills-container { flex-wrap: wrap; gap: 30px; justify-content: center; } · Add .skill-card { min-width: 100%; }"
+  },
+  {
+    "id": "15",
+    "scene": "final-skills-preview",
+    "chunk": 15,
+    "vo": "ឥឡូវនេះ យើងទៅមើលលទ្ធផលចុងក្រោយនៅលើ Browser ទាំងអស់គ្នា។ យើងឃើញថា នៅលើទម្រង់ Tablet និង Mobile Phone, Card ទាំងបីបង្ហាញជាជួរឈរពេញទទឹងយ៉ាងស្អាត។ ហើយនៅពេលយើងពង្រីក Browser ទៅជាទម្រង់ Desktop វិញ វានឹងបង្ហាញ Card ទាំងបីជាជួរដេកវិញ។",
+    "screen": "Show mobile responsive Skills Section in browser · Maximize browser to desktop width to verify three-column layout · Resize back to mobile view"
+  },
+  {
+    "id": "16",
+    "scene": "summary",
+    "chunk": 16,
+    "vo": "សរុបមកវិញ នៅក្នុងវីដេអូនេះ យើងបានបង្កើត Skills Section រួចរាល់ហើយ ដោយប្រើ Flexbox Layout, Glassmorphism Card, Hover Effect, Progress Bar និងធ្វើ Responsive ឲ្យបង្ហាញបានស្អាតទាំងលើ Desktop, Tablet និង Mobile Phone។",
+    "screen": "Show checklist: Skills HTML Structure · Glassmorphism & Hover Scale · Progress Bar Fill · Percentage Styling · Responsive Media Query"
+  },
+  {
+    "id": "17",
+    "scene": "outro",
+    "chunk": 17,
+    "vo": "អញ្ចឹង នៅក្នុងវីដេអូនេះ គឺមានតែប៉ុណ្ណឹងទេ។ យើងនឹងជួបគ្នានៅវីដេអូបន្ទាប់ទៀត ដែលយើងនឹងធ្វើនៅលើ Footer Section។ សូមអរគុណសម្រាប់ការទស្សនា!",
+    "screen": "Show completed Skills Section · Display 'Next Lesson: Footer Section' · Fade out"
+  }
+]

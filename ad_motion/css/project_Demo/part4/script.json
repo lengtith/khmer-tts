@@ -1,0 +1,186 @@
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា។ នៅក្នុងវីដេអូនេះ យើងនឹងបន្តពីមេរៀនមុន ដោយចាប់ផ្ដើមបង្កើត About Section សម្រាប់ Portfolio Website របស់យើង។",
+    "screen": "Show completed Hero Section in browser · Transition to About Section design · Display title 'Build About Section'",
+    "keywords": [["About Section", "About Section"], ["Portfolio Website", "Portfolio Website"]]
+  },
+  {
+    "id": "01",
+    "scene": "about-section-overview",
+    "chunk": 1,
+    "vo": "ជាដំបូង យើងមកមើលរូបរាង About Section ដែលយើងនឹងបង្កើតទាំងអស់គ្នា។ ផ្នែកខាងឆ្វេង គឺសម្រាប់បង្ហាញរូបភាព។ ចំណែកឯផ្នែកខាងស្ដាំ គឺមាន Content ជាអក្សរនៅខាងលើ និងមាន Card ចំនួនបីនៅខាងក្រោម។",
+    "screen": "Show complete About Section preview mockup · Highlight left image · Highlight right heading, paragraph and three info cards · Display labels 'Image', 'Content' and 'Cards'",
+    "keywords": [["About Section", "About Section"], ["Content", "Content"], ["Card", "Card"]]
+  },
+  {
+    "id": "02",
+    "scene": "about-html-structure",
+    "chunk": 2,
+    "vo": "ឥឡូវនេះ យើងចូលមកកាន់ ហ្វាល់ Index ដោត អេច ធីអឹមអិល ដើម្បីបន្ថែម Code សម្រាប់ About Section។ ដំបូង យើងបង្កើត Section Tag មួយ។ នៅខាងក្នុង Section នេះ យើងបង្កើត Div ធំមួយ សម្រាប់គ្រប់គ្រង Layout ទាំងមូល ហើយនៅខាងក្នុង Div ធំនេះ យើងបង្កើត Div តូចចំនួនពីរ សម្រាប់ដាក់រូបភាព និង Content។",
+    "screen": "Open index.html · Add comment <!-- about section --> · Create <section> with one parent div and two child div elements · Show HTML hierarchy",
+    "keywords": [["ហ្វាល់ Index ដោត អេច ធីអឹមអិល", "File index.html"], ["Code", "Code"], ["About Section", "About Section"], ["Section", "Section"], ["Section Tag", "Section Tag"], ["Div", "Div"], ["Layout", "Layout"], ["Content", "Content"]]
+  },
+  {
+    "id": "03",
+    "scene": "about-html-classes",
+    "chunk": 3,
+    "vo": "បន្ទាប់មក យើងដាក់ឈ្មោះ Class ឱ្យ Element នីមួយៗ។ នៅលើ Section យើងដាក់ Class ឈ្មោះថា About-section។ នៅលើ Div ធំ យើងដាក់ Class ឈ្មោះថា About-container។ ចំណែកឯ Div តូចទីមួយ យើងដាក់ Class ឈ្មោះថា About-image ហើយ Div តូចទីពីរ យើងដាក់ Class ឈ្មោះថា About-content។",
+    "screen": "Add class=\"about-section\" to section · Add class=\"about-container\" to parent div · Add class=\"about-img\" and class=\"about-content\" to child divs",
+    "keywords": [["Class", "Class"], ["Element", "Element"], ["Section", "Section"], ["About-section", ".about-section"], ["Div", "Div"], ["About-container", ".about-container"], ["About-image", ".about-img"], ["About-content", ".about-content"]]
+  },
+  {
+    "id": "04",
+    "scene": "about-cards-html-structure",
+    "chunk": 4,
+    "vo": "នៅខាងក្នុង Div ដែលមាន Class About-content យើងត្រូវមាន Card ចំនួនបី។ ដូច្នេះ យើងបង្កើត Div មួយទៀត ដោយដាក់ Class ឈ្មោះថា Card-info សម្រាប់គ្រប់គ្រង Card ទាំងបី។ ហើយនៅខាងក្នុង Card-info យើងបង្កើត Div ចំនួនបី ដោយដាក់ Class ឈ្មោះថា Card ដូចគ្នាទាំងអស់។",
+    "screen": "Inside about-content add <div class=\"card-info\"> · Inside card-info create three <div class=\"card\"></div> elements · Highlight card structure",
+    "keywords": [["Div", "Div"], ["Class", "Class"], ["About-content", ".about-content"], ["Card", "Card"], ["Card-info", ".card-info"]]
+  },
+  {
+    "id": "05",
+    "scene": "about-section-background",
+    "chunk": 5,
+    "vo": "ឥឡូវនេះ យើងចូលទៅកាន់ ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស ដើម្បីកំណត់ Style ឱ្យ About Section។ ដំបូង យើងសរសេរ Class About-section ហើយកំណត់ Background Color ជាពណ៌ខៀវចាស់ ដោយប្រើកូដពណ៌ សញ្ញាទ្រង់ជ្រូក សូន្យ អេហ្វ មួយ ប្រាំពីរ ពីរ អេ។",
+    "screen": "Open styles.css · Add comment /* about section */ · Add .about-section { background-color: #0f172a; }",
+    "keywords": [["ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស", "File styles.css"], ["Style", "Style"], ["About Section", "About Section"], ["Class", "Class"], ["About-section", ".about-section"], ["Background Color", "Background Color"], ["សញ្ញាទ្រង់ជ្រូក សូន្យ អេហ្វ មួយ ប្រាំពីរ ពីរ អេ", "#0f172a"]]
+  },
+  {
+    "id": "06",
+    "scene": "about-boxes-test-style",
+    "chunk": 6,
+    "vo": "បន្ទាប់មក យើងចង់ឱ្យ Layout មានពីរផ្នែក គឺខាងឆ្វេង និងខាងស្ដាំ។ ដូច្នេះ យើងសាកល្បងដាក់ពណ៌សិន។ នៅក្នុង Class About-image យើងដាក់ Background Color ពណ៌ក្រហម ហើយកំណត់ វីត និង ហៃ បួនរយហាសិប ភីកសែល។ ចំណែកឯ Class About-content យើងដាក់ Background Color ពណ៌បៃតង និងកំណត់ទំហំដូចគ្នា។ បន្ទាប់មក យើងទៅមើលលទ្ធផលនៅលើ Browser សិន។",
+    "screen": "Add .about-img with background-color: red; width: 450px; height: 450px; · Add .about-content with background-color: green; width: 450px; height: 450px; · Show red and green boxes stacked vertically in browser",
+    "keywords": [["Layout", "Layout"], ["Class", "Class"], ["About-image", ".about-img"], ["Background Color", "Background Color"], ["វីត", "Width"], ["ហៃ", "Height"], ["បួនរយហាសិប ភីកសែល", "450px"], ["About-content", ".about-content"], ["Browser", "Browser"]]
+  },
+  {
+    "id": "07",
+    "scene": "about-container-flexbox",
+    "chunk": 7,
+    "vo": "យើងឃើញថា ប្រអប់ទាំងពីរនៅពីលើ និងពីក្រោមគ្នា។ ដើម្បីឱ្យវាបង្ហាញនៅខាងឆ្វេង និងខាងស្ដាំ យើងត្រូវកំណត់ Style នៅក្នុង Class About-container។ យើងកំណត់ Display ជា Flex និង Align Items ជា Center។ បន្ទាប់មក យើងដាក់ Gap ប៉ែតសិប ភីកសែល ដើម្បីទុកចន្លោះរវាងប្រអប់ទាំងពីរ និងកំណត់ Margin សូន្យ Auto។",
+    "screen": "Add .about-container CSS · Set display: flex; align-items: center; gap: 80px; margin: 0 auto; · Show red box on left and green box on right in browser",
+    "keywords": [["Style", "Style"], ["Class", "Class"], ["About-container", ".about-container"], ["Display", "Display"], ["Flex", "Flex"], ["Align Items", "Align Items"], ["Center", "Center"], ["Gap", "Gap"], ["ប៉ែតសិប ភីកសែល", "80px"], ["Margin", "Margin"], ["Auto", "Auto"]]
+  },
+  {
+    "id": "08",
+    "scene": "about-section-padding",
+    "chunk": 8,
+    "vo": "បន្ទាប់មក យើងត្រឡប់មក Class About-section វិញ ដើម្បីកំណត់ Padding។ យើងដាក់ មួយរយ ភីកសែល សម្រាប់ខាងលើ និងខាងក្រោម ហើយ ដប់ភាគរយ សម្រាប់ខាងឆ្វេង និងខាងស្ដាំ ដើម្បីឱ្យ Layout ទាំងមូលមានគម្លាតស្អាតពីគែមអេក្រង់។",
+    "screen": "Update .about-section CSS · Add padding: 100px 10%; · Refresh browser showing centered boxes with outer padding",
+    "keywords": [["Class", "Class"], ["About-section", ".about-section"], ["Padding", "Padding"], ["មួយរយ ភីកសែល", "100px"], ["ដប់ភាគរយ", "10%"], ["Layout", "Layout"]]
+  },
+  {
+    "id": "09",
+    "scene": "about-layout-proportion",
+    "chunk": 9,
+    "vo": "ឥឡូវនេះ យើងចង់ឱ្យផ្នែក Content ខាងស្ដាំ ធំជាងផ្នែករូបភាពខាងឆ្វេងបន្តិច។ ដូច្នេះ នៅក្នុង Class About-content យើងបន្ថែម Flex មួយក្បៀសប្រាំ។ ចំណែកឯនៅក្នុង Class About-image យើងប្ដូរ វីត ទៅជា មួយរយភាគរយ ហើយកំណត់ ម៉ាក់ វីត ប្រាំរយ ភីកសែល និងទុក ហៃ បួនរយហាសិប ភីកសែល ដដែល។",
+    "screen": "Add flex: 1.5; to .about-content · Update .about-img with width: 100%; max-width: 500px; height: 450px; · Show wider green box on the right in browser",
+    "keywords": [["Content", "Content"], ["Class", "Class"], ["About-content", ".about-content"], ["Flex មួយក្បៀសប្រាំ", "flex: 1.5"], ["About-image", ".about-img"], ["វីត", "Width"], ["មួយរយភាគរយ", "100%"], ["ម៉ាក់ វីត", "Max Width"], ["ប្រាំរយ ភីកសែល", "500px"], ["ហៃ", "Height"], ["បួនរយហាសិប ភីកសែល", "450px"]]
+  },
+  {
+    "id": "10",
+    "scene": "about-image-html",
+    "chunk": 10,
+    "vo": "ចំណុចបន្ទាប់ យើងដាក់រូបភាពនៅផ្នែកខាងឆ្វេង។ យើងចូលមកកាន់ ហ្វាល់ Index ដោត អេច ធីអឹមអិល ហើយនៅក្នុង Div About-image យើងបន្ថែម Image Tag មួយ ដោយហៅរូបភាព Image-profile ពី Folder Images។ បន្ទាប់មក យើងដាក់ Alt ថា About Image ដើម្បីពណ៌នាអំពីរូបភាពនេះ។",
+    "screen": "Open index.html · Inside .about-img add <img src=\"images/img-profile.jpg\" alt=\"about image\"> · Show image inside red box in browser",
+    "keywords": [["ហ្វាល់ Index ដោត អេច ធីអឹមអិល", "File index.html"], ["Div", "Div"], ["About-image", ".about-img"], ["Image Tag", "Image Tag"], ["Image-profile", "img-profile.jpg"], ["Folder Images", "Folder Images"], ["Alt", "Alt"], ["About Image", "About Image"]]
+  },
+  {
+    "id": "11",
+    "scene": "about-image-style",
+    "chunk": 11,
+    "vo": "យើងឃើញរូបភាពបង្ហាញហើយ។ ឥឡូវនេះ យើងទៅកំណត់ Style ឱ្យរូបភាព ដោយចូលមក ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស ហើយប្ដូរ Selector ទៅជា About-image Image។ យើងលុប ហៃ បួនរយហាសិប ភីកសែល ចេញ ហើយបន្ថែម Border Radius ម្ភៃ ភីកសែល ដើម្បីឱ្យជ្រុងទាំងបួនរបស់រូបភាពកោងស្អាត។",
+    "screen": "Update .about-img selector to .about-img img · Remove height: 450px; · Add border-radius: 20px; · Show rounded image in browser",
+    "keywords": [["Style", "Style"], ["ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស", "File styles.css"], ["Selector", "Selector"], ["About-image Image", ".about-img img"], ["ហៃ", "Height"], ["បួនរយហាសិប ភីកសែល", "450px"], ["Border Radius", "Border Radius"], ["ម្ភៃ ភីកសែល", "20px"]]
+  },
+  {
+    "id": "12",
+    "scene": "about-content-html",
+    "chunk": 12,
+    "vo": "ឥឡូវនេះ យើងបន្តទៅផ្នែកខាងស្ដាំម្ដង។ យើងចូលមកកាន់ ហ្វាល់ Index ដោត អេច ធីអឹមអិល ហើយនៅក្នុង Div About-content ពីលើ Card-info យើងបន្ថែម Heading Tag អេចបួន មួយ ដោយសរសេរថា About Me។ យើងដាក់ពាក្យ Me នៅក្នុង Span Tag ដើម្បីងាយស្រួលដាក់ពណ៌ដោយឡែក។ បន្ទាប់មក យើងបន្ថែម Paragraph Tag មួយ សម្រាប់ដាក់អត្ថបទណែនាំខ្លួន។",
+    "screen": "Open index.html · Inside .about-content add <h4>About <span>Me</span></h4> and <p>...</p> above .card-info · Show unstyled heading and paragraph in browser",
+    "keywords": [["ហ្វាល់ Index ដោត អេច ធីអឹមអិល", "File index.html"], ["Div", "Div"], ["About-content", ".about-content"], ["Card-info", ".card-info"], ["Heading Tag", "Heading Tag"], ["អេចបួន", "h4"], ["About Me", "About Me"], ["Me", "Me"], ["Span Tag", "Span Tag"], ["Paragraph Tag", "Paragraph Tag"]]
+  },
+  {
+    "id": "13",
+    "scene": "card-layout-style",
+    "chunk": 13,
+    "vo": "បន្ទាប់មក យើងសាកល្បងកំណត់ Style ឱ្យ Card ទាំងបីនៅខាងក្រោម។ នៅក្នុង ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស យើងដាក់ឱ្យ Class Card មាន Background Color ពណ៌ស ហើយ វីត និង ហៃ មួយរយហាសិប ភីកសែល។ ដើម្បីឱ្យ Card ទាំងបីតម្រៀបជាជួរដេក យើងកំណត់ Display ជា Flex នៅក្នុង Class Card-info និងដាក់ Gap ម្ភៃ ភីកសែល។",
+    "screen": "Add .card { background-color: white; width: 150px; height: 150px; } · Add .card-info { display: flex; gap: 20px; } · Show three white cards arranged horizontally in browser",
+    "keywords": [["Style", "Style"], ["Card", "Card"], ["ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស", "File styles.css"], ["Class", "Class"], ["Background Color", "Background Color"], ["វីត", "Width"], ["ហៃ", "Height"], ["មួយរយហាសិប ភីកសែល", "150px"], ["Display", "Display"], ["Flex", "Flex"], ["Card-info", ".card-info"], ["Gap", "Gap"], ["ម្ភៃ ភីកសែល", "20px"]]
+  },
+  {
+    "id": "14",
+    "scene": "about-heading-style",
+    "chunk": 14,
+    "vo": "ឥឡូវនេះ យើងលុប Background Color ពណ៌បៃតង វីត និង ហៃ ដែលប្រើសម្រាប់សាកល្បង ចេញពី Class About-content។ សម្រាប់ចំណងជើង យើងប្រើ Class Section-title ដោយកំណត់ Font Size ពីរក្បៀសប្រាំ អរអ៊ីអឹម និង Margin Bottom ដប់ ភីកសែល។ ចំណែក Span នៅខាងក្នុង យើងដាក់ពណ៌ Deep Sky Blue។ កុំភ្លេចបន្ថែម Class Section-title ទៅលើ អេចបួន នៅក្នុង ហ្វាល់ Index ដោត អេច ធីអឹមអិល ផងដែរ។",
+    "screen": "Clean temporary styles from .about-content · Add .section-title and .section-title span CSS · Add class=\"section-title\" to <h4> in index.html · Show styled About Me heading in browser",
+    "keywords": [["Background Color", "Background Color"], ["វីត", "Width"], ["ហៃ", "Height"], ["Class", "Class"], ["About-content", ".about-content"], ["Section-title", ".section-title"], ["Font Size", "Font Size"], ["ពីរក្បៀសប្រាំ អរអ៊ីអឹម", "2.5rem"], ["Margin Bottom", "Margin Bottom"], ["ដប់ ភីកសែល", "10px"], ["Span", "Span"], ["Deep Sky Blue", "Deep Sky Blue"], ["អេចបួន", "h4"], ["ហ្វាល់ Index ដោត អេច ធីអឹមអិល", "File index.html"]]
+  },
+  {
+    "id": "15",
+    "scene": "about-paragraph-style",
+    "chunk": 15,
+    "vo": "បន្ទាប់មក យើងកំណត់ Style ឱ្យ Paragraph ដោយប្រើ Selector About-content P។ យើងកំណត់ Font Size មួយក្បៀសសូន្យប្រាំ អរអ៊ីអឹម និង Line Height មួយក្បៀសប្រាំបី ដើម្បីឱ្យចន្លោះបន្ទាត់ងាយស្រួលអាន។ បន្ទាប់មក យើងដាក់អក្សរពណ៌ស និង Margin Bottom សែសិប ភីកសែល ដើម្បីទុកគម្លាតពី Card ខាងក្រោម។",
+    "screen": "Add .about-content p CSS · Set font-size: 1.05rem; line-height: 1.8; color: white; margin-bottom: 40px; · Show styled paragraph in browser",
+    "keywords": [["Style", "Style"], ["Paragraph", "Paragraph"], ["Selector About-content P", ".about-content p"], ["Font Size", "Font Size"], ["មួយក្បៀសសូន្យប្រាំ អរអ៊ីអឹម", "1.05rem"], ["Line Height", "Line Height"], ["មួយក្បៀសប្រាំបី", "1.8"], ["Margin Bottom", "Margin Bottom"], ["សែសិប ភីកសែល", "40px"], ["Card", "Card"]]
+  },
+  {
+    "id": "16",
+    "scene": "cards-html-content",
+    "chunk": 16,
+    "vo": "ឥឡូវនេះ យើងចូលមកកាន់ ហ្វាល់ Index ដោត អេច ធីអឹមអិល ដើម្បីបញ្ចូលព័ត៌មានទៅក្នុង Card ទាំងបី។ នៅក្នុង Card នីមួយៗ យើងបន្ថែម I Tag ដែលមាន Class Icon សម្រាប់ដាក់រូប Icon បន្ទាប់មក អេចបួន និង Paragraph។ Card ទីមួយ គឺ Experience ជាងពីរឆ្នាំ។ Card ទីពីរ គឺ Projects ជាងដប់។ ហើយ Card ទីបី គឺ Client ជាងប្រាំនាក់។",
+    "screen": "Open index.html · Fill three .card divs with <i class=\"icon\">emoji</i>, <h4> and <p> for Experience, Projects, and Client · Preview cards in browser",
+    "keywords": [["ហ្វាល់ Index ដោត អេច ធីអឹមអិល", "File index.html"], ["Card", "Card"], ["I Tag", "I Tag"], ["Class", "Class"], ["Icon", "Icon"], ["អេចបួន", "h4"], ["Paragraph", "Paragraph"], ["Experience", "Experience"], ["ជាងពីរឆ្នាំ", "2+ years"], ["Projects", "Projects"], ["ជាងដប់", "10+ done"], ["Client", "Client"], ["ជាងប្រាំនាក់", "5+ happy"]]
+  },
+  {
+    "id": "17",
+    "scene": "cards-glassmorphism-style",
+    "chunk": 17,
+    "vo": "ឥឡូវនេះ យើងចូលមក ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស ដើម្បីតុបតែង Card បែប Glassmorphism ដែលមើលទៅដូចកញ្ចក់ថ្លា។ ដំបូង យើងលុប Style សាកល្បងចេញ ហើយដាក់ Background ពណ៌សថ្លា ដោយប្រើ RGBA។ យើងបន្ថែម Backdrop Filter Blur ដប់ ភីកសែល និង Border មួយ ភីកសែល។ បន្ទាប់មក យើងកំណត់ Padding ម្ភៃប្រាំ ភីកសែល Border Radius ដប់ប្រាំ ភីកសែល Text Align Center និង Flex មួយ។ ចុងក្រោយ យើងបន្ថែម Transition សូន្យក្បៀសបី វិនាទី។",
+    "screen": "Update .card CSS with glassmorphism background, backdrop-filter, border, padding: 25px; border-radius: 15px; text-align: center; flex: 1; and transition · Show sleek dark cards in browser",
+    "keywords": [["ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស", "File styles.css"], ["Card", "Card"], ["Glassmorphism", "Glassmorphism"], ["Style", "Style"], ["Background", "Background"], ["RGBA", "RGBA"], ["Backdrop Filter Blur", "Backdrop Filter Blur"], ["ដប់ ភីកសែល", "10px"], ["Border", "Border"], ["មួយ ភីកសែល", "1px"], ["Padding", "Padding"], ["ម្ភៃប្រាំ ភីកសែល", "25px"], ["Border Radius", "Border Radius"], ["ដប់ប្រាំ ភីកសែល", "15px"], ["Text Align", "Text Align"], ["Center", "Center"], ["Flex", "Flex"], ["Transition", "Transition"], ["សូន្យក្បៀសបី វិនាទី", "0.3s"]]
+  },
+  {
+    "id": "18",
+    "scene": "cards-hover-effect",
+    "chunk": 18,
+    "vo": "បន្ទាប់មក យើងបន្ថែម Hover Effect សម្រាប់ពេលដាក់ Mouse លើ Card ដោយប្រើ Selector Card Hover។ យើងកំណត់ Transform ជា Translate Y ដក ដប់ ភីកសែល ដើម្បីឱ្យ Card អណ្ដែតឡើងលើបន្តិច។ យើងប្ដូរ Border Color ទៅជា Deep Sky Blue និងធ្វើឱ្យ Background ភ្លឺជាងមុនបន្តិច។",
+    "screen": "Add .card:hover CSS · Set transform: translateY(-10px); border-color: deepskyblue; background: rgba(255, 255, 255, 0.1); · Hover over cards in browser to demonstrate effect",
+    "keywords": [["Hover Effect", "Hover Effect"], ["Mouse", "Mouse"], ["Card", "Card"], ["Selector", "Selector"], ["Card Hover", ".card:hover"], ["Transform", "Transform"], ["Translate Y ដក ដប់ ភីកសែល", "translateY(-10px)"], ["Border Color", "Border Color"], ["Deep Sky Blue", "Deep Sky Blue"], ["Background", "Background"]]
+  },
+  {
+    "id": "19",
+    "scene": "cards-inner-content-style",
+    "chunk": 19,
+    "vo": "ចុងក្រោយ យើងកំណត់ Style ឱ្យ Element ខាងក្នុង Card។ សម្រាប់ Icon យើងដាក់ Font Size ពីរ អរអ៊ីអឹម Display Block និង Margin Bottom ដប់ ភីកសែល។ សម្រាប់ អេចបួន យើងដាក់ Font Size មួយក្បៀសមួយ អរអ៊ីអឹម និង Margin Bottom ប្រាំ ភីកសែល។ ហើយសម្រាប់ Paragraph យើងដាក់ Font Size សូន្យក្បៀសប្រាំបួន អរអ៊ីអឹម ពណ៌ Deep Sky Blue និង Margin Bottom សូន្យ។",
+    "screen": "Add .card i, .card h4, and .card p CSS rules · Highlight styled icons, headings, and blue text inside cards in browser",
+    "keywords": [["Style", "Style"], ["Element", "Element"], ["Card", "Card"], ["Icon", "Icon"], ["Font Size", "Font Size"], ["ពីរ អរអ៊ីអឹម", "2rem"], ["Display", "Display"], ["Block", "Block"], ["Margin Bottom", "Margin Bottom"], ["ដប់ ភីកសែល", "10px"], ["អេចបួន", "h4"], ["មួយក្បៀសមួយ អរអ៊ីអឹម", "1.1rem"], ["ប្រាំ ភីកសែល", "5px"], ["Paragraph", "Paragraph"], ["សូន្យក្បៀសប្រាំបួន អរអ៊ីអឹម", "0.9rem"], ["Deep Sky Blue", "Deep Sky Blue"]]
+  },
+  {
+    "id": "20",
+    "scene": "final-about-preview",
+    "chunk": 20,
+    "vo": "ឥឡូវនេះ យើងមកមើលលទ្ធផលចុងក្រោយនៅលើ Browser ទាំងអស់គ្នា។ យើងឃើញថា About Section របស់យើងមានរូបភាពជ្រុងកោងនៅខាងឆ្វេង មានចំណងជើង និងអត្ថបទនៅខាងស្ដាំ ព្រមទាំងមាន Card ចំនួនបី។ នៅពេលយើងដាក់ Mouse លើ Card វានឹងអណ្ដែតឡើងលើយ៉ាងស្អាត ដូចគំរូ Design ដែលយើងចង់បាន។",
+    "screen": "Show completed About Section in browser · Hover across all three cards to showcase animations and styling",
+    "keywords": [["Browser", "Browser"], ["About Section", "About Section"], ["Card", "Card"], ["Mouse", "Mouse"], ["Design", "Design"]]
+  },
+  {
+    "id": "21",
+    "scene": "summary",
+    "chunk": 21,
+    "vo": "សរុបមកវិញ នៅក្នុងវីដេអូនេះ យើងបានរៀនបង្កើត About Section ដោយប្រើ Flexbox សម្រាប់បែងចែក Layout ជាពីរផ្នែក និងបង្កើត Card ចំនួនបី ដោយប្រើ Style បែប Glassmorphism និង Hover Effect។",
+    "screen": "Show checklist: About HTML Structure · Flexbox Two-Column Layout · Rounded Profile Image · Typography Styling · Glassmorphism Cards & Hover Effect",
+    "keywords": [["About Section", "About Section"], ["Flexbox", "Flexbox"], ["Layout", "Layout"], ["Card", "Card"], ["Style", "Style"], ["Glassmorphism", "Glassmorphism"], ["Hover Effect", "Hover Effect"]]
+  },
+  {
+    "id": "22",
+    "scene": "outro",
+    "chunk": 22,
+    "vo": "អញ្ចឹង វីដេអូនេះមានតែប៉ុណ្ណឹងទេ។ យើងនឹងជួបគ្នានៅវីដេអូបន្ទាប់ ដែលយើងនឹងធ្វើ Responsive ឱ្យ About Section នេះ។ សូមអរគុណសម្រាប់ការទស្សនា។",
+    "screen": "Show completed About Section · Display 'Next Lesson: Responsive About Section' · Fade out",
+    "keywords": [["Responsive", "Responsive"], ["About Section", "About Section"]]
+  }
+]

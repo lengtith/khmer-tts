@@ -3,33 +3,33 @@
     "id": "00",
     "scene": "introduction",
     "chunk": 0,
-    "vo": "សួស្តីអ្នកទាំងអស់គ្នា។ នៅក្នុងវីដេអូមុន យើងបានរៀបចំ Project Portfolio របស់យើងរួចហើយ។ សម្រាប់វីដេអូនេះ យើងនឹងបន្តបង្កើត Hero Section ដោយប្រើ អេច ធីអឹមអិល និង CSS។ Hero Section គឺជាផ្នែកដំបូងនៃ Portfolio Website របស់យើង។",
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា។ នៅក្នុងវីដេអូមុន យើងបានរៀបចំ Project Portfolio របស់យើងរួចហើយ។ សម្រាប់វីដេអូនេះ យើងនឹងបន្តបង្កើត Hero Section ដោយប្រើ អេចធីអឹមអិល និង CSS។ Hero Section គឺជាផ្នែកដំបូងនៃ Portfolio Website របស់យើង។",
     "screen": "Show previous Portfolio project preview · Transition to the Hero Section design · Display title 'Build Hero Section'",
-    "keywords": [["Project Portfolio", "Project Portfolio"], ["Hero Section", "Hero Section"], ["អេច ធីអឹមអិល", "HTML"], ["CSS", "CSS"], ["Portfolio Website", "Portfolio Website"]]
+    "keywords": [["Project Portfolio", "Project Portfolio"], ["Hero Section", "Hero Section"], ["អេចធីអឹមអិល", "HTML"], ["CSS", "CSS"], ["Portfolio Website", "Portfolio Website"]]
   },
   {
     "id": "01",
     "scene": "hero-section-overview",
     "chunk": 1,
-    "vo": "ជាដំបូង យើងមកមើលរូបរាង Hero Section ដែលយើងនឹងបង្កើតទាំងអស់គ្នា។ Hero Section នេះ មាន Background ជារូបភាព ហើយ Content ត្រូវបានបែងចែកជាពីរផ្នែក។ ផ្នែកខាងឆ្វេង សម្រាប់បង្ហាញព័ត៌មានណែនាំខ្លួន និង Button។ ចំណែកឯផ្នែកខាងស្ដាំ សម្រាប់បង្ហាញរូបភាព Profile របស់យើង។",
+    "vo": "ជាដំបូង យើងមកមើលរូបរាង Hero Section ដែលយើងនឹងបង្កើតទាំងអស់គ្នា។ Hero Section នេះ មាន Background ជារូបភាព ហើយ Content ត្រូវបានបែងចែកជាពីរផ្នែក។ ផ្នែកខាងឆ្វេង សម្រាប់បង្ហាញព័ត៌មានណែនាំខ្លួន និង ប៊ូតុង។ ចំណែកឯផ្នែកខាងស្ដាំ សម្រាប់បង្ហាញរូបភាព ប្រូហ្វាល់ របស់យើង។",
     "screen": "Show complete Hero Section preview · Highlight background image · Highlight left content and right profile image · Display labels 'Content' and 'Profile Image'",
-    "keywords": [["Hero Section", "Hero Section"], ["Background", "Background"], ["Content", "Content"], ["Button", "Button"], ["Profile", "Profile"]]
+    "keywords": [["Hero Section", "Hero Section"], ["Background", "Background"], ["Content", "Content"], ["ប៊ូតុង", "Button"], ["ប្រូហ្វាល់", "Profile"]]
   },
   {
     "id": "02",
     "scene": "create-hero-html",
     "chunk": 2,
-    "vo": "អញ្ចឹង ឥឡូវនេះ យើងចាប់ផ្ដើមសរសេរ អេច ធីអឹមអិល សម្រាប់ Hero Section។ ដំបូង យើងលុប Paragraph ដែលយើងបានសាកល្បងពីវីដេអូមុនចេញសិន។ បន្ទាប់មក យើងបង្កើត Tag Section មួយ ហើយដាក់ Class ឈ្មោះថា Hero-section ដើម្បីងាយស្រួលកំណត់ Style ឱ្យ Hero Section ទាំងមូល។",
+    "vo": "អញ្ចឹង ឥឡូវនេះ យើងចាប់ផ្ដើមសរសេរ អេចធីអឹមអិល សម្រាប់ Hero Section។ ដំបូង យើងលុប Paragraph ដែលយើងបានសាកល្បងពីវីដេអូមុនចេញសិន។ បន្ទាប់មក យើងបង្កើត Tag Section មួយ ហើយដាក់ Class ឈ្មោះថា Hero-section ដើម្បីងាយស្រួលកំណត់ Style ឱ្យ Hero Section ទាំងមូល។",
     "screen": "Open index.html · Remove <p>Welcome to My Portfolio</p> · Create <section class=\"hero-section\"> · Highlight section and class name",
-    "keywords": [["អេច ធីអឹមអិល", "HTML"], ["Hero Section", "Hero Section"], ["Paragraph", "Paragraph"], ["Tag Section", "Tag Section"], ["Class", "Class"], ["Hero-section", ".hero-section"], ["Style", "Style"]]
+    "keywords": [["អេចធីអឹមអិល", "HTML"], ["Hero Section", "Hero Section"], ["Paragraph", "Paragraph"], ["Tag Section", "Tag Section"], ["Class", "Class"], ["Hero-section", ".hero-section"], ["Style", "Style"]]
   },
   {
     "id": "03",
     "scene": "hero-html-structure",
     "chunk": 3,
-    "vo": "បន្ទាប់មក នៅខាងក្នុង Section នេះ យើងបង្កើត Div ចំនួនពីរ។ Div ទីមួយ យើងដាក់ Class ឈ្មោះថា Hero-content សម្រាប់ដាក់ Content នៅផ្នែកខាងឆ្វេង។ ចំណែកឯ Div ទីពីរ យើងដាក់ Class ឈ្មោះថា Image-profile សម្រាប់ដាក់រូបភាព Profile នៅផ្នែកខាងស្ដាំ។",
+    "vo": "បន្ទាប់មក នៅខាងក្នុង Section នេះ យើងបង្កើត Div ចំនួនពីរ។ Div ទីមួយ យើងដាក់ Class ឈ្មោះថា Hero-content សម្រាប់ដាក់ Content នៅផ្នែកខាងឆ្វេង។ ចំណែកឯ Div ទីពីរ យើងដាក់ Class ឈ្មោះថា Image-profile សម្រាប់ដាក់រូបភាព ប្រូហ្វាល់ នៅផ្នែកខាងស្ដាំ។",
     "screen": "Inside hero-section create two div elements · Add class hero-content to the first div · Add class img-profile to the second div · Show the HTML hierarchy",
-    "keywords": [["Section", "Section"], ["Div", "Div"], ["Class", "Class"], ["Hero-content", ".hero-content"], ["Content", "Content"], ["Image-profile", ".img-profile"], ["Profile", "Profile"]]
+    "keywords": [["Section", "Section"], ["Div", "Div"], ["Class", "Class"], ["Hero-content", ".hero-content"], ["Content", "Content"], ["Image-profile", ".img-profile"], ["ប្រូហ្វាល់", "Profile"]]
   },
   {
     "id": "04",
@@ -83,33 +83,33 @@
     "id": "10",
     "scene": "background-overlay",
     "chunk": 10,
-    "vo": "បន្ថែមពីនេះ យើងចង់ឱ្យ Background ងងឹតជាងមុនបន្តិច ដើម្បីឱ្យអក្សរពណ៌សនៅខាងមុខមើលឃើញកាន់តែច្បាស់។ ដូច្នេះ យើងប្រើ Linear Gradient ដោយដាក់ពណ៌ខ្មៅជា RGBA ដែលអាចកំណត់កម្រិតថ្លាបាន។ យើងសរសេរ Linear Gradient នៅខាងមុខ URL នៃរូបភាព ដូច្នេះ ស្រទាប់ពណ៌ខ្មៅថ្លានេះ នឹងគ្របពីលើរូបភាព Background។",
+    "vo": "បន្ថែមពីនេះ យើងចង់ឱ្យ Background ងងឹតជាងមុនបន្តិច ដើម្បីឱ្យអក្សរពណ៌សនៅខាងមុខមើលឃើញកាន់តែច្បាស់។ ដូច្នេះ យើងប្រើ លីនៀរ Gradient ដោយដាក់ពណ៌ខ្មៅជា RGBA ដែលអាចកំណត់កម្រិតថ្លាបាន។ យើងសរសេរ លីនៀរ Gradient នៅខាងមុខ URL នៃរូបភាព ដូច្នេះ ស្រទាប់ពណ៌ខ្មៅថ្លានេះ នឹងគ្របពីលើរូបភាព Background។",
     "screen": "Update background property using linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('Image/img-background.jpg') · Show dark overlay over the background image",
-    "keywords": [["Background", "Background"], ["Linear Gradient", "Linear Gradient"], ["RGBA", "RGBA"], ["URL", "URL"]]
+    "keywords": [["Background", "Background"], ["លីនៀរ Gradient", "Linear Gradient"], ["RGBA", "RGBA"], ["URL", "URL"]]
   },
   {
     "id": "11",
     "scene": "hero-content-html",
     "chunk": 11,
-    "vo": "ឥឡូវនេះ យើងមកបង្កើត Content នៅផ្នែកខាងឆ្វេងវិញម្ដង។ យើងត្រឡប់ទៅ ហ្វាល់ Index ដត អេច ធីអឹមអិល វិញ ហើយនៅក្នុង Div ដែលមាន Class Hero-content យើងបង្កើត Tag អេចបួន មួយ ដោយសរសេរថា Welcome to។ បន្ទាប់មក យើងដាក់ឈ្មោះ Heng Rotha នៅក្នុង Tag Span ដើម្បីឱ្យយើងអាចកំណត់ពណ៌ និង Style ឱ្យឈ្មោះនេះដោយឡែក។",
+    "vo": "ឥឡូវនេះ យើងមកបង្កើត Content នៅផ្នែកខាងឆ្វេងវិញម្ដង។ យើងត្រឡប់ទៅ ហ្វាល់ Index ដត អេចធីអឹមអិល វិញ ហើយនៅក្នុង Div ដែលមាន Class Hero-content យើងបង្កើត Tag អេចបួន មួយ ដោយសរសេរថា Welcome to   បន្ទាប់មក យើងដាក់ឈ្មោះ Heng Rotha នៅក្នុង Tag Span ដើម្បីឱ្យយើងអាចកំណត់ពណ៌ និង Style ឱ្យឈ្មោះនេះដោយឡែក។",
     "screen": "Open index.html · Inside hero-content add <h4>Welcome to <span>Heng Rotha</span></h4> · Highlight the span element",
-    "keywords": [["Content", "Content"], ["ហ្វាល់", "File"], ["Index ដត អេច ធីអឹមអិល", "index.html"], ["Div", "Div"], ["Class", "Class"], ["Hero-content", ".hero-content"], ["Tag", "Tag"], ["អេចបួន", "h4"], ["Welcome to", "Welcome to"], ["Heng Rotha", "Heng Rotha"], ["Tag Span", "Tag Span"], ["Style", "Style"]]
+    "keywords": [["Content", "Content"], ["ហ្វាល់", "File"], ["Index ដត អេចធីអឹមអិល", "index.html"], ["Div", "Div"], ["Class", "Class"], ["Hero-content", ".hero-content"], ["Tag", "Tag"], ["អេចបួន", "h4"], ["Welcome to", "Welcome to"], ["Heng Rotha", "Heng Rotha"], ["Tag Span", "Tag Span"], ["Style", "Style"]]
   },
   {
     "id": "12",
     "scene": "hero-description-html",
     "chunk": 12,
-    "vo": "បន្ទាប់មក យើងបង្កើត Tag P មួយ សម្រាប់ដាក់អត្ថបទណែនាំខ្លួន។ នៅខាងក្រោម Paragraph នេះ យើងបន្ថែម Button មួយ ដោយសរសេរថា View My Work។ ដើម្បីងាយស្រួលកំណត់ Style យើងដាក់ Class ឈ្មោះថា ប៊ី ធី អិន ឱ្យ Button នេះ។",
+    "vo": "បន្ទាប់មក យើងបង្កើត Tag P មួយ សម្រាប់ដាក់អត្ថបទណែនាំខ្លួន។ នៅខាងក្រោម Paragraph នេះ យើងបន្ថែម ប៊ូតុង មួយ ដោយសរសេរថា View My Work។ ដើម្បីងាយស្រួលកំណត់ Style យើងដាក់ Class ឈ្មោះថា ប៊ី ធី អិន ឱ្យ ប៊ូតុង នេះ។",
     "screen": "Add a paragraph with the portfolio introduction · Add <button class=\"btn\">View My Work</button> · Show complete hero-content HTML",
-    "keywords": [["Tag P", "Tag P"], ["Paragraph", "Paragraph"], ["Button", "Button"], ["View My Work", "View My Work"], ["Style", "Style"], ["Class", "Class"], ["ប៊ី ធី អិន", ".btn"]]
+    "keywords": [["Tag P", "Tag P"], ["Paragraph", "Paragraph"], ["ប៊ូតុង", "Button"], ["View My Work", "View My Work"], ["Style", "Style"], ["Class", "Class"], ["ប៊ី ធី អិន", ".btn"]]
   },
   {
     "id": "13",
     "scene": "hero-content-preview",
     "chunk": 13,
-    "vo": "ឥឡូវនេះ យើងទៅមើលលទ្ធផលនៅលើ Browser សិន។ យើងឃើញថា Heading, Paragraph និង Button បានបង្ហាញនៅក្នុង Hero Section របស់យើងហើយ ប៉ុន្តែវាមិនទាន់ស្អាតនៅឡើយទេ។ ដូច្នេះ យើងនឹងចាប់ផ្ដើមកំណត់ Style ឱ្យ Element នីមួយៗ។",
+    "vo": "ឥឡូវនេះ យើងទៅមើលលទ្ធផលនៅលើ Browser សិន។ យើងឃើញថា Heading, Paragraph និង ប៊ូតុង បានបង្ហាញនៅក្នុង Hero Section របស់យើងហើយ ប៉ុន្តែវាមិនទាន់ស្អាតនៅឡើយទេ។ ដូច្នេះ យើងនឹងចាប់ផ្ដើមកំណត់ Style ឱ្យ Element នីមួយៗ។",
     "screen": "Refresh browser · Show Welcome to Heng Rotha, paragraph and View My Work button · Highlight unstyled content",
-    "keywords": [["Browser", "Browser"], ["Heading", "Heading"], ["Paragraph", "Paragraph"], ["Button", "Button"], ["Hero Section", "Hero Section"], ["Style", "Style"], ["Element", "Element"]]
+    "keywords": [["Browser", "Browser"], ["Heading", "Heading"], ["Paragraph", "Paragraph"], ["ប៊ូតុង", "Button"], ["Hero Section", "Hero Section"], ["Style", "Style"], ["Element", "Element"]]
   },
   {
     "id": "14",
@@ -123,9 +123,9 @@
     "id": "15",
     "scene": "hero-heading-style",
     "chunk": 15,
-    "vo": "បន្ទាប់មក យើងកំណត់ Style ឱ្យ Heading អេចបួន ដោយប្រើ Selector Hero-content អេចបួន។ យើងកំណត់ Font Size បី REM ដើម្បីឱ្យអក្សរធំជាងមុន និង Font Weight ប្រាំមួយរយ ដើម្បីឱ្យអក្សរដិត។ បន្ទាប់មក យើងកំណត់ Margin Bottom ម្ភៃ ភីកសែល ដើម្បីទុកចន្លោះនៅខាងក្រោម។ ចុងក្រោយ យើងប្រើ Text Shadow ដើម្បីបន្ថែមស្រមោលឱ្យអក្សរ។",
+    "vo": "បន្ទាប់មក យើងកំណត់ Style ឱ្យ Heading អេចបួន ដោយប្រើ Selector Hero-content អេចបួន។ យើងកំណត់ Font Size បី អរអ៊ីអឹម ដើម្បីឱ្យអក្សរធំជាងមុន និង Font Weight ប្រាំមួយរយ ដើម្បីឱ្យអក្សរដិត។ បន្ទាប់មក យើងកំណត់ Margin Bottom ម្ភៃ ភីកសែល ដើម្បីទុកចន្លោះនៅខាងក្រោម។ ចុងក្រោយ យើងប្រើ Text Shadow ដើម្បីបន្ថែមស្រមោលឱ្យអក្សរ។",
     "screen": "Add .hero-content h4 CSS · Set font-size: 3rem; font-weight: 600; margin-bottom: 20px; text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5); · Show heading with shadow",
-    "keywords": [["Style", "Style"], ["Heading", "Heading"], ["អេចបួន", "h4"], ["Selector", "Selector"], ["Hero-content", ".hero-content"], ["Font Size", "Font Size"], ["បី REM", "3rem"], ["Font Weight", "Font Weight"], ["Margin Bottom", "Margin Bottom"], ["Text Shadow", "Text Shadow"]]
+    "keywords": [["Style", "Style"], ["Heading", "Heading"], ["អេចបួន", "h4"], ["Selector", "Selector"], ["Hero-content", ".hero-content"], ["Font Size", "Font Size"], ["បី អរអ៊ីអឹម", "3rem"], ["Font Weight", "Font Weight"], ["Margin Bottom", "Margin Bottom"], ["Text Shadow", "Text Shadow"]]
   },
   {
     "id": "16",
@@ -139,31 +139,31 @@
     "id": "17",
     "scene": "paragraph-style",
     "chunk": 17,
-    "vo": "បន្តទៅទៀត យើងកំណត់ Style ឱ្យ Paragraph ដោយប្រើ Selector Hero-content P។ យើងកំណត់ Font Size មួយក្បៀសមួយ REM ដើម្បីឱ្យអក្សរធំជាងមុនបន្តិច។ បន្ទាប់មក យើងកំណត់ Line Height មួយក្បៀសប្រាំមួយ ដើម្បីបន្ថែមចន្លោះរវាងបន្ទាត់ ឱ្យងាយស្រួលអាន។ ចុងក្រោយ យើងកំណត់ Margin Bottom សាមសិប ភីកសែល។",
+    "vo": "បន្តទៅទៀត យើងកំណត់ Style ឱ្យ Paragraph ដោយប្រើ Selector Hero-content P។ យើងកំណត់ Font Size មួយក្បៀសមួយ អរអ៊ីអឹម ដើម្បីឱ្យអក្សរធំជាងមុនបន្តិច។ បន្ទាប់មក យើងកំណត់ Line Height មួយក្បៀសប្រាំមួយ ដើម្បីបន្ថែមចន្លោះរវាងបន្ទាត់ ឱ្យងាយស្រួលអាន។ ចុងក្រោយ យើងកំណត់ Margin Bottom សាមសិប ភីកសែល។",
     "screen": "Add .hero-content p CSS · Set font-size: 1.1rem; line-height: 1.6; margin-bottom: 30px; · Show paragraph with improved spacing",
-    "keywords": [["Style", "Style"], ["Paragraph", "Paragraph"], ["P", "P"], ["Selector", "Selector"], ["Hero-content", ".hero-content"], ["Font Size", "Font Size"], ["មួយក្បៀសមួយ REM", "1.1rem"], ["Line Height", "Line Height"], ["មួយក្បៀសប្រាំមួយ", "1.6"], ["Margin Bottom", "Margin Bottom"]]
+    "keywords": [["Style", "Style"], ["Paragraph", "Paragraph"], ["P", "P"], ["Selector", "Selector"], ["Hero-content", ".hero-content"], ["Font Size", "Font Size"], ["មួយក្បៀសមួយ អរអ៊ីអឹម", "1.1rem"], ["Line Height", "Line Height"], ["មួយក្បៀសប្រាំមួយ", "1.6"], ["Margin Bottom", "Margin Bottom"]]
   },
   {
     "id": "18",
     "scene": "button-style",
     "chunk": 18,
-    "vo": "ឥឡូវនេះ យើងមកកំណត់ Style ឱ្យ Button វិញម្ដង។ នៅក្នុង Class ប៊ី ធី អិន យើងកំណត់ Background Color ជា Deep Sky Blue។ បន្ទាប់មក យើងដាក់ Padding ដប់ ភីកសែល ខាងលើ និងខាងក្រោម ហើយ ម្ភៃ ភីកសែល ខាងឆ្វេង និងខាងស្ដាំ។ យើងដាក់ Border Radius ម្ភៃ ភីកសែល ដើម្បីឱ្យជ្រុងរបស់ Button មានរាងមូល។ ចុងក្រោយ យើងកំណត់ Border ជា None ដើម្បីដកស៊ុមចេញ។",
+    "vo": "ឥឡូវនេះ យើងមកកំណត់ Style ឱ្យ ប៊ូតុង វិញម្ដង។ នៅក្នុង Class ប៊ី ធី អិន យើងកំណត់ Background Color ជា Deep Sky Blue។ បន្ទាប់មក យើងដាក់ Padding ដប់ ភីកសែល ខាងលើ និងខាងក្រោម ហើយ ម្ភៃ ភីកសែល ខាងឆ្វេង និងខាងស្ដាំ។ យើងដាក់ Border Radius ម្ភៃ ភីកសែល ដើម្បីឱ្យជ្រុងរបស់ ប៊ូតុង មានរាងមូល។ ចុងក្រោយ យើងកំណត់ Border ជា None ដើម្បីដកស៊ុមចេញ។",
     "screen": "Add .btn CSS · Set background-color: deepskyblue; padding: 10px 20px; border-radius: 20px; border: none; · Show styled View My Work button",
-    "keywords": [["Style", "Style"], ["Button", "Button"], ["Class", "Class"], ["ប៊ី ធី អិន", ".btn"], ["Background Color", "Background Color"], ["Deep Sky Blue", "Deep Sky Blue"], ["Padding", "Padding"], ["Border Radius", "Border Radius"], ["Border", "Border"], ["None", "None"]]
+    "keywords": [["Style", "Style"], ["ប៊ូតុង", "Button"], ["Class", "Class"], ["ប៊ី ធី អិន", ".btn"], ["Background Color", "Background Color"], ["Deep Sky Blue", "Deep Sky Blue"], ["Padding", "Padding"], ["Border Radius", "Border Radius"], ["Border", "Border"], ["None", "None"]]
   },
   {
     "id": "19",
     "scene": "profile-image-html",
     "chunk": 19,
-    "vo": "បន្ទាប់មក យើងមកធ្វើផ្នែកខាងស្ដាំ គឺរូបភាព Profile វិញម្ដង។ យើងចូលទៅ ហ្វាល់ Index ដត អេច ធីអឹមអិល ហើយនៅក្នុង Div ដែលមាន Class Image-profile យើងបង្កើត Tag Image មួយ។ នៅក្នុង Attribute អេស អរ ស៊ី យើងដាក់ Path ទៅកាន់រូបភាព Image-profile ដែលនៅក្នុង Folder Image។ ចំណែកឯ Attribute Alt យើងសរសេរថា Profile Picture ដើម្បីពណ៌នាអំពីរូបភាពនេះ។",
+    "vo": "បន្ទាប់មក យើងមកធ្វើផ្នែកខាងស្ដាំ គឺរូបភាព ប្រូហ្វាល់ វិញម្ដង។ យើងចូលទៅ ហ្វាល់ Index ដត អេចធីអឹមអិល ហើយនៅក្នុង Div ដែលមាន Class Image-profile យើងបង្កើត Tag Image មួយ។ នៅក្នុង Attribute អេស អរ ស៊ី យើងដាក់ Path ទៅកាន់រូបភាព Image-profile ដែលនៅក្នុង Folder Image។ ចំណែកឯ Attribute អាល់ យើងសរសេរថា ប្រូហ្វាល់ Picture ដើម្បីពណ៌នាអំពីរូបភាពនេះ។",
     "screen": "Open index.html · Inside img-profile add <img src=\"Image/img-profile.jpg\" alt=\"Profile picture\"> · Show profile image in browser",
-    "keywords": [["Profile", "Profile"], ["ហ្វាល់", "File"], ["Index ដត អេច ធីអឹមអិល", "index.html"], ["Div", "Div"], ["Class", "Class"], ["Image-profile", ".img-profile"], ["Tag Image", "Tag Image"], ["Attribute", "Attribute"], ["អេស អរ ស៊ី", "src"], ["Path", "Path"], ["រូបភាព Image-profile", "img-profile.jpg"], ["Folder Image", "Folder Image"], ["Attribute Alt", "Attribute Alt"], ["Profile Picture", "Profile Picture"]]
+    "keywords": [["ប្រូហ្វាល់", "Profile"], ["ហ្វាល់", "File"], ["Index ដត អេចធីអឹមអិល", "index.html"], ["Div", "Div"], ["Class", "Class"], ["Image-profile", ".img-profile"], ["Tag Image", "Tag Image"], ["Attribute", "Attribute"], ["អេស អរ ស៊ី", "src"], ["Path", "Path"], ["រូបភាព Image-profile", "img-profile.jpg"], ["Folder Image", "Folder Image"], ["Attribute Alt", "Attribute Alt"], ["ប្រូហ្វាល់ Picture", "Profile Picture"]]
   },
   {
     "id": "20",
     "scene": "profile-image-container-style",
     "chunk": 20,
-    "vo": "ឥឡូវនេះ យើងត្រឡប់ទៅ CSS វិញ ដើម្បីកែ Class Image-profile។ ដំបូង យើងលុប Background Color ពណ៌ខៀវចេញ។ បន្ទាប់មក យើងកំណត់ Border Radius ហាសិបភាគរយ ដើម្បីឱ្យវាមានរាងមូល។ យើងក៏ដាក់ Border ប្រាំ ភីកសែល ប្រភេទ Solid ពណ៌ខៀវស្រាល ជុំវិញរូបភាពផងដែរ។ ចុងក្រោយ យើងប្រើ Overflow Hidden ដើម្បីលាក់ផ្នែកនៃរូបភាពដែលហួសពីស៊ុមមូលនេះ។",
+    "vo": "ឥឡូវនេះ យើងត្រឡប់ទៅ CSS វិញ ដើម្បីកែ Class Image ប្រូហ្វាល់។ ដំបូង យើងលុប Background Color ពណ៌ខៀវចេញ។ បន្ទាប់មក យើងកំណត់ Border Radius ហាសិប​ ភាគរយ ដើម្បីឱ្យវាមានរាងមូល។ យើងក៏ដាក់ Border ប្រាំ ភីកសែល ប្រភេទ Solid ពណ៌ខៀវស្រាល ជុំវិញរូបភាពផងដែរ។ ចុងក្រោយ យើងប្រើ Overflow Hidden ដើម្បីលាក់ផ្នែកនៃរូបភាពដែលហួសពីស៊ុមមូលនេះ។",
     "screen": "Update .img-profile CSS · Add border-radius: 50%; border: 5px solid rgb(0, 191, 255); overflow: hidden; · Show circular profile image container",
     "keywords": [["CSS", "CSS"], ["Class", "Class"], ["Image-profile", ".img-profile"], ["Background Color", "Background Color"], ["Border Radius", "Border Radius"], ["Border", "Border"], ["Solid", "Solid"], ["Overflow Hidden", "Overflow Hidden"]]
   },
@@ -179,17 +179,17 @@
     "id": "22",
     "scene": "final-hero-preview",
     "chunk": 22,
-    "vo": "ឥឡូវនេះ យើងត្រឡប់ទៅមើលលទ្ធផលចុងក្រោយនៅលើ Browser។ យើងឃើញថា Hero Section របស់យើងមាន Background ជារូបភាព មាន Content នៅខាងឆ្វេង និងមានរូបភាព Profile រាងមូលនៅខាងស្ដាំ។ អញ្ចឹង Hero Section របស់យើង មានរូបរាងដូច Design ដែលយើងចង់បានហើយ។",
+    "vo": "ឥឡូវនេះ យើងត្រឡប់ទៅមើលលទ្ធផលចុងក្រោយនៅលើ Browser។ យើងឃើញថា Hero Section របស់យើងមាន Background ជារូបភាព មាន Content នៅខាងឆ្វេង និងមានរូបភាព ប្រូហ្វាល់ រាងមូលនៅខាងស្ដាំ។ អញ្ចឹង Hero Section របស់យើង មានរូបរាងដូច Design ដែលយើងចង់បានហើយ។",
     "screen": "Show completed Hero Section in browser · Highlight background image, heading, paragraph, button and circular profile image · Show final design",
-    "keywords": [["Browser", "Browser"], ["Hero Section", "Hero Section"], ["Background", "Background"], ["Content", "Content"], ["Profile", "Profile"], ["Design", "Design"]]
+    "keywords": [["Browser", "Browser"], ["Hero Section", "Hero Section"], ["Background", "Background"], ["Content", "Content"], ["ប្រូហ្វាល់", "Profile"], ["Design", "Design"]]
   },
   {
     "id": "23",
     "scene": "summary",
     "chunk": 23,
-    "vo": "សរុបមកវិញ នៅក្នុងវីដេអូនេះ យើងបានបង្កើត Hero Section ដោយប្រើ អេច ធីអឹមអិល និង CSS។ យើងបានប្រើ Flexbox ដើម្បីរៀបចំ Layout ប្រើ Background Image និង Linear Gradient សម្រាប់ផ្ទៃខាងក្រោយ ហើយយើងក៏បានកំណត់ Style ឱ្យ Heading, Paragraph, Button និងរូបភាព Profile ផងដែរ។",
+    "vo": "សរុបមកវិញ នៅក្នុងវីដេអូនេះ យើងបានបង្កើត Hero Section ដោយប្រើ អេចធីអឹមអិល និង CSS។ យើងបានប្រើ Flexbox ដើម្បីរៀបចំ Layout ប្រើ Background Image និង លីនៀរ Gradient សម្រាប់ផ្ទៃខាងក្រោយ ហើយយើងក៏បានកំណត់ Style ឱ្យ Heading, Paragraph, ប៊ូតុង និងរូបភាព ប្រូហ្វាល់ ផងដែរ។",
     "screen": "Show checklist: HTML Structure · Flexbox Layout · Background Image · Linear Gradient · Text Styling · Button Styling · Circular Profile Image",
-    "keywords": [["Hero Section", "Hero Section"], ["អេច ធីអឹមអិល", "HTML"], ["CSS", "CSS"], ["Flexbox", "Flexbox"], ["Layout", "Layout"], ["Background Image", "Background Image"], ["Linear Gradient", "Linear Gradient"], ["Style", "Style"], ["Heading", "Heading"], ["Paragraph", "Paragraph"], ["Button", "Button"], ["Profile", "Profile"]]
+    "keywords": [["Hero Section", "Hero Section"], ["អេចធីអឹមអិល", "HTML"], ["CSS", "CSS"], ["Flexbox", "Flexbox"], ["Layout", "Layout"], ["Background Image", "Background Image"], ["លីនៀរ Gradient", "Linear Gradient"], ["Style", "Style"], ["Heading", "Heading"], ["Paragraph", "Paragraph"], ["ប៊ូតុង", "Button"], ["ប្រូហ្វាល់", "Profile"]]
   },
   {
     "id": "24",

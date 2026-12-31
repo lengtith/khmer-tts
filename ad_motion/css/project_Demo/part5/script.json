@@ -1,0 +1,82 @@
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា។ នៅក្នុងវីដេអូនេះ យើងនឹងបន្តពីមេរៀនមុន ដោយធ្វើ Responsive ឱ្យ About Section។ នៅលើ Desktop, About Section របស់យើងបង្ហាញរូបភាពនៅខាងឆ្វេង និង Content នៅខាងស្ដាំ ដោយមាន Card ចំនួនបីនៅខាងក្រោម Content រួចហើយ។",
+    "screen": "Show completed desktop About Section in browser · Highlight left image, right content and three cards · Display title 'Responsive About Section'",
+    "keywords": [["Responsive", "Responsive"], ["About Section", "About Section"], ["Desktop", "Desktop"], ["Content", "Content"], ["Card", "Card"]]
+  },
+  {
+    "id": "01",
+    "scene": "mobile-design-preview",
+    "chunk": 1,
+    "vo": "ឥឡូវនេះ យើងមកមើលគំរូ Design ដែលយើងចង់បង្ហាញនៅលើ Tablet និង Mobile Phone។ នៅលើអេក្រង់តូច យើងចង់ឱ្យរូបភាពនៅខាងលើ Content នៅខាងក្រោម ដោយតម្រឹមចំកណ្ដាល ហើយ Card ទាំងបីតម្រៀបជាជួរឈរ ដោយ Card នីមួយៗលាតពេញទទឹងអេក្រង់។",
+    "screen": "Show target mobile design preview · Scroll down to show top image, centered About Me content, and vertically stacked Experience, Projects, and Client cards",
+    "keywords": [["Design", "Design"], ["Tablet", "Tablet"], ["Mobile Phone", "Mobile Phone"], ["Content", "Content"], ["Card", "Card"]]
+  },
+  {
+    "id": "02",
+    "scene": "responsive-problem-demo",
+    "chunk": 2,
+    "vo": "ប៉ុន្តែ នៅពេលយើងមើល About Section របស់យើងនៅលើ Tablet ឬ Mobile Phone ឥឡូវនេះ យើងឃើញថា រូបភាព និង Card មិនទាន់បង្ហាញបានត្រឹមត្រូវនៅឡើយទេ ដោយវារួញតូច និងចង្អៀតណែនគ្នា។ ដូច្នេះ យើងត្រូវសរសេរ CSS ដើម្បីធ្វើ Responsive ឱ្យវា។",
+    "screen": "Show browser resized to mobile width · Scroll to About Section · Highlight layout issue where image is squeezed and cards overflow horizontally",
+    "keywords": [["About Section", "About Section"], ["Tablet", "Tablet"], ["Mobile Phone", "Mobile Phone"], ["Card", "Card"], ["CSS", "CSS"], ["Responsive", "Responsive"]]
+  },
+  {
+    "id": "03",
+    "scene": "about-section-media-padding",
+    "chunk": 3,
+    "vo": "អញ្ចឹង ឥឡូវនេះ យើងចូលមកកាន់ ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស នៅខាងក្នុង អែត Media ដែលយើងបានកំណត់ ម៉ាក់ វីត មួយពាន់ម្ភៃបី ភីកសែល។ ដំបូង យើងដាក់ Comment ថា About Section ដើម្បីងាយស្រួលមើល។ បន្ទាប់មក យើងសរសេរ Class About-section ហើយកំណត់ Padding ហុកសិប ភីកសែល សម្រាប់ខាងលើ និងខាងក្រោម ហើយ ប្រាំភាគរយ សម្រាប់ខាងឆ្វេង និងខាងស្ដាំ។",
+    "screen": "Open styles.css inside @media (max-width: 1023px) · Add comment /* about section */ · Add .about-section { padding: 60px 5%; }",
+    "keywords": [["ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស", "File styles.css"], ["អែត Media", "@media"], ["ម៉ាក់ វីត មួយពាន់ម្ភៃបី ភីកសែល", "max-width: 1023px"], ["Comment", "Comment"], ["About Section", "About Section"], ["Class", "Class"], ["About-section", ".about-section"], ["Padding", "Padding"], ["ហុកសិប ភីកសែល", "60px"], ["ប្រាំភាគរយ", "5%"]]
+  },
+  {
+    "id": "04",
+    "scene": "about-container-media-layout",
+    "chunk": 4,
+    "vo": "បន្ទាប់មក យើងសរសេរ Class About-container ហើយកំណត់ Flex Direction ជា Column ដើម្បីឱ្យរូបភាព និង Content តម្រៀបពីលើចុះក្រោម។ យើងក៏កំណត់ Text Align ជា Center ដើម្បីឱ្យអក្សរនៅចំកណ្ដាល និងដាក់ Gap សែសិប ភីកសែល ដើម្បីទុកគម្លាតរវាងរូបភាព និង Content។",
+    "screen": "Inside @media add .about-container · Set flex-direction: column; text-align: center; gap: 40px; · Highlight column layout rules",
+    "keywords": [["Class", "Class"], ["About-container", ".about-container"], ["Flex Direction", "Flex Direction"], ["Column", "Column"], ["Content", "Content"], ["Text Align", "Text Align"], ["Center", "Center"], ["Gap", "Gap"], ["សែសិប ភីកសែល", "40px"]]
+  },
+  {
+    "id": "05",
+    "scene": "first-responsive-preview",
+    "chunk": 5,
+    "vo": "ឥឡូវនេះ យើងទៅមើលលទ្ធផលនៅលើ Browser សិន។ យើងឃើញថា រូបភាពបានឡើងទៅខាងលើ ហើយ Content About Me នៅខាងក្រោមរួចហើយ។ ប៉ុន្តែ Card ទាំងបីមិនទាន់បង្ហាញត្រឹមត្រូវទេ ព្រោះយើងចង់ឱ្យវាតម្រៀបជាជួរឈរ ហើយមានទទឹងពេញ មួយរយភាគរយ ដូចគំរូនេះ។",
+    "screen": "Switch to browser in mobile width · Show stacked image and centered text · Highlight cards still cramped side-by-side · Compare with target vertical card mockup",
+    "keywords": [["Browser", "Browser"], ["Content", "Content"], ["About Me", "About Me"], ["Card", "Card"], ["មួយរយភាគរយ", "100%"]]
+  },
+  {
+    "id": "06",
+    "scene": "cards-responsive-layout",
+    "chunk": 6,
+    "vo": "ដូច្នេះ យើងត្រឡប់មក ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស វិញ ហើយនៅក្នុង អែត Media យើងបន្ថែម Class Card-info។ យើងកំណត់ Flex Wrap ជា Wrap ដើម្បីឱ្យ Card អាចចុះបន្ទាត់បាននៅពេលអេក្រង់តូច។ យើងកំណត់ Justify Content ជា Center និង Gap ដប់ប្រាំ ភីកសែល។ ចុងក្រោយ នៅក្នុង Class Card យើងកំណត់ មីន វីត មួយរយភាគរយ ដើម្បីឱ្យ Card នីមួយៗលាតពេញមួយជួរ។",
+    "screen": "Open styles.css inside @media · Add .card-info { flex-wrap: wrap; justify-content: center; gap: 15px; } · Add .card { min-width: 100%; }",
+    "keywords": [["ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស", "File styles.css"], ["អែត Media", "@media"], ["Class", "Class"], ["Card-info", ".card-info"], ["Card", "Card"], ["Flex Wrap", "Flex Wrap"], ["Wrap", "Wrap"], ["Justify Content", "Justify Content"], ["Center", "Center"], ["Gap", "Gap"], ["ដប់ប្រាំ ភីកសែល", "15px"], ["មីន វីត មួយរយភាគរយ", "min-width: 100%"]]
+  },
+  {
+    "id": "07",
+    "scene": "final-responsive-preview",
+    "chunk": 7,
+    "vo": "ឥឡូវនេះ យើងទៅមើលលទ្ធផលចុងក្រោយនៅលើ Browser ទាំងអស់គ្នា។ យើងឃើញថា នៅលើអេក្រង់ Tablet និង Mobile Phone, About Section របស់យើងមានរូបភាពនៅខាងលើ អត្ថបទ About Me នៅចំកណ្ដាល ហើយ Card ទាំងបីតម្រៀបជាជួរឈរយ៉ាងស្អាត។",
+    "screen": "Switch to browser in mobile width · Scroll through completed responsive About Section · Highlight top image, centered text, and full-width stacked cards",
+    "keywords": [["Browser", "Browser"], ["Tablet", "Tablet"], ["Mobile Phone", "Mobile Phone"], ["About Section", "About Section"], ["About Me", "About Me"], ["Card", "Card"]]
+  },
+  {
+    "id": "08",
+    "scene": "summary",
+    "chunk": 8,
+    "vo": "សរុបមកវិញ នៅក្នុងវីដេអូនេះ យើងបានធ្វើ Responsive ឱ្យ About Section ដោយប្រើ Flex Direction Column ដើម្បីតម្រៀបរូបភាព និង Content ពីលើចុះក្រោម។ យើងក៏បានប្រើ Flex Wrap និង មីន វីត មួយរយភាគរយ ដើម្បីឱ្យ Card ទាំងបីតម្រៀបជាជួរឈរយ៉ាងស្អាតនៅលើអេក្រង់តូច។",
+    "screen": "Show checklist: About Section Padding · Flex Direction Column · Text Align Center & Gap · Flex-Wrap on Card-Info · Full-Width Cards (min-width: 100%)",
+    "keywords": [["Responsive", "Responsive"], ["About Section", "About Section"], ["Flex Direction", "Flex Direction"], ["Column", "Column"], ["Content", "Content"], ["Flex Wrap", "Flex Wrap"], ["មីន វីត មួយរយភាគរយ", "min-width: 100%"], ["Card", "Card"]]
+  },
+  {
+    "id": "09",
+    "scene": "outro",
+    "chunk": 9,
+    "vo": "អញ្ចឹង វីដេអូនេះមានតែប៉ុណ្ណឹងទេ។ យើងនឹងជួបគ្នានៅវីដេអូបន្ទាប់ ដែលយើងនឹងបន្តបង្កើត Skills Section។ សូមអរគុណសម្រាប់ការទស្សនា។",
+    "screen": "Show completed responsive About Section · Display 'Next Lesson: Skills Section' · Fade out",
+    "keywords": [["Skills Section", "Skills Section"]]
+  }
+]
