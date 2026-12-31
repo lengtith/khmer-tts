@@ -26,7 +26,7 @@ voice, render). This skill holds only what is special about this series.
 |---|---|---|
 | 1 | Project setup (video done 2026-12-30, 5:11) | White "Welcome to My Portfolio" at the top left of a midnightblue page |
 | 2 | Hero section (script checked 2026-12-30, waiting for the user's OK) | Name, text, button, round photo, blue tech background |
-| 3 | Hero responsive, tablet + mobile (script checked 2026-12-30, waiting for the user's OK) | Below 1024px: photo on top, centred text below |
+| 3 | Hero responsive, tablet + mobile (video rendered 2026-12-31, 4:16) | Below 1024px: photo on top, centred text below |
 | 4 | About section, desktop (script words checked 2026-12-30) | Photo, "About Me", 3 cards: Experience, Projects, Client |
 | 5 | About responsive, tablet + mobile (script corrected 2026-12-30) | Photo on top, centred text, 3 full-width cards stacked |
 | next | Skills section | "Technical Excellence", 3 cards: HTML, CSS, Javascript |
@@ -44,6 +44,10 @@ The part 2 script ends with "next video: Responsive Design" (tablet + mobile), a
   (`portfolio1_scenes.py`: `vscode`, `editor`, `browser` with a tab, `part` = the real site scrolled, `result` = page states, `files`, `key`).
   Its helpers come from lessons 1-16, so keep those.
 - `partN/make_assets.py` takes the real browser pictures (finished site + the page after each step) into `assets/site/` (not in git).
+- No background sound: voice only, no music and no whooshes (user 2026-12-31, part 3): `build_audio` in `part3/render_part3.py`.
+- Newest package to copy for responsive parts: `part3/` (`make_assets.py` adds the CSS rules one by one; `resized` = browser window being
+  dragged, `device` = tablet / phone, `media` + `editor` = the real @media code with folded rules and real line numbers).
+- `look.py` of khmer-video does not work with a series folder; import `render_partN` and call `R.render_frame` instead.
 - Voice files: `voices/maly1/css/project_demo/partN/vo`. The user's own screen recordings of the parts (`~/Downloads/part1.mp4`,
   `part2.mp4`) show the real order of the steps: look at them first.
 - Screen text is English with only a few small Khmer lines; no emoji or "!" in the voice text.
@@ -60,6 +64,10 @@ The part 2 script ends with "next video: Responsive Design" (tablet + mobile), a
 
 - Part 2 script `screen` against the project: overlay 0.6 (project 0.5), name shadow 0.7 (project 0.4), photo border
   `rgb(0, 191, 255)` (project `rgba(56, 189, 248, 0.3)`). The voice says no numbers for these, so either works. User asked, no answer yet.
+
+- Part 4 (checked in a browser 2026-12-31): fixed with the user's OK: `.card:hover` background 0.1 added to the project, red background
+  removed from `.about-img img` (script scene 11 + project). Still open: "About Me" is left-aligned at the end of part 4, but centred in the finished
+  site (the Skills CSS changes `.section-title`); in scene 16 the card text is white on white until scene 17.
 
 ## Spoken forms (part 2, new ones marked *)
 `.btn` = ប៊ី ធី អិន*, `src` = អេស អរ ស៊ី*, `100vh` = មួយរយ វី អេច*, `h4` = អេចបួន, `img-profile` = Image-profile*,

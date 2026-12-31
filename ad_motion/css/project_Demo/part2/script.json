@@ -187,7 +187,7 @@
     "id": "23",
     "scene": "summary",
     "chunk": 23,
-    "vo": "សរុបមកវិញ នៅក្នុងវីដេអូនេះ យើងបានបង្កើត Hero Section ដោយប្រើ អេចធីអឹមអិល និង CSS។ យើងបានប្រើ Flexbox ដើម្បីរៀបចំ Layout ប្រើ Background Image និង លីនៀរ Gradient សម្រាប់ផ្ទៃខាងក្រោយ ហើយយើងក៏បានកំណត់ Style ឱ្យ Heading, Paragraph, ប៊ូតុង និងរូបភាព ប្រូហ្វាល់ ផងដែរ។",
+    "vo": "សរុបមកវិញ នៅក្នុងវីដេអូនេះ យើងបានបង្កើត Hero Section ដោយប្រើ អេច ធី អឹម អិល និង CSS។ យើងបានប្រើ Flexbox ដើម្បីរៀបចំ Layout ប្រើ Background Image និង លីនៀរ Gradient សម្រាប់ផ្ទៃខាងក្រោយ ហើយយើងក៏បានកំណត់ Style ឱ្យ Heading, Paragraph, ប៊ូតុង និងរូបភាព ប្រូហ្វាល់ ផងដែរ។",
     "screen": "Show checklist: HTML Structure · Flexbox Layout · Background Image · Linear Gradient · Text Styling · Button Styling · Circular Profile Image",
     "keywords": [["Hero Section", "Hero Section"], ["អេចធីអឹមអិល", "HTML"], ["CSS", "CSS"], ["Flexbox", "Flexbox"], ["Layout", "Layout"], ["Background Image", "Background Image"], ["លីនៀរ Gradient", "Linear Gradient"], ["Style", "Style"], ["Heading", "Heading"], ["Paragraph", "Paragraph"], ["ប៊ូតុង", "Button"], ["ប្រូហ្វាល់", "Profile"]]
   },

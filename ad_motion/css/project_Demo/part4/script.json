@@ -84,16 +84,16 @@
     "scene": "about-image-html",
     "chunk": 10,
     "vo": "ចំណុចបន្ទាប់ យើងដាក់រូបភាពនៅផ្នែកខាងឆ្វេង។ យើងចូលមកកាន់ ហ្វាល់ Index ដោត អេច ធីអឹមអិល ហើយនៅក្នុង Div About-image យើងបន្ថែម Image Tag មួយ ដោយហៅរូបភាព Image-profile ពី Folder Images។ បន្ទាប់មក យើងដាក់ Alt ថា About Image ដើម្បីពណ៌នាអំពីរូបភាពនេះ។",
-    "screen": "Open index.html · Inside .about-img add <img src=\"images/img-profile.jpg\" alt=\"about image\"> · Show image inside red box in browser",
+    "screen": "Open index.html · Inside .about-img add <img src=\"images/img-profile.jpg\" alt=\"about image\"> · Show image in browser, wider than the red box",
     "keywords": [["ហ្វាល់ Index ដោត អេច ធីអឹមអិល", "File index.html"], ["Div", "Div"], ["About-image", ".about-img"], ["Image Tag", "Image Tag"], ["Image-profile", "img-profile.jpg"], ["Folder Images", "Folder Images"], ["Alt", "Alt"], ["About Image", "About Image"]]
   },
   {
     "id": "11",
     "scene": "about-image-style",
     "chunk": 11,
-    "vo": "យើងឃើញរូបភាពបង្ហាញហើយ។ ឥឡូវនេះ យើងទៅកំណត់ Style ឱ្យរូបភាព ដោយចូលមក ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស ហើយប្ដូរ Selector ទៅជា About-image Image។ យើងលុប ហៃ បួនរយហាសិប ភីកសែល ចេញ ហើយបន្ថែម Border Radius ម្ភៃ ភីកសែល ដើម្បីឱ្យជ្រុងទាំងបួនរបស់រូបភាពកោងស្អាត។",
-    "screen": "Update .about-img selector to .about-img img · Remove height: 450px; · Add border-radius: 20px; · Show rounded image in browser",
-    "keywords": [["Style", "Style"], ["ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស", "File styles.css"], ["Selector", "Selector"], ["About-image Image", ".about-img img"], ["ហៃ", "Height"], ["បួនរយហាសិប ភីកសែល", "450px"], ["Border Radius", "Border Radius"], ["ម្ភៃ ភីកសែល", "20px"]]
+    "vo": "យើងឃើញរូបភាពបង្ហាញហើយ ប៉ុន្តែវាធំលើសប្រអប់របស់វា។ ឥឡូវនេះ យើងទៅកំណត់ Style ឱ្យរូបភាព ដោយចូលមក ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស ហើយប្ដូរ Selector ទៅជា About-image Image។ យើងលុប Background Color ពណ៌ក្រហម និង ហៃ បួនរយហាសិប ភីកសែល ចេញ ហើយបន្ថែម Border Radius ម្ភៃ ភីកសែល ដើម្បីឱ្យជ្រុងទាំងបួនរបស់រូបភាពកោងស្អាត។",
+    "screen": "Update .about-img selector to .about-img img · Remove background-color: red; and height: 450px; · Add border-radius: 20px; · Show rounded image in browser",
+    "keywords": [["Style", "Style"], ["ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស", "File styles.css"], ["Selector", "Selector"], ["About-image Image", ".about-img img"], ["Background Color", "Background Color"], ["ហៃ", "Height"], ["បួនរយហាសិប ភីកសែល", "450px"], ["Border Radius", "Border Radius"], ["ម្ភៃ ភីកសែល", "20px"]]
   },
   {
     "id": "12",
@@ -139,7 +139,7 @@
     "id": "17",
     "scene": "cards-glassmorphism-style",
     "chunk": 17,
-    "vo": "ឥឡូវនេះ យើងចូលមក ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស ដើម្បីតុបតែង Card បែប Glassmorphism ដែលមើលទៅដូចកញ្ចក់ថ្លា។ ដំបូង យើងលុប Style សាកល្បងចេញ ហើយដាក់ Background ពណ៌សថ្លា ដោយប្រើ RGBA។ យើងបន្ថែម Backdrop Filter Blur ដប់ ភីកសែល និង Border មួយ ភីកសែល។ បន្ទាប់មក យើងកំណត់ Padding ម្ភៃប្រាំ ភីកសែល Border Radius ដប់ប្រាំ ភីកសែល Text Align Center និង Flex មួយ។ ចុងក្រោយ យើងបន្ថែម Transition សូន្យក្បៀសបី វិនាទី។",
+    "vo": "យើងចូលមក ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស ដើម្បីតុបតែង Card បែប Glassmorphism ដែលមើលទៅដូចកញ្ចក់ថ្លា។ ដំបូង យើងលុប Style សាកល្បងចេញ ហើយដាក់ Background ពណ៌សថ្លា ដោយប្រើ RGBA។ យើងបន្ថែម Backdrop Filter Blur ដប់ ភីកសែល និង Border មួយ ភីកសែល។ យើងកំណត់ Padding ម្ភៃប្រាំ ភីកសែល និង Border Radius ដប់ប្រាំ ភីកសែល។ យើងដាក់ Text Align Center និង Flex មួយ។ ចុងក្រោយ យើងបន្ថែម Transition សូន្យក្បៀសបី វិនាទី។",
     "screen": "Update .card CSS with glassmorphism background, backdrop-filter, border, padding: 25px; border-radius: 15px; text-align: center; flex: 1; and transition · Show sleek dark cards in browser",
     "keywords": [["ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស", "File styles.css"], ["Card", "Card"], ["Glassmorphism", "Glassmorphism"], ["Style", "Style"], ["Background", "Background"], ["RGBA", "RGBA"], ["Backdrop Filter Blur", "Backdrop Filter Blur"], ["ដប់ ភីកសែល", "10px"], ["Border", "Border"], ["មួយ ភីកសែល", "1px"], ["Padding", "Padding"], ["ម្ភៃប្រាំ ភីកសែល", "25px"], ["Border Radius", "Border Radius"], ["ដប់ប្រាំ ភីកសែល", "15px"], ["Text Align", "Text Align"], ["Center", "Center"], ["Flex", "Flex"], ["Transition", "Transition"], ["សូន្យក្បៀសបី វិនាទី", "0.3s"]]
   },
@@ -155,7 +155,7 @@
     "id": "19",
     "scene": "cards-inner-content-style",
     "chunk": 19,
-    "vo": "ចុងក្រោយ យើងកំណត់ Style ឱ្យ Element ខាងក្នុង Card។ សម្រាប់ Icon យើងដាក់ Font Size ពីរ អរអ៊ីអឹម Display Block និង Margin Bottom ដប់ ភីកសែល។ សម្រាប់ អេចបួន យើងដាក់ Font Size មួយក្បៀសមួយ អរអ៊ីអឹម និង Margin Bottom ប្រាំ ភីកសែល។ ហើយសម្រាប់ Paragraph យើងដាក់ Font Size សូន្យក្បៀសប្រាំបួន អរអ៊ីអឹម ពណ៌ Deep Sky Blue និង Margin Bottom សូន្យ។",
+    "vo": "ចុងក្រោយ យើងកំណត់ Style ឱ្យ Element ខាងក្នុង Card។ សម្រាប់ Icon យើងដាក់ Font Size ពីរ អរអ៊ីអឹម កំណត់ Display ជា Block និង Margin Bottom ដប់ ភីកសែល។ សម្រាប់ អេចបួន យើងដាក់ Font Size មួយក្បៀសមួយ អរអ៊ីអឹម និង Margin Bottom ប្រាំ ភីកសែល។ ហើយសម្រាប់ Paragraph យើងដាក់ Font Size សូន្យក្បៀសប្រាំបួន អរអ៊ីអឹម ពណ៌ Deep Sky Blue និង Margin Bottom សូន្យ។",
     "screen": "Add .card i, .card h4, and .card p CSS rules · Highlight styled icons, headings, and blue text inside cards in browser",
     "keywords": [["Style", "Style"], ["Element", "Element"], ["Card", "Card"], ["Icon", "Icon"], ["Font Size", "Font Size"], ["ពីរ អរអ៊ីអឹម", "2rem"], ["Display", "Display"], ["Block", "Block"], ["Margin Bottom", "Margin Bottom"], ["ដប់ ភីកសែល", "10px"], ["អេចបួន", "h4"], ["មួយក្បៀសមួយ អរអ៊ីអឹម", "1.1rem"], ["ប្រាំ ភីកសែល", "5px"], ["Paragraph", "Paragraph"], ["សូន្យក្បៀសប្រាំបួន អរអ៊ីអឹម", "0.9rem"], ["Deep Sky Blue", "Deep Sky Blue"]]
   },
