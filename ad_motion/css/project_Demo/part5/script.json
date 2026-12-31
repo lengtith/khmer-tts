@@ -3,7 +3,7 @@
     "id": "00",
     "scene": "introduction",
     "chunk": 0,
-    "vo": "សួស្តីអ្នកទាំងអស់គ្នា។ នៅក្នុងវីដេអូនេះ យើងនឹងបន្តពីមេរៀនមុន ដោយធ្វើ Responsive ឱ្យ About Section។ នៅលើ Desktop, About Section របស់យើងបង្ហាញរូបភាពនៅខាងឆ្វេង និង Content នៅខាងស្ដាំ ដោយមាន Card ចំនួនបីនៅខាងក្រោម Content រួចហើយ។",
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា។ នៅក្នុងវីដេអូនេះ យើងនឹងបន្តពីមេរៀនមុន ដោយធ្វើ Responsive ឱ្យ About Section។ នៅលើ Desktop, About Section របស់យើងបង្ហាញរូបភាពនៅខាងឆ្វេង និង Content នៅខាងស្ដាំ ដោយមាន Card ចំនួនបីនៅខាងក្រោមអត្ថបទ។",
     "screen": "Show completed desktop About Section in browser · Highlight left image, right content and three cards · Display title 'Responsive About Section'",
     "keywords": [["Responsive", "Responsive"], ["About Section", "About Section"], ["Desktop", "Desktop"], ["Content", "Content"], ["Card", "Card"]]
   },
@@ -11,7 +11,7 @@
     "id": "01",
     "scene": "mobile-design-preview",
     "chunk": 1,
-    "vo": "ឥឡូវនេះ យើងមកមើលគំរូ Design ដែលយើងចង់បង្ហាញនៅលើ Tablet និង Mobile Phone។ នៅលើអេក្រង់តូច យើងចង់ឱ្យរូបភាពនៅខាងលើ Content នៅខាងក្រោម ដោយតម្រឹមចំកណ្ដាល ហើយ Card ទាំងបីតម្រៀបជាជួរឈរ ដោយ Card នីមួយៗលាតពេញទទឹងអេក្រង់។",
+    "vo": "ឥឡូវនេះ យើងមកមើលគំរូ Design ដែលយើងចង់បង្ហាញនៅលើ Tablet និង Mobile Phone។ នៅលើអេក្រង់តូច យើងចង់ឱ្យរូបភាពនៅខាងលើ និង Content នៅខាងក្រោម ដោយតម្រឹមនៅចំកណ្ដាល។ ចំណែកឯ Card ទាំងបី តម្រៀបជាជួរឈរ ដោយ Card នីមួយៗលាតពេញទទឹងអេក្រង់។",
     "screen": "Show target mobile design preview · Scroll down to show top image, centered About Me content, and vertically stacked Experience, Projects, and Client cards",
     "keywords": [["Design", "Design"], ["Tablet", "Tablet"], ["Mobile Phone", "Mobile Phone"], ["Content", "Content"], ["Card", "Card"]]
   },
@@ -19,7 +19,7 @@
     "id": "02",
     "scene": "responsive-problem-demo",
     "chunk": 2,
-    "vo": "ប៉ុន្តែ នៅពេលយើងមើល About Section របស់យើងនៅលើ Tablet ឬ Mobile Phone ឥឡូវនេះ យើងឃើញថា រូបភាព និង Card មិនទាន់បង្ហាញបានត្រឹមត្រូវនៅឡើយទេ ដោយវារួញតូច និងចង្អៀតណែនគ្នា។ ដូច្នេះ យើងត្រូវសរសេរ CSS ដើម្បីធ្វើ Responsive ឱ្យវា។",
+    "vo": "ប៉ុន្តែ នៅពេលយើងមើល About Section របស់យើងនៅលើ Tablet ឬ Mobile Phone ឥឡូវនេះ យើងឃើញថា រូបភាព និង Card មិនទាន់បង្ហាញបានត្រឹមត្រូវនៅឡើយទេ ដោយរូបភាពរួញតូចពេក ហើយ Card ទាំងបីចង្អៀតណែនគ្នា។ ដូច្នេះ យើងត្រូវសរសេរ CSS ដើម្បីធ្វើ Responsive ឱ្យវា។",
     "screen": "Show browser resized to mobile width · Scroll to About Section · Highlight layout issue where image is squeezed and cards overflow horizontally",
     "keywords": [["About Section", "About Section"], ["Tablet", "Tablet"], ["Mobile Phone", "Mobile Phone"], ["Card", "Card"], ["CSS", "CSS"], ["Responsive", "Responsive"]]
   },
@@ -43,7 +43,7 @@
     "id": "05",
     "scene": "first-responsive-preview",
     "chunk": 5,
-    "vo": "ឥឡូវនេះ យើងទៅមើលលទ្ធផលនៅលើ Browser សិន។ យើងឃើញថា រូបភាពបានឡើងទៅខាងលើ ហើយ Content About Me នៅខាងក្រោមរួចហើយ។ ប៉ុន្តែ Card ទាំងបីមិនទាន់បង្ហាញត្រឹមត្រូវទេ ព្រោះយើងចង់ឱ្យវាតម្រៀបជាជួរឈរ ហើយមានទទឹងពេញ មួយរយភាគរយ ដូចគំរូនេះ។",
+    "vo": "ឥឡូវនេះ យើងទៅមើលលទ្ធផលនៅលើ Browser សិន។ យើងឃើញថា រូបភាពបានឡើងទៅខាងលើ ហើយ Content About Me នៅខាងក្រោមរួចហើយ។ ប៉ុន្តែ Card ទាំងបីមិនទាន់បង្ហាញត្រឹមត្រូវទេ ព្រោះយើងចង់ឱ្យវាតម្រៀបជាជួរឈរ ហើយមានទទឹងពេញ មួយរយភាគរយ ដូចនៅក្នុងគំរូ។",
     "screen": "Switch to browser in mobile width · Show stacked image and centered text · Highlight cards still cramped side-by-side · Compare with target vertical card mockup",
     "keywords": [["Browser", "Browser"], ["Content", "Content"], ["About Me", "About Me"], ["Card", "Card"], ["មួយរយភាគរយ", "100%"]]
   },
@@ -59,7 +59,7 @@
     "id": "07",
     "scene": "final-responsive-preview",
     "chunk": 7,
-    "vo": "ឥឡូវនេះ យើងទៅមើលលទ្ធផលចុងក្រោយនៅលើ Browser ទាំងអស់គ្នា។ យើងឃើញថា នៅលើអេក្រង់ Tablet និង Mobile Phone, About Section របស់យើងមានរូបភាពនៅខាងលើ អត្ថបទ About Me នៅចំកណ្ដាល ហើយ Card ទាំងបីតម្រៀបជាជួរឈរយ៉ាងស្អាត។",
+    "vo": "ឥឡូវនេះ យើងទៅមើលលទ្ធផលចុងក្រោយនៅលើ Browser ទាំងអស់គ្នា។ យើងឃើញថា នៅលើអេក្រង់ Tablet និង Mobile Phone, About Section របស់យើងមានរូបភាពនៅខាងលើ មានអត្ថបទ About Me តម្រឹមនៅចំកណ្ដាល ហើយ Card ទាំងបីតម្រៀបជាជួរឈរយ៉ាងស្អាត។",
     "screen": "Switch to browser in mobile width · Scroll through completed responsive About Section · Highlight top image, centered text, and full-width stacked cards",
     "keywords": [["Browser", "Browser"], ["Tablet", "Tablet"], ["Mobile Phone", "Mobile Phone"], ["About Section", "About Section"], ["About Me", "About Me"], ["Card", "Card"]]
   },

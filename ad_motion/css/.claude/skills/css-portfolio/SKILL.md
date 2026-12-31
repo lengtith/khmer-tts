@@ -25,7 +25,7 @@ voice, render). This skill holds only what is special about this series.
 | Part | Video | State of the website at the end |
 |---|---|---|
 | 1 | Project setup (video done 2026-12-30, 5:11) | White "Welcome to My Portfolio" at the top left of a midnightblue page |
-| 2 | Hero section (script checked 2026-12-30, waiting for the user's OK) | Name, text, button, round photo, blue tech background |
+| 2 | Hero section (video rendered 2026-12-31, 7:36) | Name, text, button, round photo, blue tech background |
 | 3 | Hero responsive, tablet + mobile (video rendered 2026-12-31, 4:16) | Below 1024px: photo on top, centred text below |
 | 4 | About section, desktop (script words checked 2026-12-30) | Photo, "About Me", 3 cards: Experience, Projects, Client |
 | 5 | About responsive, tablet + mobile (script corrected 2026-12-30) | Photo on top, centred text, 3 full-width cards stacked |
@@ -47,6 +47,10 @@ The part 2 script ends with "next video: Responsive Design" (tablet + mobile), a
 - No background sound: voice only, no music and no whooshes (user 2026-12-31, part 3): `build_audio` in `part3/render_part3.py`.
 - Newest package to copy for responsive parts: `part3/` (`make_assets.py` adds the CSS rules one by one; `resized` = browser window being
   dragged, `device` = tablet / phone, `media` + `editor` = the real @media code with folded rules and real line numbers).
+- Newest package to copy for "build it step by step" parts: `part2/` (`css(...)` = the project's rules with real line numbers, `page(...)` =
+  index.html as it grows, `live` = the browser after each step, `spot` = where an element is in the picture, `inline` = ring inside a line).
+- `project_Demo/fast.py` makes drawing about 2x faster with the same pixels (tested in `part2/test_part2.py`; `SLOW=1` turns it off).
+  Use it in new parts: `fast.apply()` after `clean_theme.apply(R)` in `render_partN.py`.
 - `look.py` of khmer-video does not work with a series folder; import `render_partN` and call `R.render_frame` instead.
 - Voice files: `voices/maly1/css/project_demo/partN/vo`. The user's own screen recordings of the parts (`~/Downloads/part1.mp4`,
   `part2.mp4`) show the real order of the steps: look at them first.
@@ -63,7 +67,10 @@ The part 2 script ends with "next video: Responsive Design" (tablet + mobile), a
 - Part 1 on screen follows the script: `style.css`, `Image`, `My Portfolio`.
 
 - Part 2 script `screen` against the project: overlay 0.6 (project 0.5), name shadow 0.7 (project 0.4), photo border
-  `rgb(0, 191, 255)` (project `rgba(56, 189, 248, 0.3)`). The voice says no numbers for these, so either works. User asked, no answer yet.
+  `rgb(0, 191, 255)` (project `rgba(56, 189, 248, 0.3)`). The voice says no numbers for these, so either works. The part 2 video shows
+  the PROJECT's values, so parts 1-3 look the same. On screen: `style.css`, folder `Image` (as in part 1).
+- `styles.css` has `linear-gradient(rgba(0, 0, 0, 0.5))` with ONE color: older browsers drop the whole background. The part 2 video shows two
+  colors. Project file not changed (user told 2026-12-31).
 
 - Part 4 (checked in a browser 2026-12-31): fixed with the user's OK: `.card:hover` background 0.1 added to the project, red background
   removed from `.about-img img` (script scene 11 + project). Still open: "About Me" is left-aligned at the end of part 4, but centred in the finished

@@ -59,7 +59,7 @@
     "id": "07",
     "scene": "about-container-flexbox",
     "chunk": 7,
-    "vo": "យើងឃើញថា ប្រអប់ទាំងពីរនៅពីលើ និងពីក្រោមគ្នា។ ដើម្បីឱ្យវាបង្ហាញនៅខាងឆ្វេង និងខាងស្ដាំ យើងត្រូវកំណត់ Style នៅក្នុង Class About-container។ យើងកំណត់ Display ជា Flex និង Align Items ជា Center។ បន្ទាប់មក យើងដាក់ Gap ប៉ែតសិប ភីកសែល ដើម្បីទុកចន្លោះរវាងប្រអប់ទាំងពីរ និងកំណត់ Margin សូន្យ Auto។",
+    "vo": "យើងឃើញថា ប្រអប់ទាំងពីរនៅពីលើ និងពីក្រោមគ្នា។ ដើម្បីឱ្យវាបង្ហាញនៅខាងឆ្វេង និងខាងស្ដាំ យើងត្រូវកំណត់ Style នៅក្នុង Class About-container។ យើងកំណត់ Display ជា Flex និង Align Items ជា Center។ បន្ទាប់មក យើងដាក់ Gap។ ប៉ែតសិប ភីកសែល ដើម្បីទុកចន្លោះរវាងប្រអប់ទាំងពីរ និងកំណត់ Margin សូន្យ Auto។",
     "screen": "Add .about-container CSS · Set display: flex; align-items: center; gap: 80px; margin: 0 auto; · Show red box on left and green box on right in browser",
     "keywords": [["Style", "Style"], ["Class", "Class"], ["About-container", ".about-container"], ["Display", "Display"], ["Flex", "Flex"], ["Align Items", "Align Items"], ["Center", "Center"], ["Gap", "Gap"], ["ប៉ែតសិប ភីកសែល", "80px"], ["Margin", "Margin"], ["Auto", "Auto"]]
   },
@@ -123,9 +123,9 @@
     "id": "15",
     "scene": "about-paragraph-style",
     "chunk": 15,
-    "vo": "បន្ទាប់មក យើងកំណត់ Style ឱ្យ Paragraph ដោយប្រើ Selector About-content P។ យើងកំណត់ Font Size មួយក្បៀសសូន្យប្រាំ អរអ៊ីអឹម និង Line Height មួយក្បៀសប្រាំបី ដើម្បីឱ្យចន្លោះបន្ទាត់ងាយស្រួលអាន។ បន្ទាប់មក យើងដាក់អក្សរពណ៌ស និង Margin Bottom សែសិប ភីកសែល ដើម្បីទុកគម្លាតពី Card ខាងក្រោម។",
+    "vo": "បន្ទាប់មក យើងកំណត់ Style ឱ្យ Paragraph ដោយប្រើ Selector About-content P។ យើងកំណត់ Font Size មួយក្បៀសសូន្យប្រាំ អរអ៊ីអឹម និង Line ហៃ មួយក្បៀសប្រាំបី ដើម្បីឱ្យចន្លោះបន្ទាត់ងាយស្រួលអាន។ បន្ទាប់មក យើងដាក់អក្សរពណ៌ស និង Margin Bottom សែសិប ភីកសែល ដើម្បីទុកគម្លាតពី Card ខាងក្រោម។",
     "screen": "Add .about-content p CSS · Set font-size: 1.05rem; line-height: 1.8; color: white; margin-bottom: 40px; · Show styled paragraph in browser",
-    "keywords": [["Style", "Style"], ["Paragraph", "Paragraph"], ["Selector About-content P", ".about-content p"], ["Font Size", "Font Size"], ["មួយក្បៀសសូន្យប្រាំ អរអ៊ីអឹម", "1.05rem"], ["Line Height", "Line Height"], ["មួយក្បៀសប្រាំបី", "1.8"], ["Margin Bottom", "Margin Bottom"], ["សែសិប ភីកសែល", "40px"], ["Card", "Card"]]
+    "keywords": [["Style", "Style"], ["Paragraph", "Paragraph"], ["Selector About-content P", ".about-content p"], ["Font Size", "Font Size"], ["មួយក្បៀសសូន្យប្រាំ អរអ៊ីអឹម", "1.05rem"], ["Line ហៃ", "Line Height"], ["មួយក្បៀសប្រាំបី", "1.8"], ["Margin Bottom", "Margin Bottom"], ["សែសិប ភីកសែល", "40px"], ["Card", "Card"]]
   },
   {
     "id": "16",
@@ -139,9 +139,9 @@
     "id": "17",
     "scene": "cards-glassmorphism-style",
     "chunk": 17,
-    "vo": "យើងចូលមក ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស ដើម្បីតុបតែង Card បែប Glassmorphism ដែលមើលទៅដូចកញ្ចក់ថ្លា។ ដំបូង យើងលុប Style សាកល្បងចេញ ហើយដាក់ Background ពណ៌សថ្លា ដោយប្រើ RGBA។ យើងបន្ថែម Backdrop Filter Blur ដប់ ភីកសែល និង Border មួយ ភីកសែល។ យើងកំណត់ Padding ម្ភៃប្រាំ ភីកសែល និង Border Radius ដប់ប្រាំ ភីកសែល។ យើងដាក់ Text Align Center និង Flex មួយ។ ចុងក្រោយ យើងបន្ថែម Transition សូន្យក្បៀសបី វិនាទី។",
+    "vo": "យើងចូលមក ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស ដើម្បីតុបតែង Card ដែលមើលទៅដូចកញ្ចក់ថ្លា។ ដំបូង យើងលុប Style សាកល្បងចេញ ហើយដាក់ Background ពណ៌សថ្លា ដោយប្រើ RGBA។ យើងបន្ថែម Backdrop Filter Blur ដប់ ភីកសែល និង Border មួយ ភីកសែល។ យើងកំណត់ Padding ម្ភៃប្រាំ ភីកសែល និង Border Radius ដប់ប្រាំ ភីកសែល។ យើងដាក់ Text Align Center និង Flex មួយ។ ចុងក្រោយ យើងបន្ថែម Transition សូន្យក្បៀសបី វិនាទី។",
     "screen": "Update .card CSS with glassmorphism background, backdrop-filter, border, padding: 25px; border-radius: 15px; text-align: center; flex: 1; and transition · Show sleek dark cards in browser",
-    "keywords": [["ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស", "File styles.css"], ["Card", "Card"], ["Glassmorphism", "Glassmorphism"], ["Style", "Style"], ["Background", "Background"], ["RGBA", "RGBA"], ["Backdrop Filter Blur", "Backdrop Filter Blur"], ["ដប់ ភីកសែល", "10px"], ["Border", "Border"], ["មួយ ភីកសែល", "1px"], ["Padding", "Padding"], ["ម្ភៃប្រាំ ភីកសែល", "25px"], ["Border Radius", "Border Radius"], ["ដប់ប្រាំ ភីកសែល", "15px"], ["Text Align", "Text Align"], ["Center", "Center"], ["Flex", "Flex"], ["Transition", "Transition"], ["សូន្យក្បៀសបី វិនាទី", "0.3s"]]
+    "keywords": [["ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស", "File styles.css"], ["Card", "Card"], ["Style", "Style"], ["Background", "Background"], ["RGBA", "RGBA"], ["Backdrop Filter Blur", "Backdrop Filter Blur"], ["ដប់ ភីកសែល", "10px"], ["Border", "Border"], ["មួយ ភីកសែល", "1px"], ["Padding", "Padding"], ["ម្ភៃប្រាំ ភីកសែល", "25px"], ["Border Radius", "Border Radius"], ["ដប់ប្រាំ ភីកសែល", "15px"], ["Text Align", "Text Align"], ["Center", "Center"], ["Flex", "Flex"], ["Transition", "Transition"], ["សូន្យក្បៀសបី វិនាទី", "0.3s"]]
   },
   {
     "id": "18",
