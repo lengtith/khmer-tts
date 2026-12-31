@@ -3,105 +3,105 @@
     "id": "00",
     "scene": "introduction",
     "chunk": 0,
-    "vo": "សួស្តីអ្នកទាំងអស់គ្នា! នៅក្នុងវីដេអូនេះ យើងនឹងបន្តពីមេរៀនមុន ដោយមកបង្កើត Footer Section ដែលជាផ្នែកចុងក្រោយនៃ Portfolio Website របស់យើង។ នៅក្នុង Footer នេះ យើងនឹងមានផ្ទៃខាងក្រោយពណ៌ខៀវចាស់ ឈ្មោះ Logo, Icon បណ្តាញសង្គមចំនួនបី និងអក្សរ Copyright នៅផ្នែកខាងក្រោម។",
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា។ នៅក្នុងវីដេអូនេះ យើងនឹងបន្តពីមេរៀនមុន ដោយបង្កើត Footer Section ដែលជាផ្នែកចុងក្រោយនៃ Portfolio Website របស់យើង។ Footer នេះមានផ្ទៃខាងក្រោយពណ៌ខៀវចាស់ មានឈ្មោះ Logo មាន Icon បណ្ដាញសង្គមចំនួនបី និងមានអក្សរ Copyright នៅខាងក្រោម។",
     "screen": "Show completed Skills Section and Footer Section preview in browser · Highlight background, logo name, three social icons, and copyright text · Display title 'Build Footer Section'"
   },
   {
     "id": "01",
     "scene": "footer-html-structure",
     "chunk": 1,
-    "vo": "ឥឡូវនេះ យើងចូលមកកាន់ File index.html ហើយចុះមកខាងក្រោម Skills Section ដើម្បីបង្កើត Footer Section។ ដំបូង យើងបង្កើត Footer Tag មួយ ហើយនៅខាងក្នុងយើងដាក់ Heading H2 សម្រាប់ឈ្មោះ Logo ដោយសរសេរថា Heng ហើយដាក់ពាក្យ Rotha នៅក្នុង Span Tag។ បន្ទាប់មក យើងបង្កើត Div មួយសម្រាប់ដាក់ Icon ដោយប្រើប្រាស់ Font Awesome។",
+    "vo": "ឥឡូវនេះ យើងចូលមកកាន់ ហ្វាល់ Index ដោត អេច ធីអឹមអិល ហើយចុះមកខាងក្រោម Skills Section ដើម្បីបង្កើត Footer Section។ ដំបូង យើងបង្កើត Footer Tag មួយ។ នៅខាងក្នុង យើងដាក់ Heading Tag អេចពីរ សម្រាប់ឈ្មោះ Logo ដោយសរសេរថា Heng Rotha ហើយដាក់ពាក្យ Rotha នៅក្នុង Span Tag។ បន្ទាប់មក យើងបង្កើត Div មួយ សម្រាប់ដាក់ Icon ពី Font Awesome។",
     "screen": "Open index.html · Add comment <!-- footer section --> · Create <footer> with <h2>Heng <span>Rotha</span></h2> and an empty <div> for icons"
   },
   {
     "id": "02",
     "scene": "add-font-awesome-cdn",
     "chunk": 2,
-    "vo": "ដើម្បីប្រើប្រាស់ Icon របស់ Font Awesome បាន យើងត្រូវ Link ទៅកាន់ Library របស់គេជាមុនសិន។ យើងបើក Browser ហើយស្វែងរកពាក្យ font awesome cdn។ បន្ទាប់មក ចូលទៅកាន់គេហទំព័រ cdnjs ហើយ Copy Link Tag របស់ all.min.css មក Paste នៅក្នុង Head Tag នៃ File index.html របស់យើង។",
+    "vo": "ដើម្បីប្រើ Icon របស់ Font Awesome បាន យើងត្រូវភ្ជាប់ Library របស់វាជាមុនសិន។ យើងបើក Browser ហើយស្វែងរកពាក្យ Font Awesome ស៊ីឌីអិន។ បន្ទាប់មក យើងចូលទៅគេហទំព័រ ស៊ីឌីអិន ជេអេស រួច Copy Link Tag របស់ហ្វាល់ All ដោត Min ដោត ស៊ីអេសអេស មក Paste នៅក្នុង Head Tag នៃ ហ្វាល់ Index ដោត អេច ធីអឹមអិល របស់យើង។",
     "screen": "Open browser and search 'font awesome cdn' · Open cdnjs.com font-awesome library · Copy link tag for all.min.css · Paste into <head> in index.html"
   },
   {
     "id": "03",
     "scene": "add-social-icons-html",
     "chunk": 3,
-    "vo": "បន្ទាប់ពី Link រួចហើយ យើងត្រឡប់មក Div ខាងក្នុង Footer ហើយបង្កើត A Tag ចំនួនបីសម្រាប់ដាក់ Icon បណ្តាញសង្គម។ យើងចូលទៅកាន់គេហទំព័រ fontawesome.com ផ្នែក Icons ដើម្បីស្វែងរក និង Copy កូដ Icon ចំនួនបី គឺ Facebook, LinkedIn និង GitHub មកដាក់នៅខាងក្នុង A Tag នីមួយៗ។",
+    "vo": "បន្ទាប់ពីភ្ជាប់ Library រួចហើយ យើងត្រឡប់មក Div នៅក្នុង Footer វិញ ហើយបង្កើត A Tag ចំនួនបី សម្រាប់ដាក់ Icon បណ្ដាញសង្គម។ យើងចូលទៅគេហទំព័រ Font Awesome ដើម្បីស្វែងរក Icon ចំនួនបី គឺ Facebook, LinkedIn និង GitHub។ បន្ទាប់មក យើង Copy Code របស់ Icon នីមួយៗ មកដាក់នៅខាងក្នុង A Tag ម្ដងមួយៗ។",
     "screen": "Go to fontawesome.com/icons · Search and copy code snippets for Facebook, LinkedIn, and GitHub · Paste each <i> icon inside <a href=\"\"> tags in index.html · Preview in browser"
   },
   {
     "id": "04",
     "scene": "footer-copyright-html",
     "chunk": 4,
-    "vo": "បន្ទាប់មក នៅខាងក្រោម Div របស់ Icon យើងបន្ថែម Paragraph Tag មួយសម្រាប់ដាក់ Copyright។ ដើម្បីបង្ហាញនិមិត្តសញ្ញា Copyright យើងប្រើ HTML Entity &copy; បន្ទាប់មកសរសេរថា 2026 Heng Rotha. All rights reserved.។",
+    "vo": "បន្ទាប់មក នៅខាងក្រោម Div របស់ Icon យើងបន្ថែម Paragraph Tag មួយ សម្រាប់ដាក់អក្សរ Copyright។ ដើម្បីបង្ហាញនិមិត្តសញ្ញា Copyright យើងប្រើ Code ពិសេសរបស់ អេចធីអឹមអិល ដែលហៅថា Entity។ បន្ទាប់ពីនិមិត្តសញ្ញានេះ យើងសរសេរថា ពីរពាន់ម្ភៃប្រាំមួយ Heng Rotha, All Rights Reserved។",
     "screen": "Below icon div in <footer> add <p>&copy; 2026 Heng Rotha. All rights reserved.</p> · Preview unstyled footer in browser"
   },
   {
     "id": "05",
     "scene": "footer-html-classes",
     "chunk": 5,
-    "vo": "ឥឡូវនេះ យើងបន្ថែមឈ្មោះ Class ទៅលើ Element នៅក្នុង Footer ដើម្បីងាយស្រួលកំណត់ Style។ នៅលើ Footer Tag យើងដាក់ Class footer។ នៅលើ H2 យើងដាក់ Class footer-logo។ ហើយនៅលើ Div ដែលគ្រប់គ្រង Icon ទាំងបី យើងដាក់ Class social-links។",
+    "vo": "ឥឡូវនេះ យើងដាក់ឈ្មោះ Class ឱ្យ Element នៅក្នុង Footer ដើម្បីងាយស្រួលកំណត់ Style។ នៅលើ Footer Tag យើងដាក់ Class ឈ្មោះថា Footer។ នៅលើ អេចពីរ យើងដាក់ Class ឈ្មោះថា Footer-logo។ ចំណែកឯ Div ដែលមាន Icon ទាំងបី យើងដាក់ Class ឈ្មោះថា Social-links។",
     "screen": "In index.html add class=\"footer\" to <footer>, class=\"footer-logo\" to <h2>, and class=\"social-links\" to icon container <div>"
   },
   {
     "id": "06",
     "scene": "footer-container-style",
     "chunk": 6,
-    "vo": "ឥឡូវនេះ យើងចូលមកកាន់ File styles.css ដើម្បីកំណត់ Style ឲ្យ Footer Section។ ដំបូង យើងហៅ Class footer មកកំណត់ Background Color #0c1222, កំណត់ Text Align ជា Center ដើម្បីឲ្យ Content រត់ចំកណ្តាល និងដាក់ Padding 60 Pixel សម្រាប់លើ និងក្រោម ហើយ 0 សម្រាប់ឆ្វេង និងស្តាំ។",
+    "vo": "ឥឡូវនេះ យើងចូលទៅ ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស ដើម្បីកំណត់ Style ឱ្យ Footer Section។ ដំបូង នៅក្នុង Class Footer យើងដាក់ Background Color សញ្ញាទ្រង់ជ្រូក សូន្យ ស៊ី មួយ ពីរ ពីរ ពីរ។ យើងកំណត់ Text Align ជា Center ដើម្បីឱ្យអក្សរនៅចំកណ្ដាល។ បន្ទាប់មក យើងដាក់ Padding ហុកសិប ភីកសែល សម្រាប់ខាងលើ និងខាងក្រោម ហើយ សូន្យ សម្រាប់ខាងឆ្វេង និងខាងស្ដាំ។",
     "screen": "Open styles.css · Add comment /* footer section */ · Add .footer { background-color: #0c1222; text-align: center; padding: 60px 0; } · Preview centered footer in browser"
   },
   {
     "id": "07",
     "scene": "footer-logo-style",
     "chunk": 7,
-    "vo": "បន្ទាប់មក យើងកំណត់ Style ឲ្យឈ្មោះ Logo ដោយប្រើ Class footer-logo។ យើងកំណត់ Font Size 1.8 REM, Font Weight 600 និង Margin Bottom 20 Pixel។ ចំណែកឯ footer-logo span វិញ យើងកំណត់ Color ឲ្យទៅជាពណ៌ Deep Sky Blue។",
+    "vo": "បន្ទាប់មក យើងកំណត់ Style ឱ្យឈ្មោះ Logo ដោយប្រើ Class Footer-logo។ យើងដាក់ Font Size មួយក្បៀសប្រាំបី អរអ៊ីអឹម, Font Weight ប្រាំមួយរយ និង Margin Bottom ម្ភៃ ភីកសែល។ ចំណែកឯពាក្យ Rotha ដែលនៅក្នុង Span Tag យើងប្ដូរពណ៌ទៅជា Deep Sky Blue។",
     "screen": "Add .footer-logo { font-size: 1.8rem; font-weight: 600; margin-bottom: 20px; } · Add .footer-logo span { color: deepskyblue; }"
   },
   {
     "id": "08",
     "scene": "social-links-layout-style",
     "chunk": 8,
-    "vo": "បន្ទាប់មក យើងមករៀបចំគម្លាត Icon ដោយប្រើ Class social-links។ យើងកំណត់ Display ជា Flex, Justify Content ជា Center ដើម្បីឲ្យ Icon នៅចំកណ្តាល, Gap 15 Pixel និង Margin Bottom 25 Pixel។",
+    "vo": "បន្ទាប់មក យើងរៀបចំ Icon ទាំងបី ដោយប្រើ Class Social-links។ យើងកំណត់ Display ជា Flex និង Justify Content ជា Center ដើម្បីឱ្យ Icon តម្រៀបជាជួរដេកនៅចំកណ្ដាល។ យើងដាក់ Gap ដប់ប្រាំ ភីកសែល ដើម្បីទុកគម្លាតរវាង Icon នីមួយៗ និង Margin Bottom ម្ភៃប្រាំ ភីកសែល ដើម្បីទុកគម្លាតពីអក្សរខាងក្រោម។",
     "screen": "Add .social-links { display: flex; justify-content: center; gap: 15px; margin-bottom: 25px; } · Preview logo and spaced icons in browser"
   },
   {
     "id": "09",
     "scene": "social-links-icon-buttons-style",
     "chunk": 9,
-    "vo": "ឥឡូវនេះ យើងតុបតែងប៊ូតុង Icon នីមួយៗ ដោយប្រើ Selector social-links a។ យើងកំណត់ Width និង Height 45 Pixel, ប្រើ Display Flex, Align Items និង Justify Content Center ដើម្បីឲ្យ Icon នៅចំកណ្តាលរង្វង់។ បន្ទាប់មក កំណត់ Border Radius 50% ដើម្បីឲ្យមានរាងមូល ដាក់ Background និង Border ពណ៌ rgba ស្រាល, Color ពណ៌ White, Transition 0.3 Second និង Text Decoration None។",
+    "vo": "ឥឡូវនេះ យើងតុបតែង Icon នីមួយៗឱ្យទៅជាប៊ូតុងរាងមូល ដោយប្រើ Selector Social-links A។ យើងកំណត់ វីត និង ហៃ សែសិបប្រាំ ភីកសែល។ យើងប្រើ Display Flex, Align Items Center និង Justify Content Center ដើម្បីឱ្យ Icon នៅចំកណ្ដាល ហើយដាក់ Border Radius ហាសិបភាគរយ។ បន្ទាប់មក យើងដាក់ Background និង Border ពណ៌សថ្លា, Icon ពណ៌ស, Transition សូន្យក្បៀសបី វិនាទី និង Text Decoration None។",
     "screen": "Add .social-links a CSS with 45px circle size, flex centering, border-radius: 50%, subtle rgba background and border, white color, transition, and text-decoration: none · Show circular icon buttons in browser"
   },
   {
     "id": "10",
     "scene": "social-links-hover-style",
     "chunk": 10,
-    "vo": "បន្ទាប់មក យើងបន្ថែម Hover Effect នៅពេលដាក់ Mouse ពីលើ Icon ដោយប្រើ Selector social-links a:hover។ យើងកំណត់ Background ពណ៌ Deep Sky Blue, Color ពណ៌ខ្មៅ #0c1222, Border Color ពណ៌ Deep Sky Blue និងបន្ថែម Box Shadow ពណ៌ខៀវស្រាល។",
+    "vo": "បន្ទាប់មក យើងបន្ថែម Hover Effect ឱ្យ Icon ដោយប្រើ Selector Social-links A Hover។ ពេលយើងដាក់ Mouse លើ Icon យើងចង់ឱ្យ Background និង Border ប្ដូរទៅជាពណ៌ Deep Sky Blue ហើយ Icon ប្ដូរទៅជាពណ៌ខៀវចាស់ ដូចផ្ទៃខាងក្រោយរបស់ Footer។ យើងក៏បន្ថែម Box Shadow ពណ៌ខៀវស្រាល ដើម្បីឱ្យមានស្រមោលនៅខាងក្រោម។",
     "screen": "Add .social-links a:hover CSS · Set background: deepskyblue; color: #0c1222; border-color: deepskyblue; box-shadow: 0 10px 20px rgba(0, 191, 255, 0.3);"
   },
   {
     "id": "11",
     "scene": "footer-copyright-style",
     "chunk": 11,
-    "vo": "បន្ទាប់មក យើងកំណត់ Style ឲ្យអក្សរ Copyright ដោយប្រើ Selector footer p។ យើងកំណត់ Color ពណ៌ប្រផេះ #64748b និង Font Size 0.9 REM។ ឥឡូវនេះ យើងទៅមើលលទ្ធផលនៅលើ Browser សិន។",
+    "vo": "បន្ទាប់មក យើងកំណត់ Style ឱ្យអក្សរ Copyright ដោយប្រើ Selector Footer P។ យើងដាក់អក្សរពណ៌ប្រផេះ សញ្ញាទ្រង់ជ្រូក ប្រាំមួយ បួន ប្រាំពីរ បួន ប្រាំបី ប៊ី និង Font Size សូន្យក្បៀសប្រាំបួន អរអ៊ីអឹម។ ឥឡូវនេះ យើងទៅមើលលទ្ធផលនៅលើ Browser សិន។",
     "screen": "Add .footer p { color: #64748b; font-size: 0.9rem; } · Preview styled footer and test hover effect in browser"
   },
   {
     "id": "12",
     "scene": "social-links-hover-animation",
     "chunk": 12,
-    "vo": "ចុងក្រោយ យើងចង់ឲ្យពេលដាក់ Mouse ពីលើ Icon មានចលនាអណ្តែតឡើងលើបន្តិច។ ដូច្នេះ យើងចូលមកក្នុង social-links a:hover វិញ ហើយបន្ថែម Transform TranslateY -5 Pixel។ ឥឡូវនេះ នៅពេលយើងដាក់ Mouse ពីលើ Icon វានឹងអណ្តែតឡើងលើ និងបញ្ចេញស្រមោលយ៉ាងស្អាត។",
+    "vo": "ចុងក្រោយ យើងចង់ឱ្យ Icon អណ្ដែតឡើងលើបន្តិច នៅពេលយើងដាក់ Mouse លើវា។ ដូច្នេះ យើងត្រឡប់មក Selector Social-links A Hover វិញ ហើយបន្ថែម Transform ជា Translate Y ដក ប្រាំ ភីកសែល។ ឥឡូវនេះ ពេលយើងដាក់ Mouse លើ Icon វាអណ្ដែតឡើងលើ ហើយមានស្រមោលពណ៌ខៀវយ៉ាងស្អាត។",
     "screen": "In .social-links a:hover add transform: translateY(-5px); · Hover social icons in browser to demonstrate lift animation"
   },
   {
     "id": "13",
     "scene": "final-portfolio-showcase",
     "chunk": 13,
-    "vo": "អូខេ! ឥឡូវនេះ យើងបានបង្កើត Portfolio Website របស់យើងបានសម្រេចជាស្ថាពរហើយ។ តាំងពីផ្នែក Hero Section, About Section, Skills Section រហូតដល់ Footer Section គឺបង្ហាញបានស្អាតទាំងនៅលើទម្រង់ Desktop និងមានភាព Responsive ពេញលេញនៅលើទម្រង់ Tablet និង Mobile Phone ផងដែរ។",
+    "vo": "អូខេ។ ឥឡូវនេះ យើងបានបង្កើត Portfolio Website របស់យើងរួចរាល់ហើយ។ ចាប់ពី Hero Section, About Section, Skills Section រហូតដល់ Footer Section សុទ្ធតែបង្ហាញបានស្អាតនៅលើ Desktop។ ហើយនៅលើ Tablet និង Mobile Phone, Website របស់យើងក៏ Responsive បានល្អផងដែរ។",
     "screen": "Scroll through entire website on Desktop (Hero, About, Skills, Footer) · Resize browser to Mobile/Tablet width to showcase full responsiveness · Return to Desktop view"
   },
   {
     "id": "14",
     "scene": "outro",
     "chunk": 14,
-    "vo": "ហើយនេះគឺជាវីដេអូចុងក្រោយនៅក្នុងការបង្កើត Portfolio Website របស់យើង។ សូមអរគុណអ្នកទាំងអស់គ្នាសម្រាប់ការតាមដានទស្សនាពីដើមរហូតដល់ចប់។ ជូនពរសំណាងល្អ និងជួបគ្នានៅគម្រោងក្រោយៗទៀត!",
+    "vo": "អញ្ចឹង នេះជាវីដេអូចុងក្រោយ នៃការបង្កើត Portfolio Website របស់យើង។ សូមអរគុណអ្នកទាំងអស់គ្នា ដែលបានតាមដានតាំងពីដើមរហូតដល់ចប់។ សូមជូនពរឱ្យអ្នកទាំងអស់គ្នាសំណាងល្អ ហើយជួបគ្នានៅគម្រោងបន្ទាប់។",
     "screen": "Show final Portfolio Hero & Footer views · Display 'Series Complete - Thank You for Watching!' · Fade out"
   }
 ]

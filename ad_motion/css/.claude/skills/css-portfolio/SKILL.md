@@ -86,6 +86,7 @@ User's own spellings in part 2 (2026-12-30): Button = ប៊ូតុង, Profil
 Part 4: File index.html = ហ្វាល់ Index ដោត អេច ធីអឹមអិល; about-img = About-image; Width = វីត, Height = ហៃ, Max Width = ម៉ាក់ វីត (user; Line Height stays English); -10px = ដក ដប់ ភីកសែល; numbers in Khmer words (the user asked to correct them after the first check).
 
 Part 5: Min Width = មីន វីត.
+Part 7 (script corrected 2026-12-31; Claude's spellings, user has not confirmed them yet): CDN = ស៊ីឌីអិន, cdnjs = ស៊ីឌីអិន ជេអេស, all.min.css = All ដោត Min ដោត ស៊ីអេសអេស.
 
 When the user says "check and correct" a script: keep their meaning, order and `screen`; fix wrong or unclear Khmer, use the spellings above, write numbers and symbols as Khmer words (as in parts 4 and 5).
 
