@@ -67,7 +67,7 @@
     "id": "08",
     "scene": "hero-content-margin",
     "chunk": 8,
-    "vo": "ដូច្នេះ យើងត្រឡប់មកកាន់ ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស វិញ ហើយនៅក្នុង អែត Media យើងបន្ថែម Selector Hero-content។ នៅទីនេះ យើងកំណត់ Margin Top ស្មើនឹង សែសិប ភីកសែល ដើម្បីបង្កើតគម្លាតពីរូបភាព Profile នៅផ្នែកខាងលើ។",
+    "vo": "ដូច្នេះ យើងត្រឡប់មកកាន់ ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស វិញ ហើយនៅក្នុង អែត Media យើងបន្ថែម Selector Hero-content។ នៅទីនេះ យើងកំណត់ Margin Top ស្មើនឹង សែសិប ភីកសែល ដើម្បីបង្កើតគម្លាតពីរូបភាព ប្រូហ្វាល់ នៅផ្នែកខាងលើ។",
     "screen": "Open styles.css · Inside @media add .hero-content · Set margin-top: 40px; · Highlight spacing rule",
     "keywords": [["ហ្វាល់ ស្តាយ ដោត ស៊ីអេសអេស", "File styles.css"], ["អែត Media", "@media"], ["Selector", "Selector"], ["Hero-content", ".hero-content"], ["Margin Top", "Margin Top"], ["សែសិប ភីកសែល", "40px"], ["Profile", "Profile"]]
   },
@@ -91,7 +91,7 @@
     "id": "11",
     "scene": "profile-image-responsive",
     "chunk": 11,
-    "vo": "ចុងក្រោយ យើងមកបង្រួមទំហំរូបភាព Profile វិញម្ដង។ យើងប្រើ Selector Image-profile ហើយកំណត់ វីត និង ហៃ ឱ្យស្មើនឹង ពីររយហុកសិប ភីកសែល ដូចគ្នា ដើម្បីឱ្យរូបភាពរាងមូលរបស់យើងមិនធំពេកនៅលើអេក្រង់ Mobile។",
+    "vo": "ចុងក្រោយ យើងមកបង្រួមទំហំរូបភាព ប្រូហ្វាល់ វិញម្ដង។ យើងប្រើ Selector Image-profile ហើយកំណត់ វីត និង ហៃ ឱ្យស្មើនឹង ពីររយហុកសិប ភីកសែល ដូចគ្នា ដើម្បីឱ្យរូបភាពរាងមូលរបស់យើងមិនធំពេកនៅលើអេក្រង់ Mobile។",
     "screen": "Inside @media add .img-profile · Set width: 260px; height: 260px; · Show all rules inside @media (max-width: 1023px)",
     "keywords": [["Profile", "Profile"], ["Selector", "Selector"], ["Image-profile", ".img-profile"], ["វីត", "Width"], ["ហៃ", "Height"], ["ពីររយហុកសិប ភីកសែល", "260px"], ["Mobile", "Mobile"]]
   },
