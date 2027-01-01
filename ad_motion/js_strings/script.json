@@ -1,0 +1,641 @@
+[
+  {
+    "id": "00",
+    "scene": "title",
+    "chunk": 0,
+    "vo": "សួស្ដីម្ដងទៀតអ្នកទាំងអស់គ្នា! ស្វាគមន៍មកកាន់មេរៀនទីដប់មួយ។",
+    "screen": "LESSON 11 | Strings & Text | គ្រប់គ្រងអក្សរ ក្នុង JavaScript",
+    "keywords": []
+  },
+  {
+    "id": "01",
+    "scene": "today",
+    "chunk": 1,
+    "vo": "នៅវីដេអូមុន យើងបានរៀនពី ហ្វាំងសិន។ ថ្ងៃនេះ យើងនឹងស្វែងយល់បន្ថែមពី ស្ទ្រីង និងរបៀបគ្រប់គ្រងអក្សរ នៅក្នុង ចាវ៉ាស្គ្រីប។",
+    "screen": "Function (Lesson 10) -> String (Lesson 11) | \"Dara\"",
+    "keywords": [
+      [
+        "ស្ទ្រីង",
+        "String"
+      ],
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ],
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ]
+    ]
+  },
+  {
+    "id": "02",
+    "scene": "review",
+    "chunk": 2,
+    "vo": "ជាដំបូង យើងរំលឹកបន្តិច។ ស្ទ្រីង គឺជាអក្សរ ពាក្យ ឬប្រយោគ ដែលស្ថិតនៅក្នុងសញ្ញាបន្តក់មួយ ឬបន្តក់ពីរ។",
+    "screen": "String | let name = \"Dara\"; | let city = 'Phnom Penh';",
+    "keywords": [
+      [
+        "ស្ទ្រីង",
+        "String"
+      ]
+    ]
+  },
+  {
+    "id": "03",
+    "scene": "template",
+    "chunk": 3,
+    "vo": "យើងក៏អាចប្រើសញ្ញា ប៊ែកធីក ដើម្បីបង្កើត ថេមផ្លេត លីធើរ៉ល ដែលអាចដាក់ អថេរ ចូលទៅក្នុង ស្ទ្រីង បាន។",
+    "screen": "Template Literal | let greeting = `Hello ${name}!`; | Output: Hello Dara!",
+    "keywords": [
+      [
+        "ស្ទ្រីង",
+        "String"
+      ],
+      [
+        "ថេមផ្លេត លីធើរ៉ល",
+        "Template Literal"
+      ],
+      [
+        "ប៊ែកធីក",
+        "Backtick `"
+      ],
+      [
+        "អថេរ",
+        "Variable"
+      ]
+    ]
+  },
+  {
+    "id": "04",
+    "scene": "method",
+    "chunk": 4,
+    "vo": "ចាវ៉ាស្គ្រីប បានត្រៀម មេថូដ ជាច្រើនសម្រាប់ ស្ទ្រីង។ មេថូដ គឺជា ហ្វាំងសិន ដែលមានស្រាប់។ យើងហៅវាមកប្រើ ដោយដាក់សញ្ញាចុចនៅពីក្រោយ ស្ទ្រីង រួចសរសេរឈ្មោះ មេថូដ។",
+    "screen": "String Methods | Built-in Functions | text.method()",
+    "keywords": [
+      [
+        "ស្ទ្រីង",
+        "String"
+      ],
+      [
+        "ហ្វាំងសិន",
+        "Function"
+      ],
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ],
+      [
+        "មេថូដ",
+        "Method"
+      ]
+    ]
+  },
+  {
+    "id": "05",
+    "scene": "length",
+    "chunk": 5,
+    "vo": "មុននឹងរៀនពី មេថូដ យើងស្គាល់ ឡេង ជាមុនសិន។ វាប្រាប់ពីចំនួន តួអក្សរ នៅក្នុង ស្ទ្រីង។ ឡេង គឺជា Property ដែលប្រាប់ពីព័ត៌មានអំពី ស្ទ្រីង។ វាមិនត្រូវការវង់ក្រចក ដូច មេថូដ ទេ។",
+    "screen": "length | Number of Characters | name.length (no parentheses) | Property",
+    "keywords": [
+      [
+        "ស្ទ្រីង",
+        "String"
+      ],
+      [
+        "មេថូដ",
+        "Method"
+      ],
+      [
+        "Property",
+        "Property"
+      ],
+      [
+        "ឡេង",
+        "length"
+      ],
+      [
+        "តួអក្សរ",
+        "Character"
+      ]
+    ]
+  },
+  {
+    "id": "06",
+    "scene": "lenex",
+    "chunk": 6,
+    "vo": "ឧទាហរណ៍ ពេលសរសេរជាអក្សរអង់គ្លេស ពាក្យ ដារ៉ា គឺមានបួន តួអក្សរ។ ពាក្យ ភ្នំពេញ មានដប់ តួអក្សរ ដោយរាប់ទាំងការដកឃ្លា។ បើ ស្ទ្រីង ទទេ មានន័យថាគ្មានអក្សរទេ ដូច្នេះ ឡេង គឺសូន្យ។",
+    "screen": "\"Dara\".length -> 4 | \"Phnom Penh\".length -> 10 (Space counts) | \"\".length -> 0",
+    "keywords": [
+      [
+        "ស្ទ្រីង",
+        "String"
+      ],
+      [
+        "ឡេង",
+        "length"
+      ],
+      [
+        "តួអក្សរ",
+        "Character"
+      ],
+      [
+        "ដារ៉ា",
+        "Dara"
+      ]
+    ]
+  },
+  {
+    "id": "07",
+    "scene": "lenpw",
+    "chunk": 7,
+    "vo": "ឡេង មានប្រយោជន៍សម្រាប់ពិនិត្យ ពាក្យសម្ងាត់។ បើវាមានតិចជាងប្រាំមួយ តួអក្សរ នោះកូដនឹងប្រាប់ថា ពាក្យសម្ងាត់ ខ្លីពេក។",
+    "screen": "let password = \"abc\"; if (password.length < 6) { console.log(\"Password is too short!\"); } | Output: Password is too short!",
+    "keywords": [
+      [
+        "ឡេង",
+        "length"
+      ],
+      [
+        "តួអក្សរ",
+        "Character"
+      ],
+      [
+        "ពាក្យសម្ងាត់",
+        "Password"
+      ]
+    ]
+  },
+  {
+    "id": "08",
+    "scene": "case",
+    "chunk": 8,
+    "vo": "បន្ទាប់មក យើងមាន មេថូដ ពីរ សម្រាប់ប្ដូរទម្រង់អក្សរ។ ធូអាប់ពើខេស ប្ដូរទៅជាអក្សរធំទាំងអស់។ ចំណែក ធូឡូវើខេស ប្ដូរទៅជាអក្សរតូចទាំងអស់។",
+    "screen": "toUpperCase() -> ABC | toLowerCase() -> abc",
+    "keywords": [
+      [
+        "ធូអាប់ពើខេស",
+        "toUpperCase()"
+      ],
+      [
+        "ធូឡូវើខេស",
+        "toLowerCase()"
+      ],
+      [
+        "មេថូដ",
+        "Method"
+      ]
+    ]
+  },
+  {
+    "id": "09",
+    "scene": "caseex",
+    "chunk": 9,
+    "vo": "ឧទាហរណ៍ ឈ្មោះនេះ អាចបង្ហាញជាអក្សរធំ ឬអក្សរតូចទាំងអស់។ ចំណាំ! មេថូដ ទាំងនេះបង្កើត ស្ទ្រីង ថ្មី ហើយមិនប្ដូរ ស្ទ្រីង ដើមទេ។",
+    "screen": "let name = \"Dara Chan\"; | name.toUpperCase() -> DARA CHAN | name.toLowerCase() -> dara chan | name is still \"Dara Chan\"",
+    "keywords": [
+      [
+        "ស្ទ្រីង",
+        "String"
+      ],
+      [
+        "មេថូដ",
+        "Method"
+      ]
+    ]
+  },
+  {
+    "id": "10",
+    "scene": "login",
+    "chunk": 10,
+    "vo": "វាមានប្រយោជន៍ពេលយើងធ្វើការ Login។ យើងប្ដូរ ឈ្មោះអ្នកប្រើ ដែលគេវាយ និងឈ្មោះដែលបានរក្សាទុក ទៅជាអក្សរតូចទាំងពីរ មុនពេលប្រៀបធៀប។ ដូច្នេះ ទោះបីគេវាយអក្សរធំ ឬតូច ក៏នៅតែត្រូវគ្នា។",
+    "screen": "inputName = \"DARA\" | storedName = \"dara\" | if (inputName.toLowerCase() === storedName.toLowerCase()) | Output: Username matched!",
+    "keywords": [
+      [
+        "ឈ្មោះអ្នកប្រើ",
+        "Username"
+      ],
+      [
+        "Login",
+        "Login"
+      ]
+    ]
+  },
+  {
+    "id": "11",
+    "scene": "includes",
+    "chunk": 11,
+    "vo": "ដើម្បីស្វែងរកពាក្យនៅក្នុង ស្ទ្រីង យើងប្រើ អ៊ីនក្លូដ។ បើរកឃើញ លទ្ធផលគឺ ធ្រូ។ បើរកមិនឃើញ លទ្ធផលគឺ false។",
+    "screen": "includes() | Found -> true | Not Found -> false",
+    "keywords": [
+      [
+        "ស្ទ្រីង",
+        "String"
+      ],
+      [
+        "អ៊ីនក្លូដ",
+        "includes()"
+      ],
+      [
+        "false",
+        "false"
+      ],
+      [
+        "ធ្រូ",
+        "true"
+      ]
+    ]
+  },
+  {
+    "id": "12",
+    "scene": "incex",
+    "chunk": 12,
+    "vo": "ឧទាហរណ៍ ប្រយោគនេះមានពាក្យ ចាវ៉ាស្គ្រីប លទ្ធផលគឺ ធ្រូ តែគ្មានពាក្យ ផៃថុន ទេ លទ្ធផលគឺ false។ ចំណាំ! បើយើងសរសេរវាជាអក្សរតូចទាំងអស់ លទ្ធផលក៏ false ដែរ ព្រោះអក្សរធំ និងអក្សរតូច មិនដូចគ្នាទេ។",
+    "screen": "let sentence = \"I love JavaScript!\"; | includes(\"JavaScript\") -> true | includes(\"Python\") -> false | includes(\"javascript\") -> false",
+    "keywords": [
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ],
+      [
+        "false",
+        "false"
+      ],
+      [
+        "ផៃថុន",
+        "Python"
+      ],
+      [
+        "ធ្រូ",
+        "true"
+      ]
+    ]
+  },
+  {
+    "id": "13",
+    "scene": "email",
+    "chunk": 13,
+    "vo": "យើងអាចប្រើវា ដើម្បីពិនិត្យថា អ៊ីមែល មានសញ្ញា អេត ឬអត់។ បើគ្មានទេ យើងដឹងភ្លាមថា អ៊ីមែល នោះមិនត្រឹមត្រូវ។",
+    "screen": "let email = \"dara@gmail.com\"; | email.includes(\"@\") -> true | \"dara.gmail.com\" -> false | @",
+    "keywords": [
+      [
+        "អ៊ីមែល",
+        "Email"
+      ]
+    ]
+  },
+  {
+    "id": "14",
+    "scene": "indexof",
+    "chunk": 14,
+    "vo": "ចុះបើយើងចង់ដឹងទីតាំងរបស់ពាក្យ? យើងប្រើ អ៊ីនដិចអុហ្វ។ ចំណាំ! តួអក្សរ នីមួយៗមាន លេខរៀង ដែលចាប់ផ្ដើមពីសូន្យ មិនមែនពីមួយទេ។",
+    "screen": "indexOf() | Hello World with Index 0 1 2 ... 10 | Starts at 0",
+    "keywords": [
+      [
+        "តួអក្សរ",
+        "Character"
+      ],
+      [
+        "អ៊ីនដិចអុហ្វ",
+        "indexOf()"
+      ],
+      [
+        "លេខរៀង",
+        "Index"
+      ]
+    ]
+  },
+  {
+    "id": "15",
+    "scene": "idxex",
+    "chunk": 15,
+    "vo": "ឧទាហរណ៍ ពាក្យ វើល គឺចាប់ផ្ដើមនៅ លេខរៀង ប្រាំមួយ។ តែបើពាក្យដែលយើងរក មិនមាននៅក្នុង ស្ទ្រីង នោះលទ្ធផលគឺ ដកមួយ មានន័យថា រកមិនឃើញ។",
+    "screen": "let text = \"Hello World\"; | text.indexOf(\"World\") -> 6 | text.indexOf(\"xyz\") -> -1 (Not Found)",
+    "keywords": [
+      [
+        "លេខរៀង",
+        "Index"
+      ],
+      [
+        "វើល",
+        "World"
+      ],
+      [
+        "ស្ទ្រីង",
+        "String"
+      ]
+    ]
+  },
+  {
+    "id": "16",
+    "scene": "slice",
+    "chunk": 16,
+    "vo": "ពេលខ្លះ យើងចង់យកតែផ្នែកមួយនៃ ស្ទ្រីង។ យើងប្រើ ស្លាយ ដោយប្រាប់ លេខរៀង ចាប់ផ្ដើម និង លេខរៀង បញ្ចប់។",
+    "screen": "slice(start, end) | Hello World is cut",
+    "keywords": [
+      [
+        "ស្ទ្រីង",
+        "String"
+      ],
+      [
+        "លេខរៀង",
+        "Index"
+      ],
+      [
+        "ស្លាយ",
+        "slice()"
+      ]
+    ]
+  },
+  {
+    "id": "17",
+    "scene": "sliceex",
+    "chunk": 17,
+    "vo": "ឧទាហរណ៍ ស្លាយ ពីសូន្យ ដល់ប្រាំ យើងបានពាក្យ ហេឡូ។ វាយកពី លេខរៀង សូន្យ ដល់បួន ហើយមិនយក លេខរៀង ប្រាំទេ។",
+    "screen": "text.slice(0, 5) -> Hello | Index 0 1 2 3 4 taken | Index 5 not included",
+    "keywords": [
+      [
+        "លេខរៀង",
+        "Index"
+      ],
+      [
+        "ស្លាយ",
+        "slice()"
+      ],
+      [
+        "ហេឡូ",
+        "Hello"
+      ]
+    ]
+  },
+  {
+    "id": "18",
+    "scene": "sliceend",
+    "chunk": 18,
+    "vo": "បើយើងដាក់តែ លេខរៀង ចាប់ផ្ដើម គឺប្រាំមួយ វានឹងយកចាប់ពីទីនោះ រហូតដល់ចប់។ លទ្ធផលគឺ វើល។",
+    "screen": "text.slice(6) -> World",
+    "keywords": [
+      [
+        "លេខរៀង",
+        "Index"
+      ],
+      [
+        "វើល",
+        "World"
+      ]
+    ]
+  },
+  {
+    "id": "19",
+    "scene": "short",
+    "chunk": 19,
+    "vo": "យើងអាចប្រើ ស្លាយ ដើម្បីកាត់ចំណងជើងវែងឱ្យខ្លី។ យើងយកតែម្ភៃ តួអក្សរ ដំបូង ហើយថែមសញ្ញាចុចបីនៅខាងចុង។",
+    "screen": "\"JavaScript Programming for Beginners Course\" | longTitle.slice(0, 20) + \"...\" | Output: JavaScript Programmi...",
+    "keywords": [
+      [
+        "តួអក្សរ",
+        "Character"
+      ],
+      [
+        "ស្លាយ",
+        "slice()"
+      ]
+    ]
+  },
+  {
+    "id": "20",
+    "scene": "replace",
+    "chunk": 20,
+    "vo": "បន្ទាប់មកទៀតគឺ រីផ្លេស ប្រើសម្រាប់ជំនួសពាក្យមួយ ដោយពាក្យមួយទៀត។ យើងដាក់ពាក្យចាស់មុន រួចដាក់ពាក្យថ្មី ដែលខណ្ឌគ្នាដោយសញ្ញាក្បៀស។",
+    "screen": "replace(old, new) | 1 Old Text | 2 New Text",
+    "keywords": [
+      [
+        "រីផ្លេស",
+        "replace()"
+      ]
+    ]
+  },
+  {
+    "id": "21",
+    "scene": "repex",
+    "chunk": 21,
+    "vo": "ឧទាហរណ៍ យើងជំនួសពាក្យ វើល ដោយពាក្យ ចាវ៉ាស្គ្រីប។ ចំណាំ! រីផ្លេស ជំនួសតែពាក្យដំបូងដែលវារកឃើញប៉ុណ្ណោះ។",
+    "screen": "let message = \"Hello World!\"; | message.replace(\"World\", \"JavaScript\") | Output: Hello JavaScript! | First Match Only",
+    "keywords": [
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ],
+      [
+        "វើល",
+        "World"
+      ],
+      [
+        "រីផ្លេស",
+        "replace()"
+      ]
+    ]
+  },
+  {
+    "id": "22",
+    "scene": "split",
+    "chunk": 22,
+    "vo": "ចំណែក ស្ព្លីត ប្រើសម្រាប់បំបែក ស្ទ្រីង ទៅជាផ្នែកតូចៗ ហើយរក្សាទុកក្នុង អារេ។ អារេ គឺជាបញ្ជីដែលផ្ទុកតម្លៃបានច្រើន។ យើងនឹងរៀនវា នៅមេរៀនខាងមុខ។",
+    "screen": "split() | String -> Array | Array = A List of Values",
+    "keywords": [
+      [
+        "ស្ទ្រីង",
+        "String"
+      ],
+      [
+        "ស្ព្លីត",
+        "split()"
+      ],
+      [
+        "អារេ",
+        "Array"
+      ]
+    ]
+  },
+  {
+    "id": "23",
+    "scene": "splitex",
+    "chunk": 23,
+    "vo": "ឧទាហរណ៍ ឈ្មោះផ្លែឈើទាំងនេះ ខណ្ឌគ្នាដោយសញ្ញាក្បៀស។ ស្ព្លីត បំបែកវាជាបួនផ្នែក។ បើចង់បំបែកប្រយោគជាពាក្យ យើងប្រើដកឃ្លាជំនួសសញ្ញាក្បៀស។",
+    "screen": "let fruits = \"Apple,Banana,Mango,Orange\"; | fruits.split(\",\") -> [\"Apple\", \"Banana\", \"Mango\", \"Orange\"] | \"I love JavaScript\".split(\" \") -> [\"I\", \"love\", \"JavaScript\"]",
+    "keywords": [
+      [
+        "ស្ព្លីត",
+        "split()"
+      ]
+    ]
+  },
+  {
+    "id": "24",
+    "scene": "trim",
+    "chunk": 24,
+    "vo": "ពេលខ្លះ អ្នកប្រើវាយដកឃ្លាលើស នៅខាងដើម ឬខាងចុង។ យើងប្រើ ទ្រីម ដើម្បីលុបដកឃ្លាទាំងនោះចេញ។",
+    "screen": "trim() | \"   dara@gmail.com   \" | Remove Extra Spaces",
+    "keywords": [
+      [
+        "ទ្រីម",
+        "trim()"
+      ]
+    ]
+  },
+  {
+    "id": "25",
+    "scene": "trimex",
+    "chunk": 25,
+    "vo": "ឧទាហរណ៍ អ៊ីមែល នេះមានម្ភៃ តួអក្សរ ព្រោះរាប់ទាំងដកឃ្លា។ ក្រោយប្រើ ទ្រីម វានៅសល់តែដប់បួន តួអក្សរ។",
+    "screen": "input.length -> 20 | input.trim().length -> 14 | \"dara@gmail.com\"",
+    "keywords": [
+      [
+        "តួអក្សរ",
+        "Character"
+      ],
+      [
+        "អ៊ីមែល",
+        "Email"
+      ],
+      [
+        "ទ្រីម",
+        "trim()"
+      ]
+    ]
+  },
+  {
+    "id": "26",
+    "scene": "trimuser",
+    "chunk": 26,
+    "vo": "យើងក៏អាចប្រើ ទ្រីម ជាមួយ ឡេង។ បើអ្នកប្រើវាយតែដកឃ្លា ទ្រីម នឹងលុបវាចេញអស់ ហើយ ឡេង គឺសូន្យ។ ដូច្នេះ យើងដឹងថា ឈ្មោះអ្នកប្រើ នៅទទេ។",
+    "screen": "let username = \"      \"; if (username.trim().length === 0) { console.log(\"Username is empty!\"); } | Output: Username is empty!",
+    "keywords": [
+      [
+        "ឡេង",
+        "length"
+      ],
+      [
+        "ឈ្មោះអ្នកប្រើ",
+        "Username"
+      ],
+      [
+        "ទ្រីម",
+        "trim()"
+      ]
+    ]
+  },
+  {
+    "id": "27",
+    "scene": "combo",
+    "chunk": 27,
+    "vo": "ឥឡូវ យើងសាកប្រើវាជាមួយគ្នា។ នាមខ្លួន និងនាមត្រកូលនេះ មានដកឃ្លាលើស។ យើងប្រើ ទ្រីម ដើម្បីលុបដកឃ្លា រួចប្រើ ធូអាប់ពើខេស ដើម្បីប្ដូរទៅជាអក្សរធំ។",
+    "screen": "let firstName = \"  dara  \"; let lastName = \"  chan  \"; let score = 95; | firstName.trim().toUpperCase() -> DARA | lastName.trim().toUpperCase() -> CHAN",
+    "keywords": [
+      [
+        "ធូអាប់ពើខេស",
+        "toUpperCase()"
+      ],
+      [
+        "ទ្រីម",
+        "trim()"
+      ]
+    ]
+  },
+  {
+    "id": "28",
+    "scene": "profile",
+    "chunk": 28,
+    "vo": "បន្ទាប់មក យើងប្រើ ថេមផ្លេត លីធើរ៉ល ដើម្បីបង្ហាញឈ្មោះពេញ និងពិន្ទុរបស់សិស្ស។",
+    "screen": "`Full Name: ${cleanFirst} ${cleanLast}` | `Score: ${score}/100` | Student card: DARA CHAN, 95/100",
+    "keywords": [
+      [
+        "ថេមផ្លេត លីធើរ៉ល",
+        "Template Literal"
+      ]
+    ]
+  },
+  {
+    "id": "29",
+    "scene": "recap",
+    "chunk": 29,
+    "vo": "សរុបមក ឡេង ប្រើសម្រាប់រាប់ចំនួន តួអក្សរ។ ធូអាប់ពើខេស និង ធូឡូវើខេស ប្រើសម្រាប់ប្ដូរជាអក្សរធំ និងអក្សរតូច។ អ៊ីនក្លូដ ប្រើសម្រាប់ពិនិត្យថាមានពាក្យ ឬអត់។ ចំណែក អ៊ីនដិចអុហ្វ ប្រើសម្រាប់រកទីតាំងរបស់ពាក្យ។",
+    "screen": "What We Learned Today (1/2) | length | toUpperCase() / toLowerCase() | includes() | indexOf()",
+    "keywords": [
+      [
+        "ឡេង",
+        "length"
+      ],
+      [
+        "តួអក្សរ",
+        "Character"
+      ],
+      [
+        "ធូអាប់ពើខេស",
+        "toUpperCase()"
+      ],
+      [
+        "ធូឡូវើខេស",
+        "toLowerCase()"
+      ],
+      [
+        "អ៊ីនក្លូដ",
+        "includes()"
+      ],
+      [
+        "អ៊ីនដិចអុហ្វ",
+        "indexOf()"
+      ]
+    ]
+  },
+  {
+    "id": "30",
+    "scene": "recap2",
+    "chunk": 30,
+    "vo": "ស្លាយ ប្រើសម្រាប់កាត់យកផ្នែកមួយ។ រីផ្លេស ប្រើសម្រាប់ជំនួសពាក្យ។ ស្ព្លីត ប្រើសម្រាប់បំបែកជា អារេ។ ហើយនិង ទ្រីម ប្រើសម្រាប់លុបដកឃ្លានៅខាងដើម និងខាងចុង។",
+    "screen": "What We Learned Today (2/2) | slice() | replace() | split() | trim()",
+    "keywords": [
+      [
+        "ស្លាយ",
+        "slice()"
+      ],
+      [
+        "រីផ្លេស",
+        "replace()"
+      ],
+      [
+        "ស្ព្លីត",
+        "split()"
+      ],
+      [
+        "អារេ",
+        "Array"
+      ],
+      [
+        "ទ្រីម",
+        "trim()"
+      ]
+    ]
+  },
+  {
+    "id": "31",
+    "scene": "outro",
+    "chunk": 31,
+    "vo": "នៅវីដេអូបន្ទាប់ យើងនឹងរៀនពី Number និង Math ដែលជួយយើងគណនា នៅក្នុង ចាវ៉ាស្គ្រីប។ ជួបគ្នាវីដេអូក្រោយ!",
+    "screen": "NEXT LESSON: Numbers & Math | Seksaa Tech | ជួបគ្នាវីដេអូក្រោយ!",
+    "keywords": [
+      [
+        "ចាវ៉ាស្គ្រីប",
+        "JavaScript"
+      ],
+      [
+        "Number",
+        "Number"
+      ],
+      [
+        "Math",
+        "Math"
+      ]
+    ]
+  }
+]
