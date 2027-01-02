@@ -17,7 +17,7 @@
     "id": "02",
     "scene": "add-font-awesome-cdn",
     "chunk": 2,
-    "vo": "ដើម្បីប្រើ Icon របស់ Font Awesome បាន យើងត្រូវភ្ជាប់ Library របស់វាជាមុនសិន។ យើងបើក Browser ហើយស្វែងរកពាក្យ Font Awesome ស៊ីឌីអិន។ បន្ទាប់មក យើងចូលទៅគេហទំព័រ ស៊ីឌីអិន ជេអេស រួច Copy Link Tag របស់ហ្វាល់ All ដោត Min ដោត ស៊ីអេសអេស មក Paste នៅក្នុង Head Tag នៃ ហ្វាល់ Index ដោត អេច ធីអឹមអិល របស់យើង។",
+    "vo": "ដើម្បីប្រើ Icon របស់ Font Awesome បាន។ យើងត្រូវភ្ជាប់ Library របស់វាជាមុនសិន។ យើងបើក Browser ហើយស្វែងរកពាក្យ Font Awesome ស៊ីឌីអិន។ បន្ទាប់មក យើងចូលទៅគេហទំព័រ ស៊ីឌីអិន ជេអេស រួច Copy Link Tag របស់ហ្វាល់ All ដោត Min ដោត ស៊ីអេសអេស មក Paste នៅក្នុង Head Tag នៃ ហ្វាល់ Index ដោត អេច ធីអឹមអិល របស់យើង។",
     "screen": "Open browser and search 'font awesome cdn' · Open cdnjs.com font-awesome library · Copy link tag for all.min.css · Paste into <head> in index.html"
   },
   {
@@ -66,7 +66,7 @@
     "id": "09",
     "scene": "social-links-icon-buttons-style",
     "chunk": 9,
-    "vo": "ឥឡូវនេះ យើងតុបតែង Icon នីមួយៗឱ្យទៅជាប៊ូតុងរាងមូល ដោយប្រើ Selector Social-links A។ យើងកំណត់ វីត និង ហៃ សែសិបប្រាំ ភីកសែល។ យើងប្រើ Display Flex, Align Items Center និង Justify Content Center ដើម្បីឱ្យ Icon នៅចំកណ្ដាល ហើយដាក់ Border Radius ហាសិបភាគរយ។ បន្ទាប់មក យើងដាក់ Background និង Border ពណ៌សថ្លា, Icon ពណ៌ស, Transition សូន្យក្បៀសបី វិនាទី និង Text Decoration None។",
+    "vo": "ឥឡូវនេះ យើងតុបតែង Icon នីមួយៗឱ្យទៅជាប៊ូតុងរាងមូល ដោយប្រើ Selector Social-links A។ យើងកំណត់ វីត និង ហៃ សែសិបប្រាំ ភីកសែល។ យើងប្រើ Display Flex, Align Items Center និង Justify Content Center ដើម្បីឱ្យ Icon នៅចំកណ្ដាល ហើយដាក់ Border Radius ហាសិបភាគរយ។ បន្ទាប់មក យើងដាក់ Background និង Border ពណ៌ ស ថ្លា, Icon ពណ៌ស, Transition សូន្យក្បៀសបី វិនាទី និង Text Decoration None។",
     "screen": "Add .social-links a CSS with 45px circle size, flex centering, border-radius: 50%, subtle rgba background and border, white color, transition, and text-decoration: none · Show circular icon buttons in browser"
   },
   {

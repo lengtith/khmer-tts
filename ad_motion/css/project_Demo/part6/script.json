@@ -83,7 +83,7 @@
     "id": "10",
     "scene": "skill-card-inner-typography",
     "chunk": 10,
-    "vo": "បន្តទៀត យើងកំណត់ Style ខាងក្នុង Card។ សម្រាប់ Skill-icon យើងដាក់ Font Size បី អរអ៊ីអឹម, Margin Bottom ម្ភៃ ភីកសែល, Display Inline Block និង Filter Drop Shadow។ សម្រាប់ អេចបី យើងដាក់ Font Size មួយក្បៀសប្រាំ អរអ៊ីអឹម, Margin Bottom ដប់ប្រាំ ភីកសែល និងអក្សរពណ៌ស។ ចំណែក Paragraph យើងដាក់ Font Size សូន្យក្បៀសប្រាំបួនប្រាំ អរអ៊ីអឹម, អក្សរពណ៌ស, Line ហៃ មួយក្បៀសប្រាំមួយ និង Margin Bottom ម្ភៃប្រាំ ភីកសែល។",
+    "vo": "បន្តទៀត យើងកំណត់ Style ខាងក្នុង Card។ សម្រាប់ Skill-icon យើងដាក់ Font Size បី អរអ៊ីអឹម, Margin Bottom ម្ភៃ ភីកសែល, Display Inline Block និង Filter Drop Shadow។ សម្រាប់ អេចបី យើងដាក់ Font Size មួយក្បៀសប្រាំ អរអ៊ីអឹម, Margin Bottom ដប់ប្រាំ ភីកសែល និងអក្សរពណ៌ ស។ ចំណែក Paragraph យើងដាក់ Font Size សូន្យក្បៀសប្រាំបួនប្រាំ អរអ៊ីអឹម, អក្សរពណ៌ ស, Line ហៃ មួយក្បៀសប្រាំមួយ និង Margin Bottom ម្ភៃប្រាំ ភីកសែល។",
     "screen": "Add .skill-icon, .skill-card h3, and .skill-card p CSS rules · Show styled icons, white titles and descriptions in browser",
     "keywords": [["Style", "Style"], ["Card", "Card"], ["Skill-icon", ".skill-icon"], ["Font Size", "Font Size"], ["បី អរអ៊ីអឹម", "3rem"], ["Margin Bottom", "Margin Bottom"], ["ម្ភៃ ភីកសែល", "20px"], ["Display", "Display"], ["Inline Block", "Inline Block"], ["Filter Drop Shadow", "Filter Drop Shadow"], ["អេចបី", "h3"], ["មួយក្បៀសប្រាំ អរអ៊ីអឹម", "1.5rem"], ["ដប់ប្រាំ ភីកសែល", "15px"], ["Paragraph", "Paragraph"], ["សូន្យក្បៀសប្រាំបួនប្រាំ អរអ៊ីអឹម", "0.95rem"], ["Line ហៃ", "Line Height"], ["មួយក្បៀសប្រាំមួយ", "1.6"], ["ម្ភៃប្រាំ ភីកសែល", "25px"]]
   },
@@ -91,7 +91,7 @@
     "id": "11",
     "scene": "skill-progress-bar-container",
     "chunk": 11,
-    "vo": "បន្ទាប់មក យើងកំណត់ Style ឱ្យ Progress Bar នៅខាងក្រោម ដោយប្រើ Class Skill-bar-mini។ យើងកំណត់ វីត មួយរយភាគរយ និង ហៃ ប្រាំមួយ ភីកសែល។ យើងដាក់ Background ពណ៌សថ្លា ដោយប្រើ RGBA ព្រមទាំង Border Radius ដប់ ភីកសែល និង Margin Bottom ដប់ ភីកសែល។",
+    "vo": "បន្ទាប់មក យើងកំណត់ Style ឱ្យ Progress Bar នៅខាងក្រោម ដោយប្រើ Class Skill-bar-mini។ យើងកំណត់ វីត មួយរយភាគរយ និង ហៃ ប្រាំមួយ ភីកសែល។ យើងដាក់ Background ពណ៌ ស ថ្លា ដោយប្រើ RGBA ព្រមទាំង Border Radius ដប់ ភីកសែល និង Margin Bottom ដប់ ភីកសែល។",
     "screen": "Add .skill-bar-mini CSS · Set width: 100%; height: 6px; background: rgba(255, 255, 255, 0.1); border-radius: 10px; margin-bottom: 10px; · Show progress track in browser",
     "keywords": [["Style", "Style"], ["Progress Bar", "Progress Bar"], ["Class", "Class"], ["Skill-bar-mini", ".skill-bar-mini"], ["វីត", "Width"], ["មួយរយភាគរយ", "100%"], ["ហៃ", "Height"], ["ប្រាំមួយ ភីកសែល", "6px"], ["Background", "Background"], ["RGBA", "RGBA"], ["Border Radius", "Border Radius"], ["ដប់ ភីកសែល", "10px"], ["Margin Bottom", "Margin Bottom"]]
   },
@@ -115,7 +115,7 @@
     "id": "14",
     "scene": "skills-responsive-design",
     "chunk": 14,
-    "vo": "ឥឡូវនេះ យើងមកធ្វើ Responsive ឱ្យ Skills Section សម្រាប់ Tablet និង Mobile Phone។ យើងចូលមកក្នុង អែត Media ម៉ាក់ វីត មួយពាន់ម្ភៃបី ភីកសែល ហើយបន្ថែម Comment ថា Skills Section។ នៅក្នុង Class Skills-container យើងកំណត់ Flex Wrap ជា Wrap ដាក់ Gap សាមសិប ភីកសែល និង Justify Content ជា Center។ ចុងក្រោយ យើងកំណត់ មីន វីត មួយរយភាគរយ ឱ្យ Class Skill-card ដើម្បីឱ្យ Card នីមួយៗលាតពេញមួយជួរ។",
+    "vo": "ឥឡូវនេះ យើងមកធ្វើ Responsive ឱ្យ Skills Section សម្រាប់ Tablet និង Mobile Phone។ យើងចូលមកក្នុង អែត Media ។ ម៉ាក់ វីត មួយពាន់ម្ភៃបី ភីកសែល ហើយបន្ថែម Comment ថា Skills Section។ នៅក្នុង Class Skills-container យើងកំណត់ Flex Wrap ជា Wrap ដាក់ Gap សាមសិប ភីកសែល និង Justify Content ជា Center។ ចុងក្រោយ យើងកំណត់ មីន វីត មួយរយភាគរយ ឱ្យ Class Skill-card ដើម្បីឱ្យ Card នីមួយៗលាតពេញមួយជួរ។",
     "screen": "Resize browser to preview mobile overflow · Open styles.css inside @media (max-width: 1023px) · Add .skills-container { flex-wrap: wrap; gap: 30px; justify-content: center; } · Add .skill-card { min-width: 100%; }",
     "keywords": [["Responsive", "Responsive"], ["Skills Section", "Skills Section"], ["Tablet", "Tablet"], ["Mobile Phone", "Mobile Phone"], ["អែត Media", "@media"], ["ម៉ាក់ វីត មួយពាន់ម្ភៃបី ភីកសែល", "max-width: 1023px"], ["Comment", "Comment"], ["Class", "Class"], ["Skills-container", ".skills-container"], ["Flex Wrap", "Flex Wrap"], ["Wrap", "Wrap"], ["Gap", "Gap"], ["សាមសិប ភីកសែល", "30px"], ["Justify Content", "Justify Content"], ["Center", "Center"], ["មីន វីត មួយរយភាគរយ", "min-width: 100%"], ["Skill-card", ".skill-card"], ["Card", "Card"]]
   },

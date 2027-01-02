@@ -27,12 +27,12 @@ voice, render). This skill holds only what is special about this series.
 | 1 | Project setup (video done 2026-12-30, 5:11) | White "Welcome to My Portfolio" at the top left of a midnightblue page |
 | 2 | Hero section (video rendered 2026-12-31, 7:36) | Name, text, button, round photo, blue tech background |
 | 3 | Hero responsive, tablet + mobile (video rendered 2026-12-31, 4:16) | Below 1024px: photo on top, centred text below |
-| 4 | About section, desktop (script words checked 2026-12-30) | Photo, "About Me", 3 cards: Experience, Projects, Client |
-| 5 | About responsive, tablet + mobile (script corrected 2026-12-30) | Photo on top, centred text, 3 full-width cards stacked |
-| next | Skills section | "Technical Excellence", 3 cards: HTML, CSS, Javascript |
+| 4 | About section, desktop (video rendered 2026-12-31, 6:51) | Photo, "About Me", 3 cards: Experience, Projects, Client |
+| 5 | About responsive, tablet + mobile (video rendered 2026-12-31, 2:54) | Photo on top, centred text, 3 full-width cards stacked |
+| 6 | Skills section (script corrected 2026-12-31, to approve) | "Technical Excellence", 3 cards: HTML, CSS, Javascript |
 | then | Footer section | Name, 3 social icons, copyright |
 
-The user said "one video per section" (2026-12-30). Parts 1 to 5 have scripts.
+The user said "one video per section" (2026-12-30). Parts 1 to 6 have scripts.
 The part 2 script ends with "next video: Responsive Design" (tablet + mobile), and part 3 is that video; its outro promises the About Section. Part 4's outro says the video after it is Responsive About Section.
 
 ## Rules for the scenes
@@ -49,6 +49,10 @@ The part 2 script ends with "next video: Responsive Design" (tablet + mobile), a
   dragged, `device` = tablet / phone, `media` + `editor` = the real @media code with folded rules and real line numbers).
 - Newest package to copy for "build it step by step" parts: `part2/` (`css(...)` = the project's rules with real line numbers, `page(...)` =
   index.html as it grows, `live` = the browser after each step, `spot` = where an element is in the picture, `inline` = ring inside a line).
+- Responsive lessons: copy `part5/` (`shot(view, state, w, h, y)` with y = 0 at the top of the section, `spot` cuts marks to the screen,
+  `resized` = real window at every width, `media(..., hero=True)` = the @media block with its real line numbers).
+- Newest desktop lesson: `part4/` (parts 2 + 3 helpers; `css(...)` with a number = lines scrolled away, `diagram` = boxes inside each other,
+  `whole` = finished section under the end of the Hero, `put_emoji` = the real icons in the code; tests compare every CSS line and line number with the project).
 - `project_Demo/fast.py` makes drawing about 2x faster with the same pixels (tested in `part2/test_part2.py`; `SLOW=1` turns it off).
   Use it in new parts: `fast.apply()` after `clean_theme.apply(R)` in `render_partN.py`.
 - `look.py` of khmer-video does not work with a series folder; import `render_partN` and call `R.render_frame` instead.
@@ -74,7 +78,7 @@ The part 2 script ends with "next video: Responsive Design" (tablet + mobile), a
 
 - Part 4 (checked in a browser 2026-12-31): fixed with the user's OK: `.card:hover` background 0.1 added to the project, red background
   removed from `.about-img img` (script scene 11 + project). Still open: "About Me" is left-aligned at the end of part 4, but centred in the finished
-  site (the Skills CSS changes `.section-title`); in scene 16 the card text is white on white until scene 17.
+  site (the Skills CSS changes `.section-title`); in scene 16 the card text is white on white until scene 17 (the video says so on screen).
 
 ## Spoken forms (part 2, new ones marked *)
 `.btn` = ប៊ី ធី អិន*, `src` = អេស អរ ស៊ី*, `100vh` = មួយរយ វី អេច*, `h4` = អេចបួន, `img-profile` = Image-profile*,

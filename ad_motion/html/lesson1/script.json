@@ -1,0 +1,156 @@
+[
+  {
+    "id": "00",
+    "scene": "introduction",
+    "chunk": 0,
+    "vo": "សួស្តីអ្នកទាំងអស់គ្នា។ សូមស្វាគមន៍មកកាន់ សិក្សាថិច អាខាដឹមី។ នៅក្នុងមេរៀននេះ យើងនឹងសិក្សាអំពី អេចធីអឹមអិល ដែលជាភាសាដ៏សំខាន់មួយ សម្រាប់បង្កើត Website។",
+    "screen": "Show SeksaaTech Academy Logo and HTML Lesson 01 - Introduction to HTML title."
+  },
+  {
+    "id": "01",
+    "scene": "what-is-html",
+    "chunk": 1,
+    "vo": "បើអ្នកចង់ចេះបង្កើត Website អ្នកត្រូវចាប់ផ្ដើមរៀន អេចធីអឹមអិល ជាមុនសិន ព្រោះវាជាមូលដ្ឋានគ្រឹះដំបូងបំផុត ក្នុងការបង្កើត Website។",
+    "screen": "Show a simple website example and highlight HTML."
+  },
+  {
+    "id": "02",
+    "scene": "html-full-name",
+    "chunk": 2,
+    "vo": "អេចធីអឹមអិល មានឈ្មោះពេញថា HyperText Markup Language។ វាជាភាសាដែលប្រើសម្រាប់រៀបចំរចនាសម្ព័ន្ធ និង Content នៅលើ Website។",
+    "screen": "Show HTML = HyperText Markup Language with a simple HTML code example."
+  },
+  {
+    "id": "03",
+    "scene": "html-not-programming-language",
+    "chunk": 3,
+    "vo": "ចំណុចមួយដែលយើងត្រូវចាំ គឺ អេចធីអឹមអិល មិនមែនជា Programming Language ទេ តែវាជា Markup Language។ មានន័យថា យើងប្រើវាដើម្បីប្រាប់ Browser ថា ផ្នែកណាជាចំណងជើង ផ្នែកណាជាអត្ថបទ និងផ្នែកណាជារូបភាព។",
+    "screen": "Show comparison between HTML Markup Language and Programming Language."
+  },
+  {
+    "id": "04",
+    "scene": "html-purpose",
+    "chunk": 4,
+    "vo": "យើងអាចប្រៀបធៀប អេចធីអឹមអិល ទៅនឹងគ្រោងឆ្អឹងរបស់ Website។ វាកំណត់ថា នៅលើ Website មានអ្វីខ្លះ ដូចជា អត្ថបទ រូបភាព និងវីដេអូ។ ចំណែកឯការដាក់ពណ៌ ការតុបតែងឱ្យស្អាត ឬការបង្កើតចលនា មិនមែនជាតួនាទីរបស់ អេចធីអឹមអិល ទេ។",
+    "screen": "Show website skeleton structure with text, image, and video elements. Highlight HTML structure."
+  },
+  {
+    "id": "05",
+    "scene": "html-css-javascript",
+    "chunk": 5,
+    "vo": "ជាទូទៅ Website ដែលយើងឃើញនៅលើ Internet ប្រើ អេចធីអឹមអិល រួមជាមួយ ស៊ីអេសអេស និង JavaScript។ អេចធីអឹមអិល សម្រាប់រៀបចំរចនាសម្ព័ន្ធ។ ស៊ីអេសអេស សម្រាប់តុបតែង និងដាក់ពណ៌។ ចំណែក JavaScript វិញ សម្រាប់បន្ថែមមុខងារ ដើម្បីឱ្យ Website អាចឆ្លើយតបជាមួយអ្នកប្រើប្រាស់។ យើងនឹងសិក្សាអំពី ស៊ីអេសអេស និង JavaScript នៅវគ្គក្រោយៗទៀត។",
+    "screen": "Show HTML + CSS + JavaScript diagram and their respective roles."
+  },
+  {
+    "id": "06",
+    "scene": "html-document-structure",
+    "chunk": 6,
+    "vo": "ឥឡូវនេះ យើងមកមើលរចនាសម្ព័ន្ធមូលដ្ឋានរបស់ អេចធីអឹមអិល ដែលគេហៅថា Document Structure។ រាល់ពេលដែលយើងចាប់ផ្ដើមសរសេរឯកសារ អេចធីអឹមអិល ថ្មីមួយ យើងគួរមានរចនាសម្ព័ន្ធនេះជាមុនសិន។",
+    "screen": "Show a complete HTML boilerplate code structure in a code editor."
+  },
+  {
+    "id": "07",
+    "scene": "doctype",
+    "chunk": 7,
+    "vo": "ទីមួយ គឺ Doctype។ បន្ទាត់នេះប្រាប់ Browser ថា ឯកសារនេះសរសេរតាមស្តង់ដារ អេចធីអឹមអិល ប្រាំ។ យើងត្រូវដាក់វានៅបន្ទាត់ដំបូងគេបង្អស់ ហើយត្រូវចាំថា Doctype មិនមែនជា Tag ទេ។",
+    "screen": "Highlight <!DOCTYPE html> in the HTML code editor and show HTML5 label."
+  },
+  {
+    "id": "08",
+    "scene": "html-root-element",
+    "chunk": 8,
+    "vo": "ទីពីរ គឺ Tag អេចធីអឹមអិល។ វាជា Root Element ឬហៅថា Element មេ របស់ឯកសារទាំងមូល។ Element ផ្សេងៗទៀតទាំងអស់ ត្រូវសរសេរនៅខាងក្នុង Tag នេះ។",
+    "screen": "Highlight opening <html> and closing </html> tags. Show other elements nested inside."
+  },
+  {
+    "id": "09",
+    "scene": "head-element",
+    "chunk": 9,
+    "vo": "ទីបី គឺ Tag Head។ ផ្នែកនេះសម្រាប់ដាក់ព័ត៌មានអំពី Website ដែលគេហៅថា Metadata។ ជាទូទៅ ព័ត៌មាននៅក្នុង Head មិនបង្ហាញនៅលើផ្ទៃ Website ឱ្យអ្នកប្រើប្រាស់ឃើញដោយផ្ទាល់ទេ។",
+    "screen": "Highlight <head> section in HTML code and show metadata examples."
+  },
+  {
+    "id": "10",
+    "scene": "meta-charset",
+    "chunk": 10,
+    "vo": "នៅក្នុង Head យើងមាន Tag Meta មួយដ៏សំខាន់ គឺ Meta Charset យូ ធី អេហ្វ ប្រាំបី។ វាជួយឱ្យ Browser បង្ហាញអក្សរបានត្រឹមត្រូវ ស្ទើរតែគ្រប់ភាសាទាំងអស់ រួមទាំងភាសាខ្មែររបស់យើងផងដែរ។",
+    "screen": "Highlight <meta charset=\"UTF-8\"> and show Khmer and English characters correctly."
+  },
+  {
+    "id": "11",
+    "scene": "title-tag",
+    "chunk": 11,
+    "vo": "បន្ទាប់មក គឺ Tag Title។ អក្សរដែលយើងសរសេរនៅក្នុង Tag នេះ នឹងបង្ហាញជាឈ្មោះ Website នៅលើ Tab របស់ Browser។",
+    "screen": "Show <title>My First Website</title> and highlight the browser tab title."
+  },
+  {
+    "id": "12",
+    "scene": "link-tag",
+    "chunk": 12,
+    "vo": "បន្ទាប់មកទៀត គឺ Tag Link។ យើងប្រើវាសម្រាប់ភ្ជាប់ឯកសារពីខាងក្រៅ។ ឧទាហរណ៍ យើងភ្ជាប់ហ្វាល់ ស៊ីអេសអេស មកកាន់ អេចធីអឹមអិល ដើម្បីតុបតែង Website ឱ្យស្អាត។ វិធីនេះហៅថា External ស៊ីអេសអេស។",
+    "screen": "Show <link rel=\"stylesheet\" href=\"style.css\"> and illustrate HTML connecting to an external CSS file."
+  },
+  {
+    "id": "13",
+    "scene": "style-tag",
+    "chunk": 13,
+    "vo": "ចំណែក Tag Style វិញ ប្រើសម្រាប់សរសេរកូដ ស៊ីអេសអេស ផ្ទាល់នៅក្នុងហ្វាល់ អេចធីអឹមអិល តែម្ដង។ វិធីនេះហៅថា Internal ស៊ីអេសអេស។",
+    "screen": "Show <style> h1 { color: blue; } </style> inside the HTML head."
+  },
+  {
+    "id": "14",
+    "scene": "script-tag",
+    "chunk": 14,
+    "vo": "ចុងក្រោយនៅក្នុង Head គឺ Tag Script។ យើងប្រើវាសម្រាប់សរសេរកូដ JavaScript ឬភ្ជាប់ហ្វាល់ JavaScript ពីខាងក្រៅ ដើម្បីបន្ថែមមុខងារផ្សេងៗឱ្យ Website។",
+    "screen": "Show <script src=\"script.js\"></script> and illustrate JavaScript connection."
+  },
+  {
+    "id": "15",
+    "scene": "body-element",
+    "chunk": 15,
+    "vo": "ទីបួន គឺ Tag Body។ នេះជាផ្នែកដែលបង្ហាញ Content នៅលើ Website។ អ្វីៗដែលយើងចង់ឱ្យអ្នកប្រើប្រាស់មើលឃើញ ដូចជា អត្ថបទ រូបភាព វីដេអូ និងប៊ូតុង ត្រូវសរសេរនៅក្នុង Body ទាំងអស់។",
+    "screen": "Highlight <body> section and show visible webpage elements such as text, images, videos, and buttons."
+  },
+  {
+    "id": "16",
+    "scene": "text-editors",
+    "chunk": 16,
+    "vo": "ឥឡូវនេះ យើងបានស្គាល់រចនាសម្ព័ន្ធរបស់ អេចធីអឹមអិល ហើយ។ ចុះយើងត្រូវសរសេរកូដនៅកន្លែងណា? យើងអាចប្រើកម្មវិធីនៅលើកុំព្យូទ័រ ដូចជា Notepad, Sublime Text ឬ Visual Studio Code ជាដើម។",
+    "screen": "Show Notepad, Sublime Text, and Visual Studio Code logos or screenshots."
+  },
+  {
+    "id": "17",
+    "scene": "online-code-editors",
+    "chunk": 17,
+    "vo": "ក្រៅពីនេះ យើងក៏អាចសរសេរកូដនៅលើ Browser ផ្ទាល់ ដោយប្រើ Online Code Editor និងមិនចាំបាច់ដំឡើងកម្មវិធីអ្វីឡើយ។ ឧទាហរណ៍ CodePen, ជេអេស Fiddle និង PlayCode ជាដើម។",
+    "screen": "Show CodePen, JSFiddle, and PlayCode websites."
+  },
+  {
+    "id": "18",
+    "scene": "playcode-introduction",
+    "chunk": 18,
+    "vo": "សម្រាប់មេរៀននេះ យើងជ្រើសរើស PlayCode ដើម្បីចាប់ផ្ដើមសាកល្បងសរសេរកូដ អេចធីអឹមអិល ដំបូងរបស់យើង។",
+    "screen": "Show PlayCode website homepage and highlight the website URL playcode.io."
+  },
+  {
+    "id": "19",
+    "scene": "open-playcode",
+    "chunk": 19,
+    "vo": "តោះ យើងបើក Browser ហើយចូលទៅកាន់ Website PlayCode ដោត អាយ អូ ទាំងអស់គ្នា។",
+    "screen": "Open playcode.io in a browser and demonstrate entering the online code editor."
+  },
+  {
+    "id": "20",
+    "scene": "lesson-summary",
+    "chunk": 20,
+    "vo": "សរុបមកវិញ នៅក្នុងមេរៀននេះ យើងបានដឹងថា អេចធីអឹមអិល ជាអ្វី មានតួនាទីអ្វី និងមានរចនាសម្ព័ន្ធបែបណា។ យើងក៏បានស្គាល់កម្មវិធីសម្រាប់សរសេរកូដផងដែរ។ ទាំងអស់នេះ គឺជាមូលដ្ឋានគ្រឹះដំបូង ដែលយើងត្រូវយល់ឱ្យបានច្បាស់។",
+    "screen": "Show recap: What is HTML, HTML Structure, Text Editors, and Online Code Editors."
+  },
+  {
+    "id": "21",
+    "scene": "outro",
+    "chunk": 21,
+    "vo": "នៅមេរៀនបន្ទាប់ យើងនឹងសិក្សាលម្អិតអំពី Tag ផ្សេងៗរបស់ អេចធីអឹមអិល ដើម្បីរៀបចំ Content នៅលើ Website ឱ្យកាន់តែមានរបៀបរៀបរយ។ សូមអរគុណអ្នកទាំងអស់គ្នាដែលបានទស្សនា។ ជួបគ្នានៅមេរៀនបន្ទាប់។",
+    "screen": "Show SeksaaTech Academy outro screen with Next Lesson preview and thank-you message."
+  }
+]
